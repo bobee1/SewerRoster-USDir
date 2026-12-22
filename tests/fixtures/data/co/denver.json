@@ -1,0 +1,558 @@
+{
+  "city_key": "co/denver",
+  "listings": [
+    {
+      "slug": "test-sewer-co-1",
+      "name": "Test Sewer Co 1",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-1.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1001",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0001",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-2",
+      "name": "Test Sewer Co 2",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-2.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1002",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0002",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-3",
+      "name": "Test Sewer Co 3",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-3.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1003",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0003",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-4",
+      "name": "Test Sewer Co 4",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-4.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TEST-1004",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0004",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-5",
+      "name": "Test Sewer Co 5",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-5.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": true,
+      "license": {
+        "number": "TEST-1005",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0005",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-6",
+      "name": "Test Sewer Co 6",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-6.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1006",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0006",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-7",
+      "name": "Test Sewer Co 7",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-7.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1007",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0007",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-8",
+      "name": "Test Sewer Co 8",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-8.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TEST-1008",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0008",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-9",
+      "name": "Test Sewer Co 9",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-9.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": true,
+      "license": {
+        "number": "TEST-1009",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0009",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-10",
+      "name": "Test Sewer Co 10",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-10.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1010",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0010",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-11",
+      "name": "Test Sewer Co 11",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-11.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1011",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0011",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-12",
+      "name": "Test Sewer Co 12",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-12.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TEST-1012",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0012",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-13",
+      "name": "Test Sewer Co 13",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-13.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1013",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0013",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-14",
+      "name": "Test Sewer Co 14",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-14.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1014",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0014",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-15",
+      "name": "Test Sewer Co 15",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-15.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1015",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0015",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-16",
+      "name": "Test Sewer Co 16",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-16.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TEST-1016",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0016",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-17",
+      "name": "Test Sewer Co 17",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-17.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1017",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0017",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-18",
+      "name": "Test Sewer Co 18",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-18.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1018",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0018",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-19",
+      "name": "Test Sewer Co 19",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-19.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1019",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0019",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-20",
+      "name": "Test Sewer Co 20",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-20.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TEST-1020",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0020",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-21",
+      "name": "Test Sewer Co 21",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-21.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1021",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0021",
+      "summary": "Short test summary.",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "slug": "test-sewer-co-22",
+      "name": "Test Sewer Co 22",
+      "area": "Denver (test service area)",
+      "website": "https://test-sewer-22.invalid/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TEST-1022",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 8am-5pm (test)",
+      "phone": "(555) 010-0022",
+      "summary": "TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. TEST summary words. ",
+      "last_checked": "2026-08-24"
+    },
+    {
+      "slug": "broken",
+      "name": "Missing website test"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {"slug": "repair", "label": "Sewer line repair", "filter": false},
+  {"slug": "replacement", "label": "Sewer line replacement", "filter": false},
+  {"slug": "trenchless", "label": "Trenchless repair", "filter": true},
+  {"slug": "lining", "label": "Pipe lining", "filter": false},
+  {"slug": "bursting", "label": "Pipe bursting", "filter": false},
+  {"slug": "camera", "label": "Camera inspection", "filter": true},
+  {"slug": "jetting", "label": "Hydro jetting", "filter": true},
+  {"slug": "cleaning", "label": "Sewer and main drain cleaning", "filter": false}
+]

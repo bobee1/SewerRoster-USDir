@@ -1,0 +1,71 @@
+[
+  {
+    "key": "in/indianapolis",
+    "state": "in",
+    "slug": "indianapolis",
+    "city": "Indianapolis",
+    "wave": 1,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "",
+    "cost_range": "",
+    "lateral_owner": "",
+    "permit_office": "",
+    "faq": [],
+    "nearby": [],
+    "notes": ""
+  },
+  {
+    "key": "co/denver",
+    "state": "co",
+    "slug": "denver",
+    "city": "Denver",
+    "wave": 1,
+    "tracked_phone_display": "(555) 010-0000",
+    "tracked_phone_e164": "+15550100000",
+    "intro": "<p>TEST FIXTURE intro for the Denver page. Not real content.</p>",
+    "cost_range": "<p>TEST cost range.</p>",
+    "lateral_owner": "<p>TEST lateral owner.</p>",
+    "permit_office": "<p>TEST permit office.</p>",
+    "faq": [
+      {
+        "q": "TEST question one?",
+        "a": "TEST answer one."
+      }
+    ],
+    "nearby": [],
+    "notes": ""
+  },
+  {
+    "key": "az/phoenix",
+    "state": "az",
+    "slug": "phoenix",
+    "city": "Phoenix",
+    "wave": 1,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "",
+    "cost_range": "",
+    "lateral_owner": "",
+    "permit_office": "",
+    "faq": [],
+    "nearby": [],
+    "notes": "City of Phoenix only at launch."
+  },
+  {
+    "key": "nv/las-vegas",
+    "state": "nv",
+    "slug": "las-vegas",
+    "city": "Las Vegas",
+    "wave": 1,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "",
+    "cost_range": "",
+    "lateral_owner": "",
+    "permit_office": "",
+    "faq": [],
+    "nearby": [],
+    "notes": ""
+  }
+]
