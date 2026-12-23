@@ -17,4 +17,8 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 11 | 2026-12-22 | 1 | Form handler `functions/api/lead.js` | Done | Quote, listing and contact forms via Resend; honeypot; consent required on quotes |
 | 12 | 2026-12-22 | 1 | Site checker `scripts/audit.py` and test fixtures | Done | Real build PASS 0 issues (10 pages); test build PASS 0 issues (34 pages) |
 | 13 | 2026-12-22 | 1 | README, data format doc, STATUS.md, register; committed and pushed | Done | Branch `main` |
-| 14 | — | 2a | Indianapolis listings and city copy | Planned | Waiting on owner's go-ahead |
+| 14 | 2026-12-22 | 2 | Indianapolis research: Google Maps (4 searches), IN Plumbing Commission (Indianapolis active corporations, 3 pages, plus name and number lookups), company websites | Done | About 30 candidates |
+| 15 | 2026-12-23 | 2 | `data/in/indianapolis.json`: 8 listings passing all five checks | Done | Page hidden until 20; 2 held, 3 failed, 9 without a license found |
+| 16 | 2026-12-23 | 2 | Indianapolis city copy in `src/cities.json` (intro, cost, lateral owner, permits, 5 FAQs) with source links | Done | Citizens Energy Group, Indiana PLA search, Angi cost guide |
+| 17 | 2026-12-23 | 2 | `build.py`: business titles fit 70 chars; schema address uses company's own city and ZIP | Done | Real build PASS (10 pages); forced-live preview PASS (20 pages); fixtures PASS |
+| 18 | 2026-12-23 | 2 | STATUS.md and register updated; committed and pushed | Done | Next: finish Indianapolis to 20, or start Denver |

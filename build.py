@@ -124,6 +124,26 @@ def load_city(city, data_dir):
     return out
 
 
+
+def biz_title(name, c, limit=70):
+    """Business page title that fits the 70-character limit."""
+    for t in (f"{name}: Sewer Line Repair in {city_label(c)} | {BRAND}",
+              f"{name}: Sewer Line Repair in {city_label(c)}",
+              f"{name}: Sewer Repair, {city_label(c)}"):
+        if len(t) <= limit:
+            return t
+    tail = f": Sewer Repair, {city_label(c)}"
+    return name[: limit - len(tail) - 1].rstrip(" ,&-") + "\u2026" + tail
+
+
+def split_address(addr, c):
+    """'2400 Main St, Carmel, IN 46032' -> (street, locality, region, postal)."""
+    parts = [p.strip() for p in addr.split(",")]
+    m = re.match(r"^([A-Z]{2})\s*(\d{5})?$", parts[-1]) if len(parts) >= 3 else None
+    if m:
+        return ", ".join(parts[:-2]), parts[-2], m.group(1), m.group(2) or ""
+    return addr, c["city"], STATES[c["state"]]["abbr"], ""
+
 def city_live(city, listings):
     return len(listings) >= SITE["city_min_listings"] and bool(city.get("intro"))
 
@@ -430,8 +450,11 @@ class Site:
         d = {"@type": "Plumber", "name": x["name"], "url": x["website"],
              "areaServed": {"@type": "City", "name": city_label(c)}}
         if x.get("street_address"):
-            d["address"] = {"@type": "PostalAddress", "streetAddress": x["street_address"], "addressLocality": c["city"],
-                            "addressRegion": STATES[c["state"]]["abbr"], "addressCountry": "US"}
+            street, locality, region, postal = split_address(x["street_address"], c)
+            d["address"] = {"@type": "PostalAddress", "streetAddress": street, "addressLocality": locality,
+                            "addressRegion": region, "addressCountry": "US"}
+            if postal:
+                d["address"]["postalCode"] = postal
         lic = x.get("license") or {}
         if lic.get("number"):
             d["identifier"] = {"@type": "PropertyValue", "name": "Plumbing license", "value": lic["number"]}
@@ -463,7 +486,7 @@ class Site:
                 f'<h2>Is this your business?</h2><p>Claim this listing to correct details or add what we are missing. '
                 f'It is free. <a href="/add-your-business/">Claim or correct this listing</a>.</p>')
         ld = dict(self.plumber_ld(c, x), **{"@context": "https://schema.org"})
-        self.layout(path, f"{x['name']}: Sewer Line Repair in {city_label(c)} | {BRAND}",
+        self.layout(path, biz_title(x["name"], c),
                     f"{x['name']} in {city_label(c)}: sewer services, license status and service area, last checked {x['_checked'].strftime('%b %-d, %Y')}.",
                     body, index=business_indexable(x), schema=[ld],
                     crumbs=[("Home", "/"), (s["name"], f"/{c['state']}/"), (c["city"], cpath(c)), (x["name"], path)], state=c["state"])

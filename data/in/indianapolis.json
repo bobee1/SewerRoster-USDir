@@ -1,4 +1,247 @@
 {
   "city_key": "in/indianapolis",
-  "listings": []
+  "listings": [
+    {
+      "slug": "ld-smith-plumbing-drains",
+      "name": "L.D. Smith Plumbing & Drains",
+      "area": "Southeastern Ave, near Fountain Square",
+      "street_address": "2400 Southeastern Ave, Indianapolis, IN 46201",
+      "website": "https://ldsmithplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CO51100012",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Fri 24 hours, Sat 8am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>L.D. Smith is a general plumbing company based on Southeastern Avenue on the city's near southeast side. Its website lists sewer line repair and replacement as a service, along with drain cleaning and hydro jetting, and it runs offers on cleanout installation and sewer repair. The company's plumbing corporation license, CO51100012, showed as active on the Indiana Plumbing Commission search when we checked.</p>",
+      "last_checked": "2026-12-22",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "Google Maps listing"
+      ]
+    },
+    {
+      "slug": "acme-plumbing-drain-septic",
+      "name": "Acme Plumbing, Drain & Septic Service",
+      "area": "North Shadeland Ave, east side",
+      "street_address": "3702 N Shadeland Ave, Indianapolis, IN 46226",
+      "website": "https://www.acmeplumbingservice.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CO89100169",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "24/7 (company says)",
+      "phone": "",
+      "summary": "<p>Acme is an east side plumbing, drain and septic company on North Shadeland Avenue that says it has worked in Indianapolis since 1939. Its site lists sewer cleaning and repair, and it offers a free camera look at the sewer line when you buy a drain or sewer cleaning, on weekday mornings with the owner present. Its plumbing corporation license, CO89100169, showed as active when we checked.</p>",
+      "last_checked": "2026-12-22",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "Google Maps listing"
+      ]
+    },
+    {
+      "slug": "expertpipe-indy",
+      "name": "ExpertPipe Indy",
+      "area": "Carmel office, serves north Indianapolis",
+      "street_address": "1000 3rd Ave SW Ste 100, Carmel, IN 46032",
+      "website": "https://www.expertpipeindy.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CO52500055",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "24/7 (company says)",
+      "phone": "",
+      "summary": "<p>ExpertPipe Indy works from an office in Carmel and names north Indianapolis in its service area, along with Hamilton County towns. Its site describes camera inspections and repairs of cast iron, clay and root-damaged sewer lines, with its own jetter for main line cleaning. The license number on its site, CO52500055, showed as an active Indiana plumbing corporation license when we checked. South side homes may be outside its usual area.</p>",
+      "last_checked": "2026-12-22",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "Google Maps listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-indianapolis",
+      "name": "Zoom Drain Indianapolis",
+      "area": "Rockville Rd, west side",
+      "street_address": "8355 Rockville Rd Ste 40, Indianapolis, IN 46234",
+      "website": "https://www.zoomdrain.com/indianapolis/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC12400246",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Emergency service offered (company site)",
+      "phone": "",
+      "summary": "<p>Zoom Drain is a drain and sewer company with a west side office on Rockville Road and a second office in Westfield. Its Indianapolis site lists main drain line repair and replacement, trenchless options, camera inspection, hydro jetting and sewer cleaning. The license number shown on its site, PC12400246, is a plumbing contractor license held by James Matthew Asbury, and it showed as active when we checked.</p>",
+      "last_checked": "2026-12-22",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "Google Maps listing"
+      ]
+    },
+    {
+      "slug": "carters-my-plumber",
+      "name": "Carter's My Plumber",
+      "area": "Downtown and north side offices, plus Greenwood",
+      "street_address": "55 S State Ave Ste 141, Indianapolis, IN 46201",
+      "website": "https://www.cartersmyplumber.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CO88900054",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Mon-Sat 7am-7pm; online booking any time (company site)",
+      "phone": "",
+      "summary": "<p>Carter's My Plumber is a family plumbing company that says it has served central Indiana since 1969, with offices on South State Avenue and East 96th Street in Indianapolis and one in Greenwood. Its site lists sewer line repair, trenchless repair, hydro jetting and main sewer cleaning. Its license, CO88900054, is held by Carter Management Group LLC and showed as active when we checked.</p>",
+      "last_checked": "2026-12-22",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "Google Maps listing"
+      ]
+    },
+    {
+      "slug": "ars-rescue-rooter-indianapolis",
+      "name": "ARS/Rescue Rooter Indianapolis",
+      "area": "Plainfield office, serves Indianapolis",
+      "street_address": "853 Columbia Rd #191, Plainfield, IN 46168",
+      "website": "https://ars.com/indianapolis/sewer-line-services",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CO50600004",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "7 days a week (company site)",
+      "phone": "",
+      "summary": "<p>ARS/Rescue Rooter is part of a national home services company, and its Indianapolis branch office is in Plainfield. Its sewer page for Indianapolis lists sewer line repair and replacement, trenchless methods and video inspection. The Indiana Plumbing Commission shows American Residential Services L.L.C. with an active plumbing corporation license, CO50600004, at an Indianapolis address when we checked.</p>",
+      "last_checked": "2026-12-22",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "Google Maps listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-indianapolis",
+      "name": "Roto-Rooter Indianapolis",
+      "area": "Commerce Circle, south side",
+      "street_address": "5170 Commerce Cir, Indianapolis, IN 46237",
+      "website": "https://www.rotorooter.com/indianapolis/sewer-line-repair/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CO30400008",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "24/7 (company says)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter is a national plumbing and drain company with an Indianapolis branch on Commerce Circle on the south side. Its Indianapolis pages list sewer line repair and replacement, trenchless repair, camera inspection and hydro jetting. The Indiana Plumbing Commission shows Roto-Rooter Service Co. with an active plumbing corporation license, CO30400008, listed in Fishers, when we checked. Other Roto-Rooter entities on the state list had expired licenses.</p>",
+      "last_checked": "2026-12-22",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "Google Maps listing"
+      ]
+    },
+    {
+      "slug": "summers-plumbing-heating-cooling",
+      "name": "Summers Plumbing Heating & Cooling",
+      "area": "Serves Indianapolis (Broad Ripple roots)",
+      "street_address": "",
+      "website": "https://summersphc.com/indianapolis/services/plumbing/sewer-line-repair/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CO52400002",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "24/7 (company says)",
+      "phone": "",
+      "summary": "<p>Summers is a plumbing, heating and cooling company that grew out of Broad Ripple and now serves the Indianapolis area. Its sewer pages list sewer line repair and replacement, sewer excavation, sewer cleaning and camera inspection. The state shows Summers of Broad Ripple Inc. with an active plumbing corporation license, CO52400002, when we checked. The company's site also shows an individual contractor license.</p>",
+      "last_checked": "2026-12-22",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "Google Maps listing"
+      ]
+    }
+  ]
 }

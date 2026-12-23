@@ -7,13 +7,34 @@
     "wave": 1,
     "tracked_phone_display": "",
     "tracked_phone_e164": "",
-    "intro": "",
-    "cost_range": "",
-    "lateral_owner": "",
-    "permit_office": "",
-    "faq": [],
+    "intro": "<p>Sewer line work in Indianapolis runs through <a href=\"https://info.citizensenergygroup.com/connecting-a-sewer-service-line\" rel=\"noopener\">Citizens Energy Group</a>, which issues the permit for any repair or replacement of the pipe outside your house. Every company below showed an active license on the <a href=\"https://mylicense.in.gov/EVerification/Search.aspx?facility=Y\" rel=\"noopener\">Indiana Plumbing Commission search</a>, lists sewer work on its own website and serves the city. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/in/indianapolis\" rel=\"noopener\">Indianapolis sewer line cost guide</a> puts a full sewer line install at $1,703 to $6,342, with an average of $3,956, and $50 to $65 per foot. A spot repair can cost less, and a deep or long line under a driveway can cost more. On top of the contractor's price, Citizens lists a $236 lateral permit fee for Indianapolis on its <a href=\"https://info.citizensenergygroup.com/connecting-a-sewer-service-line\" rel=\"noopener\">permit page</a>. Ask each company whether its quote includes the permit.</p>",
+    "lateral_owner": "<p>The sewer lateral is the pipe that runs from your house to the Citizens Energy sewer. Citizens' <a href=\"https://info.citizensenergygroup.com/correct-connect\" rel=\"noopener\">Correct Connect page</a> treats a damaged lateral as part of the property owner's system, so plan on the repair being yours to pay for. Citizens' customer line, 317-924-3311, can tell you where its part of the system begins on your street.</p>",
+    "permit_office": "<p><a href=\"https://info.citizensenergygroup.com/connecting-a-sewer-service-line\" rel=\"noopener\">Citizens Energy Group</a> issues sanitary sewer lateral permits in Indianapolis. Its page says any alteration, repair, replacement, new connection or disconnection of the outside lateral needs a permit, and only routine cleaning, snaking or root removal does not. The licensed and bonded contractor or plumber applies online, and in Indianapolis the contractor must be listed, insured and bonded with the City of Indianapolis. Homeowners cannot do this work themselves. Citizens inspects before the trench is filled, usually the same or next business day. In an emergency the repair can start first, and the <a href=\"https://info.citizensenergygroup.com/sanitary-sewer-service-faqs\" rel=\"noopener\">sewer FAQ</a> says the permit must be applied for at the earliest opportunity.</p>",
+    "faq": [
+      {
+        "q": "Do I need a permit to repair my sewer line in Indianapolis?",
+        "a": "Yes, for any repair or replacement of the outside lateral. Citizens Energy Group issues the permit and your contractor applies for it. Routine cleaning, snaking and root removal need no permit (<a href=\"https://info.citizensenergygroup.com/connecting-a-sewer-service-line\" rel=\"noopener\">Citizens permit page</a>)."
+      },
+      {
+        "q": "Can I fix my own sewer lateral?",
+        "a": "No. Citizens says only a licensed contractor or plumber can do this work, and in Indianapolis the contractor must be listed, insured and bonded with the city."
+      },
+      {
+        "q": "How do I check a plumber's license in Indiana?",
+        "a": "Search the company or plumber's name, or the license number on their site, on the <a href=\"https://mylicense.in.gov/EVerification/Search.aspx?facility=Y\" rel=\"noopener\">Indiana Plumbing Commission license search</a>. Companies hold a plumbing corporation license that starts with CO, and individuals hold a plumbing contractor license that starts with PC."
+      },
+      {
+        "q": "What does sewer line replacement cost in Indianapolis?",
+        "a": "Angi's Indianapolis guide puts a full line at $1,703 to $6,342, or $50 to $65 per foot, plus the $236 Citizens permit fee. Get two or three written quotes (<a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/in/indianapolis\" rel=\"noopener\">Angi cost guide</a>)."
+      },
+      {
+        "q": "How soon is the work inspected?",
+        "a": "Citizens says inspections usually happen the same or next business day, and the trench should be filled only after the work passes (<a href=\"https://info.citizensenergygroup.com/sanitary-sewer-service-faqs\" rel=\"noopener\">Citizens sewer FAQ</a>)."
+      }
+    ],
     "nearby": [],
-    "notes": ""
+    "notes": "Step 2 (2026-12-22): 8 listings pass all checks; page stays hidden until 20. Held: NuFlow Indy (phone differs site vs map), Pristine Plumbing (site address not recorded)."
   },
   {
     "key": "co/denver",

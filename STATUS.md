@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-22 (Step 1 — site skeleton)
+Last updated: 2026-12-23 (Step 2 — Indianapolis listings, partial)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -23,6 +23,17 @@ Last updated: 2026-12-22 (Step 1 — site skeleton)
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
 
+## Done — Step 2: Indianapolis listings and city copy (2026-12-22/23) — partial
+- **8 listings pass every check** and are in `data/in/indianapolis.json`: L.D. Smith Plumbing & Drains (CO51100012), Acme Plumbing, Drain & Septic (CO89100169), ExpertPipe Indy (CO52500055, north side only), Zoom Drain Indianapolis (PC12400246), Carter's My Plumber (CO88900054), ARS/Rescue Rooter (CO50600004), Roto-Rooter Indianapolis (CO30400008), Summers Plumbing Heating & Cooling (CO52400002). Each: license Active on the Indiana Plumbing Commission search, sewer work named on the company's own site, serves the city, name and address match the map listing. Hand-written summaries (50+ words), no ratings or reviews.
+- **The Indianapolis page stays hidden** because the rule is 20+ listings. Nothing for Indianapolis is built or linked yet.
+- **City copy written** in `src/cities.json`: intro, cost range (Angi Indianapolis cost guide), sewer lateral owner and permit office (Citizens Energy Group pages), 5 FAQs. Every fact has an in-text link to its source.
+- **Held, close to passing:** NuFlow Indy (CO51800021 active, but the phone on its site differs from its map listing); Pristine Plumbing (PC11700088 active, site checked but its web address was not recorded, recheck).
+- **Failed:** Benjamin Franklin Plumbing (license on its site shows Expired); Service Experts (Indiana corporation license Expired); The Drainman (no website).
+- **License not found on the state board** (left out until a number is found): Sewer Line Savers, Gold's Sewer Line Indy, Drain Busters Indy, Pipe Solutions (Bedford), Mr. Rooter of Greater Indianapolis, RooterMan, 1-800-Plumber of Indianapolis, 317 Plumber (number on site doesn't match the state format), Prime Plumbing & Drains.
+- **Licensed but website or sewer page not confirmed yet:** English Excavating & Plumbing (CO81060685), Peterman (CO51300006), Mister Quik (CO50900281), Indiana Flow (CO52600012), Hope Plumbing, Midwest Plumbing, Weilhammer, Starks, Sullivan & Poore, The Plumbing Company and about 20 other active Indianapolis plumbing corporations.
+- **Generator fixes:** business page titles now shorten to fit 70 characters; Plumber schema uses the city and ZIP from the company's own address (e.g. Carmel, Plainfield) instead of always the listing city.
+- **Checks:** real build PASS 0 issues (10 pages). Preview build with the Indianapolis page forced live (threshold set to 8 in a scratch copy only): PASS 0 issues (20 pages). Test fixtures PASS.
+
 ## Not checked yet
 - The pages have not been looked at in a browser yet (no browser in the build workspace). First visual check once a Cloudflare Pages preview exists.
 
@@ -34,4 +45,6 @@ Last updated: 2026-12-22 (Step 1 — site skeleton)
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 2a — Indianapolis listings:** build `data/in/indianapolis.json` with 20–40 companies from the Indiana Plumbing Commission records, checked by hand against each company's website and map listing, plus the Indianapolis intro, cost range, sewer lateral and permit sections and FAQs. Then Denver, Phoenix and Las Vegas, one city per step.
+**Option A — finish Indianapolis:** check the 12+ licensed plumbers above (website + sewer page) and the unlicensed names under other entity names, to reach 20 and put the Indianapolis page live.
+**Option B — Step 3, Denver listings:** same method on the Colorado State Plumbing Board records; come back to Indianapolis after.
+Notes: the Indiana license search only works through a browser (it blocks scripts), so each company costs a manual lookup.
