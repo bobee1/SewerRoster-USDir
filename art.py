@@ -84,7 +84,7 @@ HERO_ART = '''<svg class="art" viewBox="0 0 560 400" role="img" aria-labelledby=
 <rect x="398" y="318" width="146" height="54" rx="10" fill="#12263f" opacity=".86"/>
 <text x="412" y="342" fill="#fff">City sewer main</text><text x="412" y="361" fill="#d4deea" font-size="13" font-weight="500">under the street</text>
 <text x="388" y="196" fill="#f2b134" font-size="13">Property line</text>
-<text x="252" y="138" fill="#fff" font-size="13">Cleanout</text>
+<text x="318" y="144" fill="#fff" font-size="13">Cleanout</text>
 </g>
 </svg>'''
 
@@ -102,7 +102,7 @@ def owner_art(city):
 <circle cx="560" cy="196" r="26" fill="#4c5b69"/><circle cx="560" cy="196" r="18" fill="#2f3b47"/>
 <g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="14" font-weight="700" fill="#12263f">
 <text x="150" y="30">Private line</text><text x="150" y="48" font-weight="500" fill="#4c5b69">usually the owner's</text>
-<text x="230" y="66" font-size="13">Cleanout</text>
+<text x="290" y="96" font-size="13">Cleanout</text>
 <text x="408" y="30">City side</text><text x="408" y="48" font-weight="500" fill="#4c5b69">rules differ by city</text>
 <text x="408" y="74" font-size="13" fill="#7a4e00">Property line</text>
 <text x="520" y="160" font-size="13">Sewer main</text>

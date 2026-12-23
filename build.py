@@ -495,10 +495,10 @@ class Site:
             panels = []
             if c.get("cost_range"):
                 panels.append(("dollar", f'What sewer line repair costs in {esc(c["city"])}', c["cost_range"], ""))
-            if c.get("lateral_owner"):
-                panels.append(("house", f'Who owns the sewer line in {esc(c["city"])}', c["lateral_owner"], owner_art(esc(c["city"]))))
             if c.get("permit_office"):
                 panels.append(("doc", f'Permits for sewer work in {esc(c["city"])}', c["permit_office"], ""))
+            if c.get("lateral_owner"):
+                panels.append(("house", f'Who owns the sewer line in {esc(c["city"])}', c["lateral_owner"], owner_art(esc(c["city"]))))
             info = "".join(f'<article class="panel{" panel-wide" if art else ""}"><h2><span class="p-ic">{icon(i, 24)}</span>{t}</h2>'
                            f'{"<div class=" + chr(34) + "split" + chr(34) + "><div>" + h + "</div><div>" + art + "</div></div>" if art else h}</article>'
                            for i, t, h, art in panels)
