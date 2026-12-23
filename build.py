@@ -125,8 +125,15 @@ def load_city(city, data_dir):
 
 
 
-def biz_title(name, c, limit=70):
-    """Business page title that fits the 70-character limit."""
+def biz_desc(x, c):
+    d = f"{x['name']} in {city_label(c)}: sewer services, license status and service area, last checked {x['_checked'].strftime('%b %-d, %Y')}."
+    if len(d) > 160:
+        d = f"{x['name']} in {city_label(c)}: sewer services, license status and service area."
+    return d
+
+
+def biz_title(name, c, limit=62):
+    """Business page title short enough not to be cut off in search results."""
     for t in (f"{name}: Sewer Line Repair in {city_label(c)} | {BRAND}",
               f"{name}: Sewer Line Repair in {city_label(c)}",
               f"{name}: Sewer Repair, {city_label(c)}"):
@@ -400,7 +407,7 @@ class Site:
                         body, crumbs=[("Home", "/"), (s["name"], f"/{st}/")], state=st)
 
     def build_cities(self):
-        year = SITE["title_year"]
+        year = SITE.get("title_year") or str(TODAY.year)
         for c, ls, _ in self.live:
             s = STATES[c["state"]]
             n = len(ls)
@@ -487,7 +494,7 @@ class Site:
                 f'It is free. <a href="/add-your-business/">Claim or correct this listing</a>.</p>')
         ld = dict(self.plumber_ld(c, x), **{"@context": "https://schema.org"})
         self.layout(path, biz_title(x["name"], c),
-                    f"{x['name']} in {city_label(c)}: sewer services, license status and service area, last checked {x['_checked'].strftime('%b %-d, %Y')}.",
+                    biz_desc(x, c),
                     body, index=business_indexable(x), schema=[ld],
                     crumbs=[("Home", "/"), (s["name"], f"/{c['state']}/"), (c["city"], cpath(c)), (x["name"], path)], state=c["state"])
 

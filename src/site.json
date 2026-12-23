@@ -5,11 +5,16 @@
   "tagline": "Checked sewer line repair companies, city by city",
   "operator": "",
   "legal_effective_date": "",
-  "title_year": "2027",
+  "title_year": "",
   "theme_color": "#12263f",
   "city_min_listings": 20,
   "recheck_days": 90,
   "show_company_phones": false,
   "max_featured": 3,
-  "launch_cities": ["in/indianapolis", "co/denver", "az/phoenix", "nv/las-vegas"]
+  "launch_cities": [
+    "in/indianapolis",
+    "co/denver",
+    "az/phoenix",
+    "nv/las-vegas"
+  ]
 }
