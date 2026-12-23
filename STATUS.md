@@ -140,13 +140,13 @@ Last updated: 2026-12-23 (Step 13 — redesign with Pexels photos live on the pr
 - **Checks:** real build PASS 0 issues (10 pages). Preview build with the Indianapolis page forced live (threshold set to 8 in a scratch copy only): PASS 0 issues (20 pages). Test fixtures PASS.
 
 ## Not checked yet
-- The pages have not been looked at in a browser yet. The browser used for research can't open a local build, so the first visual check runs on the Cloudflare Pages preview (Step 8).
+- Pages checked in a browser on the Cloudflare preview in Steps 12 and 13 (desktop and phone).
 - The form handler is tested with a fake email call only; a real Resend send is checked on the preview.
 
 ## Waiting on the owner
 Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Buy sewerroster.com and sewerroster.us on Spaceship.
-- Connect the repo to Cloudflare Pages (output directory `public`, no build command) and add the three Resend variables.
+- Cloudflare Pages is connected (https://sewerroster.pages.dev/, done 2026-12-23). Still to do: add the three Resend variables, then the custom domain.
 - Decide whether listing cards show company phone numbers.
 - Operator name and effective date for the legal pages (`operator`, `legal_effective_date` in `src/site.json`); review the privacy policy and terms before launch.
 - Confirm call buyers for each launch city before its tracked number goes live.
