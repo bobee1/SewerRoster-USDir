@@ -242,6 +242,354 @@
         "company website",
         "Google Maps listing"
       ]
+    },
+    {
+      "slug": "pristine-plumbing",
+      "name": "Pristine Plumbing",
+      "area": "Raymond St, southwest side",
+      "street_address": "5950 W Raymond St, Indianapolis, IN 46241",
+      "website": "https://www.callpristine.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC11700088",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "24/7 emergency service (company says)",
+      "phone": "",
+      "summary": "<p>Pristine Plumbing is a family-owned plumbing company on West Raymond Street on the southwest side. Its site lists sewer line repair and sewer line installation under its drain services, and the company also does camera inspections and hydro jetting. The license number on its site, PC11700088, is a plumbing contractor license held by Ronald D. Blevins, and it showed as active when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "nuflow-indy",
+      "name": "NuFlow Indy",
+      "area": "N Capitol Ave, near downtown",
+      "street_address": "1060 N Capitol Ave Ste 3-101, Indianapolis, IN 46204",
+      "website": "https://nuflowindy.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CO51800021",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 7:30am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>NuFlow Indy is a trenchless sewer specialist with an office on North Capitol Avenue and its main location in Greenwood. It lines damaged sewer pipes from the inside instead of digging up the yard, and it also does camera inspections, jetting and sewer cleaning for homes, businesses and towns. Nu Flow Indy LLC's plumbing corporation license, CO51800021, showed as active when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "peterman-brothers",
+      "name": "Peterman Brothers",
+      "area": "E 54th St office, north side",
+      "street_address": "1111 E 54th St Ste 178, Indianapolis, IN 46220",
+      "website": "https://petermanhvac.com/plumbing/sewer-line-service/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CO51300006",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Online scheduling any time (company site)",
+      "phone": "",
+      "summary": "<p>Peterman Brothers is a family-owned heating, cooling, plumbing and electrical company that says it has worked in Indianapolis since 1986. Its sewer page lists sewer line repair and replacement, starting with a camera check of the line, and it also offers hydro jetting. The state shows Peterman Heating, Cooling & Plumbing with an active plumbing corporation license, CO51300006, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hope-plumbing-heating-cooling",
+      "name": "Hope Plumbing, Heating & Cooling",
+      "area": "Rucker Rd, north side",
+      "street_address": "6205 Rucker Rd, Indianapolis, IN 46220",
+      "website": "https://www.hopeplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CO52000020",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "",
+      "phone": "",
+      "summary": "<p>Hope Plumbing, Heating & Cooling works from an office on Rucker Road on the north side and another in Fishers. Its site lists sewer repair and replacement, trenchless plumbing repair, drain cleaning, hydro jetting and rooter service, and it names Indianapolis and about 35 nearby towns in its service area. Hope Plumbing LLC's plumbing corporation license, CO52000020, showed as active when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "john-fowler-plumbing",
+      "name": "John Fowler Plumbing",
+      "area": "Greenwood office, serves Indianapolis",
+      "street_address": "545 Christy Dr Suite 8206, Greenwood, IN 46143",
+      "website": "https://www.fowlerplumb.com/",
+      "services": [
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CO51700016",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 9am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>John Fowler Plumbing is a residential plumbing company with an office in Greenwood that lists Indianapolis among the areas it serves. Its site offers underground sewer and water line excavation, from full sewer replacements to water line work and sewer hookups. The company's plumbing corporation license, CO51700016, showed as active on the Indiana Plumbing Commission search when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "godby-heating-plumbing-electrical",
+      "name": "Godby Heating Plumbing Electrical",
+      "area": "Moller Rd, northwest side",
+      "street_address": "7852 Moller Rd, Indianapolis, IN 46268",
+      "website": "https://www.godbyhpe.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CO30500031",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "",
+      "phone": "",
+      "summary": "<p>Godby is a heating, plumbing and electrical company based on Moller Road on the northwest side. Its plumbing menu lists sewer repair, and the company handles the usual household plumbing jobs alongside its heating and cooling work. Godby's plumbing corporation license, CO30500031, showed as active on the Indiana Plumbing Commission search when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "paul-henderson-plumbing",
+      "name": "Paul Henderson Plumbing, HVAC & Electrical",
+      "area": "Serves the north and west sides",
+      "street_address": "",
+      "website": "https://www.paulhendersonplumbing.com/",
+      "services": [
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CO52500085",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 8am-5pm; 24/7 emergency service (company says)",
+      "phone": "",
+      "summary": "<p>Paul Henderson Plumbing is part of the Mission Family of Services and says it serves the north and west sides of Indianapolis, along with Carmel and Zionsville. Its site lists sewer line replacement and hydro jetting and sewer cleaning. The state shows JPA LLC, doing business as Paul Henderson Plumbing & HVAC, with an active plumbing corporation license, CO52500085, when we checked. Homes on the south and east sides may be outside its area.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "petree-sons-plumbing",
+      "name": "Petree & Sons Plumbing",
+      "area": "S Belmont Ave, south side",
+      "street_address": "5755 S Belmont Ave, Indianapolis, IN 46217",
+      "website": "http://www.petreeplumbing.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CO52200014",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Service 24 hours a day (company says)",
+      "phone": "",
+      "summary": "<p>Petree & Sons is a plumbing contractor on South Belmont Avenue on the south side that serves Indianapolis homes and businesses. Its site names sewer line repair among its services, along with sump pumps and sewage ejectors, and says service is available 24 hours a day. The company's plumbing corporation license, CO52200014, showed as active on the Indiana Plumbing Commission search when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "grateful-plumber",
+      "name": "Grateful Plumber",
+      "area": "Girls School Ave, west side",
+      "street_address": "7035 Girls School Ave, Indianapolis, IN 46241",
+      "website": "https://www.gratefulplumber.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC11100095",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Grateful Plumber is a west side plumbing company on Girls School Avenue that serves Indianapolis and nearby towns. Its site lists sewer line repair, sewer line excavation and sewer cleanout installation, plus sewer maintenance for commercial customers. The license number on its site, PC11100095, is a plumbing contractor license held by Adam Badanek, and it showed as active when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "indiana-flow",
+      "name": "Indiana Flow",
+      "area": "Crosspoint Blvd, northeast side",
+      "street_address": "9753 Crosspoint Blvd, Indianapolis, IN 46256",
+      "website": "https://www.indianaflow.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CO52600012",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Indiana Flow is a plumbing company on Crosspoint Boulevard on the northeast side that serves Indianapolis and Hamilton County. Its site mentions sewer line repair and other sewer line work along with general plumbing repairs. The state shows Flow Master LLC, doing business as Indiana Flow, with an active plumbing corporation license, CO52600012, when we checked. Its hours are weekdays only.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hamm-sons-plumbing",
+      "name": "Hamm & Sons Plumbing",
+      "area": "Sommer Awning Blvd, north side",
+      "street_address": "6350 Sommer Awning Blvd, Indianapolis, IN 46220",
+      "website": "https://www.hammandsons.plumbing/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CO10000101",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "",
+      "phone": "",
+      "summary": "<p>Hamm & Sons is a north side plumbing company for homes and light commercial work across the Indianapolis area. Its site offers camera inspections and drain cleaning, and sewer inspections that come with a flash drive of the findings, which is useful before you decide on a repair. The license number on its site, CO10000101, showed as an active Indiana plumbing corporation license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "317-plumber",
+      "name": "317 Plumber",
+      "area": "E Washington St office, near east side",
+      "street_address": "2104 E Washington St Ste 113, Indianapolis, IN 46201",
+      "website": "https://www.317plumber.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CO52500003",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "24/7 (company says)",
+      "phone": "",
+      "summary": "<p>317 Plumber is a locally owned plumbing company with offices on East Washington Street, in Fishers and in Brownsburg. Its drain and sewer services include sewer repair, sewer line excavation, trenchless repair and pipe bursting, camera inspections and hydro jetting. The state shows 317 PLUMBER with an active plumbing corporation license, CO52500003, in Fishers. The number on the company's own site is missing one digit.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Indiana Plumbing Commission license search",
+        "company website",
+        "map listing"
+      ]
     }
   ]
 }

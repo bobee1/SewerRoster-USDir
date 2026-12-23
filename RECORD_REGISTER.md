@@ -22,3 +22,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 16 | 2026-12-23 | 2 | Indianapolis city copy in `src/cities.json` (intro, cost, lateral owner, permits, 5 FAQs) with source links | Done | Citizens Energy Group, Indiana PLA search, Angi cost guide |
 | 17 | 2026-12-23 | 2 | `build.py`: business titles fit 70 chars; schema address uses company's own city and ZIP | Done | Real build PASS (10 pages); forced-live preview PASS (20 pages); fixtures PASS |
 | 18 | 2026-12-23 | 2 | STATUS.md and register updated; committed and pushed | Done | Next: finish Indianapolis to 20, or start Denver |
+| 19 | 2026-12-23 | 3 | Indianapolis: 12 more companies checked (map listings, websites, IN Plumbing Commission) | Done | 20 listings total; city page live in the build |
+| 20 | 2026-12-23 | 3 | Phone-match rule clarified: name and address must match; call-tracking phone differences noted, not disqualifying | Done | Phones stay hidden on the site |
+| 21 | 2026-12-23 | 3 | Build and checks | Done | Real build PASS (32 pages, 25 indexable); fixtures PASS |
+| 22 | 2026-12-23 | 3 | STATUS.md and register updated; committed and pushed | Done | Next: Denver listings |
