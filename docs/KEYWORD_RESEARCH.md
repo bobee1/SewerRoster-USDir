@@ -5,7 +5,7 @@ Research only. Nothing on the site was changed. Raw exports are in
 
 - **Source:** Semrush API through the Semrush connector, US database, latest month. Volumes are US monthly averages over 12 months; KD is Semrush's Keyword Difficulty (0 to 100); CPC is the advertiser cost per click in USD.
 - **Account:** the trial account (linkbuilder.ltd@gmail.com). The connector reported 26,160 units after a 10-unit test call, matching the 26,170 the website showed at 10:28 UTC, so it draws on the same account.
-- **Units:** 26,170 at the start, 12,710 left at the end, so 13,460 spent (cities 1,640; guides 8,800; rival directories 3,000; two single-keyword checks 20).
+- **Units:** 26,170 at the start. First round 13,460 spent (cities 1,640; guides 8,800; rival directories 3,000; two single-keyword checks 20). Second round (sections 4 and 5) 2,080 spent. 10,630 left.
 - **City phrasings:** the same two as the earlier "Sewer line repair city check" page ("sewer line repair [city]" and "sewer repair [city]"), plus "sewer line replacement [city]". "Near me" searches can't be split by city and are not included.
 
 ## 1. Cities: 50 more metros
@@ -77,8 +77,72 @@ Each pull is the domain's 50 sewer keywords that bring it the most traffic (`com
 
 What it means: on city searches the rivals are thin Thumbtack and HomeGuide city pages and Yelp search pages, so a city page with checked listings has a real chance, including Las Vegas where both sit at #8 and #9. For guides, Angi holds the cost and trenchless topics; lateral ownership, insurance and the basics questions show no directory in these pulls.
 
+## 4. Page one for the top 10 new cities
+
+Raw file: [`serp_top10_new_cities.csv`](research/semrush-2026-12-23/serp_top10_new_cities.csv). Semrush's national US results for "sewer line repair [city]" ("sewer repair seattle" for Seattle), top 10 organic, not set to each city's location, so local results may differ.
+
+| City | Directories on page one | Other things on page one |
+| --- | --- | --- |
+| Madison, WI | Yelp #2, Angi #5 | Reddit #1 and #8 (r/madisonwi), Roto-Rooter #3, a Madison, OH plumber #4 |
+| San Diego, CA | Yelp #2, Thumbtack #7 | Local sewer firms; a zoo page at #10 |
+| Seattle, WA | Yelp #2, Angi #9 | City of Seattle repair methods page #1, Reddit #5, Facebook #7 |
+| Salt Lake City, UT | Yelp #4 and #10 (question pages) | Local plumbers, Reddit #5, Facebook #7 |
+| Portland, OR | Yelp #3, Angi #10 (cost article) | City of Portland pages #2 and #8, Reddit #5 |
+| Minneapolis, MN | Angi #3 and #4, Yelp #9 (question page) | City of Minneapolis #2, Facebook #6 |
+| Sacramento, CA | Yelp #4 | Reddit #3, Roto-Rooter #6, the sewer district #7, Facebook #9 |
+| Pittsburgh, PA | none | Two lead-generation sites #1 and #2, a TV news video, YouTube, Instagram, Facebook, Reddit; a transit page at #10 |
+| Cincinnati, OH | Yelp #6 | Reddit #1, Roto-Rooter #9, Facebook #8, Instagram #10 |
+| Colorado Springs, CO | Yelp #1 | Local plumbers, Facebook #9; Disney Springs at #10 |
+
+What it shows:
+- **Weak page ones:** Pittsburgh has no directory and is full of video, social and lead-generation pages. Cincinnati, Sacramento and Salt Lake City have only one directory, and Reddit or Facebook posts sit in the top 10 in 8 of the 10 cities. A checked city page has room in all of them.
+- **Madison is Madison, WI** on page one (r/madisonwi, Yelp Madison WI, Angi WI), but every other Madison phrasing shows 0 searches (section 5), so the 1,000 is still doubtful.
+- **City government pages rank** in Seattle, Portland and Minneapolis, so city pages there should link to and build on the city's own sewer rules, as the launch cities do.
+
+## 5. More phrasings for 30 cities
+
+Raw files: [`extra_phrasings_30_cities.csv`](research/semrush-2026-12-23/extra_phrasings_30_cities.csv) and [`city_totals_30_cities.csv`](research/semrush-2026-12-23/city_totals_30_cities.csv). Four more phrasings for the 20 cities on the city check page plus the top 10 new ones: "sewer line repair in [city]", "[city] sewer line repair", "sewer line repair [city] [state]" and "trenchless sewer repair [city]".
+
+| City | First two phrasings | Four more | All six |
+| --- | --- | --- | --- |
+| Phoenix | 780 | 1,170 | 1,950 |
+| Denver | 800 | 700 | 1,500 |
+| Indianapolis | 890 | 390 | 1,280 |
+| Houston | 500 | 770 | 1,270 |
+| San Diego | 990 | 270 | 1,260 |
+| Dallas | 530 | 670 | 1,200 |
+| Seattle | 710 | 360 | 1,070 |
+| Chicago | 710 | 340 | 1,050 |
+| Las Vegas | 780 | 250 | 1,030 |
+| Atlanta | 680 | 330 | 1,010 |
+| Madison | 1,000 | 0 | 1,000 |
+| Salt Lake City | 690 | 300 | 990 |
+| Portland | 570 | 330 | 900 |
+| San Antonio | 400 | 380 | 780 |
+| Cincinnati | 380 | 380 | 760 |
+| Sacramento | 420 | 310 | 730 |
+| Los Angeles | 470 | 230 | 700 |
+| Charlotte | 370 | 320 | 690 |
+| Austin | 370 | 290 | 660 |
+| Minneapolis | 460 | 190 | 650 |
+| Colorado Springs | 350 | 270 | 620 |
+| Kansas City | 470 | 140 | 610 |
+| Pittsburgh | 400 | 210 | 610 |
+| Columbus | 300 | 270 | 570 |
+| Orlando | 260 | 130 | 390 |
+| Nashville | 220 | 130 | 350 |
+| Tampa | 220 | 120 | 340 |
+| Sarasota | 210 | 130 | 340 |
+| Jacksonville | 190 | 80 | 270 |
+| Tulsa | 100 | 100 | 200 |
+
+What it shows:
+- **Houston and Dallas move up** once all six phrasings count: Houston is 4th (1,270) and Dallas 6th (1,200), ahead of Seattle, Chicago and Las Vegas.
+- **Next wave by total:** Houston, San Diego, Dallas, Seattle, then Atlanta, Salt Lake City and Portland. Chicago (already built) and Las Vegas stay strong.
+- **"Trenchless sewer repair [city]" is worth a section on each city page:** 320 a month in Phoenix and Chicago, 260 in San Antonio, 170 in Denver, Seattle, Austin and Cincinnati.
+
 ## Not checked
 
-- Google results for the new cities (who holds page one, ads, map pack). Semrush volumes only.
+- Google results with the location set to each new city, ads and the map pack (section 4 uses Semrush's national results).
 - Whether lead buyers take sewer calls in the new cities.
 - Rival keywords beyond each domain's top 50 sewer keywords by traffic.

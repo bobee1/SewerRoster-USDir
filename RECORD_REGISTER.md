@@ -61,3 +61,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 55 | 2026-12-23 | Research | Guide keyword ideas (cost, trenchless, lining, bursting, camera, scope, lateral, responsibility, questions, related) | Done | `guide_*.csv`; picks in `docs/KEYWORD_RESEARCH.md` |
 | 56 | 2026-12-23 | Research | Rival directories' top 50 sewer keywords: Angi, HomeAdvisor, Yelp, Thumbtack, HomeGuide, Fixr | Done | `comp_*.csv`; Angi strongest, Thumbtack and HomeGuide city pages beatable |
 | 57 | 2026-12-23 | Research | Summary `docs/KEYWORD_RESEARCH.md`; STATUS.md and register updated; committed and pushed | Done | 13,460 units spent, 12,710 left. No site pages changed. Next: owner picks the next cities and guides |
+| 58 | 2026-12-23 | Research | Page one (Semrush US results, top 10) for the top 10 new cities | Done | `serp_top10_new_cities.csv`; Pittsburgh has no directory, Reddit or Facebook in 8 of 10 |
+| 59 | 2026-12-23 | Research | Four more phrasings for 30 cities (in [city], [city] first, with state, trenchless) | Done | `extra_phrasings_30_cities.csv`, `city_totals_30_cities.csv`; Houston and Dallas move up |
+| 60 | 2026-12-23 | Research | KEYWORD_RESEARCH.md sections 4 and 5; STATUS.md and register updated; committed and pushed | Done | 2,080 units spent, 10,630 left. No site pages changed |
