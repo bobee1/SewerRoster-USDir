@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-23 (Step 11 — Houston, 20 checked, page live; 7 cities live)
+Last updated: 2026-12-23 (Step 12 — live preview checked, SEO fixes pushed; redesign waiting for the owner's OK)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,13 @@ Last updated: 2026-12-23 (Step 11 — Houston, 20 checked, page live; 7 cities l
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 12: live preview check, SEO check and redesign draft (2026-12-23)
+- **Live preview** https://sewerroster.pages.dev/ checked on desktop and phone (home, city, company pages). Nothing was broken: CSS loads, links work, no overflow on phone. The real problem was the look: plain text, no images or illustrations.
+- **SEO check (all 169 pages):** no broken internal links, no orphan pages, every image has alt text, every page has one H1, canonical, meta description and Open Graph tags; schema present (WebSite, Organization, ItemList, Plumber, FAQPage, BreadcrumbList); sitemaps and robots.txt fine; pages.dev is kept out of search by a noindex header. All 47 source links checked by fetch: all open (Denver's two pages and Georgia's license search block automated fetches; they open in a browser).
+- **Fixed on main and pushed (commit 99054e9):** page titles said 2027, now use the build year; 23 company titles were longer than 62 characters; one description was over 160; the listing-rule text on the home and method pages still said "name, address and phone match" (the phone rule was dropped in Step 3).
+- **Redesign draft on branch `redesign`** (preview https://redesign.sewerroster.pages.dev/, Cloudflare builds it automatically; main is untouched): hero bands with own SVG illustration of a house, sewer line, cleanout, property line and city main; trust strip; city cards; 5-step "how we check" cards; 8 service cards with icons and plain explanations; "who owns the sewer line" diagram on the home page and every city page; city stats (companies, camera, trenchless, 24/7); redesigned listing cards with icons; cost/permit/owner panels; FAQ accordions; company pages with a facts card and service explanations; green CTA bands; footer trust list; share image `img/og.png` (1200x630) and og:image tags. All art is drawn for the site, so there are no licensing questions. The audit now also checks image alt text and ignores SVG titles. Build: 169 pages, 0 issues; tests pass.
+- **Not in the draft:** photos (none of the sites' photo sources are reachable from the build machine; options are licensed stock photos the owner supplies, or hotlinked free-license photos). On phones the top menu links are hidden behind the "Find a company" button; a menu button can be added.
 
 ## Done — Step 11: Houston listings and city copy (2026-12-23)
 - **20 listings pass and the Houston page is live** (whole site: 169 pages, 140 indexable; 7 of 7 cities live). File: `data/tx/houston.json`; Texas added to `src/states.json`.
@@ -137,6 +144,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 12 — next city:** with all six phrasings, the strongest unbuilt cities are San Diego (1,260 a month), Dallas (1,200, Texas rule already in place) and Seattle (1,070) (`docs/KEYWORD_RESEARCH.md`).
-**Or the preview check:** once the owner has done steps 1 to 5 in `docs/LAUNCH_SETUP.md` and sends the `*.pages.dev` address.
+**Step 13 — apply the redesign:** if the owner approves the preview, merge branch `redesign` into main (one merge, Cloudflare redeploys). Optional: photos, phone menu button.
+**Then the next city:** San Diego (1,260 a month), Dallas (1,200, Texas rule ready) or Seattle (1,070).
 Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23.

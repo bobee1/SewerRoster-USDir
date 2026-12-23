@@ -88,3 +88,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 78 | 2026-12-23 | 11 | `data/tx/houston.json`, Houston city copy (cost, sewer line owner, permits, 5 FAQs with source links), Texas state entry | Done | Houston page live |
 | 79 | 2026-12-23 | 11 | Build, audit and tests | Done | 169 pages, 140 indexable, 0 issues; tests PASS |
 | 80 | 2026-12-23 | 11 | STATUS.md and register updated; committed and pushed | Done | Next: San Diego, Dallas or Seattle, or the preview check |
+| 81 | 2026-12-23 | 12 | Live preview on sewerroster.pages.dev checked on desktop and phone | Done | Nothing broken; pages were plain text with no visuals |
+| 82 | 2026-12-23 | 12 | SEO check of all 169 pages and 47 source links | Done | No broken links or orphans; titles, year and rule text fixed (99054e9) |
+| 83 | 2026-12-23 | 12 | Redesign draft built on branch `redesign` with own SVG art, icons, cards, FAQ accordions, share image | Done | Preview at redesign.sewerroster.pages.dev; 0 issues; tests pass |
+| 84 | 2026-12-23 | 12 | STATUS.md and register updated; pushed | Done | Waiting for the owner's OK to merge the redesign |
