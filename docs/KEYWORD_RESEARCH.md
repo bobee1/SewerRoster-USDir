@@ -5,7 +5,7 @@ Research only. Nothing on the site was changed. Raw exports are in
 
 - **Source:** Semrush API through the Semrush connector, US database, latest month. Volumes are US monthly averages over 12 months; KD is Semrush's Keyword Difficulty (0 to 100); CPC is the advertiser cost per click in USD.
 - **Account:** the trial account (linkbuilder.ltd@gmail.com). The connector reported 26,160 units after a 10-unit test call, matching the 26,170 the website showed at 10:28 UTC, so it draws on the same account.
-- **Units:** 26,170 at the start. First round 13,460 spent (cities 1,640; guides 8,800; rival directories 3,000; two single-keyword checks 20). Second round (sections 4 and 5) 2,080 spent. 10,630 left.
+- **Units:** 26,170 at the start. First round 13,460 spent (cities 1,640; guides 8,800; rival directories 3,000; two single-keyword checks 20). Second round (sections 4 and 5) about 5,900 spent: the page-one checks were billed at 50 units a row, not 10, and the charge showed up late. Third round (section 6) 7,980 spent. 2,650 left.
 - **City phrasings:** the same two as the earlier "Sewer line repair city check" page ("sewer line repair [city]" and "sewer repair [city]"), plus "sewer line replacement [city]". "Near me" searches can't be split by city and are not included.
 
 ## 1. Cities: 50 more metros
@@ -140,6 +140,18 @@ What it shows:
 - **Houston and Dallas move up** once all six phrasings count: Houston is 4th (1,270) and Dallas 6th (1,200), ahead of Seattle, Chicago and Las Vegas.
 - **Next cities by total, after the five built and Atlanta (in progress):** Houston, San Diego, Dallas and Seattle, then Salt Lake City and Portland.
 - **"Trenchless sewer repair [city]" is worth a section on each city page:** 320 a month in Phoenix and Chicago, 260 in San Antonio, 170 in Denver, Seattle, Austin and Cincinnati.
+
+## 6. Keyword workbook (500 keywords re-checked)
+
+[`SewerRoster_keywords_2026-12-23.xlsx`](SewerRoster_keywords_2026-12-23.xlsx) holds everything from this research so it can be used after the Semrush trial ends: the 500 chosen keywords (300 city phrasings, 200 guide and service terms) with volume, CPC, competition, difficulty, intent, result count and a 12-month trend, plus the city totals, the 50-city list, the guide ideas, the rival directories' keywords and the page-one results. 400 of the 500 were re-checked in a final pull with trends; 100 smaller-city phrasings reuse the same-day first pull to save units. Raw files: `validated_500_batch*.csv`.
+
+What the re-check adds:
+- **Madison is not real demand:** "sewer line repair madison" (1,000) comes from one spike month; every other month is near zero.
+- **Volumes held steady** for the cities and guide terms between the two pulls on the same day.
+
+Position Tracking: a Semrush project "SewerRoster" (sewerroster.com, United States, desktop) was created. Adding keywords through the connector charges API units per keyword, which the trial balance could not cover: the first 100 city keywords went in but showed "Gathering keywords data: 0/100" and the rest were not added. Its data would only live in Semrush until the trial ends.
+
+Site Audit: not run. Semrush's crawler is meant for sites the owner runs, and SewerRoster is not live yet, so the 100,000 crawl pages were not used on rival sites.
 
 ## Not checked
 

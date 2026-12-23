@@ -70,3 +70,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 64 | 2026-12-23 | 9 | `data/ga/atlanta.json` (16 listings), Atlanta city copy, Georgia state entry | Done | Atlanta not live until 20 listings |
 | 65 | 2026-12-23 | 9 | Build, audit, fixtures and form handler tests | PASS | 124 pages, 107 indexable, 0 issues |
 | 66 | 2026-12-23 | 9 | STATUS.md and register updated; committed and pushed | Done | Next: finish Atlanta (4 more), or Houston, San Diego or Dallas, or the preview check |
+| 67 | 2026-12-23 | Research | Picked 500 keywords (300 city phrasings, 200 guide and service terms) and re-checked 400 with 12-month trends | Done | `validated_500_batch*.csv`; 100 smaller-city rows reuse the first pull |
+| 68 | 2026-12-23 | Research | Keyword workbook `docs/SewerRoster_keywords_2026-12-23.xlsx` (7 sheets) | Done | For use after the Semrush trial ends; no formulas |
+| 69 | 2026-12-23 | Research | Semrush project SewerRoster with Position Tracking (US, desktop) | Done | API add charges units per keyword; 100 added, gathering stuck at 0; Site Audit not run (site not live) |
+| 70 | 2026-12-23 | Research | KEYWORD_RESEARCH.md section 6, unit totals corrected; STATUS.md and register; committed and pushed | Done | Page-one checks were billed at 50 units a row; 2,650 units left |
