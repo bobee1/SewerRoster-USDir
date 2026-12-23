@@ -44,7 +44,11 @@ class Page(HTMLParser):
             self.desc = a.get("content", "")
         if tag == "meta" and a.get("name") == "robots":
             self.robots = a.get("content", "")
-        if tag == "title" or (tag == "script" and a.get("type") == "application/ld+json"):
+        if tag == "svg":
+            self._svg = getattr(self, "_svg", 0) + 1
+        if tag == "img" and "alt" not in a:
+            self.noalt = getattr(self, "noalt", 0) + 1
+        if (tag == "title" and not getattr(self, "_svg", 0) and not self.title) or (tag == "script" and a.get("type") == "application/ld+json"):
             self._t, self._buf = tag, ""
 
     def handle_data(self, d):
@@ -52,6 +56,8 @@ class Page(HTMLParser):
             self._buf += d
 
     def handle_endtag(self, tag):
+        if tag == "svg":
+            self._svg -= 1
         if tag == self._t:
             if tag == "title":
                 self.title = self._buf.strip()
@@ -86,6 +92,8 @@ def main():
         p.feed(raw)
         if p.h1 != 1:
             errs.append(f"{rel}: {p.h1} H1 tags")
+        if getattr(p, "noalt", 0):
+            errs.append(f"{rel}: {p.noalt} images without alt text")
         if "{{" in raw:
             errs.append(f"{rel}: leftover template token")
         low = re.sub(r"<[^>]+>", " ", raw).lower()

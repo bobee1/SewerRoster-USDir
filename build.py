@@ -25,6 +25,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+from art import icon, SERVICE_INFO, HERO_ART, owner_art, SKYLINE  # noqa: E402
 SRC = ROOT / "src"
 
 SITE = json.loads((SRC / "site.json").read_text())
@@ -160,6 +162,17 @@ def business_indexable(x):
             and len(x["services"]) >= 3)
 
 
+def sec(html, cls=""):
+    return f'<section class="sec {cls}"><div class="wrap">{html}</div></section>'
+
+
+def head(title_html, lead="", crumbs="", art="", extra="", cls=""):
+    """Page hero band: breadcrumbs, H1, lead, optional art on the right."""
+    txt = f'<div class="hero-txt">{crumbs}{title_html}{lead}{extra}</div>'
+    a = f'<div class="hero-art">{art}</div>' if art else ""
+    return f'<section class="hero {cls}{" has-art" if art else ""}"><div class="wrap hero-grid">{txt}{a}</div></section>'
+
+
 def cpath(city):
     return f"/{city['state']}/{city['slug']}/"
 
@@ -198,7 +211,8 @@ class Site:
         self.guides = []
 
     # ------------------------------------------------ shell
-    def layout(self, path, title, desc, body, *, index=True, schema=None, crumbs=None, state=None):
+    def layout(self, path, title, desc, body, *, index=True, schema=None, crumbs=None, state=None, hero=None, h1=None):
+        """hero: full hero html; or h1: plain heading text for a simple page band (crumbs go inside it)."""
         canon = BASE + path
         robots = "index,follow" if index else "noindex,follow"
         ld = list(schema or [])
@@ -207,10 +221,11 @@ class Site:
                 {"@type": "ListItem", "position": i + 1, "name": n, "item": BASE + p}
                 for i, (n, p) in enumerate(crumbs)]})
         ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
-        crumb_html = ""
-        if crumbs:
-            parts = [f'<a href="{p}">{esc(n)}</a>' for n, p in crumbs[:-1]] + [f'<span aria-current="page">{esc(crumbs[-1][0])}</span>']
-            crumb_html = f'<nav class="crumbs" aria-label="Breadcrumb">{" / ".join(parts)}</nav>'
+        crumb_html = self.crumbs(crumbs)
+        if hero is None and h1 is not None:
+            hero = head(f"<h1>{esc(h1)}</h1>", crumbs=crumb_html, cls="hero-slim")
+        elif hero is not None:
+            hero = hero.replace("{{crumbs}}", crumb_html)
         nav = "".join(f'<li><a href="{p}">{esc(l)}</a></li>' for l, p in NAV if self.exists(p))
         city_links = "".join(f'<li><a href="{cpath(c)}">{esc(city_label(c))}</a></li>' for c, _, _ in sorted(self.live, key=lambda v: v[0]["city"]))
         cols = [("Company", FOOT_COMPANY), ("Legal", FOOT_LEGAL)]
@@ -231,6 +246,8 @@ class Site:
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canon}">
+<meta property="og:image" content="{BASE}/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{SITE['theme_color']}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/site.css">
@@ -242,16 +259,18 @@ class Site:
   <div class="wrap h-row">
     <a class="logo" href="/" aria-label="{BRAND} home"><img src="/img/logo.svg" width="176" height="36" alt="{BRAND}"></a>
     <nav aria-label="Main"><ul class="nav">{nav}</ul></nav>
+    <a class="btn btn-primary btn-sm h-cta" href="/#cities">{icon("search", 18)}<span>Find a company</span></a>
   </div>
 </header>
-<main id="main" class="wrap">
-{crumb_html}
+<main id="main">
+{hero or ""}
 {body}
 </main>
 <footer class="site-footer">
   <div class="wrap f-grid">
-    <div class="f-brand"><img src="/img/logo-reversed.svg" width="176" height="36" alt="{BRAND}" loading="lazy">
-      <p>{esc(SITE['tagline'])}. Listings are checked by hand against public records and each company's own website.</p></div>
+    <div class="f-brand"><img src="/img/logo-reversed.svg" width="176" height="36" alt="{BRAND}">
+      <p>{esc(SITE['tagline'])}. Listings are checked by hand against public records and each company's own website.</p>
+      <ul class="f-trust"><li>{icon("shield", 18)}License checked</li><li>{icon("nostar", 18)}No paid reviews</li><li>{icon("refresh", 18)}Rechecked every {SITE['recheck_days']} days</li></ul></div>
     {foot}
   </div>
   <div class="wrap f-legal"><p>&copy; {TODAY.year} {esc(SITE.get('operator') or BRAND)}. {BRAND} is an independent directory. Calls to a city's {BRAND} number go to a partner network of local sewer pros, not to the companies listed.</p></div>
@@ -261,6 +280,12 @@ class Site:
 </html>
 """
         self.pages[path] = {"html": page, "index": index, "state": state}
+
+    def crumbs(self, crumbs):
+        if not crumbs:
+            return ""
+        parts = [f'<a href="{p}">{esc(n)}</a>' for n, p in crumbs[:-1]] + [f'<span aria-current="page">{esc(crumbs[-1][0])}</span>']
+        return f'<nav class="crumbs" aria-label="Breadcrumb">{" <span class=sep>/</span> ".join(parts)}</nav>'
 
     def exists(self, path):
         p = path.split("#")[0]
@@ -279,27 +304,30 @@ class Site:
                 f'<p class="call-note">Calls to this number go to a partner network of local sewer pros, not to the companies listed on this page.</p></aside>')
 
     def listing_card(self, city, x, link=True):
-        svcs = "".join(f'<li>{esc(SVC[s]["label"])}</li>' for s in x["services"])
+        svcs = "".join(f'<li>{icon(s, 16)}{esc(SVC[s]["label"])}</li>' for s in x["services"])
         tags = []
         if x.get("featured"):
             tags.append('<span class="tag tag-featured">Featured</span>')
         if x.get("specialist"):
             tags.append('<span class="tag">Sewer specialist</span>')
         if x.get("emergency_24_7"):
-            tags.append('<span class="tag">24/7 (company says)</span>')
+            tags.append(f'<span class="tag tag-247">{icon("clock", 14)}24/7 (company says)</span>')
         lic = x.get("license") or {}
-        lic_html = (f'<p class="lic">License {esc(lic["number"])}: {esc(lic.get("status", "status not checked"))}</p>'
+        lic_html = (f'<p class="lic">{icon("shield", 16)}<span>License {esc(lic["number"])}: <b>{esc(lic.get("status", "status not checked"))}</b></span></p>'
                     if lic.get("number") else "")
         phone = ""
         if SITE["show_company_phones"] and x.get("phone"):
             phone = f'<p class="biz-phone">{esc(x["phone"])}</p>'
         name = f'<a href="{bpath(city, x)}">{esc(x["name"])}</a>' if link else esc(x["name"])
         filt = " ".join(x["services"] + (["emergency"] if x.get("emergency_24_7") else []))
+        more = (f'<a class="btn btn-ghost btn-sm" href="{bpath(city, x)}">Details{icon("arrow", 16)}</a>' if link else "")
         return (f'<article class="listing{" is-featured" if x.get("featured") else ""}" data-services="{esc(filt)}">'
-                f'<h3>{name}</h3><div class="tags">{"".join(tags)}</div>'
-                f'<p class="area">{esc(x["area"])}</p><ul class="svc">{svcs}</ul>{lic_html}{phone}'
-                f'<p class="checked">Last checked {x["_checked"].strftime("%b %-d, %Y")}</p>'
-                f'<p><a class="site-link" href="{esc(x["website"])}" rel="nofollow noopener" target="_blank">Company website</a></p></article>')
+                f'<div class="l-top"><span class="l-badge" aria-hidden="true">{esc(x["name"][:1].upper())}</span>'
+                f'<div><h3>{name}</h3><div class="tags">{"".join(tags)}</div></div></div>'
+                f'<p class="area">{icon("pin", 16)}<span>{esc(x["area"])}</span></p>{lic_html}{phone}'
+                f'<ul class="svc">{svcs}</ul>'
+                f'<p class="checked">{icon("calendar", 16)}<span>Last checked {x["_checked"].strftime("%b %-d, %Y")}</span></p>'
+                f'<div class="l-actions">{more}<a class="site-link" href="{esc(x["website"])}" rel="nofollow noopener" target="_blank">Website{icon("ext", 15)}</a></div></article>')
 
     def filters(self):
         chips = [(s["slug"], s["label"]) for s in SERVICES if s["filter"]] + [("emergency", "24/7")]
@@ -369,20 +397,63 @@ class Site:
             body = body.replace("{{form_listing}}", self.form("listing"))
             body = body.replace("{{form_contact}}", self.form("contact"))
             body = body.replace("{{guide_list}}", self.guide_list())
-            schema = []
+            crumbs = None if m["path"] in ("/", "/404.html") else [("Home", "/"), (m.get("crumb", m["h1"]), m["path"])]
             if m["path"] == "/":
                 schema = [{"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": BASE + "/"},
                           {"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": BASE + "/",
                            "logo": BASE + "/img/logo.svg"}]
-            crumbs = None if m["path"] in ("/", "/404.html") else [("Home", "/"), (m.get("crumb", m["h1"]), m["path"])]
+                self.layout("/", tokens(m["title"]), tokens(m["description"]), self.home_body(),
+                            schema=schema, hero=self.home_hero(tokens(m["h1"])))
+                continue
             self.layout(m["path"], tokens(m["title"]), tokens(m["description"]),
-                        f'<h1>{esc(tokens(m["h1"]))}</h1>\n{body}', index=m.get("index", True), schema=schema, crumbs=crumbs)
+                        sec(f'<div class="prose">{body}</div>'), index=m.get("index", True), crumbs=crumbs, h1=tokens(m["h1"]))
+
+    def trust_strip(self):
+        items = [("shield", "License checked", "Against the state or city license record"),
+                 ("list", "Sewer work named", "On the company's own website"),
+                 ("pin", "Serves the city", "Named in its own service area"),
+                 ("nostar", "No paid reviews", "We never copy ratings or reviews")]
+        return '<ul class="trust">' + "".join(f'<li>{icon(i, 22)}<span><b>{t}</b>{d}</span></li>' for i, t, d in items) + "</ul>"
+
+    def home_hero(self, h1):
+        n = sum(len(ls) for _, ls, _ in self.live)
+        chips = "".join(f'<li><a href="{cpath(c)}">{esc(c["city"])}</a></li>' for c, _, _ in sorted(self.live, key=lambda v: v[0]["city"]))
+        lead = (f'<p class="lead">{n} sewer line repair companies in {len(self.live)} cities, each one checked by hand: '
+                f'the license, the sewer services it names, and whether it really works in your city.</p>')
+        extra = (f'<div class="hero-ctas"><a class="btn btn-call" href="#cities">{icon("search", 18)}<span>Find your city</span></a>'
+                 f'<a class="btn btn-line" href="/how-we-check-listings/">How we check</a></div>'
+                 f'<ul class="quick-cities" aria-label="Cities">{chips}</ul>')
+        return head(f"<h1>{esc(h1)}</h1>", lead=lead, art=HERO_ART, extra=extra, cls="hero-home") + sec(self.trust_strip(), "trust-band")
+
+    def home_body(self):
+        steps = [("search", "Start from the license record", "Every company starts from a public license record: the state board, or the city where the city licenses plumbers."),
+                 ("globe", "Read its own website", "The site has to be open and name sewer work: repair, replacement, trenchless, lining, camera or jetting."),
+                 ("pin", "Match the map listing", "The name and street address on the site must match the company's map listing."),
+                 ("city", "Confirm it serves the city", "The company has to name the city itself in its service area, not only a nearby suburb."),
+                 ("refresh", f"Recheck every {SITE['recheck_days']} days", "Listings are checked again on a schedule, and companies that no longer pass are removed.")]
+        steps_html = '<ol class="steps">' + "".join(
+            f'<li><span class="step-ic">{icon(i, 26)}</span><h3>{t}</h3><p>{d}</p></li>' for i, t, d in steps) + "</ol>"
+        svc_html = '<ul class="svc-grid">' + "".join(
+            f'<li><span class="svc-ic">{icon(s["slug"], 28)}</span><h3>{esc(s["label"])}</h3><p>{esc(SERVICE_INFO[s["slug"]])}</p></li>'
+            for s in SERVICES) + "</ul>"
+        return (sec(f'<h2 id="cities" class="sec-title">Pick your city</h2><p class="sec-lead">Each city page lists at least {SITE["city_min_listings"]} checked companies, with local costs, permits and who owns the sewer line.</p>{self.city_list()}')
+                + sec(f'<h2 class="sec-title">How every listing is checked</h2><p class="sec-lead">A company is listed only if it passes all of these checks. Read the full method on <a href="/how-we-check-listings/">how we check listings</a>.</p>{steps_html}', "band-soft")
+                + sec(f'<h2 class="sec-title">Sewer line services, in plain words</h2><p class="sec-lead">Filter any city page by the service you need. Here is what each one means.</p>{svc_html}')
+                + sec(f'<div class="split"><div><h2 class="sec-title">Which part of the sewer line is yours?</h2>'
+                      f'<p>In most cities the homeowner owns the private sewer line from the house out toward the street, and the city owns the main under the street. '
+                      f'Where the line splits, and who pays for the part under the sidewalk, differs from city to city. Each city page explains the local rule with a link to the city\'s own page.</p></div>'
+                      f'<div>{owner_art("most cities")}</div></div>', "band-soft")
+                + sec(f'<div class="cta-band"><div><h2>Run a sewer company?</h2><p>Listings are free. Add, claim or correct your business at any time.</p></div>'
+                      f'<a class="btn btn-call" href="/add-your-business/">{icon("plus", 18)}<span>Add your business</span></a></div>'))
 
     def city_list(self):
         if self.live:
-            items = "".join(f'<li><a href="{cpath(c)}">{esc(city_label(c))}</a> <span class="count">{len(ls)} companies</span></li>'
+            items = "".join(f'<li><a class="city-card" href="{cpath(c)}">{SKYLINE}<span class="cc-name">{esc(c["city"])}</span>'
+                            f'<span class="cc-state">{esc(STATES[c["state"]]["name"])}</span>'
+                            f'<span class="cc-count">{icon("list", 16)}{len(ls)} checked companies</span>'
+                            f'<span class="cc-go">See companies{icon("arrow", 16)}</span></a></li>'
                             for c, ls, _ in sorted(self.live, key=lambda v: v[0]["city"]))
-            return f'<ul class="city-list">{items}</ul>'
+            return f'<ul class="city-grid">{items}</ul>'
         names = [city_label(self.city_data[k][0]) for k in SITE["launch_cities"] if k in self.city_data]
         return (f'<p>We are checking listings in {esc(", ".join(names[:-1]))} and {esc(names[-1])} first. '
                 f'A city page opens once it has at least {SITE["city_min_listings"]} checked companies.</p>')
@@ -397,14 +468,16 @@ class Site:
         for st in self.live_states:
             s = STATES[st]
             cities = [(c, ls) for c, ls, _ in self.live if c["state"] == st]
-            items = "".join(f'<li><a href="{cpath(c)}">Sewer line repair in {esc(c["city"])}</a> <span class="count">{len(ls)} checked companies</span></li>' for c, ls in cities)
-            body = (f'<h1>Sewer Line Repair Companies in {esc(s["name"])}</h1>'
-                    f'<p class="lead">{BRAND} lists sewer line repair companies in these {esc(s["name"])} cities. '
-                    f'Each listing is checked against {esc(s.get("license_check") or ("the " + s["license_board"] + " where the state licenses plumbers"))}, and against the company\'s own website.</p>'
-                    f'<h2>Cities we cover in {esc(s["name"])}</h2><ul class="city-list">{items}</ul>')
+            items = "".join(f'<li><a class="city-card" href="{cpath(c)}">{SKYLINE}<span class="cc-name">{esc(c["city"])}</span>'
+                            f'<span class="cc-count">{icon("list", 16)}{len(ls)} checked companies</span>'
+                            f'<span class="cc-go">Sewer line repair in {esc(c["city"])}{icon("arrow", 16)}</span></a></li>' for c, ls in cities)
+            lead = (f'<p class="lead">{BRAND} lists sewer line repair companies in these {esc(s["name"])} cities. '
+                    f'Each listing is checked against {esc(s.get("license_check") or ("the " + s["license_board"] + " where the state licenses plumbers"))}, and against the company\'s own website.</p>')
+            hero = head(f'<h1>Sewer Line Repair Companies in {esc(s["name"])}</h1>', lead=lead, crumbs="{{crumbs}}")
+            body = sec(f'<h2 class="sec-title">Cities we cover in {esc(s["name"])}</h2><ul class="city-grid">{items}</ul>') + sec(self.trust_strip(), "band-soft")
             self.layout(f"/{st}/", f"Sewer Line Repair in {s['name']}: Cities We Cover | {BRAND}",
                         f"Checked sewer line repair companies in {s['name']}, listed city by city with license status and services.",
-                        body, crumbs=[("Home", "/"), (s["name"], f"/{st}/")], state=st)
+                        body, crumbs=[("Home", "/"), (s["name"], f"/{st}/")], state=st, hero=hero)
 
     def build_cities(self):
         year = SITE.get("title_year") or str(TODAY.year)
@@ -414,33 +487,49 @@ class Site:
             label = city_label(c)
             path = cpath(c)
             cards = "".join(self.listing_card(c, x) for x in ls)
-            sections = []
+            n247 = sum(1 for x in ls if x.get("emergency_24_7"))
+            ntr = sum(1 for x in ls if {"trenchless", "lining", "bursting"} & set(x["services"]))
+            ncam = sum(1 for x in ls if "camera" in x["services"])
+            stats = (f'<ul class="stats"><li><b>{n}</b><span>checked companies</span></li><li><b>{ncam}</b><span>offer camera inspection</span></li>'
+                     f'<li><b>{ntr}</b><span>offer trenchless or lining</span></li><li><b>{n247}</b><span>say they work 24/7</span></li></ul>')
+            panels = []
             if c.get("cost_range"):
-                sections.append(f'<h2>What sewer line repair costs in {esc(c["city"])}</h2>{c["cost_range"]}')
+                panels.append(("dollar", f'What sewer line repair costs in {esc(c["city"])}', c["cost_range"], ""))
             if c.get("lateral_owner"):
-                sections.append(f'<h2>Who owns the sewer line in {esc(c["city"])}</h2>{c["lateral_owner"]}')
+                panels.append(("house", f'Who owns the sewer line in {esc(c["city"])}', c["lateral_owner"], owner_art(esc(c["city"]))))
             if c.get("permit_office"):
-                sections.append(f'<h2>Permits for sewer work in {esc(c["city"])}</h2>{c["permit_office"]}')
+                panels.append(("doc", f'Permits for sewer work in {esc(c["city"])}', c["permit_office"], ""))
+            info = "".join(f'<article class="panel{" panel-wide" if art else ""}"><h2><span class="p-ic">{icon(i, 24)}</span>{t}</h2>'
+                           f'{"<div class=" + chr(34) + "split" + chr(34) + "><div>" + h + "</div><div>" + art + "</div></div>" if art else h}</article>'
+                           for i, t, h, art in panels)
             faq = c.get("faq") or []
+            faq_html = ""
             if faq:
-                sections.append('<h2 id="faq">Frequently asked questions</h2><div class="faq">' +
-                                "".join(f'<h3>{esc(f["q"])}</h3><p>{f["a"]}</p>' for f in faq) + "</div>")
+                faq_html = sec('<h2 id="faq" class="sec-title">Frequently asked questions</h2><div class="faq">' +
+                               "".join(f'<details><summary>{icon("question", 20)}<span>{esc(f["q"])}</span></summary><p>{f["a"]}</p></details>' for f in faq) + "</div>")
             near = [self.city_data[k] for k in c.get("nearby", []) if k in self.city_data and self.city_data[k][2]]
+            near_html = ""
             if near:
-                sections.append("<h2>Nearby cities</h2><ul class=\"city-list\">" +
-                                "".join(f'<li><a href="{cpath(nc)}">{esc(city_label(nc))}</a></li>' for nc, _, _ in near) + "</ul>")
-            if self.guides:
-                sections.append("<h2>Guides</h2>" + self.guide_list())
+                near_html = sec("<h2 class=\"sec-title\">Nearby cities</h2><ul class=\"city-grid\">" +
+                                "".join(f'<li><a class="city-card" href="{cpath(nc)}">{SKYLINE}<span class="cc-name">{esc(city_label(nc))}</span></a></li>' for nc, _, _ in near) + "</ul>")
             quote = ""
             if c.get("tracked_phone_e164"):
-                quote = (f'<h2 id="quotes">Get quotes from sewer pros in {esc(c["city"])}</h2>'
-                         f'<p>Tell us what is going on and a partner sewer pro who covers {esc(c["city"])} will call you back.</p>{self.form("quote", c)}')
-            body = (f'<h1>Sewer Line Repair in {esc(label)}: {n} Checked Companies ({year})</h1>'
-                    f'<div class="lead">{c["intro"]}</div>{self.call_box(c)}'
-                    f'<h2 id="companies">{n} sewer line repair companies in {esc(c["city"])}</h2>'
-                    f'<p class="small-note">Sewer specialists are listed first. Every company was checked by hand; '
-                    f'see <a href="/how-we-check-listings/">how we check listings</a>. Featured spots are paid and always labeled.</p>'
-                    f'{self.filters()}<div class="listings">{cards}</div>{quote}{"".join(sections)}')
+                quote = sec(f'<h2 id="quotes" class="sec-title">Get quotes from sewer pros in {esc(c["city"])}</h2>'
+                            f'<p>Tell us what is going on and a partner sewer pro who covers {esc(c["city"])} will call you back.</p>{self.form("quote", c)}', "band-soft")
+            hero = head(f'<h1>Sewer Line Repair in {esc(label)}: {n} Checked Companies ({year})</h1>',
+                        lead=f'<div class="lead">{c["intro"]}</div>', crumbs="{{crumbs}}", extra=stats + self.call_box(c),
+                        art=f'<div class="hero-card">{icon("shield", 30)}<p><b>How {esc(c["city"])} listings are checked</b>'
+                            f'Every company matched {esc(s.get("license_check") or s["license_board"])}, names sewer work on its own site and serves {esc(c["city"])}.</p>'
+                            f'<a href="/how-we-check-listings/">Our full method{icon("arrow", 16)}</a></div>', cls="hero-city")
+            body = (sec(f'<div class="list-head"><h2 id="companies" class="sec-title">{n} sewer line repair companies in {esc(c["city"])}</h2>'
+                        f'<p class="small-note">Sewer specialists are listed first. Featured spots are paid and always labeled.</p></div>'
+                        f'{self.filters()}<div class="listings">{cards}</div>')
+                    + quote
+                    + (sec(f'<div class="panels">{info}</div>', "band-soft") if info else "")
+                    + faq_html + near_html
+                    + (sec("<h2 class=\"sec-title\">Guides</h2>" + self.guide_list()) if self.guides else "")
+                    + sec(f'<div class="cta-band"><div><h2>Run a sewer company in {esc(c["city"])}?</h2><p>Listings are free. Add, claim or correct your business at any time.</p></div>'
+                          f'<a class="btn btn-call" href="/add-your-business/">{icon("plus", 18)}<span>Add your business</span></a></div>'))
             schema = [{"@context": "https://schema.org", "@type": "ItemList",
                        "name": f"Sewer line repair companies in {label}", "numberOfItems": n,
                        "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": self.plumber_ld(c, x)} for i, x in enumerate(ls)]}]
@@ -449,7 +538,7 @@ class Site:
                     {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", f["a"])}} for f in faq]})
             self.layout(path, f"Sewer Line Repair in {label}: {n} Checked Companies ({year})",
                         f"{n} sewer line repair companies in {label}, checked by hand: services, license status and trenchless, camera and jetting options.",
-                        body, schema=schema, crumbs=[("Home", "/"), (s["name"], f"/{c['state']}/"), (c["city"], path)], state=c["state"])
+                        body, schema=schema, crumbs=[("Home", "/"), (s["name"], f"/{c['state']}/"), (c["city"], path)], state=c["state"], hero=hero)
             for x in ls:
                 self.build_business(c, x, ls)
 
@@ -471,32 +560,45 @@ class Site:
         s = STATES[c["state"]]
         path = bpath(c, x)
         lic = x.get("license") or {}
-        rows = [("Area", esc(x["area"])), ("Services", esc(", ".join(SVC[v]["label"] for v in x["services"])))]
+        rows = [("pin", "Area", esc(x["area"]))]
         if lic.get("number"):
-            rows.append(("License", f'{esc(lic["number"])} ({esc(lic.get("status", "status not checked"))}, {esc(s["license_board"])})'))
+            rows.append(("shield", "License", f'{esc(lic["number"])} ({esc(lic.get("status", "status not checked"))}, {esc(s["license_board"])})'))
         if x.get("hours"):
-            rows.append(("Hours", esc(x["hours"])))
-        rows.append(("24/7 service", "Yes, according to the company" if x.get("emergency_24_7") else "Not stated by the company"))
+            rows.append(("clock", "Hours", esc(x["hours"])))
+        rows.append(("clock", "24/7 service", "Yes, according to the company" if x.get("emergency_24_7") else "Not stated by the company"))
         if SITE["show_company_phones"] and x.get("phone"):
-            rows.append(("Phone", esc(x["phone"])))
-        rows.append(("Website", f'<a href="{esc(x["website"])}" rel="nofollow noopener" target="_blank">{esc(re.sub(r"^https?://(www[.])?", "", x["website"]).rstrip("/"))}</a>'))
-        rows.append(("Last checked", x["_checked"].strftime("%B %-d, %Y")))
-        table = "".join(f"<tr><th scope=\"row\">{k}</th><td>{v}</td></tr>" for k, v in rows)
-        others = [o for o in ls if o is not x][:4]
+            rows.append(("globe", "Phone", esc(x["phone"])))
+        rows.append(("globe", "Website", f'<a href="{esc(x["website"])}" rel="nofollow noopener" target="_blank">{esc(re.sub(r"^https?://(www[.])?", "", x["website"]).rstrip("/"))}</a>'))
+        rows.append(("calendar", "Last checked", x["_checked"].strftime("%B %-d, %Y")))
+        table = "".join(f'<tr><th scope="row">{icon(i, 18)}<span>{k}</span></th><td>{v}</td></tr>' for i, k, v in rows)
+        others = [o for o in ls if o is not x][:3]
         alt = "".join(self.listing_card(c, o) for o in others)
         featured = '<p class="small-note"><span class="tag tag-featured">Featured</span> This company pays for a featured spot.</p>' if x.get("featured") else ""
-        body = (f'<h1>{esc(x["name"])}: Sewer Line Repair in {esc(c["city"])}</h1>{featured}'
-                f'{("<div class=" + chr(34) + "lead" + chr(34) + ">" + x["summary"] + "</div>") if x.get("summary") else ""}'
-                f'<table class="facts">{table}</table>{self.call_box(c)}'
-                + (f'<h2>Other sewer line repair companies in {esc(c["city"])}</h2><div class="listings">{alt}</div>' if alt else "")
-                + f'<p><a href="{cpath(c)}">See all {len(ls)} companies in {esc(c["city"])}</a></p>'
-                f'<h2>Is this your business?</h2><p>Claim this listing to correct details or add what we are missing. '
-                f'It is free. <a href="/add-your-business/">Claim or correct this listing</a>.</p>')
+        tags = []
+        if lic.get("number"):
+            tags.append(f'<span class="pill">{icon("shield", 16)}License {esc(lic.get("status", "not checked"))}</span>')
+        if x.get("emergency_24_7"):
+            tags.append(f'<span class="pill">{icon("clock", 16)}24/7 (company says)</span>')
+        tags.append(f'<span class="pill">{icon("calendar", 16)}Checked {x["_checked"].strftime("%b %-d, %Y")}</span>')
+        ctas = (f'<div class="hero-ctas"><a class="btn btn-call" href="{esc(x["website"])}" rel="nofollow noopener" target="_blank">{icon("ext", 18)}<span>Visit website</span></a>'
+                f'<a class="btn btn-line" href="{cpath(c)}">All {len(ls)} in {esc(c["city"])}</a></div>')
+        hero = head(f'<h1>{esc(x["name"])}: Sewer Line Repair in {esc(c["city"])}</h1>', crumbs="{{crumbs}}",
+                    lead=f'<p class="hero-area">{icon("pin", 18)}<span>{esc(x["area"])}</span></p><div class="pills">{"".join(tags)}</div>',
+                    extra=ctas, cls="hero-biz")
+        svc = '<ul class="svc-list">' + "".join(f'<li><span class="svc-ic">{icon(v, 22)}</span><span><b>{esc(SVC[v]["label"])}</b>{esc(SERVICE_INFO[v])}</span></li>' for v in x["services"]) + "</ul>"
+        main = (f'{featured}<h2 class="sec-title">About {esc(x["name"])}</h2>'
+                f'{("<div class=" + chr(34) + "prose" + chr(34) + ">" + x["summary"] + "</div>") if x.get("summary") else ""}'
+                f'<h2 class="sec-title">Sewer services it names</h2>{svc}')
+        side = f'<aside class="facts-card"><h2>Listing facts</h2><table class="facts">{table}</table></aside>{self.call_box(c)}'
+        body = (sec(f'<div class="biz-grid"><div>{main}</div><div>{side}</div></div>')
+                + (sec(f'<h2 class="sec-title">Other sewer line repair companies in {esc(c["city"])}</h2><div class="listings">{alt}</div>'
+                       f'<p class="more-link"><a class="btn btn-ghost" href="{cpath(c)}">See all {len(ls)} companies in {esc(c["city"])}{icon("arrow", 16)}</a></p>', "band-soft") if alt else "")
+                + sec(f'<div class="cta-band"><div><h2>Is this your business?</h2><p>Claim this listing to correct details or add what we are missing. It is free.</p></div>'
+                      f'<a class="btn btn-call" href="/add-your-business/">{icon("plus", 18)}<span>Claim or correct this listing</span></a></div>'))
         ld = dict(self.plumber_ld(c, x), **{"@context": "https://schema.org"})
-        self.layout(path, biz_title(x["name"], c),
-                    biz_desc(x, c),
+        self.layout(path, biz_title(x["name"], c), biz_desc(x, c),
                     body, index=business_indexable(x), schema=[ld],
-                    crumbs=[("Home", "/"), (s["name"], f"/{c['state']}/"), (c["city"], cpath(c)), (x["name"], path)], state=c["state"])
+                    crumbs=[("Home", "/"), (s["name"], f"/{c['state']}/"), (c["city"], cpath(c)), (x["name"], path)], state=c["state"], hero=hero)
 
     def build_guides(self):
         if not self.guides:
@@ -505,11 +607,11 @@ class Site:
             body = tokens(g["body"]).replace("{{city_links}}", self.city_list())
             ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"],
                   "author": {"@type": "Organization", "name": BRAND}, "dateModified": g.get("updated", TODAY.isoformat())}
-            self.layout(g["path"], g["title"], g["description"], f'<h1>{esc(g["h1"])}</h1>\n{body}', schema=[ld],
-                        crumbs=[("Home", "/"), ("Guides", "/guides/"), (g["h1"], g["path"])])
+            self.layout(g["path"], g["title"], g["description"], sec(f'<div class="prose">{body}</div>'), schema=[ld],
+                        crumbs=[("Home", "/"), ("Guides", "/guides/"), (g["h1"], g["path"])], h1=g["h1"])
         self.layout("/guides/", f"Sewer Line Guides for Homeowners | {BRAND}",
                     "Plain answers to common sewer line questions: repair cost, trenchless options, warning signs and who pays.",
-                    f"<h1>Sewer line guides</h1>{self.guide_list()}", crumbs=[("Home", "/"), ("Guides", "/guides/")])
+                    sec(self.guide_list()), crumbs=[("Home", "/"), ("Guides", "/guides/")], h1="Sewer line guides")
 
     # ------------------------------------------------ write
     def write(self):
