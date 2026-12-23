@@ -79,3 +79,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 69 | 2026-12-23 | 10 | 5 listings added to `data/ga/atlanta.json` (21 total); Atlanta page live | Done | 5 thin pages stay noindex |
 | 70 | 2026-12-23 | 10 | Build, audit, fixtures and form handler tests | PASS | 147 pages, 125 indexable, 0 issues; 6 of 6 cities live |
 | 71 | 2026-12-23 | 10 | STATUS.md and register updated; committed and pushed | Done | Next: Houston, San Diego or Dallas, or the preview check |
+| 72 | 2026-12-23 | Research | Semrush Site Audit run on the owner's live sites: Pestorix 643 pages, PipeMend 148, SootMend 143, Roofstead 19 | Done | 5-project and 2-crawler trial limits; other sites not covered |
+| 73 | 2026-12-23 | Research | Issues read on the Semrush website; broken-link lists pulled by API for PipeMend and SootMend | Done | LocalBusiness schema missing address on all 4 sites (762 errors) |
+| 74 | 2026-12-23 | Research | `docs/SiteAudit_2026-12-23.xlsx` saved (summary, issues, broken links, fix plan); STATUS.md updated; pushed | Done | No site changes; fixes wait for the owner |
