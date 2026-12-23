@@ -16,6 +16,7 @@ No dependencies beyond Python 3.9+.
 
 Cloudflare Pages: build output directory `public`, no build command (output is committed, as on the other sites).
 `functions/api/lead.js` handles the quote, listing and contact forms (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
+Launch steps (domain, Cloudflare Pages, Resend): see `docs/LAUNCH_SETUP.md`. Tests: `sh tests/run.sh` (needs Python 3 and Node 18+).
 
 ## Layout
 ```

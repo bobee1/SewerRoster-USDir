@@ -13,17 +13,35 @@ const clean = (v, max) => String(v || '').replace(/[\u0000-\u001f\u007f]/g, ' ')
 const PHONE = /^[0-9+().\-\s]{10,20}$/;
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+// Plain HTML answer for browsers that post the form without JavaScript.
+const page = (msg, status) =>
+  new Response(
+    '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+      '<meta name="robots" content="noindex"><title>SewerRoster</title><link rel="stylesheet" href="/css/site.css"></head>' +
+      '<body><main class="wrap"><h1>' + (status < 300 ? 'Thanks' : 'Please try again') + '</h1><p>' +
+      msg.replace(/[<>&]/g, '') + '</p><p><a href="/">Return to SewerRoster</a></p></main></body></html>',
+    { status, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+
 export async function onRequestPost({ request, env }) {
+  const asJson = (request.headers.get('Content-Type') || '').includes('application/json');
   let d;
   try {
-    d = await request.json();
+    d = asJson ? await request.json() : Object.fromEntries(await request.formData());
   } catch {
     return json({ error: 'Invalid request.' }, 400);
   }
+  const out = await handle(d, env);
+  if (asJson) return json(out.body, out.status);
+  return page(out.body.ok ? 'We got your request.' : out.body.error, out.status);
+}
+
+async function handle(d, env) {
+  const json = (body, status = 200) => ({ body, status });
+  if (!d || typeof d !== 'object') return json({ error: 'Invalid request.' }, 400);
   if (d.company_site) return json({ ok: true }); // honeypot filled: silently drop
 
   const form = clean(d.form, 20);
-  const page = clean(d.page, 200);
+  const pagePath = clean(d.page, 200);
   const submitted = new Date().toISOString();
   let subject;
   let lines;
@@ -62,7 +80,7 @@ export async function onRequestPost({ request, env }) {
   if (!env.RESEND_API_KEY || !env.LEAD_TO_EMAIL || !env.LEAD_FROM_EMAIL) {
     return json({ error: 'This form is not set up yet. Please try again later.' }, 503);
   }
-  const text = [`${subject} (${submitted})`, `Page: ${page}`, ...lines].join('\n');
+  const text = [`${subject} (${submitted})`, `Page: ${pagePath}`, ...lines].join('\n');
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },

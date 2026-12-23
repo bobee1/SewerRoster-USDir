@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-23 (Step 6 — Las Vegas listings and city copy; all 4 launch cities live in the build)
+Last updated: 2026-12-23 (Step 7 — launch setup list and form handler prep for the preview check)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,13 @@ Last updated: 2026-12-23 (Step 6 — Las Vegas listings and city copy; all 4 lau
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 7: preview check prep (2026-12-23)
+- **Launch setup list** in `docs/LAUNCH_SETUP.md`: domain on Spaceship, Cloudflare nameservers, Cloudflare Pages project (output `public`, no build command), Resend domain and the three variables, custom domain with www redirect, the decisions still open before going public, and what the Step 8 preview check covers.
+- **Form handler fix:** forms posted without JavaScript used to get "Invalid request". `functions/api/lead.js` now reads normal form posts too and answers them with a short plain page (thanks or the error); JavaScript posts still get JSON.
+- **Form handler test** `tests/lead.test.mjs` (Node, fake Resend call, nothing sent): quote, listing and contact send; consent, ZIP and email checks; honeypot; missing Resend settings; posts without JavaScript; wrong method. 11 of 11 pass. Added to `tests/run.sh`.
+- **Static checks:** no inline styles or inline event handlers (the security headers would block them); only `/js/site.js` and JSON-LD scripts; no call buttons while cities have no tracked number.
+- **Checks:** real build PASS 0 issues (102 pages, 90 indexable); fixtures PASS; form handler PASS.
 
 ## Done — Step 6: Las Vegas listings and city copy (2026-12-23)
 - **21 listings pass** and the Las Vegas city page, the Nevada state page and the business pages are built (whole site: 102 pages, 90 indexable; all 4 launch cities live). In `data/nv/las-vegas.json`: Heritage Plumbing & Drain (NSCB 0093096), Hydro Plumbing (0085398), Adaven Plumbing (0077979), Discount Drain Cleaning (0087940), Roto-Rooter Las Vegas (0095811), Impact Plumbing (0088310), City Wide Plumbing (0079123), Plumbing Experts (0094265), Rakeman Plumbing (0021952A), Plumbing Kings (0081467), Pipe Pros (0087688), Redline Plumbing (0086756), Mr. Rooter of Las Vegas (0092806), Zoom Drain Las Vegas (0093238), Sin City Plumbing (0077139), Loyalty Plumbing & Air (0088349), Precision Plumbing (0066040), Great Plumbing Service (0074223), Resolution Plumbing (0086893), Atlas Plumbing (0019707A), Burpee's Plumbing (0090241). Four have too few named services for an indexable page (Plumbing Experts, Rakeman, Great Plumbing Service, Burpee's); they stay noindex.
@@ -72,9 +79,11 @@ Last updated: 2026-12-23 (Step 6 — Las Vegas listings and city copy; all 4 lau
 - **Checks:** real build PASS 0 issues (10 pages). Preview build with the Indianapolis page forced live (threshold set to 8 in a scratch copy only): PASS 0 issues (20 pages). Test fixtures PASS.
 
 ## Not checked yet
-- The pages have not been looked at in a browser yet (no browser in the build workspace). First visual check once a Cloudflare Pages preview exists.
+- The pages have not been looked at in a browser yet. The browser used for research can't open a local build, so the first visual check runs on the Cloudflare Pages preview (Step 8).
+- The form handler is tested with a fake email call only; a real Resend send is checked on the preview.
 
 ## Waiting on the owner
+Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Buy sewerroster.com and sewerroster.us on Spaceship.
 - Connect the repo to Cloudflare Pages (output directory `public`, no build command) and add the three Resend variables.
 - Decide whether listing cards show company phone numbers.
@@ -82,7 +91,5 @@ Last updated: 2026-12-23 (Step 6 — Las Vegas listings and city copy; all 4 lau
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-All four launch cities (Indianapolis, Denver, Phoenix, Las Vegas) are now built with 84 checked companies.
-**Step 7 — first look on a live preview:** once the owner connects the repo to Cloudflare Pages (output `public`, no build command), check every page in a browser, fix layout issues, and test the forms with the Resend keys. This needs the owner's Cloudflare and domain steps first (see "Waiting on the owner").
-**Or Step 7 — next wave of cities:** start the next city from the city check page with the same method, while the launch steps wait.
+**Step 8 — preview check:** once the owner has done steps 1 to 5 in `docs/LAUNCH_SETUP.md` and sends the `*.pages.dev` address, check every page type in a browser on desktop and phone widths, the headers, redirects and sitemaps, and send one test of each form (with the owner's OK). Fix, rebuild, push and recheck anything that fails.
 Rechecks due (90 days): Indianapolis by 2027-03-22, Denver, Phoenix and Las Vegas by 2027-03-23.

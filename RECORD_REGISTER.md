@@ -44,3 +44,8 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 38 | 2026-12-23 | 6 | `data/nv/las-vegas.json` (21 listings) and Las Vegas city copy (intro, cost, lateral owner, permits, 5 FAQs) with source links | Done | City of Las Vegas sewer back-up post and sewer line warranty page, "When Do I Need a Permit?" guide, Angi national guide, NSCB search |
 | 39 | 2026-12-23 | 6 | Build and checks | Done | Real build PASS (102 pages, 90 indexable); fixtures PASS; all 4 launch cities live |
 | 40 | 2026-12-23 | 6 | STATUS.md and register updated; committed and pushed | Done | Next: preview check after Cloudflare setup, or next wave of cities |
+| 41 | 2026-12-23 | 7 | Launch setup list `docs/LAUNCH_SETUP.md` (Spaceship, Cloudflare, Pages, Resend, custom domain, open decisions, Step 8 check list) | Done | Owner's steps; nothing set up yet |
+| 42 | 2026-12-23 | 7 | `functions/api/lead.js`: accepts normal form posts without JavaScript and answers with a short page | Done | JavaScript posts unchanged (JSON) |
+| 43 | 2026-12-23 | 7 | Form handler test `tests/lead.test.mjs` added to `tests/run.sh` | Done | 11 of 11 pass; fake Resend call, nothing sent |
+| 44 | 2026-12-23 | 7 | Build and checks; README points to the setup list | Done | Real build PASS (102 pages, 90 indexable); fixtures PASS |
+| 45 | 2026-12-23 | 7 | STATUS.md and register updated; committed and pushed | Done | Next: Step 8 preview check once the pages.dev address exists |
