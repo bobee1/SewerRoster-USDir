@@ -82,3 +82,9 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 72 | 2026-12-23 | Research | Semrush Site Audit run on the owner's live sites: Pestorix 643 pages, PipeMend 148, SootMend 143, Roofstead 19 | Done | 5-project and 2-crawler trial limits; other sites not covered |
 | 73 | 2026-12-23 | Research | Issues read on the Semrush website; broken-link lists pulled by API for PipeMend and SootMend | Done | LocalBusiness schema missing address on all 4 sites (762 errors) |
 | 74 | 2026-12-23 | Research | `docs/SiteAudit_2026-12-23.xlsx` saved (summary, issues, broken links, fix plan); STATUS.md updated; pushed | Done | No site changes; fixes wait for the owner |
+| 75 | 2026-12-23 | 11 | Houston candidates found on map listings across Houston, Katy, Sugar Land, Pearland, Pasadena, Humble, Spring | Done | About 45 companies looked at |
+| 76 | 2026-12-23 | 11 | TSBPE Responsible Master Plumber list (9,432 rows) read in the owner's Chrome; state search refused the research browser | Done | Texas rule: company name on the RMP list as Current; site number must match |
+| 77 | 2026-12-23 | 11 | Company sites checked for sewer work, Houston service area, address and license number | Done | 20 pass; 7 noindex for thin services; failures listed in STATUS.md |
+| 78 | 2026-12-23 | 11 | `data/tx/houston.json`, Houston city copy (cost, sewer line owner, permits, 5 FAQs with source links), Texas state entry | Done | Houston page live |
+| 79 | 2026-12-23 | 11 | Build, audit and tests | Done | 169 pages, 140 indexable, 0 issues; tests PASS |
+| 80 | 2026-12-23 | 11 | STATUS.md and register updated; committed and pushed | Done | Next: San Diego, Dallas or Seattle, or the preview check |

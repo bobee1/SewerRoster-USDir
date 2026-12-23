@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-23 (Step 10 — Atlanta finished, 21 checked, page live; 6 cities live)
+Last updated: 2026-12-23 (Step 11 — Houston, 20 checked, page live; 7 cities live)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,16 @@ Last updated: 2026-12-23 (Step 10 — Atlanta finished, 21 checked, page live; 6
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 11: Houston listings and city copy (2026-12-23)
+- **20 listings pass and the Houston page is live** (whole site: 169 pages, 140 indexable; 7 of 7 cities live). File: `data/tx/houston.json`; Texas added to `src/states.json`.
+- **Texas license rule:** Texas licenses plumbers through the Texas State Board of Plumbing Examiners (TSBPE), and every plumbing company works under a Responsible Master Plumber (RMP). A company passes when its own name, legal name or DBA is on the TSBPE RMP list (https://tsbpe.texas.gov/free-licensee-list/, 9,432 rows, read 2026-12-23) with status Current; if its site shows an RMP or M number, that number must be the one on the list. Plus the usual checks: open site, sewer work named, Houston (or Houston neighborhoods / Greater Houston) named in the service area, site address matches the map listing.
+- The state's search site and the CSV download refused the research browser (human check), so the list was read in the owner's Chrome.
+- **Passed (20):** Zoom Drain of Central Houston, Zoom Drain of Houston, GEI Plumbing Services, Texas Plumbing & Drain Experts, Affordable Plumbing Services, Santana Bros (Pearland), bluefrog West Houston, Hugo Plumbing, South Texas Piping, Abacus, Village Plumbing, TX Hydrojet, Roto-Rooter Houston, ARS / Rescue Rooter Houston, Du-West (Pasadena), S & B Plumbing (Sugar Land), Britton Waterworks (Missouri City), Eli's Plumbing (Humble), Carey Plumbing (Katy), John Moore Services.
+- Seven pages have too few named services for an indexable page (bluefrog, Texas Plumbing & Drain Experts, Eli's, Carey, ARS, Britton, John Moore); they stay noindex but show on the city page.
+- **Failed:** number on site belongs to another company: Texas Hydro Jetting & Drain, YB Plumbing (both show Affordable's #44657), The Katy Plumbing Company (MPL 36673 is G Johnson Plumbing). CPC Trenchless (RMP 40219 expired, other company). Repipe Plumbing (RMP 18444 not on the list). No street address on site or map: Sewer-Naka (RMP 46226 current; backup), Trenchcore (RMP 45240 current; backup), Speedway Plumbing, Jared's, Cal-Tex, ER Plumbing, Latino Plumbing, Benjamin Franklin. Houston not named: Mercy Plumbing (Katy). No sewer work named: Bellford, Tunnel Now, Pipe Doctors, ER Plumbing. Not yet checked: Flow Tech Plumbing (RMP 44086 current, Humble; map shows no street address), Doug Turner, Mr. Rooter.
+- **Source links on the page:** Angi Houston sewer cost guide (2026 data: $1,169 to $4,692, average $2,913), Houston Public Works "Protect Our Pipes" (private line vs city line, cleanout, 311, grease), Houston Permitting Center plumbing inspections, TSBPE RMP list and license search.
+- **Checks:** real build PASS 0 issues (169 pages, 140 indexable); fixtures PASS; form handler PASS.
 
 ## Done — Step 10: Atlanta finished (2026-12-23)
 - **21 listings pass and the Atlanta page is live** (whole site: 147 pages, 125 indexable; 6 of 6 cities live). Added to `data/ga/atlanta.json`: DaCosta Plumbing & Drain (MP210704), True Plumbing, Heating & Cooling (MP210510), Dalmatian Plumbing (MP210870), PV Heating, Cooling, Plumbing & Electrical (MP210000), Moncrief Heating & Air Conditioning (MP209933). Same rules as Step 9: MP number on the company site, active in GOALS (checked through the owner's Chrome), site address matches the map, Atlanta named in the service area.
@@ -127,6 +137,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 11 — next city:** with all six phrasings, the strongest unbuilt cities are Houston (1,270 a month), San Diego (1,260), Dallas (1,200) and Seattle (1,070) (`docs/KEYWORD_RESEARCH.md`).
+**Step 12 — next city:** with all six phrasings, the strongest unbuilt cities are San Diego (1,260 a month), Dallas (1,200, Texas rule already in place) and Seattle (1,070) (`docs/KEYWORD_RESEARCH.md`).
 **Or the preview check:** once the owner has done steps 1 to 5 in `docs/LAUNCH_SETUP.md` and sends the `*.pages.dev` address.
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago and Atlanta by 2027-03-23.
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23.

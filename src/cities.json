@@ -220,5 +220,42 @@
     ],
     "nearby": [],
     "notes": "Step 9-10 (2026-12-23): 21 listings pass all checks. Licenses checked on the Georgia Secretary of State GOALS licensee search; Georgia licenses master plumbers as individuals, so the rule is: the company site shows an MP number and GOALS shows it active."
+  },
+  {
+    "key": "tx/houston",
+    "state": "tx",
+    "slug": "houston",
+    "city": "Houston",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, under its own name or legal name. Each one lists sewer work on its website and names Houston or Houston neighborhoods in its service area. Some are based in Pearland, Pasadena, Sugar Land, Missouri City, Humble or Katy and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/tx/houston\" rel=\"noopener\">Houston sewer line cost guide</a> (2026 data) puts a Houston sewer line job at $1,169 to $4,692, with an average of $2,913, about 18% below the national average. It lists Houston permits at $30 each for a sanitary sewer tap, a road bore and a lateral sewer permit, $30 to $225 for an excavation permit, and trenching at about $800 per 100 feet. The guide says the average home sewer line runs about 60 feet. Ask each company what its written quote includes.</p>",
+    "lateral_owner": "<p>Houston Public Works' <a href=\"https://houstonpublicworks.org/protect-our-pipes\" rel=\"noopener\">Protect Our Pipes page</a> says problems on the private wastewater pipe, the part closer to the house, are the homeowner's, and problems on public pipes or in the public right-of-way are the city's. Cleanouts mark the limit of the city's system. If sewer water is standing at the cleanout near the street, call 311. If it is not, the blockage is on your private line and a licensed plumber should fix it. The same page says fats, oils and grease cause 70% of Houston sewer overflows.</p>",
+    "permit_office": "<p>The Houston Permitting Center's <a href=\"https://www.houstonpermittingcenter.org/building-code-enforcement/plumbing-inspections\" rel=\"noopener\">plumbing inspections page</a> says all work that needs a plumbing permit must be inspected and approved by a city plumbing inspector, and sewer inspections are one of the required inspections. Master plumbers register with the city's Plumbing Inspection section before they work in Houston, and the licensed contractor usually schedules the inspections. Questions go to 832-394-8870. Ask your plumber to pull the permit, and check the license in the state's <a href=\"https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do\" rel=\"noopener\">public license search</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Houston home?",
+        "a": "The homeowner owns the private wastewater pipe near the house, and the city owns public pipes in the right-of-way. The cleanout marks the line between them (<a href=\"https://houstonpublicworks.org/protect-our-pipes\" rel=\"noopener\">Houston Public Works</a>)."
+      },
+      {
+        "q": "How do I tell if a sewer backup is mine or the city's?",
+        "a": "Check the cleanout near the street. If sewer water is standing there, call 311. If not, the blockage is on your private line and you need a licensed plumber (<a href=\"https://houstonpublicworks.org/protect-our-pipes\" rel=\"noopener\">Houston Public Works</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Search the Texas State Board of Plumbing Examiners <a href=\"https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do\" rel=\"noopener\">public license search</a>, or its <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name."
+      },
+      {
+        "q": "What does sewer line repair cost in Houston?",
+        "a": "Angi's Houston guide puts a sewer line job at $1,169 to $4,692, with an average of $2,913, plus small city permit fees. Get two or three written quotes (<a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/tx/houston\" rel=\"noopener\">Angi cost guide</a>)."
+      },
+      {
+        "q": "Does sewer work in Houston need a permit and inspection?",
+        "a": "Yes. Work that needs a plumbing permit must be inspected by a city plumbing inspector, and sewer inspections are part of that (<a href=\"https://www.houstonpermittingcenter.org/building-code-enforcement/plumbing-inspections\" rel=\"noopener\">Houston Permitting Center</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 11 (2026-12-23): 20 listings pass all checks. Licenses checked on the TSBPE Responsible Master Plumber list (current status and company name), read in the owner's Chrome because the cloud browser was refused."
   }
 ]

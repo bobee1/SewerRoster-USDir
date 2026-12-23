@@ -1,0 +1,595 @@
+{
+  "city_key": "tx/houston",
+  "listings": [
+    {
+      "slug": "zoom-drain-central-houston",
+      "name": "Zoom Drain of Central Houston",
+      "area": "W 34th St, Garden Oaks",
+      "street_address": "827 W 34th St Ste A2, Houston, TX 77018",
+      "website": "https://www.zoomdrain.com/central-houston-texas/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 6859",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Zoom Drain of Central Houston is the Zoom Drain franchise on West 34th Street. Its page lists sewer repair and replacement, sewer cleaning, trenchless drain and sewer work, hydro jetting and video drain and sewer inspection, and names Houston in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 6859 as current under H Town Trd Herders LLC, doing business as Zoom Drain when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-houston",
+      "name": "Zoom Drain of Houston",
+      "area": "Langham Creek Dr, west Houston",
+      "street_address": "1304 Langham Creek Dr Ste 466, Houston, TX 77084",
+      "website": "http://zoomdrain.com/houston",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40324",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Zoom Drain of Houston is a separate Zoom Drain franchise on Langham Creek Drive in west Houston, with a second office in Cypress. Its page lists sewer cleaning, sewer line repair and replacement, trenchless drain and sewer work, full video inspections and hydro jetting. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40324 as current under Zoom Drain when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "gei-plumbing-services",
+      "name": "GEI Plumbing Services",
+      "area": "Fondren Rd, southwest Houston",
+      "street_address": "10101 Fondren Rd #330, Houston, TX 77096",
+      "website": "https://www.geiplumbingservices.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 32136",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>GEI Plumbing Services is a Houston plumbing company on Fondren Road with branches around the metro. Its website lists sewer line repair and replacement, sewer line cleaning, sewer pipe relining, camera inspections and hydro jetting, and says it takes calls 24 hours a day, seven days a week. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 32136 as current under Speedway Plumbing, doing business as GEI Plumbing Services when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "texas-plumbing-drain-experts",
+      "name": "Texas Plumbing & Drain Experts",
+      "area": "Fondren Rd, southwest Houston",
+      "street_address": "10103 Fondren Rd Ste 200, Houston, TX 77096",
+      "website": "https://plumbingexpertsoftexas.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 18722",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Texas Plumbing & Drain Experts is a Houston plumbing company on Fondren Road that serves Houston and nearby areas. Its website lists sewer line repair and drain cleaning and advertises 24/7 emergency service. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 18722 as current under Texas Plumbing and Drain Experts when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "affordable-plumbing-services-houston",
+      "name": "Affordable Plumbing Services",
+      "area": "Ashcroft Dr, southwest Houston",
+      "street_address": "12329 Ashcroft Dr, Houston, TX 77035",
+      "website": "https://houston-plumbingservices.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44657",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Affordable Plumbing Services is a family-run Houston plumbing company on Ashcroft Drive that serves the whole metro. Its website lists sewer camera inspection, sewer cleaning, sewer line repair and replacement, emergency and commercial sewer repair, and sewer line hydro jetting, with service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44657 as current under Affordable Plumbing Services when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "santana-bros-plumbing",
+      "name": "Santana Bros Plumbing",
+      "area": "Roy Rd, Pearland (south of Houston)",
+      "street_address": "12301 Roy Rd, Pearland, TX 77581",
+      "website": "https://santanabrosplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45287",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Santana Bros Plumbing is a plumbing company on Roy Road in Pearland that serves Harris County, including Houston neighborhoods such as Montrose, the Heights and Braeswood. Its website lists sewer line repair and installation, sewer line replacement, hydro jetting and drain cleaning, and says it is available 24/7. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45287 as current under Santana Bros Plumbing when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bluefrog-west-houston",
+      "name": "bluefrog Plumbing + Drain of West Houston",
+      "area": "Richmond Ave, Westchase",
+      "street_address": "10645 Richmond Ave Ste 140, Houston, TX 77042",
+      "website": "https://www.bluefrogplumbingwesthouston.com/",
+      "services": [
+        "repair",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 17531",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "24/7 plumbing service (company site)",
+      "phone": "",
+      "summary": "<p>bluefrog Plumbing + Drain of West Houston is the local bluefrog franchise on Richmond Avenue. Its website lists sewer and water line repair, sewer and water line inspections and video inspections, names Houston in its service area and offers 24/7 plumbing service. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 17531 as current under Stewart Holdings, bluefrog Plumbing + Drain of West Houston when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hugo-plumbing",
+      "name": "Hugo Plumbing",
+      "area": "Cotton Dr, northwest Houston",
+      "street_address": "7038 Cotton Dr, Houston, TX 77092",
+      "website": "https://hugoplumbingtx.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41319",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Hugo Plumbing is a Houston plumbing company on Cotton Drive that says it has been open 24/7 since 1998. Its website lists sewer line repair and replacement with trenchless options, trenchless sewer repair, sewer camera inspection, hydro jetting and main line drain cleaning across Houston ZIP codes. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41319 as current under Hugo Plumbing when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "south-texas-piping",
+      "name": "South Texas Piping",
+      "area": "McHard Rd, southwest Houston",
+      "street_address": "6951 McHard Rd Unit G4, Houston, TX 77053",
+      "website": "https://www.southtexaspiping.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43271",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>South Texas Piping is a Houston plumbing company on McHard Road. Its website shows its license number and lists camera inspection, hydro jetting, and sewer and drain clog service with cable machines, and names Houston in its service area, with weekday office hours. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43271 as current under South Texas Piping LLC when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "abacus-plumbing",
+      "name": "Abacus Plumbing, Air Conditioning & Electrical",
+      "area": "Kendrick Plaza Dr, north Houston",
+      "street_address": "4001 Kendrick Plaza Dr, Houston, TX 77032",
+      "website": "https://www.abacusplumbing.net/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 20628",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Abacus is a large Houston plumbing, air conditioning and electrical company on Kendrick Plaza Drive, with offices in Sugar Land and Austin. Its website lists sewer line service, sewer repair and clearing, hydro jetting, drain cleaning with camera inspections and under-slab plumbing, and says it is open 24/7. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 20628 as current under New Abacus LLC when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "village-plumbing",
+      "name": "Village Plumbing, Air & Electric",
+      "area": "W Little York Rd, northwest Houston",
+      "street_address": "10644 W Little York Rd Ste 200, Houston, TX 77041",
+      "website": "https://villageplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 46347",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Available 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Village Plumbing, Air & Electric is a Houston home services company on West Little York Road that lists Houston first among the cities it serves. Its website lists sewer line repair and replacement, sewer inspection, sewer camera inspection and hydro jetting, and says it is available 24 hours a day. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 46347 as current under Village Plumbing, Air & Electric when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tx-hydrojet-plumbing",
+      "name": "TX Hydrojet & Plumbing",
+      "area": "Prudence Dr, south Houston",
+      "street_address": "5338 Prudence Dr, Houston, TX 77045",
+      "website": "https://txhydrojet.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42164",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>TX Hydrojet & Plumbing is a Houston drain and sewer company on Prudence Drive. Its website lists sanitary sewer cleaning, storm drain and pipeline cleaning, hydro jetting and pipeline video inspection, and says it is available 24 hours a day, every day. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42164 as current under TX Hydrojet, doing business as Dotson Ed Plumbing Inc when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-houston",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Houston)",
+      "area": "N Sam Houston Pkwy W, north Houston",
+      "street_address": "3403 N Sam Houston Pkwy W #400, Houston, TX 77086",
+      "website": "https://www.rotorooter.com/houston/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43414",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter runs its Houston branch from North Sam Houston Parkway West. Its Houston page lists sewer line cleaning, video camera inspections, sewer line repair by excavation or trenchless methods, sewer line replacement and hydro jetting, and says it is open 24/7. The page names master plumber M-43414. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43414 as current under Roto-Rooter Services Company when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ars-rescue-rooter-houston",
+      "name": "ARS / Rescue Rooter (Houston)",
+      "area": "Okanella St, northwest Houston",
+      "street_address": "10515 Okanella St Ste 100, Houston, TX 77041",
+      "website": "https://www.ars.com/houston",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40536",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 7 days (company site)",
+      "phone": "",
+      "summary": "<p>ARS / Rescue Rooter is a national heating, cooling and plumbing company whose Houston office is on Okanella Street. Its Houston page lists sewer line repair and drain cleaning, says it serves the entire Houston metro, and offers emergency service seven days a week. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40536 as current under American Residential Services LLC / Rescue Rooter when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "du-west-total-plumbing",
+      "name": "Du-West Total Plumbing",
+      "area": "W Pasadena Fwy, Pasadena (east of Houston)",
+      "street_address": "510 W Pasadena Fwy, Pasadena, TX 77506",
+      "website": "https://www.du-west.com/houston/plumbing/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 36444",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Du-West Total Plumbing is a plumbing company on the West Pasadena Freeway with offices in other Texas cities. Its Houston plumbing page lists sewer repair, sewer and water line replacement, camera inspections and hydro jetting, and shows the master plumber license it uses for Houston work. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 36444 as current under Du-West Total Plumbing, Inc. when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "s-and-b-plumbing",
+      "name": "S & B Plumbing",
+      "area": "E Bournewood Dr, Sugar Land",
+      "street_address": "12806 E Bournewood Dr, Sugar Land, TX 77478",
+      "website": "https://www.sandbplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 16885",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 8am-9pm; Sat 8am-2pm (company site)",
+      "phone": "",
+      "summary": "<p>S & B Plumbing is a plumbing company on East Bournewood Drive in Sugar Land with a Houston service area page. Its website lists sewer line repair and replacement, cured-in-place pipe lining, sewer line cleaning, sewer line location and root damage repair, with weekday and Saturday hours. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 16885 as current under S & B Plumbing Inc when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "britton-waterworks-plumbing",
+      "name": "Britton Waterworks Plumbing",
+      "area": "FM 1092 Rd, Missouri City",
+      "street_address": "1306 FM 1092 Rd Ste 205, Missouri City, TX 77459",
+      "website": "http://www.brittonwaterworks.com/",
+      "services": [
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41789",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Britton Waterworks Plumbing is a plumbing company on FM 1092 in Missouri City, with a second office on West Sam Houston Parkway, that says it has served greater Houston since 2007. Its website lists sewer line camera inspections, hydro jetting and drain cleaning, with 24-hour emergency service. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41789 as current under Britton Waterworks Plumbing LLC when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "elis-plumbing",
+      "name": "Eli's Plumbing",
+      "area": "Shannon Ln, Humble (northeast of Houston)",
+      "street_address": "3811 Shannon Ln, Humble, TX 77396",
+      "website": "http://elisplumbing.net/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 39021",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Eli's Plumbing is a family-owned plumbing company on Shannon Lane in Humble that names Houston and the whole Houston area as its service area. Its website lists sewer repair for blockages, leaks and broken lines, and offers 24/7 emergency plumbing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 39021 as current under Eli's Plumbing when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "carey-plumbing",
+      "name": "Carey Plumbing",
+      "area": "Regal Isle Ct, Katy (west of Houston)",
+      "street_address": "23115 Regal Isle Ct, Katy, TX 77494",
+      "website": "https://www.careyplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42460",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Carey Plumbing is a plumbing company on Regal Isle Court in Katy that names Houston as a service area. Its website lists sewer line cleaning and repairs alongside general plumbing, and offers 24/7 emergency service, day and night. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42460 as current under Carey Plumbing LLC when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "john-moore-services",
+      "name": "John Moore Services",
+      "area": "W Sam Houston Pkwy N, northwest Houston",
+      "street_address": "10005 W Sam Houston Pkwy N, Houston, TX 77064",
+      "website": "http://www.johnmooreservices.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38638",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Office 7am-8pm daily (company site)",
+      "phone": "",
+      "summary": "<p>John Moore Services is a large Houston home services company on West Sam Houston Parkway North that calls itself Houston's leading home service company and dates to 1965. Its website lists sewer stoppage service among its plumbing services and shows master plumber license M-38638. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38638 as current under John Moore LLC when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
