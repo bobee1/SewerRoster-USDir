@@ -1,4 +1,653 @@
 {
   "city_key": "nv/las-vegas",
-  "listings": []
+  "listings": [
+    {
+      "slug": "heritage-plumbing-drain",
+      "name": "Heritage Plumbing & Drain",
+      "area": "S Arville St, southwest valley",
+      "street_address": "5073 S Arville St, Las Vegas, NV 89118",
+      "website": "https://heritageplumbingvegas.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0093096",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Heritage Plumbing & Drain works from South Arville Street in the southwest Las Vegas valley. Its website lists sewer line repair and replacement, trenchless sewer work, camera inspection, hydro jetting and drain cleaning, and it offers emergency service. Nevada State Contractors Board records showed ABBCO Services LLC, doing business as Heritage Plumbing & Drain, with an active C-1D plumbing license, 0093096, at the same Arville Street address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hydro-plumbing",
+      "name": "Hydro Plumbing Inc",
+      "area": "S Lindell Rd, southwest valley",
+      "street_address": "8775 S Lindell Rd Ste 100, Las Vegas, NV 89139",
+      "website": "https://hydroplumbinginc.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0085398",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Hydro Plumbing Inc has its office on South Lindell Road in the southwest part of the Las Vegas valley. Its website names sewer line repair, trenchless repair, pipe lining, sewer camera inspection, hydro jetting and drain cleaning. Nevada State Contractors Board records showed Hydro Plumbing with an active C-1 plumbing and heating license, 0085398, based in Las Vegas, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "adaven-plumbing",
+      "name": "Adaven Plumbing Inc",
+      "area": "E Charleston Blvd, east Las Vegas",
+      "street_address": "3230 E Charleston Blvd Ste 118, Las Vegas, NV 89104",
+      "website": "https://adavenplumbinginc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0077979",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Sat 24 hours, closed Sunday (company site)",
+      "phone": "",
+      "summary": "<p>Adaven Plumbing Inc is a Las Vegas plumbing company on East Charleston Boulevard. Its website lists sewer line repair and replacement, sewer camera inspection, hydro jetting and drain cleaning, and says it is open around the clock Monday to Saturday and closed on Sunday. Nevada State Contractors Board records showed an active C-1D plumbing license, 0077979, in the company's name when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "discount-drain-cleaning-lv",
+      "name": "Discount Drain Cleaning LV",
+      "area": "N Michael Way, northwest Las Vegas",
+      "street_address": "1950 N Michael Way, Las Vegas, NV 89108",
+      "website": "https://discountdraincleanlv.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0087940",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Discount Drain Cleaning works from North Michael Way in northwest Las Vegas and focuses on drains and sewers. Its website lists sewer line repair and replacement, trenchless repair, pipe lining, sewer camera inspection, hydro jetting and drain cleaning, with service 24/7. Nevada State Contractors Board records showed Discount Drain Cleaning Co with an active C-1D plumbing license, 0087940, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-las-vegas",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Las Vegas)",
+      "area": "S Highland Dr, near the Strip",
+      "street_address": "2901 S Highland Dr Bldg 12C, Las Vegas, NV 89109",
+      "website": "https://www.rotorooter.com/lasvegas/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0095811",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter runs its Las Vegas branch from South Highland Drive, west of the Strip. Its Las Vegas page lists conventional and trenchless sewer line repair, sewer line replacement, camera inspection, hydro jetting and sewer cleaning, with service 24 hours a day. Nevada State Contractors Board records showed P D R Ventures LLC, doing business as Roto Rooter Services Company, with an active C-1D plumbing license, 0095811, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "impact-plumbing",
+      "name": "Impact Plumbing",
+      "area": "W Dewey Dr, southwest valley",
+      "street_address": "4710 W Dewey Dr Ste 114, Las Vegas, NV 89118",
+      "website": "https://justcallimpact.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0088310",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Impact Plumbing has its shop on West Dewey Drive in the southwest Las Vegas valley. Its website names sewer line repair and replacement, pipe lining, sewer camera inspection, hydro jetting and drain cleaning, and says it answers calls 24/7. Nevada State Contractors Board records showed First Rate Plumbing LLC, doing business as Impact Plumbing, with an active C-1D plumbing license, 0088310, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "city-wide-plumbing",
+      "name": "City Wide Plumbing",
+      "area": "N Rancho Dr, northwest Las Vegas",
+      "street_address": "3065 N Rancho Dr Ste 142, Las Vegas, NV 89130",
+      "website": "https://citywideplumbinglv.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0079123",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>City Wide Plumbing is a Las Vegas plumbing company on North Rancho Drive in the northwest part of town. Its website lists sewer line repair, hydro jetting and drain cleaning among its services and says it offers 24/7 emergency plumbing. Nevada State Contractors Board records showed City Wide Plumbing LLC with an active C-1D plumbing license, 0079123, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbing-experts-llc",
+      "name": "Plumbing Experts LLC",
+      "area": "W Cheyenne Ave, North Las Vegas",
+      "street_address": "570 W Cheyenne Ave #220, North Las Vegas, NV 89030",
+      "website": "https://lvplumbingexperts.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0094265",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Plumbing Experts LLC works from West Cheyenne Avenue in North Las Vegas and serves the wider Las Vegas valley. Its website names sewer line inspection and repair among its plumbing services and says emergency support runs 24/7. Nevada State Contractors Board records showed Plumbing Experts with an active C-1D plumbing license, 0094265, based in North Las Vegas, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rakeman-plumbing",
+      "name": "Rakeman Plumbing",
+      "area": "Losee Rd, North Las Vegas",
+      "street_address": "4075 Losee Rd, North Las Vegas, NV 89030",
+      "website": "https://rakeman.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0021952A",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 8am-5pm, after-hours service for an extra fee (company site)",
+      "phone": "",
+      "summary": "<p>Rakeman Plumbing is a long-established plumbing contractor on Losee Road in North Las Vegas. Its website names hydro jetting of sewer lines and main line cleaning, and says it works weekday office hours with after-hours calls for an extra fee. Nevada State Contractors Board records showed Rakeman Plumbing Inc with an active C-1 plumbing and heating license, 0021952A, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbing-kings",
+      "name": "Plumbing Kings LLC",
+      "area": "S Topaz St, east Las Vegas",
+      "street_address": "5966 S Topaz St, Las Vegas, NV 89120",
+      "website": "https://plumbingkingsllc.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0081467",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Plumbing Kings LLC is a Las Vegas plumbing company that the map and the state record both place on South Topaz Street. Its website lists sewer line repair, hydro jetting and drain cleaning. Nevada State Contractors Board records showed an active C-1D plumbing license, 0081467, with a physical address of 5966 S Topaz St and a license limit of $40,000 per job, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pipe-pros-plumbing",
+      "name": "Pipe Pros Plumbing & Mechanical",
+      "area": "Emden St, Henderson",
+      "street_address": "611 Emden St, Henderson, NV 89015",
+      "website": "https://pipeproslasvegas.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0087688",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Pipe Pros Plumbing & Mechanical is based on Emden Street in Henderson and serves Las Vegas. Its website lists sewer line repair, replacement, installation and inspection, plus drain cleaning, and says it is available 24/7. Nevada State Contractors Board records showed Pipe Pros LLC, doing business as Pipe Pros Plumbing & Mechanical, with an active C-1 plumbing and heating license, 0087688, at the Emden Street address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "redline-plumbing",
+      "name": "Redline Plumbing",
+      "area": "W Spring Mountain Rd, west Las Vegas",
+      "street_address": "5828 W Spring Mountain Rd Ste 305, Las Vegas, NV 89146",
+      "website": "https://redlineplumbing-lv.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0086756",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Redline Plumbing works from West Spring Mountain Road in west Las Vegas. Its website lists sewer line repair and replacement, trenchless repair, pipe relining, pipe bursting, sewer camera inspection, hydro jetting and drain cleaning, with service 24/7. Nevada State Contractors Board records showed Redline Plumbing LLC with an active C-1D plumbing license, 0086756, in Las Vegas when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-las-vegas",
+      "name": "Mr. Rooter Plumbing of Las Vegas",
+      "area": "W Ali Baba Ln, south of the Strip",
+      "street_address": "3275 W Ali Baba Ln Ste 509, Las Vegas, NV 89118",
+      "website": "https://www.mrrooter.com/las-vegas/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0092806",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "24/7 scheduling (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Las Vegas is a franchise location on West Ali Baba Lane, south of the Strip. Its website names sewer line repair and replacement, trenchless repair, pipe lining, sewer camera inspection, hydro jetting and drain cleaning, and offers scheduling around the clock. Nevada State Contractors Board records showed Alvapro Services LLC, doing business as Mr. Rooter Plumbing of Las Vegas, with an active C-1D plumbing license, 0092806, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-las-vegas",
+      "name": "Zoom Drain Las Vegas",
+      "area": "Losee Rd, North Las Vegas",
+      "street_address": "2616 Losee Rd Ste 12, North Las Vegas, NV 89030",
+      "website": "https://zoomdrain.com/vegas",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0093238",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Zoom Drain Las Vegas is a drain and sewer franchise whose website and state record both give an address on Losee Road in North Las Vegas. Its website lists sewer line repair and replacement, trenchless repair, pipe lining, camera inspection, hydro jetting and drain cleaning. Nevada State Contractors Board records showed Vegas Sewer & Drain Inc, doing business as Zoom Drain Las Vegas, with an active C-1D plumbing license, 0093238, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sin-city-plumbing",
+      "name": "Sin City Plumbing",
+      "area": "Haren Dr, Henderson",
+      "street_address": "2301 Haren Dr, Henderson, NV 89011",
+      "website": "https://sincityplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0077139",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Sin City Plumbing is based on Haren Drive in Henderson and works across the Las Vegas valley. Its website lists sewer line repair and replacement, sewer camera inspection, hydro jetting and drain cleaning, and says emergency service is available 24/7. Nevada State Contractors Board records showed Sin City Plumbing and Maintenance LLC with an active C-1D plumbing license, 0077139, in Henderson when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "loyalty-plumbing-air",
+      "name": "Loyalty Plumbing & Air",
+      "area": "W Sahara Ave, west Las Vegas",
+      "street_address": "8683 W Sahara Ave, Las Vegas, NV 89117",
+      "website": "https://callloyalty.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0088349",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Loyalty Plumbing & Air lists a Las Vegas office on West Sahara Avenue and other locations in the valley. Its website names sewer line repair and replacement, sewer camera inspection, hydro jetting and drain cleaning, and says it offers 24/7 service. Nevada State Contractors Board records showed Loyalty Plumbing LLC with an active license, 0088349, in the C-1D plumbing and C-1H classes when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "precision-plumbing-lv",
+      "name": "Precision Plumbing",
+      "area": "N Decatur Blvd, northwest Las Vegas",
+      "street_address": "2470 N Decatur Blvd Unit 170, Las Vegas, NV 89108",
+      "website": "https://precisionplumbinglv.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0066040",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Precision Plumbing works from North Decatur Boulevard in northwest Las Vegas. Its website lists sewer line repair and replacement, trenchless sewer repair, camera inspection, hydro jetting and drain cleaning, and says it is available 24/7. Nevada State Contractors Board records showed Precision Plumbing Inc, doing business as A A A Precision Plumbing, with an active C-1D plumbing license, 0066040, matching the number on the company's site, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "great-plumbing-service",
+      "name": "Great Plumbing Service",
+      "area": "N Bruce St, North Las Vegas",
+      "street_address": "3432 N Bruce St Ste 10, North Las Vegas, NV 89030",
+      "website": "https://greatplumbingservice.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0074223",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Great Plumbing Service is a plumbing company on North Bruce Street in North Las Vegas that serves the Las Vegas area. Its website names sewer line repair among its services and says it offers 24-hour emergency service. Nevada State Contractors Board records showed Burlington Plumbing Inc, doing business as Great Plumbing Service, with an active license, 0074223, in the C-1D plumbing and C-1I classes when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "resolution-plumbing",
+      "name": "Resolution Plumbing",
+      "area": "N Rancho Dr, northwest Las Vegas",
+      "street_address": "3065 N Rancho Dr #154, Las Vegas, NV 89130",
+      "website": "https://resolutionplumbinglv.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0086893",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Sat 8:30am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Resolution Plumbing works from North Rancho Drive in northwest Las Vegas. Its website lists sewer line repair and replacement, sewer camera inspection, hydro jetting and drain cleaning. Nevada State Contractors Board records showed Resolution Plumbing LLC with an active C-1D plumbing license, 0086893, at the Rancho Drive address when we checked. That license carries a limit of $10,000 per job, so ask about it for a large sewer replacement.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "atlas-plumbing",
+      "name": "Atlas Plumbing",
+      "area": "Middlegate Rd, Henderson",
+      "street_address": "636 Middlegate Rd, Henderson, NV 89011",
+      "website": "https://atlasplumbinglv.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0019707A",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Atlas Plumbing is based on Middlegate Road in Henderson and serves Las Vegas. Its website lists sewer line repair, replacement and installation, trenchless repair with pipe lining and pipe bursting, camera inspection, hydro jetting and drain cleaning, and it offers 24/7 emergency service. Nevada State Contractors Board records showed Atlas Plumbing Inc with an active C-1D plumbing license, 0019707A, in Henderson when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "burpees-plumbing",
+      "name": "Burpee's Plumbing Rooter & Sewer",
+      "area": "N Pecos Rd, northeast Las Vegas",
+      "street_address": "4300 N Pecos Rd #16, Las Vegas, NV 89115",
+      "website": "https://callburpees.com/",
+      "services": [
+        "repair",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NSCB 0090241",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Burpee's Plumbing Rooter & Sewer has a Las Vegas location on North Pecos Road in the northeast part of the valley. Its website names sewer repair and hydro jetting among its services. Nevada State Contractors Board records showed Blood Sweat and Tears Construction Inc, doing business as Burpees Plumbing Nevada, with an active C-1 plumbing and heating license, 0090241, at the same Pecos Road address, with a license limit of $10,000 per job, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Nevada State Contractors Board license search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
 }

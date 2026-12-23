@@ -118,12 +118,33 @@
     "wave": 1,
     "tracked_phone_display": "",
     "tracked_phone_e164": "",
-    "intro": "",
-    "cost_range": "",
-    "lateral_owner": "",
-    "permit_office": "",
-    "faq": [],
+    "intro": "<p>In Las Vegas, the private sewer line from your house to the city main is yours to maintain and repair, and the city looks after the public main. That split comes from the city's <a href=\"https://www.lasvegasnevada.gov/News/Blog/Detail/sewer-back-up-issues\" rel=\"noopener\">sewer back-up post</a> and its <a href=\"https://www.lasvegasnevada.gov/Government/Departments/Public-Works/Sewer-Line-Warranty\" rel=\"noopener\">sewer line warranty page</a>. Every company below showed an active plumbing license in the <a href=\"https://app.nvcontractorsboard.com/Clients/NVSCB/Public/ContractorLicenseSearch/ContractorLicenseSearch.aspx\" rel=\"noopener\">Nevada State Contractors Board license search</a>, with the same name and street address as its own website or map listing, and lists sewer work on its site. Some are based in Henderson or North Las Vegas and serve the city. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>The City of Las Vegas <a href=\"https://www.lasvegasnevada.gov/Government/Departments/Public-Works/Sewer-Line-Warranty\" rel=\"noopener\">sewer line warranty page</a> says repairs to a broken, leaking or clogged private line run from $1,300 to upwards of $4,000. Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> (2026 data) gives an average of $3,319 and a typical range of $1,388 to $5,323, with $60 to $250 per foot for a full replacement and $100 to $500 for a camera inspection. Nevada licenses also carry a dollar limit per job, so on a big replacement check that the company's limit covers the quote.</p>",
+    "lateral_owner": "<p>The city's <a href=\"https://www.lasvegasnevada.gov/News/Blog/Detail/sewer-back-up-issues\" rel=\"noopener\">sewer back-up post</a> says private property owners maintain the sewer laterals that start on their property, up to where they connect to the city sewer main, and that the city maintains the public mains. If the trouble is in the public main, such as a blockage, a broken pipe or construction damage, call the Streets & Sanitation Division at 702-229-6227. For a problem on your own property, the city says you may need a licensed contractor. The city's <a href=\"https://www.lasvegasnevada.gov/Government/Departments/Public-Works/Sewer-Line-Warranty\" rel=\"noopener\">sewer line warranty page</a> also describes an optional repair plan it offers with Service Line Warranties of America. Homes in Henderson, North Las Vegas or unincorporated Clark County have a different sewer provider, so check its rules.</p>",
+    "permit_office": "<p>The City of Las Vegas guide <a href=\"https://files.lasvegasnevada.gov/building-safety/WHEN-DO-I-NEED-A-PERMIT.pdf\" rel=\"noopener\">When Do I Need a Permit?</a> says a permit is needed to alter piping inside a wall, ceiling or beneath a floor, for emergency repair or replacement of damaged or leaking concealed piping, and for building sewers when plumbing is relocated. Clearing a stoppage or repairing a leak needs no permit as long as no concealed piping is replaced or rearranged. The guide also says that, apart from homeowners working on their own homes, only licensed plumbers may do plumbing work in Nevada, and that your contract should say who pulls the permits. Check the license class and limit in the <a href=\"https://app.nvcontractorsboard.com/Clients/NVSCB/Public/ContractorLicenseSearch/ContractorLicenseSearch.aspx\" rel=\"noopener\">NSCB license search</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Las Vegas home?",
+        "a": "The owner maintains the private lateral from the house to where it joins the city sewer main, and the city maintains the main (<a href=\"https://www.lasvegasnevada.gov/News/Blog/Detail/sewer-back-up-issues\" rel=\"noopener\">City of Las Vegas sewer back-up post</a>)."
+      },
+      {
+        "q": "Who do I call about a city sewer problem in Las Vegas?",
+        "a": "For a blockage, broken pipe or construction damage in the public main, call the Streets & Sanitation Division at 702-229-6227. For a problem on your own property, call a licensed contractor (<a href=\"https://www.lasvegasnevada.gov/News/Blog/Detail/sewer-back-up-issues\" rel=\"noopener\">City of Las Vegas</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Nevada?",
+        "a": "Search the company name or license number in the <a href=\"https://app.nvcontractorsboard.com/Clients/NVSCB/Public/ContractorLicenseSearch/ContractorLicenseSearch.aspx\" rel=\"noopener\">Nevada State Contractors Board license search</a> and open the details page. Plumbing work falls under the C-1 classes, such as C-1D, and the details page shows the license's dollar limit per job."
+      },
+      {
+        "q": "What does sewer line repair cost in Las Vegas?",
+        "a": "The city puts private line repairs at $1,300 to upwards of $4,000 (<a href=\"https://www.lasvegasnevada.gov/Government/Departments/Public-Works/Sewer-Line-Warranty\" rel=\"noopener\">City of Las Vegas</a>). Angi's national figures run from $1,388 to $5,323 for replacement, so get two or three written quotes (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi cost guide</a>)."
+      },
+      {
+        "q": "Do I need a permit to replace a sewer line in Las Vegas?",
+        "a": "Replacing concealed piping or a building sewer needs a permit, while clearing a stoppage does not. Agree in your contract who pulls it (<a href=\"https://files.lasvegasnevada.gov/building-safety/WHEN-DO-I-NEED-A-PERMIT.pdf\" rel=\"noopener\">City of Las Vegas permit guide</a>)."
+      }
+    ],
     "nearby": [],
-    "notes": ""
+    "notes": "Step 6 (2026-12-23): 21 listings pass all checks; page live once the site is deployed. City of Las Vegas copy; Henderson and North Las Vegas companies listed where they serve the city."
   }
 ]

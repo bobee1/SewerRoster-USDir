@@ -38,3 +38,9 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 32 | 2026-12-23 | 5 | `data/az/phoenix.json` (22 listings) and Phoenix city copy (intro, cost, lateral owner, permits, 5 FAQs) with source links | Done | City of Phoenix sewer issues page and sewer cleaning FAQ, Phoenix work-exempt-from-permit list, residential permits page, Angi Phoenix guide, ROC search |
 | 33 | 2026-12-23 | 5 | Build and checks | Done | Real build PASS (79 pages, 71 indexable); fixtures PASS |
 | 34 | 2026-12-23 | 5 | STATUS.md and register updated; committed and pushed | Done | Next: Las Vegas |
+| 35 | 2026-12-23 | 6 | Las Vegas: about 45 companies found on maps; licenses checked on the NSCB license search (app.nvcontractorsboard.com), License Details page | Done | Automatic browser check page passed by itself; nothing clicked |
+| 36 | 2026-12-23 | 6 | Las Vegas: websites checked for sewer services, Las Vegas service and address | Done | 21 pass; about 22 failed or not confirmed |
+| 37 | 2026-12-23 | 6 | Nevada address rule: street address matched against the license physical address and the website or map | Done | Zoom Drain map address differs (site and license agree); listed at the license address |
+| 38 | 2026-12-23 | 6 | `data/nv/las-vegas.json` (21 listings) and Las Vegas city copy (intro, cost, lateral owner, permits, 5 FAQs) with source links | Done | City of Las Vegas sewer back-up post and sewer line warranty page, "When Do I Need a Permit?" guide, Angi national guide, NSCB search |
+| 39 | 2026-12-23 | 6 | Build and checks | Done | Real build PASS (102 pages, 90 indexable); fixtures PASS; all 4 launch cities live |
+| 40 | 2026-12-23 | 6 | STATUS.md and register updated; committed and pushed | Done | Next: preview check after Cloudflare setup, or next wave of cities |
