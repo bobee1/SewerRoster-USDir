@@ -124,7 +124,7 @@ PHOTOS = {
     "dug": (29274530, "Sergei Starostin", "urban-pipework-construction-site-close-up-29274530", 600, 400,
             "Old pipes exposed in a dug-up section of ground during repair work"),
     "pro": (8486972, "Kindel Media", "handywoman-holding-a-plumbers-wrench-8486972", 800, 600,
-            "Tradesperson in safety glasses, hard hat and hi-vis vest holding a pipe wrench"),
+            "Tradesperson in a hard hat, hi-vis vest and work gloves holding a pipe wrench"),
 }
 
 

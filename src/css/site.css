@@ -202,7 +202,7 @@ p{margin:.6em 0}
 .panel-photo{box-shadow:none;border:1px solid var(--line);margin:4px 0 12px}
 .panel-photo img{aspect-ratio:21/9}
 .cta-band.has-photo{display:grid;grid-template-columns:320px minmax(0,1fr);gap:28px;align-items:center;padding:20px}
-.cta-photo{box-shadow:none}.cta-photo img{aspect-ratio:4/3}
+.cta-photo{box-shadow:none;background:transparent}.cta-photo img{aspect-ratio:4/3}
 .cta-photo figcaption{background:transparent;color:#d8efe8;padding:6px 2px 0}.cta-photo .credit,.cta-photo .credit a{color:#d8efe8}
 .cta-band.has-photo p .btn{margin-top:8px}
 
