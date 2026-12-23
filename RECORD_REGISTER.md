@@ -26,3 +26,9 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 20 | 2026-12-23 | 3 | Phone-match rule clarified: name and address must match; call-tracking phone differences noted, not disqualifying | Done | Phones stay hidden on the site |
 | 21 | 2026-12-23 | 3 | Build and checks | Done | Real build PASS (32 pages, 25 indexable); fixtures PASS |
 | 22 | 2026-12-23 | 3 | STATUS.md and register updated; committed and pushed | Done | Next: Denver listings |
+| 23 | 2026-12-23 | 4 | Denver: about 35 companies found on maps; Colorado PC license records read from the state's open data (DORA dataset on data.colorado.gov) | Done | DORA lookup page needs a typed code per search; open data used instead |
+| 24 | 2026-12-23 | 4 | Denver: websites checked for sewer services, Denver service and address | Done | 21 pass; 9 failed; 7 with no state license found |
+| 25 | 2026-12-23 | 4 | Colorado address rule: street address matched website vs map; license matched by name, Active status and ZIP where the site has no address | Done | State record has mailing city/ZIP only |
+| 26 | 2026-12-23 | 4 | `data/co/denver.json` (21 listings) and Denver city copy (intro, cost, lateral owner, permits, 5 FAQs) with source links | Done | Denver Wastewater FAQ, Denver ROW licenses page, Denver PW/SUDP requirements (Aug 29, 2024), Angi Denver guide, DORA lookup |
+| 27 | 2026-12-23 | 4 | Build and checks | Done | Real build PASS (55 pages, 47 indexable); fixtures PASS; Kemble Brothers page noindex (2 services) |
+| 28 | 2026-12-23 | 4 | STATUS.md and register updated; committed and pushed | Done | Next: Phoenix (city only) |

@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-23 (Step 3 — Indianapolis finished, page live in the build)
+Last updated: 2026-12-23 (Step 4 — Denver listings and city copy, page live in the build)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,16 @@ Last updated: 2026-12-23 (Step 3 — Indianapolis finished, page live in the bui
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 4: Denver listings and city copy (2026-12-23)
+- **21 listings pass** and the Denver city page, the Colorado state page and the business pages are built (whole site: 55 pages, 47 indexable). In `data/co/denver.json`: Sewer Experts (PC.0004218), Simply Sewers (PC.0004050), Sewer Lines Only (PC.0004762), Zoom Drain of Denver South (PC.0004957), King Rooter & Plumbing (PC.0002789), Roto-Rooter Denver (PC.0001044), Applewood (PC.0000828), Bell (PC.0000634), Brothers (PC.0000650), Kemble Brothers (PC.0001775), Garvin's (PC.0003967), Priority Plumbing and Heating (PC.0003626), bluefrog of Denver (PC.0004517), Payless Rooter (PC.0002478), Afford-A-Rooter (PC.0002110), Drain Terrier (PC.0004277), Mr. Rooter of Denver (PC.0004886), Plumbline Services (PC.0001039), RooterGuy (PC.0002101), Pipe It Up (PC.0003758), Superior Mile High Plumbing (PC.0004234).
+- **License source for Colorado:** DORA's plumbing contractor (PC) records, read from the state's own open data copy on data.colorado.gov (dataset 7s5z-vewr, updated nightly by DORA). The DORA lookup page asks for a typed code on every search, so the open data was the practical way to check 30+ names. Every listing is Active through 2027-02-28.
+- **Address rule for Colorado:** the state record gives only a mailing city and ZIP, not a street address. So the street address is matched between the company website and its map listing, and the license must match the company name with an Active status. Where the site shows no street address (Plumbline, RooterGuy, Superior Mile High), the license ZIP had to match the map listing's ZIP.
+- **Name notes:** Mr. Rooter of Denver's license is held as "Mr. Rooter Plumbing of Northern Colorado" at the same Aurora ZIP as its office; Sewer Lines Only's license (SLOCO LLC) shows an out-of-state mailing address; Roto-Rooter's is held by Roto-Rooter Services Company. All three are noted in their summaries.
+- **1 business page is noindex** (Kemble Brothers: its site names only 2 sewer services). It still shows on the city page.
+- **City copy** in `src/cities.json`: intro, cost (Angi Denver guide: $2,922 to $7,201, average $5,029, $50 to $250 per foot), lateral owner and backup line (Denver Wastewater FAQ: city owns mains only; owner owns tap and service line; backups (303) 446-3400), permits (Denver right-of-way licenses page and the city's Aug 29, 2024 requirements for PW repairs and SUDP work), 5 FAQs. Every fact has an in-text link to its source, plus the internal link to how we check listings.
+- **Failed in this round:** Denver Drain Experts (website expired), Mile High Drain (website down), Denver Sewer Pros (no license found; site footer names another company), Go Direct Services (license name and address don't match the site), Drain Right and Master Drains (no street address anywhere), Lakewood Plumbing (no Denver service named), Rooter 66 (doesn't name Denver itself), Hurricane Drain (site name and license name differ), EZ Sewer & Plumbing (site has no address; map address and license ZIP differ). No state license found for Triple S Sanitary Sewer, Douglas Sewer Lines, Apex Underground, Ed's Sewer and Water Repair, All Sewer and Plumbing Services, Denver Pipeline Solutions, Sewer Lines Plus.
+- **Checks:** real build PASS 0 issues (55 pages, 47 indexable); test fixtures PASS.
 
 ## Done — Step 3: Indianapolis finished (2026-12-23)
 - **20 listings now pass** and the Indianapolis city page, the Indiana state page and the business pages are built (32 pages, 25 indexable). 12 added: Pristine Plumbing (PC11700088), NuFlow Indy (CO51800021), Peterman Brothers (CO51300006), Hope Plumbing (CO52000020), John Fowler Plumbing (CO51700016), Godby (CO30500031), Paul Henderson Plumbing (CO52500085, north and west sides), Petree & Sons (CO52200014), Grateful Plumber (PC11100095), Indiana Flow (CO52600012), Hamm & Sons (CO10000101), 317 Plumber (CO52500003).
@@ -53,5 +63,5 @@ Last updated: 2026-12-23 (Step 3 — Indianapolis finished, page live in the bui
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 4 — Denver listings:** same method on the Colorado State Plumbing Board records (20+ checked companies plus Denver city copy). Then Phoenix (city only) and Las Vegas.
-Indianapolis recheck due by 2027-03-22 (90 days).
+**Step 5 — Phoenix (city only):** same method on the Arizona Registrar of Contractors records (20+ checked companies plus Phoenix city copy). Then Las Vegas.
+Rechecks due (90 days): Indianapolis by 2027-03-22, Denver by 2027-03-23.

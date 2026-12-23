@@ -44,13 +44,34 @@
     "wave": 1,
     "tracked_phone_display": "",
     "tracked_phone_e164": "",
-    "intro": "",
-    "cost_range": "",
-    "lateral_owner": "",
-    "permit_office": "",
-    "faq": [],
+    "intro": "<p>In Denver, the city looks after the public sewer mains, and the private service line from your house to the main, tap included, is yours to fix. That split comes from the city's <a href=\"https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/Programs-Services/Wastewater-Management/FAQ\" rel=\"noopener\">wastewater questions and answers</a>. Every company below showed an active plumbing contractor license in <a href=\"https://data.colorado.gov/Regulations/Professional-and-Occupational-Licenses-in-Colorado/7s5z-vewr\" rel=\"noopener\">Colorado’s state license data</a>, lists sewer work on its own website and says it serves Denver. Many are based in nearby suburbs and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/co/denver\" rel=\"noopener\">Denver sewer line cost guide</a> puts a sewer line job at $2,922 to $7,201, with an average of $5,029, and $50 to $250 per foot. The same guide lists trenching at about $950 per 100 feet, permits from $150 to $13,500, and tap, impact or plan review fees that are often $1,000 or more. Boulders, trees and pavement in the way add to the bill. Ask each company whether its written quote includes the permit and city fees.</p>",
+    "lateral_owner": "<p>The <a href=\"https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/Programs-Services/Wastewater-Management/FAQ\" rel=\"noopener\">city’s wastewater FAQ</a> says the City and County of Denver is only responsible for the main public sewers, and it sends owners to a licensed plumbing company for anything about their private tap or service line. If sewage backs up, the city asks you to call Wastewater Management at (303) 446-3400 right away. A crew checks the city main, and if the trouble is in your private line, the city tells you and the repair is yours to arrange. The same page notes that tree and shrub roots get into the smallest crack in a sewer line and can clog it over time.</p>",
+    "permit_office": "<p>Work in Denver's public right-of-way, such as digging up the street or sidewalk to reach your tap, needs a contractor with a <a href=\"https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Contractor-Licensing/Contractor-Licenses/Right-of-Way-Licenses\" rel=\"noopener\">Denver right-of-way license</a>, and the city has a Sewer Contractor license for opening or laying sewers there. The city's <a href=\"https://denvergov.org/files/assets/public/v/2/doti/documents/permits/requirements-pw-repairs-sudp-work.pdf\" rel=\"noopener\">requirements for PW repairs and SUDP work</a>, dated August 29, 2024, say unpermitted or uninspected work brings at least a two-week hold on the contractor's permits. They allow pipe bursting under sidewalks and curbs with a video inspection after the repair, ban tunneling, require trenchless work to start outside the building, and charge an inspection fee for each site visit. Ask your contractor to pull the permit and to confirm its Denver right-of-way license before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Denver home?",
+        "a": "The owner. The city is only responsible for the main public sewers, and the private tap and service line are the owner's to maintain (<a href=\"https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/Programs-Services/Wastewater-Management/FAQ\" rel=\"noopener\">Denver wastewater FAQ</a>)."
+      },
+      {
+        "q": "Who do I call if my sewer backs up in Denver?",
+        "a": "Call Denver Wastewater Management at (303) 446-3400. A crew checks the city line, and if the problem is in your private line, you then call a plumber (<a href=\"https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/Programs-Services/Wastewater-Management/FAQ\" rel=\"noopener\">Denver wastewater FAQ</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Colorado?",
+        "a": "Search the company name or license number on the <a href=\"https://apps2.colorado.gov/dora/licensing/lookup/licenselookup.aspx\" rel=\"noopener\">Colorado DORA license lookup</a>. Plumbing contractor licenses start with PC, and master plumber licenses start with MP."
+      },
+      {
+        "q": "What does sewer line replacement cost in Denver?",
+        "a": "Angi's Denver guide puts a sewer line job at $2,922 to $7,201, or $50 to $250 per foot, before permits and city fees. Get two or three written quotes (<a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/co/denver\" rel=\"noopener\">Angi cost guide</a>)."
+      },
+      {
+        "q": "Can a contractor use trenchless repair in Denver?",
+        "a": "Yes, with limits. The city allows pipe bursting under sidewalks and curbs with a video inspection afterward, bans tunneling, and requires trenchless work to start outside the building (<a href=\"https://denvergov.org/files/assets/public/v/2/doti/documents/permits/requirements-pw-repairs-sudp-work.pdf\" rel=\"noopener\">Denver requirements</a>)."
+      }
+    ],
     "nearby": [],
-    "notes": ""
+    "notes": "Step 4 (2026-12-23): 21 listings pass all checks; page live once the site is deployed."
   },
   {
     "key": "az/phoenix",
