@@ -56,3 +56,8 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 50 | 2026-12-23 | 8 | `build.py`: state page wording uses `license_check` when a state has one | Done | Only Illinois uses it |
 | 51 | 2026-12-23 | 8 | Build and checks | Done | Real build PASS (124 pages, 107 indexable); fixtures PASS; form handler PASS |
 | 52 | 2026-12-23 | 8 | STATUS.md and register updated; committed and pushed | Done | Next: preview check once the pages.dev address exists, or Atlanta |
+| 53 | 2026-12-23 | Research | Semrush connector checked: same trial account as the website (26,160 units after a 10-unit test) | Done | Owner chose the connector this once to spend the trial's API units |
+| 54 | 2026-12-23 | Research | City volumes for 50 more metros (3 phrasings) plus 20 borough and state-name variants | Done | `docs/research/semrush-2026-12-23/city_volumes_50_metros.csv`; top: San Diego, Seattle, Salt Lake City, Portland; Madison unconfirmed |
+| 55 | 2026-12-23 | Research | Guide keyword ideas (cost, trenchless, lining, bursting, camera, scope, lateral, responsibility, questions, related) | Done | `guide_*.csv`; picks in `docs/KEYWORD_RESEARCH.md` |
+| 56 | 2026-12-23 | Research | Rival directories' top 50 sewer keywords: Angi, HomeAdvisor, Yelp, Thumbtack, HomeGuide, Fixr | Done | `comp_*.csv`; Angi strongest, Thumbtack and HomeGuide city pages beatable |
+| 57 | 2026-12-23 | Research | Summary `docs/KEYWORD_RESEARCH.md`; STATUS.md and register updated; committed and pushed | Done | 13,460 units spent, 12,710 left. No site pages changed. Next: owner picks the next cities and guides |

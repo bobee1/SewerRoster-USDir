@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-23 (Step 8 — Chicago listings and city copy, first wave-2 city; preview check still waits on the owner's setup)
+Last updated: 2026-12-23 (Research — Semrush keyword pull for 50 more cities, guides and rival directories; Step 8 Chicago before that)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,13 @@ Last updated: 2026-12-23 (Step 8 — Chicago listings and city copy, first wave-
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Research: Semrush keyword pull (2026-12-23)
+- **What:** research only, no site pages changed. Summary in [`docs/KEYWORD_RESEARCH.md`](docs/KEYWORD_RESEARCH.md); raw exports in `docs/research/semrush-2026-12-23/`.
+- **How:** Semrush connector (API), US database, on the trial account, used this once by the owner's choice to spend the trial's API units before it ends Dec 25. 13,460 units spent, 12,710 left.
+- **Cities:** 50 more metros on the same two phrasings as the first 20, plus "sewer line replacement [city]". Strongest: San Diego (990 for the two phrasings), Seattle (710), Salt Lake City (690), Portland (570), Minneapolis (460), Sacramento (420), Pittsburgh (400). Madison shows 1,000 but looks mixed with other Madisons; unconfirmed. Seattle, Salt Lake City, Colorado Springs and Portland have the highest ad costs ($50 to $74 a click). New York, Boston and DC are low on these exact phrasings (people search by borough or suburb).
+- **Guides:** keyword sets for cost, trenchless, pipe lining, pipe bursting, camera inspection and sewer scope, sewer lateral and who is responsible, insurance, basics FAQ and sewer backup. Lead terms: sewer line replacement cost 3,600, trenchless sewer repair 18,100, sewer camera inspection 14,800, sewer scope 5,400, sewer pipe lining 2,400, sewer lateral 1,300.
+- **Rivals:** Angi holds the cost and trenchless topics (#3 for "sewer line repair", 90,500). Yelp wins "near me" with city search pages. Thumbtack and HomeGuide city pages sit at #5 to #9 on city searches (for example "sewer repair las vegas" #8 and #9). HomeAdvisor and Fixr are weak on sewer.
 
 ## Done — Step 8: Chicago listings and city copy (2026-12-23)
 - **Why Chicago:** next highest search volume on the city check page (710 a month for the two main phrasings), after the four launch cities. Added as wave 2 while the owner does the domain and Cloudflare setup.

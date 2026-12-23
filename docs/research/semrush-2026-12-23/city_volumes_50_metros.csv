@@ -1,0 +1,51 @@
+rank,city,state,sewer line repair [city],sewer repair [city],sewer line replacement [city],first two phrasings,all three,top cpc usd,kd range
+1,Madison,WI,1000,0,50,1000,1050,21.38,11
+2,San Diego,CA,880,110,50,990,1040,22.67,5 to 12
+3,Seattle,WA,320,390,90,710,800,74.00,9 to 37
+4,Salt Lake City,UT,480,210,110,690,800,65.80,4 to 6
+5,Portland,OR,480,90,40,570,610,50.47,8 to 15
+6,Cincinnati,OH,210,170,140,380,520,23.91,7 to 13
+7,Colorado Springs,CO,210,140,140,350,490,60.45,4 to 11
+8,Minneapolis,MN,390,70,20,460,480,25.83,10 to 45
+9,Sacramento,CA,210,210,40,420,460,21.18,4 to 13
+10,Dayton,OH,170,20,260,190,450,22.58,2
+11,Pittsburgh,PA,260,140,40,400,440,23.17,2 to 14
+12,Milwaukee,WI,140,210,50,350,400,none shown,3 to 6
+13,Fort Worth,TX,170,170,40,340,380,none shown,4 to 6
+14,San Jose,CA,210,90,70,300,370,12.97,5 to 7
+15,Omaha,NE,260,50,40,310,350,none shown,10
+16,Albuquerque,NM,210,30,70,240,310,30.20,5 to 14
+17,Tucson,AZ,170,110,30,280,310,14.86,6 to 8
+18,Louisville,KY,210,70,30,280,310,none shown,9 to 10
+19,Mesa,AZ,210,30,70,240,310,20.40,1 to 2
+20,St. Louis,MO,170,70,50,240,290,16.20,8 to 45
+21,Raleigh,NC,170,40,70,210,280,20.40,12 to 14
+22,Philadelphia,PA,140,90,40,230,270,none shown,9 to 27
+23,Lexington,KY,70,50,140,120,260,none shown,4 to 6
+24,Spokane,WA,90,140,20,230,250,35.72,18 to 27
+25,Baltimore,MD,140,20,70,160,230,none shown,5 to 7
+26,Memphis,TN,140,40,30,180,210,29.93,7 to 18
+27,Birmingham,AL,110,50,50,160,210,none shown,5 to 8
+28,Des Moines,IA,140,20,50,160,210,none shown,4 to 5
+29,Richmond,VA,170,20,10,190,200,none shown,6
+30,Riverside,CA,140,40,20,180,200,none shown,10
+31,Knoxville,TN,90,40,70,130,200,15.20,4 to 8
+32,Boise,ID,90,30,50,120,170,none shown,9 to 11
+33,Grand Rapids,MI,90,0,70,90,160,none shown,9 to 11
+34,Cleveland,OH,90,40,20,130,150,none shown,10 to 11
+35,Miami,FL,90,50,10,140,150,21.79,11 to 24
+36,Rochester,NY,40,70,20,110,130,37.83,4 to 6
+37,New Orleans,LA,70,10,10,80,90,47.05,3
+38,Fort Lauderdale,FL,90,0,0,90,90,24.70,5
+39,Toledo,OH,30,40,20,70,90,none shown,n/a
+40,Wichita,KS,50,0,20,50,70,10.40,5
+41,Detroit,MI,40,10,10,50,60,none shown,14
+42,Buffalo,NY,50,10,0,60,60,none shown,n/a
+43,New York,NY,20,30,0,50,50,6.10,n/a
+44,Boston,MA,40,0,10,40,50,none shown,n/a
+45,Oklahoma City,OK,20,20,10,40,50,31.35,n/a
+46,Washington,DC,20,0,20,20,40,30.38,n/a
+47,El Paso,TX,0,10,0,10,10,none shown,n/a
+48,Fresno,CA,0,0,0,0,0,none shown,n/a
+49,Bakersfield,CA,0,0,0,0,0,none shown,n/a
+50,Hartford,CT,0,0,0,0,0,none shown,n/a
