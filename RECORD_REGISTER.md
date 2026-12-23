@@ -32,3 +32,9 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 26 | 2026-12-23 | 4 | `data/co/denver.json` (21 listings) and Denver city copy (intro, cost, lateral owner, permits, 5 FAQs) with source links | Done | Denver Wastewater FAQ, Denver ROW licenses page, Denver PW/SUDP requirements (Aug 29, 2024), Angi Denver guide, DORA lookup |
 | 27 | 2026-12-23 | 4 | Build and checks | Done | Real build PASS (55 pages, 47 indexable); fixtures PASS; Kemble Brothers page noindex (2 services) |
 | 28 | 2026-12-23 | 4 | STATUS.md and register updated; committed and pushed | Done | Next: Phoenix (city only) |
+| 29 | 2026-12-23 | 5 | Phoenix: about 40 companies found on maps; licenses checked on the Arizona ROC contractor search (azroc.my.site.com) | Done | roc.az.gov showed a human check, left untouched; azroc search needed none |
+| 30 | 2026-12-23 | 5 | Phoenix: websites checked for sewer services, Phoenix service and address | Done | 22 pass; 12 failed; Alex & Bros not listed (Phoenix service not confirmed) |
+| 31 | 2026-12-23 | 5 | Arizona address rule: street address matched website vs map; license matched by name/DBA, Active status and ZIP where the site has no address | Done | ROC record has mailing city/ZIP only |
+| 32 | 2026-12-23 | 5 | `data/az/phoenix.json` (22 listings) and Phoenix city copy (intro, cost, lateral owner, permits, 5 FAQs) with source links | Done | City of Phoenix sewer issues page and sewer cleaning FAQ, Phoenix work-exempt-from-permit list, residential permits page, Angi Phoenix guide, ROC search |
+| 33 | 2026-12-23 | 5 | Build and checks | Done | Real build PASS (79 pages, 71 indexable); fixtures PASS |
+| 34 | 2026-12-23 | 5 | STATUS.md and register updated; committed and pushed | Done | Next: Las Vegas |

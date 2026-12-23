@@ -1,4 +1,700 @@
 {
   "city_key": "az/phoenix",
-  "listings": []
+  "listings": [
+    {
+      "slug": "nuflow-phoenix",
+      "name": "Nu Flow Phoenix",
+      "area": "E Corona Ave, south Phoenix",
+      "street_address": "3328 E Corona Ave, Phoenix, AZ 85040",
+      "website": "https://nuflowphoenix.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 297234",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Nu Flow Phoenix is a trenchless sewer company with a south Phoenix address on East Corona Avenue. Its website lists sewer repair, trenchless pipe lining under the NuLine name, pipe bursting, camera inspection, hydro jetting and drain cleaning. Arizona's contractor records showed Nu Flow Services of Phoenix LLC with an active CR-37 plumbing license, ROC 297234, when we checked; that record gives a Gilbert mailing address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "custom-plumbing-of-arizona",
+      "name": "Custom Plumbing of Arizona",
+      "area": "E Rose Garden Ln, north Phoenix",
+      "street_address": "2120 E Rose Garden Ln, Phoenix, AZ 85024",
+      "website": "https://customplumbingaz.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 297514",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Custom Plumbing of Arizona works from East Rose Garden Lane in north Phoenix. Its website names sewer line repair, sewer camera inspection, hydro jetting and drain cleaning, and says emergency plumbing is available around the clock. Arizona's contractor records showed an active CR-37 plumbing license, ROC 297514, with a Phoenix 85024 address when we checked, and the company holds a second active license as well.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "robins-plumbing",
+      "name": "Robins Plumbing",
+      "area": "N 37th Ave, west Phoenix",
+      "street_address": "2802 N 37th Ave, Phoenix, AZ 85009",
+      "website": "https://robinsplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 203677",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Robins Plumbing is a Phoenix plumbing company that the map places on North 37th Avenue in west Phoenix. Its website lists sewer camera inspection, trenchless sewer replacement and pipe coating, sewer repair and replacement, hydro jetting and drain cleaning, and it offers 24/7 service. Arizona's contractor records showed Robins Plumbing, Inc. with an active CR-77 plumbing license, ROC 203677, at a Phoenix 85009 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "maloney-plumbing",
+      "name": "Maloney Plumbing",
+      "area": "N 7th St, north central Phoenix",
+      "street_address": "9119 N 7th St #201, Phoenix, AZ 85020",
+      "website": "https://maloneyplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 315991",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Maloney Plumbing has its office on North 7th Street in north central Phoenix. Its website names sewer line repair and installation, sewer camera inspection, hydro jetting and drain clearing, and says emergency plumbing is available 24/7. Arizona's contractor records showed Maloney Plumbing, LLC with an active CR-37 plumbing license, ROC 315991, at a Phoenix 85020 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "warriors-plumbing-rooter",
+      "name": "Warriors Plumbing & Rooter",
+      "area": "W Catalina Dr, west Phoenix",
+      "street_address": "3309 W Catalina Dr Ste A, Phoenix, AZ 85017",
+      "website": "https://warriorsplumbingandrooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 352091",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Warriors Plumbing & Rooter is a Phoenix plumbing and drain company on West Catalina Drive. Its website lists sewer line repair and replacement, sewer camera inspection, hydro jetting and drain cleaning, and it says it is open 24/7. Arizona's contractor records showed Drain Warriors LLC with an active R-37R residential plumbing license, ROC 352091, at a Phoenix 85017 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "patriotic-plumbing-rooter",
+      "name": "Patriotic Plumbing & Rooter",
+      "area": "W Broadway Rd, Mesa (east Valley)",
+      "street_address": "1826 W Broadway Rd #43, Mesa, AZ 85202",
+      "website": "https://patrioticplumbingandrooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 339467",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Patriotic Plumbing & Rooter lists a main office on West Cheryl Drive in Phoenix plus offices in Mesa, Peoria and Surprise. Its website names sewer line repair and replacement, trenchless repair with epoxy, CIPP and UV lining, pipe bursting, camera inspection, hydro jetting and drain cleaning, with service 24/7. Arizona's contractor records showed Patriotic Plumbing and Rooter LLC with an active CR-37 plumbing license, ROC 339467, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zippity-split",
+      "name": "Zippity Split Plumbing",
+      "area": "W 12th St, Tempe (east of Phoenix)",
+      "street_address": "2425 W 12th St #4, Tempe, AZ 85281",
+      "website": "https://zippitysplitplumbing.com/tempe-az/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 324954",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Sat 8am-10pm (company site)",
+      "phone": "",
+      "summary": "<p>Zippity Split is a plumbing company based on West 12th Street in Tempe, and it also lists an office on East Greenway Road in Phoenix. Its website lists sewer repair, trenchless repair with pipe lining and pipe bursting, camera inspection, hydro jetting and drain cleaning. Arizona's contractor records showed Zippity Split LLC with an active CR-37 plumbing license, ROC 324954, at a Tempe 85281 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mesa-plumbing",
+      "name": "Mesa Plumbing",
+      "area": "E Broadway Rd, Mesa (east Valley)",
+      "street_address": "441 E Broadway Rd, Mesa, AZ 85204",
+      "website": "https://mesaplumbingcompany.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 203402",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mesa Plumbing is a long-running plumbing company on East Broadway Road in Mesa that serves the Phoenix area. Its website names sewer line repair and replacement, trenchless sewer repair and replacement, hydro jetting and drain cleaning, and says emergency service runs 24/7. Arizona's contractor records showed Industrial Suites LLC, doing business as Mesa Plumbing, with an active CR-37 plumbing license, ROC 203402, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-phoenix",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Phoenix)",
+      "area": "E Washington St, central Phoenix",
+      "street_address": "3230 E Washington St Ste 101, Phoenix, AZ 85034",
+      "website": "https://www.rotorooter.com/phoenix/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 326496",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter runs its Phoenix branch from East Washington Street near Sky Harbor. Its Phoenix page lists sewer line cleaning, camera inspection, trenchless and open-cut sewer repair, sewer line replacement, pipe lining and hydro jetting, with emergency service 24 hours a day. Arizona's contractor records showed RRSC of Arizona Inc. with active licenses when we checked, including ROC 326496 in the A-12 sewers, drains and pipe laying class.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rooter-hero-phoenix",
+      "name": "Rooter Hero Plumbing of Phoenix",
+      "area": "S 40th St, south Phoenix",
+      "street_address": "5424 S 40th St, Phoenix, AZ 85040",
+      "website": "https://www.rooterhero.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 275291",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Rooter Hero Plumbing of Phoenix works from South 40th Street in south Phoenix as part of a regional plumbing and air company. Its website names trenchless sewer repair, sewer line repair, sewer camera inspection and drain cleaning, and it offers 24/7 service. Arizona's contractor records showed Rooter Hero Phoenix Inc., doing business as Rooter Hero Plumbing & Air, with an active CR-37 plumbing license, ROC 275291, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "george-brazil-plumbing",
+      "name": "George Brazil Plumbing & Electrical",
+      "area": "S 38th St, south Phoenix",
+      "street_address": "3830 S 38th St, Phoenix, AZ 85040",
+      "website": "https://georgebrazilplumbingelectrical.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 262385",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>George Brazil Plumbing & Electrical is a Phoenix plumbing and electrical company on South 38th Street. Its website lists sewer line repair and replacement, trenchless sewer work, sewer camera inspection, hydro jetting and drain cleaning, and says service is available 24/7. Arizona's contractor records showed AJAC, Inc., doing business as George Brazil Plumbing, with an active CR-77 plumbing license, ROC 262385, at a Phoenix 85040 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "peerless-plumbing-nudrain",
+      "name": "Peerless Plumbing & NuDrain Phoenix",
+      "area": "E Roeser Rd, south Phoenix",
+      "street_address": "3801 E Roeser Rd Ste 6, Phoenix, AZ 85040",
+      "website": "https://peerlessplumbingrepipes.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 176988",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Peerless Plumbing works from East Roeser Road in south Phoenix and runs a drain lining service under the NuDrain Phoenix name. Its website lists sewer line repair, trenchless repair, NuDrain pipe lining, camera inspection and drain cleaning. Arizona's contractor records showed Peerless Plumbing Company Inc., doing business as NuDrain Phoenix, with an active CR-37 plumbing license, ROC 176988, at a Phoenix 85040 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "trident-plumbing-drain",
+      "name": "Trident Plumbing & Drain",
+      "area": "W Whispering Wind Dr, north Phoenix",
+      "street_address": "1506 W Whispering Wind Dr #110, Phoenix, AZ 85085",
+      "website": "https://tridentplumbingllc.com/service-areas/phoenix-az/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 331536",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Trident Plumbing & Drain has a North Phoenix office on West Whispering Wind Drive and a service page for Phoenix. Its website names sewer services along with sewer camera inspection, hydro jetting and drain cleaning, and says emergency service is available 24/7. Arizona's contractor records showed an active CR-37 plumbing license, ROC 331536, at a Phoenix 85085 address when we checked. Ask what sewer repair methods it offers.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "gold-star-plumbing-drain",
+      "name": "Gold Star Plumbing & Drain",
+      "area": "S Potter Dr, Tempe (east of Phoenix)",
+      "street_address": "3010 S Potter Dr, Tempe, AZ 85282",
+      "website": "https://goldstarplumbingaz.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 327327",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Gold Star Plumbing & Drain is based on South Potter Drive in Tempe and serves Phoenix. Its website lists sewer line repair, installation and replacement, trenchless sewer repair, camera inspection, hydro jetting and drain cleaning, and it offers 24/7 service. Arizona's contractor records showed Gold Star Home Services, LLC, doing business as Gold Star Plumbing & Drain, with an active CR-37 plumbing license, ROC 327327, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "wyman-plumbing",
+      "name": "Wyman Plumbing & Mechanical",
+      "area": "N 11th Ave, north Phoenix",
+      "street_address": "21408 N 11th Ave, Phoenix, AZ 85027",
+      "website": "https://wyman-services.com/phoenix-plumber/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 309216",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Wyman Plumbing & Mechanical works from North 11th Avenue in north Phoenix. Its Phoenix page lists sewer line repair and replacement, trenchless work with cured-in-place lining and pipe bursting, camera inspection, hydro jetting and drain cleaning, and mentions after-hours support. Arizona's contractor records showed an active CR-37 plumbing license, ROC 309216, at a Phoenix 85027 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "simons-plumbing",
+      "name": "Simon's Plumbing",
+      "area": "E Kelton Ln, northeast Phoenix",
+      "street_address": "4512 E Kelton Ln, Phoenix, AZ 85032",
+      "website": "https://simonsplumbingaz.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 323513",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Simon's Plumbing is a Phoenix plumbing company with an address on East Kelton Lane in northeast Phoenix. Its website names sewer line repair and replacement and drain cleaning, and says it answers emergency calls 24/7. Arizona's contractor records showed Simon's Plumbing LLC with an active CR-37 plumbing license, ROC 323513, at a Phoenix 85032 address when we checked. Ask how it handles larger sewer jobs.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "reliant-plumbing-rooter",
+      "name": "Reliant Plumbing & Rooter",
+      "area": "N 36th St, east Phoenix",
+      "street_address": "2820 N 36th St, Phoenix, AZ 85008",
+      "website": "https://reliantplumbingandrooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 353346",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Reliant Plumbing & Rooter works from North 36th Street in east Phoenix. Its website lists sewer line replacement, pipe bursting, pipe lining, sewer camera inspection, hydro jetting and drain cleaning, plus commercial sewer repair, and says it is available 24/7. Its site shows no license number, but Arizona's contractor records showed Reliant Plumbing and Rooter LLC with an active CR-37 plumbing license, ROC 353346, at a Phoenix 85008 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-phoenix",
+      "name": "Mr. Rooter Plumbing of Phoenix",
+      "area": "S Country Club Dr, Mesa (east Valley)",
+      "street_address": "133 S Country Club Dr, Mesa, AZ 85210",
+      "website": "https://www.mrrooter.com/phoenix/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 364619",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Phoenix is an independently owned franchise based on South Country Club Drive in Mesa. Its Phoenix page lists sewer line repair and replacement, trenchless repair, pipe lining, camera inspection, hydro jetting and drain cleaning, with service 24/7. Arizona's contractor records showed Sano Services LLC, doing business as Mr. Rooter Plumbing of Phoenix, with an active CR-37 plumbing license, ROC 364619, at a Mesa 85210 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "parker-and-sons",
+      "name": "Parker & Sons",
+      "area": "E Anne St, south Phoenix",
+      "street_address": "3636 E Anne St, Phoenix, AZ 85040",
+      "website": "https://www.parkerandsons.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 152654",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Parker & Sons is a Phoenix home services company that the map places on East Anne Street in south Phoenix. Its website lists septic and sewer services, drain cleaning, hydro jetting and video inspections, along with plumbing, heating and cooling, and it offers 24/7 service. Arizona's contractor records showed Environmental Conditioning LLC, doing business as Parker and Sons, with an active CR-37 plumbing license, ROC 152654, at a Phoenix 85040 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "fast-layne-plumbing",
+      "name": "Fast Layne Plumbing",
+      "area": "E Indian School Rd, central Phoenix",
+      "street_address": "2540 E Indian School Rd, Phoenix, AZ 85016",
+      "website": "https://flplumbingaz.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 342362",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Fast Layne Plumbing has a Phoenix office on East Indian School Road. Its website names sewer line repair by trenchless methods or digging, full sewer line replacement and drain cleaning, and says it offers 24/7 service. Arizona's contractor records showed Fast Layne Plumbing LLC, also doing business as Fast Layne Plumbing & Drains, with an active R-37R residential plumbing license, ROC 342362, at a Phoenix 85016 address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "asap-plumbing",
+      "name": "ASAP Plumbing",
+      "area": "N 16th St, north central Phoenix",
+      "street_address": "7301 N 16th St #154, Phoenix, AZ 85020",
+      "website": "https://asapplumbingaz.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 295527",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>ASAP Plumbing has a Phoenix office on North 16th Street and a second office in Tempe. Its website lists sewer line repair and replacement, trenchless repair with cured-in-place lining, camera inspection, hydro jetting and drain cleaning, and says it offers 24/7 service. Arizona's contractor records showed ASAP Home Services, LLC, doing business as ASAP Plumbing, with an active CR-37 plumbing license, ROC 295527, when we checked; that record gives a Tempe address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zest-plumbing-drain",
+      "name": "Zest Plumbing & Drain",
+      "area": "N 91st St, Scottsdale (northeast of Phoenix)",
+      "street_address": "16445 N 91st St #107, Scottsdale, AZ 85260",
+      "website": "https://callzestplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 310821",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Zest Plumbing & Drain is based on North 91st Street in Scottsdale and has a Phoenix service page. Its website lists sewer line repair and replacement, pipe lining, camera inspection, hydro jetting and drain cleaning, and says it takes calls 24/7. Arizona's contractor records showed Master Services LLC, doing business as Zest Plumbing and Drain, with an active CR-37 plumbing license, ROC 310821, when we checked; that record gives a Scottsdale mailing address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
 }

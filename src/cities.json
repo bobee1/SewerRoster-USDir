@@ -81,13 +81,34 @@
     "wave": 1,
     "tracked_phone_display": "",
     "tracked_phone_e164": "",
-    "intro": "",
-    "cost_range": "",
-    "lateral_owner": "",
-    "permit_office": "",
-    "faq": [],
+    "intro": "<p>In Phoenix, the sewer line from your house to the city main is yours to clean, maintain and fix, and the city only repairs broken lines inside the public right-of-way. That split comes from the city's <a href=\"https://www.phoenix.gov/waterservices/customerservices/generalinfo/sewerissues\" rel=\"noopener\">sewer issues page</a>. Every company below showed an active license in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>, lists sewer work on its own website and serves Phoenix. Some are based in Tempe, Mesa or Scottsdale and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/az/phoenix\" rel=\"noopener\">Phoenix sewer line cost guide</a>, updated September 2025, puts a Phoenix sewer line job at $1,078 to $4,671, with an average of $2,874, about 19% below the national average. The same guide lists about $250 in permits, a $95 sewer tap fee and a $150 Maricopa County right-of-way permit when work reaches the sidewalk or street. It gives $50 to $250 per foot nationally, and trenching at about $800 per 100 feet. Boulders, trees and pavement in the way add to the bill, so ask each company what its written quote includes.</p>",
+    "lateral_owner": "<p>The city's <a href=\"https://www.phoenix.gov/waterservices/customerservices/generalinfo/sewerissues\" rel=\"noopener\">sewer issues page</a> says owners are responsible for cleaning and maintaining the sewer line from the house to the connection with the city main, and that under City Code Section 28-5 the city will only repair broken service lines within the public right-of-way. Its <a href=\"https://www.phoenix.gov/content/dam/phoenix/waterservicessite/documents/Sewer_cleaning_FAQs_2026.pdf\" rel=\"noopener\">sewer cleaning FAQ</a> adds that residential cleanouts are generally on private property, outside the city's jurisdiction, and that grease and tree or oleander roots are the two main causes of backups. To report sewage overflowing from a manhole, call Water Services at 602-262-6691 on weekday mornings, or 602-261-8000 after hours and on weekends. For a backup inside your own line, the city points you to a plumber.</p>",
+    "permit_office": "<p>Phoenix's <a href=\"https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/trt/external/dsd_trt_pdf_00618.pdf\" rel=\"noopener\">work exempt from permit list</a> lets a plumber clear a stoppage or stop a leak without a permit, but replacing or relocating sewer or drain piping counts as new work and needs a plumbing permit from Planning and Development. The city's <a href=\"https://phoenix.gov/pdd/development/permits/residential\" rel=\"noopener\">residential permits page</a> says permitted work gets on-site checks from city inspectors. Angi's guide adds a Maricopa County right-of-way permit for work in the sidewalk or street. Ask your contractor to pull the permit, and check its license class in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">ROC contractor search</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Phoenix home?",
+        "a": "The owner, from the house to the connection with the city main. The city only repairs broken service lines within the public right-of-way (<a href=\"https://www.phoenix.gov/waterservices/customerservices/generalinfo/sewerissues\" rel=\"noopener\">City of Phoenix sewer issues</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer overflow in Phoenix?",
+        "a": "For sewage overflowing from a manhole, call Water Services at 602-262-6691 on weekday mornings, or 602-261-8000 after hours and on weekends. For a backup in your own line, call a plumber (<a href=\"https://www.phoenix.gov/waterservices/customerservices/generalinfo/sewerissues\" rel=\"noopener\">City of Phoenix sewer issues</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Arizona?",
+        "a": "Search the company name or six-digit license number in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>. Plumbing licenses include the CR-37, R-37 and CR-77 classes, and A-12 covers sewers, drains and pipe laying."
+      },
+      {
+        "q": "What does sewer line replacement cost in Phoenix?",
+        "a": "Angi's Phoenix guide puts a sewer line job at $1,078 to $4,671, with an average of $2,874, plus about $250 in permits. Get two or three written quotes (<a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/az/phoenix\" rel=\"noopener\">Angi cost guide</a>)."
+      },
+      {
+        "q": "Do I need a permit to replace a sewer line in Phoenix?",
+        "a": "Yes. Clearing a stoppage or stopping a leak needs no permit, but replacing or relocating sewer or drain piping needs a plumbing permit (<a href=\"https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/trt/external/dsd_trt_pdf_00618.pdf\" rel=\"noopener\">Phoenix work exempt from permit</a>)."
+      }
+    ],
     "nearby": [],
-    "notes": "City of Phoenix only at launch."
+    "notes": "Step 5 (2026-12-23): 22 listings pass all checks; page live once the site is deployed. City of Phoenix only at launch."
   },
   {
     "key": "nv/las-vegas",

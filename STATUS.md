@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-23 (Step 4 — Denver listings and city copy, page live in the build)
+Last updated: 2026-12-23 (Step 5 — Phoenix listings and city copy, page live in the build)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,15 @@ Last updated: 2026-12-23 (Step 4 — Denver listings and city copy, page live in
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 5: Phoenix listings and city copy (2026-12-23)
+- **22 listings pass** and the Phoenix city page, the Arizona state page and the business pages are built (whole site: 79 pages, 71 indexable; every Phoenix business page is indexable). In `data/az/phoenix.json`: Nu Flow Phoenix (ROC 297234), Custom Plumbing of Arizona (ROC 297514), Robins Plumbing (ROC 203677), Maloney Plumbing (ROC 315991), Warriors Plumbing & Rooter (ROC 352091), Patriotic Plumbing & Rooter (ROC 339467), Zippity Split (ROC 324954), Mesa Plumbing (ROC 203402), Roto-Rooter Phoenix (ROC 326496, A-12 sewers), Rooter Hero Phoenix (ROC 275291), George Brazil (ROC 262385), Peerless Plumbing & NuDrain Phoenix (ROC 176988), Trident Plumbing & Drain (ROC 331536), Gold Star Plumbing & Drain (ROC 327327), Wyman Plumbing & Mechanical (ROC 309216), Simon's Plumbing (ROC 323513), Reliant Plumbing & Rooter (ROC 353346), Mr. Rooter of Phoenix (ROC 364619), Parker & Sons (ROC 152654), Fast Layne Plumbing (ROC 342362), ASAP Plumbing (ROC 295527), Zest Plumbing & Drain (ROC 310821).
+- **License source for Arizona:** the Registrar of Contractors (ROC) contractor search at azroc.my.site.com, searched by license number or name. Plumbing classes accepted: CR-37, R-37R, CR-77, and A-12 (sewers, drains and pipe laying). roc.az.gov showed a "verify you are human" check, so it was not used; the azroc search page had no check.
+- **Address rule for Arizona:** like Colorado, the ROC record gives a mailing city and ZIP only. The street address is matched between the website and the map listing; where the site shows no address (Robins, Parker & Sons), the license ZIP had to match the map ZIP. Several licenses show a different mailing city (Nu Flow: Gilbert; Roto-Rooter and ASAP: Tempe; Zest: Scottsdale 85254; Rooter Hero: California); this is noted in their summaries.
+- **Suburb-based companies** that serve Phoenix are listed with their own address and area (Tempe, Mesa, Scottsdale). Phoenix stays city only.
+- **City copy** in `src/cities.json`: intro, cost (Angi Phoenix guide, updated Sep 2025: $1,078 to $4,671, average $2,874, about $250 permits, $95 tap fee, $150 MCDOT right-of-way permit), lateral owner and overflow numbers (City of Phoenix sewer issues page: owner maintains the line from house to main, city repairs only within the right-of-way under City Code 28-5; Water Services 602-262-6691 / 602-261-8000; sewer cleaning FAQ on cleanouts, grease and roots), permits (Phoenix "Work exempt from permit" list: replacing sewer or drain piping needs a permit; residential permits page), 5 FAQs. Every fact has an in-text link to its source, plus the internal link to how we check listings.
+- **Failed in this round:** Pink Plumbing & Sewer (license address in Surprise, map in Phoenix, site has no address), Elite Rooter (an earlier license was revoked), Proforce Plumbing (no license on site; license ZIP and map address differ), Arizona Pipelining (no license on site), Benjamin Franklin (no sewer service named), The Plumber (no Phoenix service, no license), Desert Water (drain cleaning only, not Phoenix itself), Cure All and EZ Flow (no address or license), Pipe Masters (no license on site), Mr. Sunshine (site unreachable), Drainiology (site empty). Alex & Bros Plumbing (Peoria, ROC 339088 Active) was checked but not listed, because its Phoenix service was not confirmed. Trenchless lead-generation sites were skipped.
+- **Checks:** real build PASS 0 issues (79 pages, 71 indexable); test fixtures PASS.
 
 ## Done — Step 4: Denver listings and city copy (2026-12-23)
 - **21 listings pass** and the Denver city page, the Colorado state page and the business pages are built (whole site: 55 pages, 47 indexable). In `data/co/denver.json`: Sewer Experts (PC.0004218), Simply Sewers (PC.0004050), Sewer Lines Only (PC.0004762), Zoom Drain of Denver South (PC.0004957), King Rooter & Plumbing (PC.0002789), Roto-Rooter Denver (PC.0001044), Applewood (PC.0000828), Bell (PC.0000634), Brothers (PC.0000650), Kemble Brothers (PC.0001775), Garvin's (PC.0003967), Priority Plumbing and Heating (PC.0003626), bluefrog of Denver (PC.0004517), Payless Rooter (PC.0002478), Afford-A-Rooter (PC.0002110), Drain Terrier (PC.0004277), Mr. Rooter of Denver (PC.0004886), Plumbline Services (PC.0001039), RooterGuy (PC.0002101), Pipe It Up (PC.0003758), Superior Mile High Plumbing (PC.0004234).
@@ -63,5 +72,5 @@ Last updated: 2026-12-23 (Step 4 — Denver listings and city copy, page live in
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 5 — Phoenix (city only):** same method on the Arizona Registrar of Contractors records (20+ checked companies plus Phoenix city copy). Then Las Vegas.
-Rechecks due (90 days): Indianapolis by 2027-03-22, Denver by 2027-03-23.
+**Step 6 — Las Vegas:** same method on the Nevada State Contractors Board records (20+ checked companies plus Las Vegas city copy). That fills the last launch city.
+Rechecks due (90 days): Indianapolis by 2027-03-22, Denver and Phoenix by 2027-03-23.
