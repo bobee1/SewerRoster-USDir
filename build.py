@@ -393,7 +393,7 @@ class Site:
             items = "".join(f'<li><a href="{cpath(c)}">Sewer line repair in {esc(c["city"])}</a> <span class="count">{len(ls)} checked companies</span></li>' for c, ls in cities)
             body = (f'<h1>Sewer Line Repair Companies in {esc(s["name"])}</h1>'
                     f'<p class="lead">{BRAND} lists sewer line repair companies in these {esc(s["name"])} cities. '
-                    f'Each listing is checked against the {esc(s["license_board"])} where the state licenses plumbers, and against the company\'s own website.</p>'
+                    f'Each listing is checked against {esc(s.get("license_check") or ("the " + s["license_board"] + " where the state licenses plumbers"))}, and against the company\'s own website.</p>'
                     f'<h2>Cities we cover in {esc(s["name"])}</h2><ul class="city-list">{items}</ul>')
             self.layout(f"/{st}/", f"Sewer Line Repair in {s['name']}: Cities We Cover | {BRAND}",
                         f"Checked sewer line repair companies in {s['name']}, listed city by city with license status and services.",

@@ -2,5 +2,6 @@
   "in": {"name": "Indiana", "abbr": "IN", "license_board": "Indiana Plumbing Commission", "license_board_url": ""},
   "co": {"name": "Colorado", "abbr": "CO", "license_board": "Colorado State Plumbing Board", "license_board_url": ""},
   "az": {"name": "Arizona", "abbr": "AZ", "license_board": "Arizona Registrar of Contractors", "license_board_url": ""},
-  "nv": {"name": "Nevada", "abbr": "NV", "license_board": "Nevada State Contractors Board", "license_board_url": ""}
+  "nv": {"name": "Nevada", "abbr": "NV", "license_board": "Nevada State Contractors Board", "license_board_url": ""},
+  "il": {"name": "Illinois", "abbr": "IL", "license_board": "City of Chicago Department of Buildings", "license_board_url": "", "license_check": "the City of Chicago Department of Buildings list of licensed plumbing contractors, since Chicago licenses its own plumbing contractors"}
 }

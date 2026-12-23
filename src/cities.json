@@ -146,5 +146,42 @@
     ],
     "nearby": [],
     "notes": "Step 6 (2026-12-23): 21 listings pass all checks; page live once the site is deployed. City of Las Vegas copy; Henderson and North Las Vegas companies listed where they serve the city."
+  },
+  {
+    "key": "il/chicago",
+    "state": "il",
+    "slug": "chicago",
+    "city": "Chicago",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Chicago licenses its own plumbing contractors, so every company below showed an active license on the <a href=\"https://webapps1.chicago.gov/licensedcontractors/plumbing\" rel=\"noopener\">City of Chicago list of licensed plumbing contractors</a>, and the city's <a href=\"https://chicago.gov/city/en/depts/bldgs/supp_info/TLdetails/PLcontractor.html\" rel=\"noopener\">plumbing contractor license page</a> says that license also covers drain layer work. Each one lists sewer work on its own website and serves the city. Some are based in Skokie, Lincolnwood, Harwood Heights or Arlington Heights and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/il/chicago\" rel=\"noopener\">Chicago sewer line cost guide</a> (2025 data) puts a Chicago sewer line job at $1,014 to $3,979, with an average of $2,460, and $60 to $350 per foot, about $140 for most homeowners. It lists $400 to $950 or more in permits, including plumbing, excavation and right-of-way permits, $100 to $150 per inspection, and trenching at $1,500 to $2,200 per 100 feet. The guide notes that Chicago pipes sit 5 to 6 feet deep, so ask each company what its written quote includes.</p>",
+    "lateral_owner": "<p>The private drain from your house to the city sewer is the owner's to maintain. The city's <a href=\"https://www.chicago.gov/PrivateDrainRepair\" rel=\"noopener\">Private Drain Program</a> repairs a drain from a home of up to four units at no cost to the owner when it is proven broken under the public way, the area from the city sidewalk to the center of the street. To qualify, you hire a licensed sewer contractor to rod or video-inspect the line, and the contractor schedules a review by a city sewer inspector. The Department of Water Management's <a href=\"https://www.chicago.gov/city/en/depts/water/provdrs/engineer/svcs/request_sewer_cleaninginspection.html\" rel=\"noopener\">sewer cleaning page</a> adds that catch basins on private property are the owner's to clean.</p>",
+    "permit_office": "<p>The Department of Buildings' <a href=\"https://www.chicago.gov/city/en/depts/bldgs/provdrs/permits/svcs/sewer_permits_feesandstandards.html\" rel=\"noopener\">sewer permits page</a> says a permit is needed to construct, alter or repair a private sewer, except for in-kind replacement of up to 20 feet of an existing sewer. Sewer permits go only to licensed drain layers, and licensed plumbing contractors can get a courtesy drain layer license to pull them. The city's <a href=\"https://www.chicago.gov/city/en/depts/bldgs/supp_info/TLdetails/DLcontractor.html\" rel=\"noopener\">drain layer license page</a> explains the license classes. Sewer work is inspected by the Department of Water Management. Ask your contractor to pull the permit, and check its name in the city's contractor list before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Chicago home?",
+        "a": "The owner maintains the private drain. The city repairs a drain from a home of up to four units at no cost when it is proven broken under the public way, from the sidewalk to the center of the street (<a href=\"https://www.chicago.gov/PrivateDrainRepair\" rel=\"noopener\">Chicago Private Drain Program</a>)."
+      },
+      {
+        "q": "How does the Private Drain Program work?",
+        "a": "You hire a licensed sewer contractor to rod or video-inspect the drain, and the contractor schedules a review by a city sewer inspector. If the break is under the public way, the city repairs it at no cost to you (<a href=\"https://www.chicago.gov/PrivateDrainRepair\" rel=\"noopener\">City of Chicago</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Chicago?",
+        "a": "Search the company name or license number in the <a href=\"https://webapps1.chicago.gov/licensedcontractors/plumbing\" rel=\"noopener\">City of Chicago list of licensed plumbing contractors</a>. A state license alone is not enough to work in the city, as the <a href=\"https://chicago.gov/city/en/depts/bldgs/supp_info/TLdetails/PLcontractor.html\" rel=\"noopener\">plumbing contractor license page</a> explains."
+      },
+      {
+        "q": "What does sewer line repair cost in Chicago?",
+        "a": "Angi's Chicago guide puts a sewer line job at $1,014 to $3,979, with an average of $2,460, plus $400 to $950 or more in permits. Get two or three written quotes (<a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/il/chicago\" rel=\"noopener\">Angi cost guide</a>)."
+      },
+      {
+        "q": "Do I need a permit to repair a sewer line in Chicago?",
+        "a": "Yes, to construct, alter or repair a private sewer, except for in-kind replacement of up to 20 feet. Only licensed drain layers, or plumbing contractors with a courtesy drain layer license, can pull sewer permits (<a href=\"https://www.chicago.gov/city/en/depts/bldgs/provdrs/permits/svcs/sewer_permits_feesandstandards.html\" rel=\"noopener\">Chicago sewer permits</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 8 (2026-12-23): 20 listings pass all checks; first wave-2 city. Licenses checked on the City of Chicago licensed plumbing contractor list (Chicago licenses its own plumbing contractors)."
   }
 ]

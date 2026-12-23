@@ -1,0 +1,602 @@
+{
+  "city_key": "il/chicago",
+  "listings": [
+    {
+      "slug": "j-sewer-plumbing",
+      "name": "J Sewer & Plumbing",
+      "area": "N Monticello Ave, Avondale",
+      "street_address": "3343 N Monticello Ave, Chicago, IL 60618",
+      "website": "https://www.jsewerandplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC199673",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>J Sewer & Plumbing is a Chicago sewer and drain company with offices on North Monticello Avenue and North Elston Avenue. Its website lists sewer line repair, drain camera inspection, hydro jetting, drain cleaning and catch basin repair, with emergency service 24/7. The City of Chicago list of licensed plumbing contractors showed J Sewer E Drain Plumbing Services with an active license, SBC199673, at the Monticello Avenue address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "madden-sewer-drain",
+      "name": "Madden Sewer & Drain",
+      "area": "N Western Ave, North Center",
+      "street_address": "4152 N Western Ave, Chicago, IL 60618",
+      "website": "http://www.maddensewer.net/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC177148",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 7am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Madden Sewer & Drain is a family-founded Chicago sewer company on North Western Avenue that serves the North Side and near suburbs. Its website lists sewer repair and installation, trenchless sewer repair, camera inspection, hydro jetting and sewer rodding, with weekday hours. The City of Chicago list of licensed plumbing contractors showed Madden Sewerage & Drainage, Inc. with an active license, SBC177148, when we checked; that record gives a North Osceola Avenue address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "baethke-plumbing",
+      "name": "Baethke Plumbing",
+      "area": "N Cicero Ave, Portage Park",
+      "street_address": "3511 N Cicero Ave, Chicago, IL 60641",
+      "website": "https://www.baethkeplumbing.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC134156",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Baethke Plumbing is a family plumbing company on North Cicero Avenue serving Chicago's North and Northwest Side. Its website lists sewer line repair, sewer line cleaning, hydro jetting and main line rodding, and says it offers 24-hour emergency service seven days a week. The City of Chicago list of licensed plumbing contractors showed John Baethke & Sons Plumbing with an active license, SBC134156, at the same Cicero Avenue address, matching the number on the company site.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-chicago",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Chicago)",
+      "area": "W Washington St, the Loop",
+      "street_address": "166 W Washington St Ste 375, Chicago, IL 60602",
+      "website": "https://www.rotorooter.com/chicago/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC197370",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter runs its Chicago branch from West Washington Street in the Loop. Its Chicago page lists sewer line cleaning, video camera inspection, conventional and trenchless sewer line repair and replacement, excavation and hydro jetting, with service 24/7. The City of Chicago list of licensed plumbing contractors showed Roto-Rooter Services Co #025 with an active license, SBC197370, when we checked; that record gives a Schaumburg address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "united-sewer-drain",
+      "name": "United Sewer & Drain",
+      "area": "W 63rd St, West Lawn",
+      "street_address": "3824 W 63rd St, Chicago, IL 60629",
+      "website": "https://www.sewerunited.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC200536",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>United Sewer & Drain is a Chicago sewer and drain company that the map and the city record both place on West 63rd Street. Its website names sewer and drain clog removal and hydro jetting, plus flood control and sump pumps, and says it takes calls 24/7. The City of Chicago list of licensed plumbing contractors showed United Sewer & Drain Corp with an active license, SBC200536, at the 63rd Street address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "elite-sewer-drain",
+      "name": "Elite Sewer & Drain",
+      "area": "Kilpatrick Ave, Skokie (north of Chicago)",
+      "street_address": "9116 Kilpatrick Ave, Skokie, IL 60076",
+      "website": "http://www.elitesewerdrain.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC200161",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 24 hours; Sat 8am-5pm; Sun 9am-2pm (company site)",
+      "phone": "",
+      "summary": "<p>Elite Sewer & Drain is a family-owned sewer company based on Kilpatrick Avenue in Skokie that serves Chicago's North Side. Its website lists sewer and drain cleaning, sewer rodding, sewer inspection and hydro jetting, with round-the-clock service on weekdays. The City of Chicago list of licensed plumbing contractors showed Elite Sewer & Drain Inc with an active license, SBC200161, at the Skokie address, matching the number on its site.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "power-plumbing-sewer",
+      "name": "Power Plumbing & Sewer Contractor",
+      "area": "N Ashland Ave, Lakeview",
+      "street_address": "3840 N Ashland Ave, Chicago, IL 60613",
+      "website": "https://powerplumbinginc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "Chicago BC209629",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Power Plumbing & Sewer Contractor has worked from North Ashland Avenue in Lakeview since 1960. Its website lists installing new sewers, sewer repair, rodding out sewers, power rodding, hydro jetting and sewer inspections, and says emergency service runs 24/7. The City of Chicago list of licensed plumbing contractors showed Power Plumbing & Sewer Contractor Inc with an active license, BC209629, at the same Ashland Avenue address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "nuzzo-sewer-plumbing",
+      "name": "Nuzzo Sewer & Plumbing",
+      "area": "W Leland Ave, Norwood Park",
+      "street_address": "8619 W Leland Ave, Chicago, IL 60656",
+      "website": "https://www.nuzzoplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "Chicago BC14636",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Nuzzo Sewer & Plumbing is a Chicago plumbing and sewer company on West Leland Avenue on the Northwest Side. Its website lists sewer repair, power rodding, video inspection, sewer pipe location and cleanout installation, and names a City of Chicago drain layer license among its credentials. The City of Chicago list of licensed plumbing contractors showed Nuzzo Sewer & Plumbing, Inc. with an active license, BC14636, at the Leland Avenue address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "vanguard-plumbing-sewer",
+      "name": "Vanguard Plumbing & Sewer",
+      "area": "N Kenneth Ave, Old Irving Park",
+      "street_address": "4352 N Kenneth Ave, Chicago, IL 60641",
+      "website": "https://vanguardplumbingandsewer.com/",
+      "services": [
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC196464",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 7am-5pm, Sat 7am-3pm (company site)",
+      "phone": "",
+      "summary": "<p>Vanguard Plumbing & Sewer is a Northwest Side plumbing and sewer company on North Kenneth Avenue. Its website covers finding the cause of sewer line problems with video camera inspections, plus drain clogs and maintenance, and it lists a Chicago sewer license. The City of Chicago list of licensed plumbing contractors showed Vanguard Plumbing & Sewer, Inc. with an active license, SBC196464, at the same address, matching the number on its site.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "parks-plumbing-sewer",
+      "name": "Parks' Plumbing & Sewer",
+      "area": "Lawndale Ave, Skokie (north of Chicago)",
+      "street_address": "8121 Lawndale Ave, Skokie, IL 60076",
+      "website": "http://www.parksplumbingandsewer.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC117789",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Parks' Plumbing & Sewer is a long-running plumbing and sewer company on Lawndale Avenue in Skokie that lists Chicago's North Side in its service area. Its website names sewer repair, trenchless sewer repair, sewer camera inspection, sewer cleaning, rodding and hydro jetting, and offers 24/7 emergency service. The City of Chicago list of licensed plumbing contractors showed Park' Plumbing & Sewer, Inc. with an active license, SBC117789, at the Lawndale Avenue address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "american-trenchless-technologies",
+      "name": "American Trenchless Technologies",
+      "area": "N Richmond St, Irving Park",
+      "street_address": "3943 N Richmond St Unit G, Chicago, IL 60618",
+      "website": "http://americantrenchlesstechnologies.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC174863",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>American Trenchless Technologies is a no-dig sewer repair company with a Chicago office on North Richmond Street and a second office in DeKalb. Its website lists trenchless sewer repair and replacement, cured-in-place pipe lining, pipe bursting, video sewer inspection, hydro jetting and drain cleaning. The City of Chicago list of licensed plumbing contractors showed American Trenchless Technology with an active license, SBC174863, when we checked; that record gives the DeKalb address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rescue-plumbing",
+      "name": "Rescue Plumbing",
+      "area": "W Webster Ave, Lincoln Park",
+      "street_address": "1137 W Webster Ave, Chicago, IL 60614",
+      "website": "https://www.myrescueplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC198284",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "24/7 emergency dispatch (company site)",
+      "phone": "",
+      "summary": "<p>Rescue Plumbing is a Chicago plumbing company headquartered on West Webster Avenue in Lincoln Park, with other offices around the city and North Shore. Its website lists sewer line and lateral repair, sewer camera inspection, hydro jetting and industrial rodding, with 24/7 emergency dispatch. The City of Chicago list of licensed plumbing contractors showed Rescue Plumbing Inc with an active license, SBC198284, at the Webster Avenue address, matching the number on its site.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rocket-plumbing",
+      "name": "Rocket Plumbing Chicago, Drain Cleaning & Sewer",
+      "area": "W Foster Ave, North Park",
+      "street_address": "3443 W Foster Ave, Chicago, IL 60625",
+      "website": "https://rocketplumbingnow.com/north-park-plumber/",
+      "services": [
+        "repair",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "Chicago BC190923",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 7am-5pm; emergency calls to 9pm weekdays and Sat 9am-2pm (company site)",
+      "phone": "",
+      "summary": "<p>Rocket Plumbing has a North Park location on West Foster Avenue and a second Chicago location in Jefferson Park. Its website lists clogged sewer line repair, sewer spot repair, sewer lining, tree root removal, camera inspection, hydro jetting and cast iron descaling. The City of Chicago list of licensed plumbing contractors showed Rocket Plumbing LLC with an active license, BC190923, matching the number on its site; that record gives an Elk Grove Village address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "apex-plumbing-sewer",
+      "name": "Apex Plumbing & Sewer",
+      "area": "W Irving Park Rd, Lakeview",
+      "street_address": "1452 W Irving Park Rd #1, Chicago, IL 60613",
+      "website": "https://www.apexplumbingchicago.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "Chicago BC16305",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Apex Plumbing & Sewer has been a Chicago plumber since 1984, with an office on West Irving Park Road and a warehouse on West Schubert Avenue. Its website lists sewer repair, sewer rodding and sewer cleaning, along with emergency service. The City of Chicago list of licensed plumbing contractors showed Charles Osleber doing business as Apex with an active license, BC16305, at the Schubert Avenue warehouse address when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "chicago-home-plumber-tech-psd",
+      "name": "Chicago Home Plumber Tech PSD",
+      "area": "W Irving Park Rd, Portage Park",
+      "street_address": "5721 W Irving Park Rd Ste 1E, Chicago, IL 60634",
+      "website": "https://www.chicagohomeplumber.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC196202",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Chicago Home Plumber Tech PSD is a plumbing and drainage contractor on West Irving Park Road in Portage Park that says it serves all of Chicago. Its website lists sewer pipe repair, drain and sewer camera inspection, hydro jetting and sewer cleaning, and says it is open 24/7. The City of Chicago list of licensed plumbing contractors showed Tech PSD Inc with an active license, SBC196202, when we checked; that record gives a West Belle Plaine Avenue address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "abc-plumbing-sewer",
+      "name": "ABC Plumbing, Sewer, Heating, Cooling & Electric",
+      "area": "W Campus Dr, Arlington Heights (northwest suburbs)",
+      "street_address": "220 W Campus Dr, Arlington Heights, IL 60004",
+      "website": "https://4abc.com/sewer-drain/trenchless-sewer-repair",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "Chicago BC13575",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>ABC Plumbing, Sewer, Heating, Cooling & Electric is a large Chicagoland home services company based on West Campus Drive in Arlington Heights. Its trenchless sewer page names Chicago in its service area and lists sewer line repair and replacement, trenchless repair, pipe relining, pipe bursting, video camera inspection and drain cleaning. The City of Chicago list of licensed plumbing contractors showed ABC Plumbing, Heating & with an active license, BC13575, at the Arlington Heights address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "four-seasons-chicago",
+      "name": "Four Seasons Heating, Air Conditioning, Plumbing, Sewer & Electric",
+      "area": "W 73rd St, Clearing",
+      "street_address": "5701 W 73rd St, Chicago, IL 60638",
+      "website": "https://www.fourseasonsheatingcooling.com/plumbing-services/sewers/trenchless-sewer-repair/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC199172",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Four Seasons is a large heating, plumbing and sewer company headquartered on West 73rd Street on Chicago's Southwest Side. Its website lists sewer repair, spot repair, trenchless sewer repair with UV-cured pipe lining, camera inspection, sewer rodding and sewer cleaning, with service 24/7. The City of Chicago list of licensed plumbing contractors showed Four Seasons Heating Air Conditioning with an active license, SBC199172, at the 73rd Street address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "lopez-plumbing-systems",
+      "name": "Lopez Plumbing Systems",
+      "area": "S Oakley Ave, Gage Park",
+      "street_address": "5840 S Oakley Ave, Chicago, IL 60636",
+      "website": "http://www.lopezplumbingsystems.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "Chicago BC195040",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Lopez Plumbing Systems is a Chicago plumbing contractor on the Southwest Side that serves the city and Chicagoland. Its website lists sewer and water services, including repair and installation of outside sewer access, plus hydro excavation for locating underground lines. The City of Chicago list of licensed plumbing contractors showed Lopez Plumbing Systems, Inc. with an active license, BC195040, in the same 60636 ZIP code as its map listing, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mikes-plumbing-chicago",
+      "name": "Mike's Plumbing Chicago",
+      "area": "N Crawford Ave, Lincolnwood (north of Chicago)",
+      "street_address": "7214 N Crawford Ave, Lincolnwood, IL 60712",
+      "website": "https://mikesplumbingchicago.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "Chicago SBC197778",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mike's Plumbing Chicago is a 24-hour plumbing company on North Crawford Avenue in Lincolnwood that lists Chicago in its service area. Its website names drain and sewer repair and replacement, sewer rodding, catch basin cleaning and repair, and thawing frozen sewer lines, and says it is open 24/7. The City of Chicago list of licensed plumbing contractors showed Mike's Plumbing 1 Inc. with an active license, SBC197778, at the Crawford Avenue address.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "joes-plumbing",
+      "name": "Joe's Plumbing",
+      "area": "W Gunnison St, Harwood Heights (northwest of Chicago)",
+      "street_address": "7125 W Gunnison St #212, Harwood Heights, IL 60706",
+      "website": "http://www.plumberjoechicago.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "Chicago BC184131",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 9am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Joe's Plumbing is a veteran-owned plumbing company in Harwood Heights that says it is licensed in Chicago and Illinois and serves the Chicagoland area. Its website lists sewer repair and cleaning, sewer rodding and camera inspection, with weekday hours. The City of Chicago list of licensed plumbing contractors showed Joe's Plumbing Inc with an active license, BC184131, at a Gunnison suite in Harwood Heights 60706, the same ZIP code as its map listing.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "City of Chicago licensed plumbing contractor list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

@@ -49,3 +49,10 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 43 | 2026-12-23 | 7 | Form handler test `tests/lead.test.mjs` added to `tests/run.sh` | Done | 11 of 11 pass; fake Resend call, nothing sent |
 | 44 | 2026-12-23 | 7 | Build and checks; README points to the setup list | Done | Real build PASS (102 pages, 90 indexable); fixtures PASS |
 | 45 | 2026-12-23 | 7 | STATUS.md and register updated; committed and pushed | Done | Next: Step 8 preview check once the pages.dev address exists |
+| 46 | 2026-12-23 | 8 | Next city picked from the city check page: Chicago (710 searches a month), wave 2 | Done | Owner chose "next city" while the Cloudflare setup waits |
+| 47 | 2026-12-23 | 8 | Chicago: about 60 companies found on maps; licenses checked on the City of Chicago licensed plumbing contractor list (Department of Buildings) | Done | Chicago licenses its own plumbing contractors; list current as of Dec 22, 10 PM |
+| 48 | 2026-12-23 | 8 | Chicago: websites checked for sewer services, Chicago service and address | Done | 20 pass; about 40 failed or not confirmed |
+| 49 | 2026-12-23 | 8 | `data/il/chicago.json` (20 listings), Chicago city copy with source links, Illinois in `src/states.json` with `license_check` | Done | Angi Chicago guide, Private Drain Program, DOB sewer permits, drain layer and plumbing contractor license pages |
+| 50 | 2026-12-23 | 8 | `build.py`: state page wording uses `license_check` when a state has one | Done | Only Illinois uses it |
+| 51 | 2026-12-23 | 8 | Build and checks | Done | Real build PASS (124 pages, 107 indexable); fixtures PASS; form handler PASS |
+| 52 | 2026-12-23 | 8 | STATUS.md and register updated; committed and pushed | Done | Next: preview check once the pages.dev address exists, or Atlanta |
