@@ -138,7 +138,7 @@ Raw files: [`extra_phrasings_30_cities.csv`](research/semrush-2026-12-23/extra_p
 
 What it shows:
 - **Houston and Dallas move up** once all six phrasings count: Houston is 4th (1,270) and Dallas 6th (1,200), ahead of Seattle, Chicago and Las Vegas.
-- **Next wave by total:** Houston, San Diego, Dallas, Seattle, then Atlanta, Salt Lake City and Portland. Chicago (already built) and Las Vegas stay strong.
+- **Next cities by total, after the five built and Atlanta (in progress):** Houston, San Diego, Dallas and Seattle, then Salt Lake City and Portland.
 - **"Trenchless sewer repair [city]" is worth a section on each city page:** 320 a month in Phoenix and Chicago, 260 in San Antonio, 170 in Denver, Seattle, Austin and Cincinnati.
 
 ## Not checked
