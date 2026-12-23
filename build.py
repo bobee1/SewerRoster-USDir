@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from art import icon, SERVICE_INFO, HERO_ART, owner_art, SKYLINE  # noqa: E402
+from art import icon, SERVICE_INFO, HERO_ART, owner_art, SKYLINE, photo  # noqa: E402
 SRC = ROOT / "src"
 
 SITE = json.loads((SRC / "site.json").read_text())
@@ -260,6 +260,8 @@ class Site:
     <a class="logo" href="/" aria-label="{BRAND} home"><img src="/img/logo.svg" width="176" height="36" alt="{BRAND}"></a>
     <nav aria-label="Main"><ul class="nav">{nav}</ul></nav>
     <a class="btn btn-primary btn-sm h-cta" href="/#cities">{icon("search", 18)}<span>Find a company</span></a>
+    <details class="m-menu"><summary aria-label="Open menu">{icon("list", 22)}<span>Menu</span></summary>
+      <nav aria-label="Mobile"><ul>{nav}<li><a href="/#cities">Find a company</a></li></ul></nav></details>
   </div>
 </header>
 <main id="main">
@@ -434,17 +436,23 @@ class Site:
         steps_html = '<ol class="steps">' + "".join(
             f'<li><span class="step-ic">{icon(i, 26)}</span><h3>{t}</h3><p>{d}</p></li>' for i, t, d in steps) + "</ol>"
         svc_html = '<ul class="svc-grid">' + "".join(
-            f'<li><span class="svc-ic">{icon(s["slug"], 28)}</span><h3>{esc(s["label"])}</h3><p>{esc(SERVICE_INFO[s["slug"]])}</p></li>'
+            f'<li id="svc-{s["slug"]}"><span class="svc-ic">{icon(s["slug"], 28)}</span><h3>{esc(s["label"])}</h3><p>{esc(SERVICE_INFO[s["slug"]])}</p></li>'
             for s in SERVICES) + "</ul>"
         return (sec(f'<h2 id="cities" class="sec-title">Pick your city</h2><p class="sec-lead">Each city page lists at least {SITE["city_min_listings"]} checked companies, with local costs, permits and who owns the sewer line.</p>{self.city_list()}')
                 + sec(f'<h2 class="sec-title">How every listing is checked</h2><p class="sec-lead">A company is listed only if it passes all of these checks. Read the full method on <a href="/how-we-check-listings/">how we check listings</a>.</p>{steps_html}', "band-soft")
                 + sec(f'<h2 class="sec-title">Sewer line services, in plain words</h2><p class="sec-lead">Filter any city page by the service you need. Here is what each one means.</p>{svc_html}')
+                + sec(f'<h2 class="sec-title">What sewer line work looks like</h2><p class="sec-lead">Most repairs start with a camera inspection. '
+                      f'If the pipe has to be replaced the old way, the yard is opened along the line, as in these photos. '
+                      f'<a href="#svc-trenchless">Trenchless repair and pipe lining</a> avoid most of this digging.</p>'
+                      f'<div class="photo-duo">{photo("trench", caption="An open trench with new pipe on a gravel bed.")}'
+                      f'{photo("dug", caption="Old pipes exposed during a dig-and-replace repair.")}</div>')
                 + sec(f'<div class="split"><div><h2 class="sec-title">Which part of the sewer line is yours?</h2>'
                       f'<p>In most cities the homeowner owns the private sewer line from the house out toward the street, and the city owns the main under the street. '
                       f'Where the line splits, and who pays for the part under the sidewalk, differs from city to city. Each city page explains the local rule with a link to the city\'s own page.</p></div>'
                       f'<div>{owner_art("most cities")}</div></div>', "band-soft")
-                + sec(f'<div class="cta-band"><div><h2>Run a sewer company?</h2><p>Listings are free. Add, claim or correct your business at any time.</p></div>'
-                      f'<a class="btn btn-call" href="/add-your-business/">{icon("plus", 18)}<span>Add your business</span></a></div>'))
+                + sec(f'<div class="cta-band has-photo">{photo("pro", sizes="(max-width: 860px) 100vw, 360px", cls="photo cta-photo")}'
+                      f'<div><h2>Run a sewer company?</h2><p>Listings are free. Add, claim or correct your business at any time.</p>'
+                      f'<p><a class="btn btn-call" href="/add-your-business/">{icon("plus", 18)}<span>Add your business</span></a></p></div></div>'))
 
     def city_list(self):
         if self.live:
@@ -494,7 +502,9 @@ class Site:
                      f'<li><b>{ntr}</b><span>offer trenchless or lining</span></li><li><b>{n247}</b><span>say they work 24/7</span></li></ul>')
             panels = []
             if c.get("cost_range"):
-                panels.append(("dollar", f'What sewer line repair costs in {esc(c["city"])}', c["cost_range"], ""))
+                panels.append(("dollar", f'What sewer line repair costs in {esc(c["city"])}',
+                               photo("suburb", sizes="(max-width: 860px) 100vw, 560px", cls="photo panel-photo",
+                                     caption="Digging the yard is a big part of the cost of a sewer line job.") + c["cost_range"], ""))
             if c.get("permit_office"):
                 panels.append(("doc", f'Permits for sewer work in {esc(c["city"])}', c["permit_office"], ""))
             if c.get("lateral_owner"):

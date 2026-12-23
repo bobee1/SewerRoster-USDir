@@ -112,3 +112,27 @@ def owner_art(city):
 
 SKYLINE = ('<svg class="sky" aria-hidden="true" viewBox="0 0 120 40" width="120" height="40" fill="currentColor">'
            '<path d="M0 40V26h8v-8h6v8h6V12h10v28h4V20h8v-6h6v6h6V8h12v32h4V22h10v-8h4v8h6v18h6V28h8v12z"/></svg>')
+
+
+# Free photos from Pexels (pexels.com/license: free to use, no attribution required; we credit anyway).
+# Served from Pexels' own image CDN (images.pexels.com) with compression and sized variants.
+PHOTOS = {
+    "trench": (37627673, "D Goug", "drainage-pipe-installation-in-elk-grove-trench-37627673", 750, 421,
+               "New pipe laid on a gravel bed in an open trench, before the trench is filled"),
+    "suburb": (37627672, "D Goug", "construction-site-with-trenches-and-pipes-in-suburban-area-37627672", 750, 421,
+               "Long open trench with new pipe running toward a row of homes"),
+    "dug": (29274530, "Sergei Starostin", "urban-pipework-construction-site-close-up-29274530", 600, 400,
+            "Old pipes exposed in a dug-up section of ground during repair work"),
+    "pro": (8486972, "Kindel Media", "handywoman-holding-a-plumbers-wrench-8486972", 800, 600,
+            "Tradesperson in safety glasses, hard hat and hi-vis vest holding a pipe wrench"),
+}
+
+
+def photo(key, sizes="(max-width: 860px) 100vw, 50vw", cls="photo", caption=""):
+    pid, who, slug, w, h, alt = PHOTOS[key]
+    base = f"https://images.pexels.com/photos/{pid}/pexels-photo-{pid}.jpeg?auto=compress&cs=tinysrgb"
+    srcset = ", ".join(f"{base}&w={x} {x}w" for x in (480, 800, 1200))
+    cap = (f'{caption + " " if caption else ""}<span class="credit">Photo: '
+           f'<a href="https://www.pexels.com/photo/{slug}/" rel="nofollow noopener" target="_blank">{who}</a> on Pexels</span>')
+    return (f'<figure class="{cls}"><img src="{base}&w=800" srcset="{srcset}" sizes="{sizes}" width="{w}" height="{h}" '
+            f'alt="{alt}" loading="lazy" decoding="async"><figcaption>{cap}</figcaption></figure>')
