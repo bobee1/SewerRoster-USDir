@@ -92,3 +92,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 82 | 2026-12-23 | 12 | SEO check of all 169 pages and 47 source links | Done | No broken links or orphans; titles, year and rule text fixed (99054e9) |
 | 83 | 2026-12-23 | 12 | Redesign draft built on branch `redesign` with own SVG art, icons, cards, FAQ accordions, share image | Done | Preview at redesign.sewerroster.pages.dev; 0 issues; tests pass |
 | 84 | 2026-12-23 | 12 | STATUS.md and register updated; pushed | Done | Waiting for the owner's OK to merge the redesign |
+| 85 | 2026-12-23 | 13 | 4 free photos picked on Pexels; credited, alt text, lazy-loaded from images.pexels.com; CSP updated | Done | Build box can't download from Pexels |
+| 86 | 2026-12-23 | 13 | Phone menu button added | Done | Shows under 860px, no JavaScript |
+| 87 | 2026-12-23 | 13 | Redesign merged into main and checked live on sewerroster.pages.dev (desktop and phone) | Done | 169 pages, 0 issues; tests pass |
+| 88 | 2026-12-23 | 13 | STATUS.md and register updated; pushed | Done | Next: San Diego, Dallas or Seattle |

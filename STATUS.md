@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-23 (Step 12 — live preview checked, SEO fixes pushed; redesign waiting for the owner's OK)
+Last updated: 2026-12-23 (Step 13 — redesign with Pexels photos live on the preview; 7 cities, 169 pages)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,14 @@ Last updated: 2026-12-23 (Step 12 — live preview checked, SEO fixes pushed; re
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 13: redesign applied with Pexels photos (2026-12-23)
+- **The owner approved the redesign and asked for free Pexels photos.** Branch `redesign` merged into main (commit 6e34f98) and live on https://sewerroster.pages.dev/ (checked on desktop and phone).
+- **Photos (4, free Pexels licence, each credited with a link to its Pexels page):** D Goug "drainage pipe installation in a trench" (home), Sergei Starostin "urban pipework close-up" (home), D Goug "construction site with trenches and pipes in a suburban area" (cost panel on every city page), Kindel Media "worker holding a plumber's wrench" (home call-to-action). Each has its own alt text and caption.
+- **How they load:** the build machine cannot download from pexels.com, so the images are served from Pexels' own image server (images.pexels.com) with compression and 480/800/1200px sizes, `loading="lazy"`, width and height set. The site's security header (`_headers`, img-src) now allows images.pexels.com. If the owner wants the files in the repo instead, download them and drop them in `src/static/img/`.
+- **Phone menu:** a Menu button on screens under 860px opens the links (no JavaScript needed).
+- No photos on company pages, so a stock photo is never mistaken for that company's own work.
+- **Checks:** build 169 pages, 140 indexable, audit 0 issues (now also checks image alt text); tests pass.
 
 ## Done — Step 12: live preview check, SEO check and redesign draft (2026-12-23)
 - **Live preview** https://sewerroster.pages.dev/ checked on desktop and phone (home, city, company pages). Nothing was broken: CSS loads, links work, no overflow on phone. The real problem was the look: plain text, no images or illustrations.
@@ -144,6 +152,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 13 — apply the redesign:** if the owner approves the preview, merge branch `redesign` into main (one merge, Cloudflare redeploys). Optional: photos, phone menu button.
-**Then the next city:** San Diego (1,260 a month), Dallas (1,200, Texas rule ready) or Seattle (1,070).
+**Step 14 — next city:** San Diego (1,260 a month, California license check), Dallas (1,200, Texas rule already in place) or Seattle (1,070, Washington license check).
+**Owner's launch steps still open:** buy sewerroster.com/.us, add the custom domain in Cloudflare, Resend key for the forms (`docs/LAUNCH_SETUP.md`).
 Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23.
