@@ -5,7 +5,7 @@ Research only. Nothing on the site was changed. Raw exports are in
 
 - **Source:** Semrush API through the Semrush connector, US database, latest month. Volumes are US monthly averages over 12 months; KD is Semrush's Keyword Difficulty (0 to 100); CPC is the advertiser cost per click in USD.
 - **Account:** the trial account (linkbuilder.ltd@gmail.com). The connector reported 26,160 units after a 10-unit test call, matching the 26,170 the website showed at 10:28 UTC, so it draws on the same account.
-- **Units:** 26,170 at the start. First round 13,460 spent (cities 1,640; guides 8,800; rival directories 3,000; two single-keyword checks 20). Second round (sections 4 and 5) about 5,900 spent: the page-one checks were billed at 50 units a row, not 10, and the charge showed up late. Third round (section 6) 7,980 spent. 2,650 left.
+- **Units:** 26,170 at the start. First round 13,460 spent (cities 1,640; guides 8,800; rival directories 3,000; two single-keyword checks 20). Second round (sections 4 and 5) about 5,980 spent: the page-one checks were billed at 50 units a row, not 10, and the charge showed up late. Third round (section 6) 4,080 spent. 23,520 spent in all, 2,650 left.
 - **City phrasings:** the same two as the earlier "Sewer line repair city check" page ("sewer line repair [city]" and "sewer repair [city]"), plus "sewer line replacement [city]". "Near me" searches can't be split by city and are not included.
 
 ## 1. Cities: 50 more metros
