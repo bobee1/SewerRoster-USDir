@@ -1,0 +1,489 @@
+{
+  "city_key": "ga/atlanta",
+  "listings": [
+    {
+      "slug": "peach-plumbing-drain",
+      "name": "Peach Plumbing & Drain",
+      "area": "Defoor Ave NW, West Midtown",
+      "street_address": "1876 Defoor Ave NW Ste 7, Atlanta, GA 30318",
+      "website": "https://peachplumbingatlanta.com/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "GA MP210672",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 7am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Peach Plumbing & Drain is a residential plumbing company with its Atlanta office on Defoor Avenue in West Midtown and other offices in Decatur, Roswell and Sandy Springs. Its website lists sewer line repair and sewer line replacement among its services, names Atlanta as a service area, and gives weekday office hours. The company site lists Georgia master plumber license MP210672, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "atlanta-plumbing-drain",
+      "name": "Atlanta Plumbing & Drain",
+      "area": "Lenox Rd NE, Buckhead",
+      "street_address": "3500 Lenox Rd NE Ste 1500, Atlanta, GA 30326",
+      "website": "https://www.atlplumbingcompany.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP210258",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Atlanta Plumbing & Drain is a plumbing company with Atlanta offices on Lenox Road in Buckhead and on Hartsfield Centre Parkway near the airport. Its website lists sewer repair, sewer line replacement, sewer cleaning, cured-in-place pipe lining, hydro jetting and video inspection, and says it is available 24/7 for emergencies. The company site lists Georgia master plumber license MP210258, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "fix-flow-plumbing",
+      "name": "Fix & Flow Plumbing Co.",
+      "area": "Mayson St NE, Lindbergh",
+      "street_address": "1433 Mayson St NE, Atlanta, GA 30324",
+      "website": "https://www.fixandflow.co/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP209774",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Fix & Flow Plumbing Co. is an Atlanta plumbing company on Mayson Street near Lindbergh that serves Buckhead, Brookhaven, Decatur and Sandy Springs. Its website names sewer line and drain repair along with water heater work, and lists 24-hour service seven days a week. The company site lists Georgia master plumber license MP209774, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumb-works",
+      "name": "Plumb Works Inc.",
+      "area": "Chestnut Dr, northeast Atlanta (30340)",
+      "street_address": "3116 Chestnut Dr Ste 101, Atlanta, GA 30340",
+      "website": "https://www.plumbworksinc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "GA MP207915",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Plumb Works Inc. is a metro Atlanta plumbing company on Chestnut Drive that says it has served the area since 1989 and lists Atlanta among the areas it serves. Its website covers sewer line repair and replacement, trenchless sewer line replacement and sewer line camera inspections, plus emergency plumbing. The company site lists Georgia master plumber license MP207915, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-atlanta",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Atlanta)",
+      "area": "Northside Dr NW, Atlanta",
+      "street_address": "1465 Northside Dr NW #221, Atlanta, GA 30318",
+      "website": "https://www.rotorooter.com/atlanta/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP209666",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter runs its Atlanta branch from Northside Drive. Its Atlanta page lists sewer line cleaning, video camera inspection, sewer line repair and replacement by conventional or trenchless methods, and hydro jetting, and says the branch is open 24 hours a day, seven days a week. The company site lists Georgia master plumber license MP209666, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-atlanta",
+      "name": "Mr. Rooter Plumbing of Atlanta",
+      "area": "Bush St, Roswell (north of Atlanta)",
+      "street_address": "715 Bush St, Roswell, GA 30075",
+      "website": "https://www.mrrooteratlanta.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP210800",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Atlanta is the Atlanta-area office of the Mr. Rooter franchise, based on Bush Street in Roswell. Its website lists sewer repair, sewer line replacement, pipe lining, camera inspection, hydro jetting and main sewer line cleaning, names Atlanta as a service area and offers around-the-clock emergency service. The company site lists Georgia master plumber license MP210800, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "delta-plumbing",
+      "name": "Delta Plumbing (The Educated Plumber)",
+      "area": "Daniel Dr, Stockbridge (south of Atlanta)",
+      "street_address": "85 Daniel Dr, Stockbridge, GA 30281",
+      "website": "https://www.deltaplumbingatlanta.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP209550",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 for emergencies (company site)",
+      "phone": "",
+      "summary": "<p>Delta Plumbing, which calls itself The Educated Plumber, is based on Daniel Drive in Stockbridge and has its own Atlanta service page. Its website lists sewer line repair, sewer main repair and replacement using trenchless methods where possible, camera inspection and hydro jetting, and says it is open 24/7 for emergencies. The company site lists Georgia master plumber license MP209550, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jmj-plumbing",
+      "name": "JMJ Plumbing",
+      "area": "Northridge Dr, Acworth (northwest metro)",
+      "street_address": "212 Northridge Dr, Acworth, GA 30101",
+      "website": "https://jmjplumbing.com/sewer-line-repair-atlanta/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP210218",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "24/7 phone line (company site)",
+      "phone": "",
+      "summary": "<p>JMJ Plumbing is a plumbing company on Northridge Drive in Acworth that has an Atlanta sewer line repair page and serves north metro Atlanta. That page lists sewer line repair and replacement, trenchless repair, sewer camera inspection and hydro jetting, and points customers to a 24/7 line. The company site lists Georgia master plumber license MP210218, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "stars-and-pipes",
+      "name": "Stars and Pipes Plumbing Atlanta",
+      "area": "Beaver Ruin Rd, Lilburn (Gwinnett)",
+      "street_address": "625-A Beaver Ruin Rd Ste 5, Lilburn, GA 30047",
+      "website": "https://starsandpipesatl.com/",
+      "services": [
+        "repair",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP211014",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7, including holidays (company site)",
+      "phone": "",
+      "summary": "<p>Stars and Pipes Plumbing Atlanta is a veteran-owned plumbing company on Beaver Ruin Road in Lilburn that serves Gwinnett County and metro Atlanta, including Buckhead and Decatur. Its website lists sewer line repair and sewer line inspection, and says it offers emergency service 24/7, including holidays. The company site lists Georgia master plumber license MP211014, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "chen-plumbing",
+      "name": "Chen Plumbing",
+      "area": "Jimmy Carter Blvd, Norcross",
+      "street_address": "6399 Jimmy Carter Blvd Ste 100B, Norcross, GA 30071",
+      "website": "https://chenplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP208427",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 8am-6pm; emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Chen Plumbing is a plumbing company on Jimmy Carter Boulevard in Norcross that says it has served Atlanta homeowners since 1998. Its website lists sewer camera inspection, sewer line repair and installation, Orangeburg and clay sewer pipe replacement, hydro jetting and drain cleaning, with weekday office hours and 24/7 emergency service. The company site lists Georgia master plumber license MP208427, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "royal-flush-plumbing",
+      "name": "Royal Flush Plumbing (Decatur)",
+      "area": "Lawrenceville Hwy, Decatur",
+      "street_address": "2788 Lawrenceville Hwy, Decatur, GA 30033",
+      "website": "http://plumbatlanta.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP208118",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Royal Flush Plumbing is a metro Atlanta plumbing company with offices across the region, including one on Lawrenceville Highway in Decatur, and an Atlanta service area page. Its website lists sewer repair, sewer line replacement, video pipe inspection, hydro jetting and drain cleaning, and says it serves metro Atlanta 24/7. The company site lists Georgia master plumber license MP208118, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drip-doctor",
+      "name": "The Drip Doctor",
+      "area": "Shallowford Industrial Pkwy, east Cobb (Marietta)",
+      "street_address": "4355 Shallowford Industrial Pkwy Ste F, Marietta, GA 30066",
+      "website": "https://thedripdoctor.com/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP005999",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Emergency plumbing 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>The Drip Doctor is a plumbing company on Shallowford Industrial Parkway in east Cobb that lists Atlanta among the neighborhoods it serves. Its website names sewer line repair and replacement, sewer line inspections and hydro scrubbing of lines, and advertises 24/7 emergency plumbing. The company site lists Georgia master plumber license MP005999, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rs-andrews",
+      "name": "RS Andrews",
+      "area": "Scientific Dr, Peachtree Corners",
+      "street_address": "225 Scientific Dr NW, Peachtree Corners, GA 30092",
+      "website": "https://www.rsandrews.com/plumbing/sewer-lines/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "GA MP210186",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Office 8am-5pm; service 8am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>RS Andrews is a large heating, cooling and plumbing company on Scientific Drive in Peachtree Corners that serves greater Atlanta. Its sewer lines page lists spot and full sewer line repair, open-trench replacement, trenchless repair, pipe lining, pipe bursting, camera inspection and line locating, and hydro jetting before lining. The company site lists Georgia master plumber license MP210186, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "heads-plumbing",
+      "name": "Head's Plumbing Sales & Service",
+      "area": "Campbellton Rd SW, southwest Atlanta",
+      "street_address": "4381 Campbellton Rd SW, Atlanta, GA 30331",
+      "website": "https://headsplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "GA MP209549",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Mon-Fri 7am-7pm; Sat 8am-5pm; Sun emergencies only (company site)",
+      "phone": "",
+      "summary": "<p>Head's Plumbing Sales & Service is a family plumbing company on Campbellton Road in southwest Atlanta. Its website lists sewer line installation and replacement, emergency sewer line repair, sewer line maintenance, and sewer line inspection and testing. The site lists two master plumber licenses, MP209549 and MP003562, and Georgia's GOALS licensee search showed both as active, held in Atlanta, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "my-georgia-plumber",
+      "name": "My Georgia Plumber",
+      "area": "Hickory Springs Industrial Dr, Canton",
+      "street_address": "215 Hickory Springs Industrial Dr, Canton, GA 30115",
+      "website": "https://mygeorgiaplumber.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP209782",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Emergency service 24/7; office Mon-Fri 8:30am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>My Georgia Plumber is a women-owned plumbing and gas contractor on Hickory Springs Industrial Drive in Canton that lists Atlanta among its Fulton County service areas. Its sewer page names sewer line repair and replacement, trenchless replacement, video camera inspection, hydro jetting and sewer and drain cleaning, with emergency service 24/7. The company site lists Georgia master plumber license MP209782, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "apex-plumbing",
+      "name": "APEX Plumbing",
+      "area": "Fambrough Dr, Powder Springs",
+      "street_address": "4000 Fambrough Dr Ste 3, Powder Springs, GA 30127",
+      "website": "https://www.emergencyplumbersatlanta.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP210488",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Office Mon-Fri 8am-4:30pm; emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>APEX Plumbing is a plumbing company on Fambrough Drive in Powder Springs whose website lists Atlanta in its service area menu. The site names sewer line repair and installation, trenchless sewer repair and camera inspections, with weekday office hours and 24/7 emergency service. The company site lists Georgia master plumber license MP210488, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

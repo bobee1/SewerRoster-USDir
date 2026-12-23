@@ -64,3 +64,9 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 58 | 2026-12-23 | Research | Page one (Semrush US results, top 10) for the top 10 new cities | Done | `serp_top10_new_cities.csv`; Pittsburgh has no directory, Reddit or Facebook in 8 of 10 |
 | 59 | 2026-12-23 | Research | Four more phrasings for 30 cities (in [city], [city] first, with state, trenchless) | Done | `extra_phrasings_30_cities.csv`, `city_totals_30_cities.csv`; Houston and Dallas move up |
 | 60 | 2026-12-23 | Research | KEYWORD_RESEARCH.md sections 4 and 5; STATUS.md and register updated; committed and pushed | Done | 2,080 units spent, 10,630 left. No site pages changed |
+| 61 | 2026-12-23 | 9 | Owner picked Atlanta; about 60 Atlanta-area sewer companies found on maps and the web | Done | |
+| 62 | 2026-12-23 | 9 | Georgia license lookup: verify.sos.ga.gov human check blocked the cloud browser; owner connected Chrome; plumber licenses found on GOALS licensee search | Done | Georgia licenses master plumbers as individuals; rule recorded in STATUS.md |
+| 63 | 2026-12-23 | 9 | 23 MP numbers from company sites checked in GOALS: 20 active, 3 lapsed or inactive | Done | 16 companies pass all checks |
+| 64 | 2026-12-23 | 9 | `data/ga/atlanta.json` (16 listings), Atlanta city copy, Georgia state entry | Done | Atlanta not live until 20 listings |
+| 65 | 2026-12-23 | 9 | Build, audit, fixtures and form handler tests | PASS | 124 pages, 107 indexable, 0 issues |
+| 66 | 2026-12-23 | 9 | STATUS.md and register updated; committed and pushed | Done | Next: finish Atlanta (4 more), or Houston, San Diego or Dallas, or the preview check |

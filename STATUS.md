@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-23 (Research — Semrush keyword pull for 50 more cities, guides and rival directories; Step 8 Chicago before that)
+Last updated: 2026-12-23 (Step 9 — Atlanta listings and city copy, 16 of 20 checked so the page is not live yet; research and Step 8 Chicago before that)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,16 @@ Last updated: 2026-12-23 (Research — Semrush keyword pull for 50 more cities, 
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 9: Atlanta listings and city copy (2026-12-23) — partial
+- **Why Atlanta:** the owner picked it after Chicago (680 searches a month on the city check page).
+- **16 listings pass, so the Atlanta page is not live yet** (a city goes live at 20). The data, the Georgia state entry and the city copy are in place; the build lists Atlanta as "not live". In `data/ga/atlanta.json`: Peach Plumbing & Drain (MP210672), Atlanta Plumbing & Drain (MP210258), Fix & Flow (MP209774), Plumb Works (MP207915), Roto-Rooter Atlanta (MP209666), Mr. Rooter of Atlanta (MP210800), Delta Plumbing (MP209550), JMJ Plumbing (MP210218), Stars and Pipes (MP211014), Chen Plumbing (MP208427), Royal Flush Plumbing Decatur (MP208118), The Drip Doctor (MP005999), RS Andrews (MP210186), Head's Plumbing (MP209549 and MP003562), My Georgia Plumber (MP209782), APEX Plumbing (MP210488).
+- **License source for Georgia:** the old lookup at verify.sos.ga.gov now covers only securities, cemeteries and charities, and its human check blocked the cloud browser. Plumber licenses are on the Secretary of State's GOALS licensee search (goals.sos.ga.gov/GASOSOneStop/s/licensee-search, Profession: Master & Journeyman Plumbers). It was used through the owner's Chrome. It needs two fields, so search by profession plus license number.
+- **License rule for Georgia:** Georgia licenses master plumbers as people, not companies, so a company name search finds nothing. The rule is: the company's own website shows a Georgia master plumber number (MP...), and GOALS shows that number as an active master plumber license. Companies whose sites show no MP number cannot be checked and are left out for now.
+- **Address rule:** the street address on the website matches the map listing (as in Colorado, Arizona and Chicago). All 16 match.
+- **City copy** in `src/cities.json`: intro, cost (Angi Atlanta guide: $1,042 to $3,643, average $2,269, $50 to $300 per foot, $300 to $800 permits, $75 to $125 per inspection, clay soil adds 15% to 25%, trenching in clay $1,200 to $1,800 per 100 ft), lateral owner (Atlanta Watershed Management publishes the split for water lines only, so the copy points to its 24/7 line 404-546-0311; Fulton County's flyer says the owner pays to the property line), permits (City of Atlanta technical permits page and Office of Buildings, (404) 865-8550), 5 FAQs. Every fact has an in-text link to its source.
+- **Failed in this round** (about 45 checked): license shown on the site but not active in GOALS: Atlantis Plumbing (MP001787 lapsed), RooterPLUS (MP207808 inactive, MP207878 lapsed). No MP number on the website: Atlanta Sewer Pro, True Clean Jetting, SLAM Plumbing, Urgent Plumbing and Rooter, The Pipe Medic, Drain-O-Might, The Clog Dawg, NGI Trenchless, Atlanta Star, ACAPX, Zoom Drain North Atlanta, Morningside Plumbing, Benjamin Franklin (Marietta), Estes, Superior Plumbing, Water Savers, Halcomb, Plumb Doctor, Specialty Plumbing and Drain, Georgia Rooter, Progressive, Liberty, M. Cary & Daughters, Big Daddy (journeyman number only), Pipe Dreamz, John Jetter, 360 Plumbing, Relied Services, Gene's, Arrowhead, Plumbing & Waterproofing Unlimited, Rockdale (number not in MP format). Atlanta not named as a service area: Lanier Plumbing, Plumbers 4 Real, Keep Smiling, True Grit, TDS Trenchless, Plumber Pro Service, Plumb Ready, Xpress Drain, Plumbmasters of Atlanta. Address does not match the map: Repipe Specialists Atlanta (mailbox address). Septic only: Easy Clean Septic.
+- **Checks:** real build PASS 0 issues (124 pages, 107 indexable; 5 of 6 cities live); fixtures PASS; form handler PASS.
 
 ## Done — Research: Semrush keyword pull (2026-12-23)
 - **What:** research only, no site pages changed. Summary in [`docs/KEYWORD_RESEARCH.md`](docs/KEYWORD_RESEARCH.md); raw exports in `docs/research/semrush-2026-12-23/`.
@@ -109,6 +119,7 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 9 — preview check (still first choice):** once the owner has done steps 1 to 5 in `docs/LAUNCH_SETUP.md` and sends the `*.pages.dev` address, check every page type in a browser, the headers, redirects and sitemaps, and send one test of each form (with the owner's OK).
-**Or Step 9 — next city:** Atlanta is next on the city check page (680 searches a month, no ad cost shown), then Dallas (530) and Houston (500).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas and Chicago by 2027-03-23.
+**Step 10 — finish Atlanta:** find 4 or more Atlanta sewer companies whose sites show a Georgia MP number that GOALS shows active, then the page goes live. GOALS works only through the owner's Chrome, so this needs Chrome connected again.
+**Or Step 10 — next city:** with all six phrasings, the strongest unbuilt cities are Houston (1,270 a month), San Diego (1,260), Dallas (1,200) and Seattle (1,070) (`docs/KEYWORD_RESEARCH.md`).
+**Or the preview check:** once the owner has done steps 1 to 5 in `docs/LAUNCH_SETUP.md` and sends the `*.pages.dev` address.
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago and Atlanta by 2027-03-23.
