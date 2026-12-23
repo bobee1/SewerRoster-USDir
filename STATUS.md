@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-23 (Step 9 — Atlanta listings and city copy, 16 of 20 checked so the page is not live yet; research and Step 8 Chicago before that)
+Last updated: 2026-12-23 (Step 10 — Atlanta finished, 21 checked, page live; 6 cities live)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,12 @@ Last updated: 2026-12-23 (Step 9 — Atlanta listings and city copy, 16 of 20 ch
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 10: Atlanta finished (2026-12-23)
+- **21 listings pass and the Atlanta page is live** (whole site: 147 pages, 125 indexable; 6 of 6 cities live). Added to `data/ga/atlanta.json`: DaCosta Plumbing & Drain (MP210704), True Plumbing, Heating & Cooling (MP210510), Dalmatian Plumbing (MP210870), PV Heating, Cooling, Plumbing & Electrical (MP210000), Moncrief Heating & Air Conditioning (MP209933). Same rules as Step 9: MP number on the company site, active in GOALS (checked through the owner's Chrome), site address matches the map, Atlanta named in the service area.
+- Five Atlanta pages have too few named services for an indexable page (Peach, Fix & Flow, Stars and Pipes, The Drip Doctor, True Plumbing); they stay noindex but show on the city page.
+- **Failed in this round:** Saving Plumbing (MP209847 lapsed). Active license but no street address on the site to match: PlumbPros (MP209479), Mr. Plumber / Coolray (MP210107). Atlanta not named as its own service area: Reliable Heating & Air (MP210023 active; kept as a backup), Zippy, Aaron, Panther, Serv'All, FlowGood. License number only in a customer review: Batylin. No MP number on the site: Blue Skies, SMART Plumbing, Pike, Rooter King, American Rooter (MPR number), CJ, Good Ol' Boys, Shiraz, High Priority, New Era, Morris, Best Sewer & Drain, Plumbing Express.
+- **Checks:** real build PASS 0 issues (147 pages, 125 indexable); fixtures PASS; form handler PASS.
 
 ## Done — Step 9: Atlanta listings and city copy (2026-12-23) — partial
 - **Why Atlanta:** the owner picked it after Chicago (680 searches a month on the city check page).
@@ -120,7 +126,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 10 — finish Atlanta:** find 4 or more Atlanta sewer companies whose sites show a Georgia MP number that GOALS shows active, then the page goes live. GOALS works only through the owner's Chrome, so this needs Chrome connected again.
-**Or Step 10 — next city:** with all six phrasings, the strongest unbuilt cities are Houston (1,270 a month), San Diego (1,260), Dallas (1,200) and Seattle (1,070) (`docs/KEYWORD_RESEARCH.md`).
+**Step 11 — next city:** with all six phrasings, the strongest unbuilt cities are Houston (1,270 a month), San Diego (1,260), Dallas (1,200) and Seattle (1,070) (`docs/KEYWORD_RESEARCH.md`).
 **Or the preview check:** once the owner has done steps 1 to 5 in `docs/LAUNCH_SETUP.md` and sends the `*.pages.dev` address.
 Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago and Atlanta by 2027-03-23.

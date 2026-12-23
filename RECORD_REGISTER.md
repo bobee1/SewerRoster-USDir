@@ -74,3 +74,8 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 68 | 2026-12-23 | Research | Keyword workbook `docs/SewerRoster_keywords_2026-12-23.xlsx` (7 sheets) | Done | For use after the Semrush trial ends; no formulas |
 | 69 | 2026-12-23 | Research | Semrush project SewerRoster with Position Tracking (US, desktop) | Done | API add charges units per keyword; 100 added, gathering stuck at 0; Site Audit not run (site not live) |
 | 70 | 2026-12-23 | Research | KEYWORD_RESEARCH.md section 6, unit totals corrected; STATUS.md and register; committed and pushed | Done | Page-one checks were billed at 50 units a row; 2,650 units left |
+| 67 | 2026-12-23 | 10 | Owner picked finish Atlanta; about 30 more metro companies checked for MP numbers on their sites | Done | |
+| 68 | 2026-12-23 | 10 | 9 more MP numbers checked in GOALS through the owner's Chrome: 8 active, 1 lapsed | Done | 5 companies pass all checks |
+| 69 | 2026-12-23 | 10 | 5 listings added to `data/ga/atlanta.json` (21 total); Atlanta page live | Done | 5 thin pages stay noindex |
+| 70 | 2026-12-23 | 10 | Build, audit, fixtures and form handler tests | PASS | 147 pages, 125 indexable, 0 issues; 6 of 6 cities live |
+| 71 | 2026-12-23 | 10 | STATUS.md and register updated; committed and pushed | Done | Next: Houston, San Diego or Dallas, or the preview check |

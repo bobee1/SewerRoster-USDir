@@ -484,6 +484,154 @@
         "company website",
         "map listing"
       ]
+    },
+    {
+      "slug": "dacosta-plumbing-drain",
+      "name": "DaCosta Plumbing & Drain",
+      "area": "W Crogan St, Lawrenceville (Gwinnett)",
+      "street_address": "279 W Crogan St, Lawrenceville, GA 30046",
+      "website": "https://www.dacostasplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP210704",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "24/7 live answering (company site)",
+      "phone": "",
+      "summary": "<p>DaCosta Plumbing & Drain is a veteran-owned plumbing company on West Crogan Street in Lawrenceville that serves Gwinnett County and metro Atlanta. Its website lists sewer line repair, camera inspections, hydro jetting and drain clearing, with 24/7 live answering. The site lists master plumber license MP210704, and Georgia's GOALS licensee search showed it as active, held by a DaCosta, when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "true-plumbing",
+      "name": "True Plumbing, Heating & Cooling",
+      "area": "Pleasantdale Rd, Doraville",
+      "street_address": "2650 Pleasantdale Rd Ste 15, Doraville, GA 30340",
+      "website": "https://trueplumbingatl.com/",
+      "services": [
+        "repair",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP210510",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>True Plumbing, Heating & Cooling is a plumbing and heating company on Pleasantdale Road in Doraville that lists Atlanta among its service areas. Its website names sewer repair and installation and trenchless pipe repair, along with drain cleaning, and says it is open 24 hours a day, seven days a week. The company site lists Georgia master plumber license MP210510, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dalmatian-plumbing",
+      "name": "Dalmatian Plumbing",
+      "area": "Shiloh Rd NW, Kennesaw",
+      "street_address": "1050 Shiloh Rd NW #306, Kennesaw, GA 30144",
+      "website": "https://www.dalmatianplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP210870",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Dalmatian Plumbing is a plumbing company on Shiloh Road in Kennesaw that lists Atlanta in its areas served. Its website names sewer line repair, sewer line replacement and hydro jetting under its drain and sewer services, and says it operates 24/7 for emergencies. The company site lists Georgia master plumber license MP210870, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pv-heating-cooling-plumbing",
+      "name": "PV Heating, Cooling, Plumbing & Electrical",
+      "area": "Clearview Pkwy, northeast Atlanta (30340)",
+      "street_address": "3605 Clearview Pkwy, Atlanta, GA 30340",
+      "website": "https://pvhvac.com/sewer-line-replacement",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP210000",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Call or text 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>PV Heating, Cooling, Plumbing & Electrical is a home services company on Clearview Parkway in northeast Atlanta. Its Atlanta sewer page lists sewer repair and replacement, trenchless methods, cured-in-place relining, camera inspection, hydro jetting, camera-guided line clearing and spot repair, and says customers can call or text 24/7. The company site lists Georgia master plumber license MP210000, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "moncrief-heating-air",
+      "name": "Moncrief Heating & Air Conditioning",
+      "area": "Chattahoochee Ave NW, west Midtown",
+      "street_address": "935 Chattahoochee Ave NW Ste A, Atlanta, GA 30318",
+      "website": "https://www.moncriefair.com/sewer/replacement",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "GA MP209933",
+        "status": "active",
+        "checked": "2026-12-23"
+      },
+      "hours": "Call or text 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Moncrief Heating & Air Conditioning is an Atlanta home services company on Chattahoochee Avenue with a second office in Alpharetta, and it now also does plumbing. Its sewer replacement page lists sewer repair, sewer line installation and trenchless or traditional sewer line replacement, and says customers can call or text 24/7. The company site lists Georgia master plumber license MP209933, and Georgia's GOALS licensee search showed that license as an active non-restricted master plumber license when we checked.</p>",
+      "last_checked": "2026-12-23",
+      "sources": [
+        "Georgia Secretary of State GOALS licensee search",
+        "company website",
+        "map listing"
+      ]
     }
   ]
 }
