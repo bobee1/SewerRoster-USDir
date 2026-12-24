@@ -47,13 +47,19 @@
 (function () {
   var root = document.documentElement;
   var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var finder = document.querySelector('[data-finder]');
-  if (finder) {
+  document.querySelectorAll('[data-finder]').forEach(function (finder) {
     var sel = finder.querySelector('select');
     var go = function (e) { if (e) e.preventDefault(); if (sel.value) location.href = sel.value; };
     finder.addEventListener('submit', go);
     sel.addEventListener('change', go);
-  }
+  });
+  var onScroll = function () {
+    var y = window.scrollY || 0;
+    root.classList.toggle('scrolled', y > 8);
+    root.classList.toggle('far', y > 900);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
   if (!('IntersectionObserver' in window) || still) return;
   root.classList.add('js');
   var vh = window.innerHeight;

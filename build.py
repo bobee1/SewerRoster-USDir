@@ -317,6 +317,8 @@ class Site:
 {hero or ""}
 {body}
 </main>
+{"" if path == "/" else self.pre_footer()}
+<a class="to-top" href="#main" aria-label="Back to top">{icon("backup", 20)}</a>
 <footer class="site-footer">
   <div class="wrap f-grid">
     <div class="f-brand"><img src="/img/logo-reversed.svg" width="176" height="36" alt="{BRAND}">
@@ -477,7 +479,10 @@ class Site:
                  f'<li><b>100%</b><span>license checked</span></li>'
                  f'<li><b data-count="{SITE["recheck_days"]}">{SITE["recheck_days"]}</b><span>day recheck cycle</span></li></ul>')
         extra = (f'{self.finder()}<ul class="quick-cities" aria-label="Cities"><li class="qc-label">Popular:</li>{chips}</ul>{stats}')
-        return (head(f'<p class="eyebrow">{icon("badge", 18)}Sewer line repair directory</p><h1>{esc(h1)}</h1>', lead=lead, extra=extra,
+        h1_html = esc(h1).replace("checked", '<span class="hl">checked</span>', 1)
+        art = (f'<div class="glass-card"><p class="gc-label">{icon("house", 18)}Your sewer line, house to street</p>{HERO_ART}'
+               f'<ul class="gc-pills"><li>{icon("camera", 16)}Camera first</li><li>{icon("trenchless", 16)}Trenchless options</li><li>{icon("shield", 16)}Licensed pros</li></ul></div>')
+        return (head(f'<p class="eyebrow">{icon("badge", 18)}Sewer line repair directory</p><h1>{h1_html}</h1>', lead=lead, extra=extra, art=art,
                      cls="hero-home", bg=bg_img(HOME_BG, eager=True), bg_credit=credit(HOME_BG))
                 + f'<div class="wrap trust-wrap">{self.trust_strip()}</div>')
 
@@ -505,6 +510,14 @@ class Site:
                 + sec(f'<div class="cta-band has-photo rv">{photo("pro", cls="photo cta-photo", crop=(400, 320))}'
                       f'<div><p class="eyebrow eyebrow-light">For sewer companies</p><h2>Run a sewer company?</h2><p>Listings are free. Add, claim or correct your business at any time.</p>'
                       f'<p><a class="btn btn-call" href="/add-your-business/">{icon("plus", 18)}<span>Add your business</span></a></p></div></div>'))
+
+    def pre_footer(self):
+        if not self.live:
+            return ""
+        chips = "".join(f'<li><a href="{cpath(c)}">{esc(c["city"])}</a></li>' for c, _, _ in sorted(self.live, key=lambda v: v[0]["city"]))
+        return (f'<section class="pre-foot"><div class="wrap pf-grid"><div><p class="eyebrow eyebrow-light">{icon("search", 16)}Find a checked sewer pro</p>'
+                f'<h2>Pick your city and compare licensed companies</h2></div><div>{self.finder()}'
+                f'<ul class="quick-cities" aria-label="Cities">{chips}</ul></div></div></section>')
 
     def finder(self):
         opts = "".join(f'<option value="{cpath(c)}">{esc(city_label(c))}</option>' for c, _, _ in sorted(self.live, key=lambda v: v[0]["city"]))
