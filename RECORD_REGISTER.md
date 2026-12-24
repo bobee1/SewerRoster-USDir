@@ -96,3 +96,8 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 86 | 2026-12-23 | 13 | Phone menu button added | Done | Shows under 860px, no JavaScript |
 | 87 | 2026-12-23 | 13 | Redesign merged into main and checked live on sewerroster.pages.dev (desktop and phone) | Done | 169 pages, 0 issues; tests pass |
 | 88 | 2026-12-23 | 13 | STATUS.md and register updated; pushed | Done | Next: San Diego, Dallas or Seattle |
+| 89 | 2026-12-24 | 14 | Owner asked for a more designed, less text-heavy site | Noted | Next city on hold |
+| 90 | 2026-12-24 | 14 | Design v2 built on branch redesign-v2 (photo heroes, finder, city photo cards, warning signs, repair options, cost charts, new fonts) | Preview | redesign-v2.sewerroster.pages.dev |
+| 91 | 2026-12-24 | 14 | 8 more Pexels photos (7 cities, home hero), credited | Done | Hotlinked from images.pexels.com |
+| 92 | 2026-12-24 | 14 | Preview checked on desktop and phone; screenshots sent | Done | 169 pages, 0 issues |
+| 93 | 2026-12-24 | 14 | Waiting for owner: apply design v2 or ask for changes | Open |  |
