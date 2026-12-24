@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-23 (Step 13 — redesign with Pexels photos live on the preview; 7 cities, 169 pages)
+Last updated: 2026-12-24 (Step 14 — bolder design v2 on a preview branch, waiting for the owner's OK)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,16 @@ Last updated: 2026-12-23 (Step 13 — redesign with Pexels photos live on the pr
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 14: design v2 on a preview (2026-12-24)
+- **The owner said the Step 13 design was still too plain and text-heavy.** A bolder design is built on branch `redesign-v2`, preview https://redesign-v2.sewerroster.pages.dev/ (main and sewerroster.pages.dev are unchanged until the owner says to apply it).
+- **Home:** full-width photo hero with a city finder, quick city buttons and count-up stats; floating trust card; city cards with real city photos; "Signs your sewer line needs work" cards; "Repair options, side by side" cards with a digging meter; a cost chart for all 7 cities (Angi figures, linked); a 5-step "how we check" timeline; photo collage with the ownership diagram.
+- **City pages:** city photo hero, stat tiles, sticky section menu, "how these listings were picked" checklist, new listing cards (colored initials, license badge, service chips), low/average/high cost meter, permit and ownership cards, warning signs, repair options, FAQ accordion, nearby city cards.
+- **Company pages:** city photo hero with a big initial badge, quick fact tiles, service tiles, listing facts, "Questions to ask before you hire" card.
+- **Photos (Pexels, credited on the page):** Houston Tanya G 29781715, Denver Noel Aph 16108565, Phoenix Nicole Seidl 32371656, Las Vegas Prime Cinematics 2036432, Chicago, Atlanta and Indianapolis Kelly 26821665 / 33133738 / 9317443, home hero Chris The Island 34873755. Served from Pexels' image server, cropped to size.
+- **Fonts:** Plus Jakarta Sans (headings) and Inter (text), self-hosted in `src/static/fonts/` (SIL Open Font License, license files included).
+- New city data: `cost_bar` (low, high, average, source) in `src/cities.json` for the cost visuals.
+- Checks: 169 pages, 0 issues; tests pass. Scroll animations switch off for people who turn off motion.
 
 ## Done — Step 13: redesign applied with Pexels photos (2026-12-23)
 - **The owner approved the redesign and asked for free Pexels photos.** Branch `redesign` merged into main (commit 6e34f98) and live on https://sewerroster.pages.dev/ (checked on desktop and phone).
@@ -152,6 +162,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 14 — next city:** San Diego (1,260 a month, California license check), Dallas (1,200, Texas rule already in place) or Seattle (1,070, Washington license check).
-**Owner's launch steps still open:** buy sewerroster.com/.us, add the custom domain in Cloudflare, Resend key for the forms (`docs/LAUNCH_SETUP.md`).
+**Step 15:** the owner reviews https://redesign-v2.sewerroster.pages.dev/ and either says apply it (merge `redesign-v2` into main) or asks for changes. After that: next city (San Diego, Dallas or Seattle).
+**Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
 Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23.
