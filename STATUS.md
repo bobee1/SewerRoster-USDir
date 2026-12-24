@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-24 (Step 14 — design v2 and polish pass live on sewerroster.pages.dev)
+Last updated: 2026-12-24 (Step 15 — San Diego live; design v2 is the live design)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -23,6 +23,16 @@ Last updated: 2026-12-24 (Step 14 — design v2 and polish pass live on sewerros
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
 
+## Done — Step 15: San Diego listings and city copy (2026-12-24)
+- **21 checked companies**, page live at https://sewerroster.pages.dev/ca/san-diego/ (192 pages in all, 162 indexable). Owner picked San Diego after the polish pass was undone.
+- **California rule:** state law requires contractors to show their license number in ads and on their website, so every listing shows its number on its own site, and that number is current and active on the CSLB license check (https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx) with a C-36 plumbing, C-34 pipeline or A general engineering class. Name and street address match the map listing.
+- **Left out on purpose:** E-Drains (CSLB shows pending disciplinary action), Rooter Hero and Elite Rooter (CSLB complaint disclosure), Roto-Rooter San Diego (pending citation on the license its site shows), Pipe Dream Plumbers (B-2 remodeling license only), and companies whose site shows no license number (Mr. Rooter, ARS, John Padilla, HomePro, Plumbing Plus, Zoom Drain North County, Coastal Rooter, All Time, A-1, Lifetime). The owner can say whether complaint-disclosure companies should be listed.
+- **Thin page (noindex):** Cable Pipe & Leak Detection (camera and jetting only).
+- **City copy sources:** City of San Diego sewer plumbing page (owner maintains the lateral; repairs between house and property line; breaks past the line go to the city's sewer emergency line), Development Services plumbing permit page (simple no-plan permit for sewer piping repairs), the city's sewer lateral rules PDF, HomeGuide San Diego costs ($150 to $3,800 repair; $50 to $250 per foot, $2,000 to $10,000 for 40 feet), Angi national guide for the cost meter ($1,388 / $3,319 / $5,323, no Angi San Diego guide found).
+- **Photo:** San Diego skyline, Athena Sandrini, Pexels 2962004.
+- **License check dates** are the dates of the CSLB records read (2026-10-12 to 2026-12-24), all inside the 90-day window.
+- Checks: audit PASS 0 issues (192 pages); tests pass.
+
 ## Done — Step 14: design v2 on a preview (2026-12-24)
 - **The owner said the Step 13 design was still too plain and text-heavy.** A bolder design was built on branch `redesign-v2` and previewed; the owner said "Apply it" (2026-12-24 05:05Z), so it is merged into main and live on https://sewerroster.pages.dev/.
 - **Home:** full-width photo hero with a city finder, quick city buttons and count-up stats; floating trust card; city cards with real city photos; "Signs your sewer line needs work" cards; "Repair options, side by side" cards with a digging meter; a cost chart for all 7 cities (Angi figures, linked); a 5-step "how we check" timeline; photo collage with the ownership diagram.
@@ -33,7 +43,7 @@ Last updated: 2026-12-24 (Step 14 — design v2 and polish pass live on sewerros
 - New city data: `cost_bar` (low, high, average, source) in `src/cities.json` for the cost visuals.
 - Checks: 169 pages, 0 issues; tests pass. Scroll animations switch off for people who turn off motion.
 
-- **Polish pass (owner: "Make it more beautiful and polished"):** on branch `polish`, preview https://polish.sewerroster.pages.dev/. Adds a glass card with the sewer line drawing beside the home headline, an amber highlight on "checked", city cards centered in rows with a light sweep on hover, colored icons on the warning-sign cards, glass step cards, tilted photo collage, header shadow on scroll, a "Find a checked sewer pro" city finder above the footer on every page but home, and a back-to-top button. The owner said "Apply it" (05:12Z); merged into main and live.
+- **Polish pass (owner: "Make it more beautiful and polished"):** on branch `polish`, preview https://polish.sewerroster.pages.dev/. Adds a glass card with the sewer line drawing beside the home headline, an amber highlight on "checked", city cards centered in rows with a light sweep on hover, colored icons on the warning-sign cards, glass step cards, tilted photo collage, header shadow on scroll, a "Find a checked sewer pro" city finder above the footer on every page but home, and a back-to-top button. The owner said "Apply it" (05:12Z); merged into main and live. **Then undone (05:15Z):** the owner asked for the previous version, so design v2 (5dee76d) is live again (commit 76766cf). The polish stays on branch `polish`.
 
 ## Done — Step 13: redesign applied with Pexels photos (2026-12-23)
 - **The owner approved the redesign and asked for free Pexels photos.** Branch `redesign` merged into main (commit 6e34f98) and live on https://sewerroster.pages.dev/ (checked on desktop and phone).
@@ -164,6 +174,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 15 — next city:** San Diego (1,260 a month, California license check), Dallas (1,200, Texas check already in place) or Seattle (1,070, Washington license check). New city pages get the design v2 layout automatically; each new city needs a Pexels city photo and `cost_bar` figures.
+**Step 16 — next city:** Dallas (about 1,200 searches a month, Texas check already in place) or Seattle (about 1,070, Washington license check). Each new city needs a Pexels city photo and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23.
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24.

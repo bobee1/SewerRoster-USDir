@@ -5,5 +5,6 @@
   "nv": {"name": "Nevada", "abbr": "NV", "license_board": "Nevada State Contractors Board", "license_board_url": ""},
   "il": {"name": "Illinois", "abbr": "IL", "license_board": "City of Chicago Department of Buildings", "license_board_url": "", "license_check": "the City of Chicago Department of Buildings list of licensed plumbing contractors, since Chicago licenses its own plumbing contractors"},
   "ga": {"name": "Georgia", "abbr": "GA", "license_board": "Georgia Division of Master and Journeyman Plumbers", "license_board_url": "", "license_check": "the Georgia Secretary of State GOALS licensee search, since Georgia licenses master plumbers as individuals"},
-  "tx": {"name": "Texas", "abbr": "TX", "license_board": "Texas State Board of Plumbing Examiners", "license_board_url": "", "license_check": "the Texas State Board of Plumbing Examiners list of Responsible Master Plumbers, which shows each license's status and company name"}
+  "tx": {"name": "Texas", "abbr": "TX", "license_board": "Texas State Board of Plumbing Examiners", "license_board_url": "", "license_check": "the Texas State Board of Plumbing Examiners list of Responsible Master Plumbers, which shows each license's status and company name"},
+  "ca": {"name": "California", "abbr": "CA", "license_board": "Contractors State License Board", "license_board_url": "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx", "license_check": "the California Contractors State License Board (CSLB) license check, which shows each license's status, classification and business name"}
 }

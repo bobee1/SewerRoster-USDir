@@ -306,5 +306,49 @@
       "source": "Angi's Houston guide",
       "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/tx/houston"
     }
+  },
+  {
+    "key": "ca/san-diego",
+    "state": "ca",
+    "slug": "san-diego",
+    "city": "San Diego",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>California law requires a contractor to show its state license number in its ads and on its website, so every company below shows its number on its own site, and that number came up as current and active in the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">California Contractors State License Board (CSLB) license check</a> with a plumbing (C-36), pipeline (C-34) or general engineering (A) classification. Each one lists sewer work on its website and names San Diego or San Diego neighborhoods in its service area. Some are based in El Cajon, Santee, Chula Vista, Poway, Escondido or Carlsbad and drive in. We left out companies whose CSLB record showed a pending disciplinary action or complaint disclosure when we checked. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>HomeGuide's <a href=\"https://www.homeguide.com/ca/san-diego/sewer-line-repair/\" rel=\"noopener\">San Diego sewer line repair guide</a> puts a sewer line replacement at $50 to $250 per linear foot, or $2,000 to $10,000 for a 40-foot line, and a repair at $150 to $3,800 depending on the method. Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> (2026 data) gives an average of $3,319, a normal range of $1,388 to $5,323 and $100 to $500 for a camera inspection. Older San Diego neighborhoods often have clay or cast iron laterals, so ask each company what its written quote includes and whether the price assumes trenchless work or digging.</p>",
+    "lateral_owner": "<p>The City of San Diego's <a href=\"https://sandiego.gov/mwwd/general/plumbing\" rel=\"noopener\">sewer plumbing page</a> says the sewer lateral connects your home to the city's main and that the property owner is responsible for maintaining it. The homeowner must repair the part of the pipe between the house and the property line. If the break is beyond the property line, the page tells you to call the city's sewer emergency line, which investigates within 24 hours. Before you pay for a dig in the street, ask your plumber to camera the line and show you where the problem is.</p>",
+    "permit_office": "<p>The City of San Diego Development Services Department's <a href=\"https://sandiego.gov/development-services/permits/plumbing-permit\" rel=\"noopener\">plumbing permit page</a> says a permit is required to alter, add or replace any part of a plumbing system. Water or sewer piping repairs can go on a simple no-plan permit through the online permitting portal, which homeowners, property owners and licensed contractors can pull, and an inspection is scheduled once the permit is issued. Larger jobs, and work on historic properties, need a plan permit. A new or rebuilt lateral in the street also follows the city's <a href=\"https://www.sandiego.gov/sites/default/files/legacy/mwwd/pdf/sewerlaterals.pdf\" rel=\"noopener\">sewer lateral rules</a>. Ask your contractor to pull the permit, and check its license on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer lateral at a San Diego home?",
+        "a": "The property owner maintains the lateral and must repair the part between the house and the property line. Breaks beyond the property line go to the city's sewer emergency line (<a href=\"https://sandiego.gov/mwwd/general/plumbing\" rel=\"noopener\">City of San Diego</a>)."
+      },
+      {
+        "q": "How do I check a contractor's license in California?",
+        "a": "Search the license number, business name or personnel name on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a>. It shows whether the license is active, its classifications and any complaint disclosure."
+      },
+      {
+        "q": "Does a California contractor have to show its license number?",
+        "a": "Yes. California contractors must show their license number in ads and on their website, so a company that hides it is worth asking about before you hire it."
+      },
+      {
+        "q": "What does sewer line repair cost in San Diego?",
+        "a": "HomeGuide's San Diego guide puts a repair at $150 to $3,800 and a replacement at $50 to $250 per foot, or $2,000 to $10,000 for 40 feet (<a href=\"https://www.homeguide.com/ca/san-diego/sewer-line-repair/\" rel=\"noopener\">HomeGuide</a>). Get two or three written quotes."
+      },
+      {
+        "q": "Does sewer work in San Diego need a permit?",
+        "a": "Yes. A plumbing permit is required to alter, add or replace any part of a plumbing system, and sewer piping repairs can use a simple no-plan permit (<a href=\"https://sandiego.gov/development-services/permits/plumbing-permit\" rel=\"noopener\">San Diego Development Services</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 15 (2026-12-24): 21 listings pass all checks. Licenses checked on the CSLB license check (status, classification, business name, complaint disclosure); license checked dates are the dates of the CSLB records read, all within 90 days. Left out: E-Drains (pending disciplinary action), Rooter Hero and Elite Rooter (complaint disclosure), Roto-Rooter (pending citation), Pipe Dream (B-2 only); big brands with no license number on their own site (Mr. Rooter, ARS, John Padilla, HomePro, Plumbing Plus, Zoom Drain) also left out.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

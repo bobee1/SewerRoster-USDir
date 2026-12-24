@@ -1,0 +1,665 @@
+{
+  "city_key": "ca/san-diego",
+  "listings": [
+    {
+      "slug": "bill-howe-plumbing",
+      "name": "Bill Howe Plumbing, Heating & Air, Restoration & Flood Services",
+      "area": "Sky Park Ct, Kearny Mesa",
+      "street_address": "9210 Sky Park Ct, San Diego, CA 92123",
+      "website": "https://www.billhowe.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 488413",
+        "status": "active",
+        "checked": "2026-11-18"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Bill Howe Plumbing is a San Diego plumbing, heating and restoration company on Sky Park Court, with a second office in Poway. Its trenchless sewer page lists sewer line repair and traditional replacement, sewer lining, epoxy pipe lining, sewer camera inspection, hydro jetting and main line clearing, and says it is available 24/7. The CSLB showed license 488413 as current and active under Bill Howe Plumbing Inc, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "almco-plumbing-drain-services",
+      "name": "Almco Plumbing & Drain Services San Diego",
+      "area": "Ronson Ct, Kearny Mesa",
+      "street_address": "4828 Ronson Ct Unit A, San Diego, CA 92111",
+      "website": "https://almcoplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1045495",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Almco Plumbing & Drain Services is a San Diego plumbing company on Ronson Court in Kearny Mesa that says it has worked since 2001. Its website lists sewer line repair, trenchless sewer repair, cast iron and clay sewer pipe replacement, epoxy and cured-in-place pipe lining, pipe bursting, camera inspection, hydro jetting and drain cleaning. The CSLB showed license 1045495 as current and active under Almco Plumbing Inc, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "easy-flow-sewer-drain-cleaning",
+      "name": "Easy Flow Sewer & Drain Cleaning San Diego",
+      "area": "Mission Gorge Rd, Grantville",
+      "street_address": "6910 Mission Gorge Rd, San Diego, CA 92120",
+      "website": "https://trenchlessrehab.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 960845",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Easy Flow is a sewer and drain company on Mission Gorge Road that works under the name Easy Flow Trenchless Sewer and Drain Services on its website. The site lists sewer repair and replacement, trenchless relining, cured-in-place pipe lining, pipe bursting, sewer camera inspection, hydro jetting and vacuum truck sewer cleaning. The CSLB showed license 960845 as current and active under Easy Flow LLC, with general engineering (A) and pipeline (C-34) classifications, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewer-contractor-911",
+      "name": "Sewer Contractor 911",
+      "area": "Federal Blvd, Encanto",
+      "street_address": "6067 Federal Blvd, San Diego, CA 92114",
+      "website": "https://www.sewercontractor911.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1023065",
+        "status": "active",
+        "checked": "2026-11-10"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Sewer Contractor 911 is a sewer company on Federal Boulevard in southeast San Diego, and its website says it is part of Michael's Valley Plumbing Service Pros. The site lists sewer repair, sewer installation and replacement, trenchless sewer work, hydro jetting and sewer cleaning across San Diego County, and says it is open 24 hours. The CSLB showed license 1023065 as current and active under Michael's Valley Plumbing Services Pros Inc, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "team-rooter-plumbing-san-diego",
+      "name": "Team Rooter Plumbing of San Diego",
+      "area": "Ronson Ct, Kearny Mesa",
+      "street_address": "4888 Ronson Ct Unit A, San Diego, CA 92111",
+      "website": "https://www.teamrooter.com/san-diego-plumbing",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1028818",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Team Rooter Plumbing of San Diego is the San Diego branch of Team Rooter, on Ronson Court in Kearny Mesa. Its San Diego page lists trenchless sewer repair and replacement, main sewer line repair and replacement, sewer in-liners, sewer camera inspections and hydro jetting, and offers 24/7 emergency plumbing. The CSLB showed license 1028818 as current and active under Team Rooter Inc, with plumbing (C-36), sanitation system (C-42) and general engineering (A) classifications, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "perry-plumbing-pipelining",
+      "name": "Perry Plumbing & Pipelining",
+      "area": "Cordell Ct, El Cajon (east of San Diego)",
+      "street_address": "1955 Cordell Ct Ste 104, El Cajon, CA 92020",
+      "website": "https://perryplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 571032",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Perry Plumbing & Pipelining is an El Cajon plumbing company that says it has served the San Diego area since 1977 and focuses on trenchless pipelining. Its website lists trenchless pipelining with epoxy lining, sewer camera inspection, large diameter sewer inspection, pipe repair and drain cleaning, and says it is available 24/7. The CSLB showed license 571032 as current and active under V & H Perry Inc, doing business as Perry Plumbing & Pipelining, with general engineering (A) and plumbing (C-36) classifications, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "arrow-plumbing-drain-services",
+      "name": "Arrow Plumbing and Drain Services Inc.",
+      "area": "Pacific Hwy, Morena",
+      "street_address": "4941 Pacific Hwy Building 1, San Diego, CA 92110",
+      "website": "https://arrowplumbingservice.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1034724",
+        "status": "active",
+        "checked": "2026-12-22"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Arrow Plumbing and Drain Services is a San Diego plumbing company on Pacific Highway near Morena. Its website lists sewer line repair and replacement, trenchless sewer repair and replacement, trenchless and cured-in-place pipe lining, camera inspection and hydro jetting, and says it offers 24/7 service. The CSLB showed license 1034724 as current and active under Arrow Plumbing and Drain Services Inc, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "core-plumbing",
+      "name": "Core Plumbing",
+      "area": "Opportunity Rd, Kearny Mesa",
+      "street_address": "7292 Opportunity Rd Ste B, San Diego, CA 92111",
+      "website": "https://coreplumbingsd.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 866264",
+        "status": "active",
+        "checked": "2026-10-23"
+      },
+      "hours": "24 hours, Monday to Sunday (company site)",
+      "phone": "",
+      "summary": "<p>Core Plumbing is a San Diego plumbing company on Opportunity Road in Kearny Mesa. Its website covers sewer line repair and replacement, compares trenchless repair with full excavation in its sewer questions, and lists drain jetting, with hours of 24 hours a day, Monday to Sunday. The CSLB showed license 866264 as current and active under Wayne Calvin Enterprises Inc, doing business as Core Plumbing, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ascend-plumbing-san-diego",
+      "name": "Ascend Plumbing - San Diego CA",
+      "area": "Garnet Ave, Pacific Beach",
+      "street_address": "1031 Garnet Ave, San Diego, CA 92109",
+      "website": "https://ascendplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1066861",
+        "status": "active",
+        "checked": "2026-12-14"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Ascend Plumbing is a plumbing company on Garnet Avenue in Pacific Beach that says it started in 2020. Its website lists sewer line repair and replacement, trenchless sewer repair, epoxy pipe lining, sewer camera inspection, hydro jetting and drain cleaning, and says it offers 24/7 service. The CSLB showed license 1066861 as current and active under Ascend Plumbing Inc, with plumbing (C-36) and heating and air conditioning (C-20) classifications, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "solid-plumbing-drains",
+      "name": "Solid Plumbing & Drains Inc",
+      "area": "Main St, Chula Vista (south of San Diego)",
+      "street_address": "2240 Main St #4, Chula Vista, CA 91911",
+      "website": "https://solidplumbingdrains.com/san-diego-county/chula-vista/",
+      "services": [
+        "repair",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1056718",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Solid Plumbing & Drains is a plumbing company with offices in Chula Vista and El Cajon that names San Diego among its service areas. Its Chula Vista page lists sewer repair, sewer pipe lining, pipe bursting, sewer camera inspection, hydro jetting and tree root work, and says it is open 24 hours a day, 7 days a week. The CSLB showed license 1056718 as current and active under Solid Plumbing & Drains Inc, with plumbing (C-36) and general building (B) classifications, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "modern-pipe-solutions",
+      "name": "Modern Pipe Solutions, Inc.",
+      "area": "Enterprise St, Escondido (north of San Diego)",
+      "street_address": "300 Enterprise St Ste N, Escondido, CA 92029",
+      "website": "http://www.modernpipesolutions.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1097946",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Modern Pipe Solutions is an Escondido company that focuses on pipe lining and says it serves San Diego and Orange County. Its website lists drain and sewer pipe lining, trenchless pipe lining, pipe and sewer camera inspection, hydro jetting, sewer cleaning, storm drain lining and trenchless pipe repair. The CSLB showed license 1097946 as current and active under Modern Pipe Solutions Inc, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "craftsman-plumbing",
+      "name": "Craftsman Plumbing",
+      "area": "State Pl, Escondido (north of San Diego)",
+      "street_address": "101 State Pl Ste N, Escondido, CA 92029",
+      "website": "https://craftsmansd.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1132302",
+        "status": "active",
+        "checked": "2026-10-22"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Craftsman Plumbing is a plumbing company on State Place in Escondido that names San Diego in its service area. Its website lists sewer repairs, sewer line replacement and installation, sewer line maintenance, trenchless pipe bursting, sewer camera inspections and hydro jetting. The CSLB showed license 1132302 as current and active under Craftsman Group Inc, with general building (B) and plumbing (C-36) classifications, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pacific-standard-plumbing",
+      "name": "Pacific Standard Plumbing",
+      "area": "Magnolia Ave, Santee (east of San Diego)",
+      "street_address": "8400 Magnolia Ave Ste G, Santee, CA 92071",
+      "website": "https://thepacstandard.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1115983",
+        "status": "active",
+        "checked": "2026-12-01"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Pacific Standard Plumbing is a plumbing company on Magnolia Avenue in Santee whose service area includes San Diego and downtown San Diego. Its website lists sewer line repair and replacement, video camera inspections, hydro jet drain cleaning and drain cleaning, and says it is available 24/7. The CSLB showed license 1115983 as current and active under The Pacific Standard LLC, with plumbing (C-36) and general building (B) classifications, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "speedi-rooter-sewer-drain",
+      "name": "Speedi Rooter Sewer & Drain",
+      "area": "Trousdale Dr, Chula Vista (south of San Diego)",
+      "street_address": "320 Trousdale Dr Ste M, Chula Vista, CA 91910",
+      "website": "http://speedirooter.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1070911",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24 hours, Monday to Saturday (company site)",
+      "phone": "",
+      "summary": "<p>Speedi Rooter Sewer & Drain is a sewer and drain company on Trousdale Drive in Chula Vista that says it serves central San Diego and San Diego County. Its website lists sewer repairs, sewer and camera inspections, hydro jetting and main line drain cleaning, with 24-hour availability Monday to Saturday. The CSLB showed license 1070911 as current and active under Speedi Rooter Sewer & Drain, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cable-pipe-leak-detection",
+      "name": "Cable Pipe & Leak Detection",
+      "area": "N 2nd St, El Cajon (east of San Diego)",
+      "street_address": "1483 N 2nd St Suite 201, El Cajon, CA 92021",
+      "website": "https://cpldetection.com/",
+      "services": [
+        "camera",
+        "jetting"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 860181",
+        "status": "active",
+        "checked": "2026-10-12"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Cable Pipe & Leak Detection is an El Cajon company that says it has worked since 1976 and focuses on finding leaks and inspecting pipes. Its website lists video sewer inspection, drain and sewer inspection and hydro jetting, names San Diego as a primary location and says it offers 24/7 emergency service. It is a good first call to find a problem before you pay for a repair. The CSLB showed license 860181 as current and active under Cable Pipe & Leak Detection Inc, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pure-pro-plumbing",
+      "name": "Pure Pro Plumbing",
+      "area": "Palomar Airport Rd, Carlsbad (north of San Diego)",
+      "street_address": "2011 Palomar Airport Rd Ste 101, Carlsbad, CA 92011",
+      "website": "https://pureproplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1144105",
+        "status": "active",
+        "checked": "2026-11-08"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Pure Pro Plumbing is a plumbing company on Palomar Airport Road in Carlsbad with a second office in the Rancho Bernardo area of San Diego. Its website lists sewer line repair, trenchless sewer lining, sewer camera inspection, hydro jetting and drain cleaning, names San Diego as a service area and says it is open 24 hours. The CSLB showed license 1144105 as current and active under D&A Construction Pros, doing business as Pure Pro Plumbing, with general building (B) and plumbing (C-36) classifications, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "discount-plumbing-san-diego",
+      "name": "Discount Plumbing San Diego",
+      "area": "Camino Del Rio N, Mission Valley",
+      "street_address": "2535 Camino Del Rio N, San Diego, CA 92108",
+      "website": "https://www.discountplumbingsandiego.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1144424",
+        "status": "active",
+        "checked": "2026-12-02"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Discount Plumbing San Diego is a plumbing company on Camino Del Rio North in Mission Valley that lists Clairemont, North Park and Pacific Beach among its service areas. Its website lists sewer line repair and replacement, trenchless pipelining, sewer camera inspections, hydro jetting and drain cleaning, and says it is open 24 hours. The CSLB showed license 1144424 as current and active under Discount Plumbing Rooter SD LLC, with general engineering (A) and plumbing (C-36) classifications, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbtech",
+      "name": "PlumbTech",
+      "area": "New Jersey St, University Heights",
+      "street_address": "4466 New Jersey St, San Diego, CA 92116",
+      "website": "https://plumbtechpros.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1148732",
+        "status": "active",
+        "checked": "2026-12-18"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>PlumbTech is a San Diego plumbing company on New Jersey Street in University Heights that brands its website as PlumbTechPros. The site lists trenchless sewer lining and repair, trenchless sewer bursting to replace a line, sewer line root removal and descaling, hydro jetting and waste line camera inspection, and advertises 24/7 emergency service. The CSLB showed license 1148732 as current and active under PlumbTech LLC, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "exodus-plumbing",
+      "name": "Exodus Plumbing, Inc",
+      "area": "Clairemont Mesa Blvd, Clairemont",
+      "street_address": "3553 Clairemont Mesa Blvd, San Diego, CA 92117",
+      "website": "https://www.exodusplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1053377",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "7 AM to 7 PM, Monday to Sunday (company site)",
+      "phone": "",
+      "summary": "<p>Exodus Plumbing is a San Diego plumbing company on Clairemont Mesa Boulevard that says it has worked since 2019. Its website lists sewer camera inspection, sewer line repair, trenchless sewers, pipelining, pipe bursting, hydro jetting and drain cleaning, with hours of 7 AM to 7 PM, Monday to Sunday. The CSLB showed license 1053377 as current and active under Exodus Plumbing Inc, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "black-mountain-plumbing",
+      "name": "Black Mountain Plumbing",
+      "area": "Hibert St, Scripps Ranch",
+      "street_address": "9909 Hibert St Ste E, San Diego, CA 92131",
+      "website": "https://blackmountainplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 782799",
+        "status": "active",
+        "checked": "2026-10-16"
+      },
+      "hours": "On call 24/7; office Monday to Friday, 8 AM to 4 PM (company site)",
+      "phone": "",
+      "summary": "<p>Black Mountain Plumbing is a San Diego plumbing company on Hibert Street in Scripps Ranch that says it has worked since 1993. Its website lists sewer line repair, sewer line replacement and drain and sewer cleaning, and says it is on call around the clock, with an office open on weekdays. The CSLB showed license 782799 as current and active under Black Mountain Plumbing Inc, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "trustworthy-plumbing",
+      "name": "Trustworthy Plumbing",
+      "area": "Clairemont Mesa Blvd, Clairemont",
+      "street_address": "3952 Clairemont Mesa Blvd Ste D, San Diego, CA 92117",
+      "website": "http://trustworthyplumbingsd.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1075084",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Trustworthy Plumbing is a San Diego plumbing company on Clairemont Mesa Boulevard that says its team has more than 30 years of experience. Its website lists sewer line repair and replacement, trenchless sewer replacement and sewer camera inspection, and says it offers 24/7 service, with emergencies only on Thanksgiving and Christmas. The CSLB showed license 1075084 as current and active under Trustworthy Plumbing Inc, with a plumbing (C-36) classification, when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

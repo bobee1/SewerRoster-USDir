@@ -105,3 +105,8 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 95 | 2026-12-24 | 14 | Polish pass built on branch polish (hero drawing card, headline highlight, centered city cards, color accents, footer city finder, back-to-top) | Preview | polish.sewerroster.pages.dev |
 | 96 | 2026-12-24 | 14 | Waiting for owner: apply the polish pass or ask for changes | Closed | Owner said apply it |
 | 97 | 2026-12-24 | 14 | Polish pass merged into main and live on sewerroster.pages.dev | Done | Next: San Diego, Dallas or Seattle |
+| 98 | 2026-12-24 | 14 | Polish pass undone at the owner's request; design v2 (5dee76d) back live (commit 76766cf) | Done | Polish kept on branch polish |
+| 99 | 2026-12-24 | 15 | Owner picked San Diego as the next city | Closed | |
+| 100 | 2026-12-24 | 15 | California license check set up: CSLB license check (status, class, business name, complaint disclosure) | Done | Rule: license number shown on the company's own site |
+| 101 | 2026-12-24 | 15 | San Diego: 21 companies checked and listed; city copy from City of San Diego, Development Services, HomeGuide and Angi | Done | Live at /ca/san-diego/ |
+| 102 | 2026-12-24 | 15 | Left out: E-Drains (pending discipline), Rooter Hero, Elite Rooter (complaint disclosure), Roto-Rooter (pending citation), Pipe Dream (B-2 only) | Open | Owner to say whether complaint-disclosure companies may be listed |

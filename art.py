@@ -170,6 +170,7 @@ CITY_PHOTOS = {
     "nv/las-vegas": (2036432, "Prime Cinematics", "three-gray-concrete-buildings-2036432", "Las Vegas skyline at dusk with mountains behind"),
     "il/chicago": (26821665, "Kelly", "chicago-skyline-26821665", "Chicago skyline reflected in calm water under a clear sky"),
     "ga/atlanta": (33133738, "Kelly", "aerial-view-of-atlanta-skyline-on-a-sunny-day-33133738", "Aerial view of the Atlanta skyline on a sunny day"),
+    "ca/san-diego": (2962004, "Athena Sandrini", "white-boat-on-body-of-water-near-buildings-2962004", "San Diego skyline and waterfront with boats under a clear blue sky"),
     "in/indianapolis": (9317443, "Kelly", "aerial-view-of-a-metropolitan-area-9317443", "Aerial view of the Indianapolis skyline at sunset"),
 }
 HOME_BG = (34873755, "Chris The Island", "aerial-view-of-residential-neighborhood-in-arizona-34873755",
