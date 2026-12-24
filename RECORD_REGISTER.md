@@ -124,3 +124,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 114 | 2026-12-24 | 19 | Owner picked Sacramento as the next city | Closed | |
 | 115 | 2026-12-24 | 19 | Every Sacramento license read live on the CSLB detail page; stored copies can be stale (Rapid First showed active in a copy but is canceled) | Done | Read CSLB live for California cities |
 | 116 | 2026-12-24 | 19 | Sacramento: 21 companies checked and listed; city copy from SacSewer, City of Sacramento, Sacramento County and Angi | Done | Live at /ca/sacramento/ |
+| 117 | 2026-12-24 | 20 | Owner picked Los Angeles as the next city | Closed | |
+| 118 | 2026-12-24 | 20 | Every Los Angeles license read live on the CSLB detail page; C-42 (sanitation system) accepted alongside C-36 and A | Done | Sewer Pros (pending discipline) and Rapid Plumbing (no such license) left out |
+| 119 | 2026-12-24 | 20 | Los Angeles: 20 companies checked and listed; city copy from LA Sanitation, Bureau of Engineering and Angi | Done | Live at /ca/los-angeles/ |

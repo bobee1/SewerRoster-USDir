@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-24 (Step 19 — Sacramento live; 12 cities)
+Last updated: 2026-12-24 (Step 20 — Los Angeles live; 13 cities)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,16 @@ Last updated: 2026-12-24 (Step 19 — Sacramento live; 12 cities)
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 20: Los Angeles listings and city copy (2026-12-24)
+- **20 checked companies**, page at https://sewerroster.pages.dev/ca/los-angeles/ (301 pages in all, 258 indexable). Owner picked Los Angeles.
+- **California rule (as San Diego and Sacramento):** each company shows its CSLB license number on its own website, and the CSLB license detail page, read live in the cloud browser on 2026-12-24 for all 20, showed it as current and active with no complaint disclosure or discipline. Each lists sewer or drain work and names Los Angeles or an LA neighborhood in its service area. Name and street address match the map listing.
+- **Rule extension:** C-42 (sanitation system, a sewer-specific class) is now accepted alongside C-36 and A. The Sewer Company holds C-42 only.
+- **Left out:** Sewer Pros (CSLB 889571 pending disciplinary action, licensed under another business name), Rapid Plumbing (CSLB number does not exist), Detox Hydro Jet and Greg's Sewer & Drains (Los Angeles not named; Detox has no street address), DX Plumbing (mailbox address), LA Sewer Inspectors and Sewer Scope Pros (inspection only, no address), A1 Sewer Solutions (PO box), and brands with no license number on their own site (Sewer Heroes, John's Plumbing, Gary's Rooter, ACR Trenchless, L.A. Hydro-Jet, Maverick Drains, Down Under Drainage, Lev Plumbing, Bernie's, SFV Emergency Drain Pros, GM Plumbing).
+- **Thin pages (noindex, under 3 services):** S-Tier Plumbing, Curtis Plumbing.
+- **City copy sources:** LASAN sewer system page (owner responsible for the whole private lateral, building to the middle of the street; over 6,700 miles of public sewer; licensed plumber on private property, city permit under the street), LASAN sewer lateral repair rebate (up to $2,500, first come first served, needs invoice, CCTV video and report, final signed permit), Bureau of Engineering S-permit guide (S-permit to repair a house connection lateral; only a bonded sewer contractor in the public right of way), Angi national guide for costs and the cost meter ($1,388 / $3,319 / $5,323). LADBS named without a link (its plumbing permit page did not say anything about sewer work).
+- **Photo:** downtown Los Angeles skyline at sunset, Simon Steiner, Pexels 28738232.
+- Checks: audit PASS 0 issues (301 pages); tests pass.
 
 ## Done — Step 19: Sacramento listings and city copy (2026-12-24)
 - **21 checked companies**, page at https://sewerroster.pages.dev/ca/sacramento/ (280 pages in all, 239 indexable). Owner picked Sacramento.
@@ -213,6 +223,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 20 — next city:** Los Angeles (about 700 searches a month across phrasings, same CSLB check, works in the cloud browser), San Antonio (about 780, Texas plumbing board list, needs the owner's Chrome) or Charlotte (about 690, North Carolina plumbing board). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
+**Step 21 — next city:** San Antonio (about 780 searches a month across phrasings, Texas plumbing board list, needs the owner's Chrome as for Houston and Dallas), Charlotte (about 690, North Carolina plumbing board) or another California city with the same CSLB check (for example San Jose). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland and Sacramento by 2027-03-24 (all Sacramento CSLB records read 2026-12-24).
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24).

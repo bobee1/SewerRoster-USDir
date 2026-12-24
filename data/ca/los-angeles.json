@@ -1,0 +1,639 @@
+{
+  "city_key": "ca/los-angeles",
+  "listings": [
+    {
+      "slug": "the-sewer-company",
+      "name": "The Sewer Company",
+      "area": "Miller Alley, Pasadena",
+      "street_address": "21 Miller Alley, Pasadena, CA 91103",
+      "website": "https://thesewerco.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1104718",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri, open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>The Sewer Company is a sewer specialist based in Pasadena that says it works for homeowners across the Los Angeles area. Its website lists sewer line repair and replacement, trenchless pipe bursting, pipe lining, sewer camera inspection, hydro jetting and drain cleaning. The CSLB showed license 1104718 as current and active under Foothill Drain Cleaning Inc, doing business as The Sewer Company, with a sanitation system (C-42) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "trenchless-sewer-plumbing",
+      "name": "Trenchless Sewer Plumbing",
+      "area": "Loleta Ave, Eagle Rock",
+      "street_address": "5003 Loleta Ave, Los Angeles, CA 90041",
+      "website": "https://losangelestrenchlesssewer.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1153851",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Trenchless Sewer Plumbing is a sewer company on Loleta Avenue in Eagle Rock, Los Angeles, whose team says it has more than 30 years in the trade. Its website lists sewer line repair and replacement, trenchless pipe bursting, pipe lining, sewer camera inspection and hydro jetting, with service around the clock. The CSLB showed license 1153851 as current and active under Trenchless Sewer Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "gr-plumbing",
+      "name": "GR Plumbing",
+      "area": "Hyperion Ave, Silver Lake",
+      "street_address": "1233 Hyperion Ave, Los Angeles, CA 90029",
+      "website": "https://gr-plumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1047716",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>GR Plumbing is a plumbing and sewer company on Hyperion Avenue in Silver Lake, Los Angeles, that says it has more than 30 years of experience. Its website lists sewer line repair and replacement, trenchless sewer work, pipe bursting, pipe lining, camera inspection, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 1047716 as current and active under GR Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "father-son-hydro-jetting",
+      "name": "Father & Son Hydro-Jetting",
+      "area": "Wolfskill St, San Fernando",
+      "street_address": "666 Wolfskill St, San Fernando, CA 91340",
+      "website": "https://fshydrojet.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1136208",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Father & Son Hydro-Jetting is a family sewer and drain company in San Fernando, north of the Valley, that says it has decades of experience and serves Los Angeles and beyond. Its website lists hydro jetting, drain cleaning, sewer camera inspection, trenchless sewer replacement, pipe lining, pipe bursting and sewer repair. The CSLB showed license 1136208 as current and active under Father & Son Hydro-Jetting Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "team-rooter",
+      "name": "Team Rooter",
+      "area": "Luddington St, Sun Valley",
+      "street_address": "11400 Luddington St Unit A, Sun Valley, CA 91352",
+      "website": "https://teamrooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1028818",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Team Rooter is a sewer and drain company on Luddington Street in Sun Valley, in the San Fernando Valley part of Los Angeles. Its website lists sewer line repair and replacement, trenchless sewer work, pipe lining, sewer camera inspection, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 1028818 as current and active under Team Rooter Inc, with a plumbing (C-36), sanitation system (C-42) and general engineering (A) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "new-pro-plumbing",
+      "name": "New Pro Plumbing",
+      "area": "W Washington Blvd, Del Rey",
+      "street_address": "13101 W Washington Blvd Ste 427, Los Angeles, CA 90066",
+      "website": "https://newproplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1162857",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>New Pro Plumbing is a family-owned plumbing company on West Washington Boulevard in West Los Angeles that says it has worked in the area since 2010. Its website lists sewer line repair and replacement, trenchless sewer work, pipe lining, pipe bursting, camera inspection, drain cleaning and hydro jetting, with emergency service around the clock. The CSLB showed license 1162857 as current and active under New Pro Plumbing LLC, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "american-drain-works",
+      "name": "American Drain Works & Plumbing",
+      "area": "Washington Blvd, Mar Vista",
+      "street_address": "11319 Washington Blvd Ste A, Los Angeles, CA 90066",
+      "website": "https://americandrainworks.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 966253",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (map listing)",
+      "phone": "",
+      "summary": "<p>American Drain Works & Plumbing is a woman-owned plumbing company on Washington Boulevard in West Los Angeles that says it has been in business since 2004 and is a City of Los Angeles bonded sewer contractor. Its website lists sewer line repair and replacement, trenchless sewer work, camera inspection, hydro jetting and cleanout work. The CSLB showed license 966253 as current and active under American Drain Works & Plumbing Company, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "red-lilly-plumbing",
+      "name": "Red Lilly Plumbing",
+      "area": "Beverly Blvd, Echo Park",
+      "street_address": "1647 Beverly Blvd, Los Angeles, CA 90026",
+      "website": "https://redlillyplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 218270",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Sat 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Red Lilly Plumbing is a plumbing company on Beverly Boulevard near Echo Park in Los Angeles that says it has served the city since 1924. Its website lists sewer line repair and replacement, trenchless sewer work, sewer inspection with a camera, hydro jetting and drain cleaning. The CSLB showed license 218270 as current and active under Red Lilly Plumbing Inc, with a plumbing (C-36), heating and air conditioning (C-20), general engineering (A) and general building (B) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hn-harris-plumbing",
+      "name": "H N Harris Plumbing",
+      "area": "E Olympic Blvd, East Los Angeles",
+      "street_address": "4700 E Olympic Blvd, Los Angeles, CA 90022",
+      "website": "https://323plumber.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "bursting",
+        "lining",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 922844",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 7am-5pm, Sat 8am-12pm (company site)",
+      "phone": "",
+      "summary": "<p>H N Harris Plumbing is a plumbing company on East Olympic Boulevard in East Los Angeles that says it has been in business since 1956. Its website lists sewer line repair and replacement, pipe bursting, pipe lining, hydro jetting and drain cleaning, with weekday and Saturday morning hours. The CSLB showed license 922844 as current and active under H N Harris Plumbing Inc, with a plumbing (C-36), electrical (C-10) and general building (B) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "s-tier-plumbing",
+      "name": "S-Tier Plumbing",
+      "area": "W 135th St, Hawthorne",
+      "street_address": "4763 W 135th St, Hawthorne, CA 90250",
+      "website": "https://s-tierplumbing.com/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1150145",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>S-Tier Plumbing is a plumbing company on West 135th Street in Hawthorne, in the South Bay, that names West Los Angeles in its service area. Its website lists sewer line repair and sewer line replacement, along with general plumbing work, with service around the clock. The CSLB showed license 1150145 as current and active under S-Tier Plumbing LLC, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumber-2-the-rescue",
+      "name": "Plumber 2 The Rescue",
+      "area": "Huron Ave, Culver City",
+      "street_address": "3871 Huron Ave, Culver City, CA 90232",
+      "website": "https://plumber2rescue.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1046081",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 8am-5pm, Sat-Sun 9am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Plumber 2 The Rescue is a plumbing company on Huron Avenue in Culver City that says it has more than 20 years of experience and serves Los Angeles. Its website lists drain cleaning, sewer camera inspection and hydro jetting, with hours seven days a week. The CSLB showed license 1046081 as current and active under the sole owner's name, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "alpha-rooter",
+      "name": "Alpha Rooter",
+      "area": "Greenbush Ave, North Hollywood",
+      "street_address": "7367 Greenbush Ave, North Hollywood, CA 91605",
+      "website": "https://alpharooter.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 874454",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Alpha Rooter is a drain and plumbing company on Greenbush Avenue in North Hollywood that says it covers all of Los Angeles. Its website lists sewer camera inspection, hydro jetting, drain cleaning and drain line repair, with service around the clock. The CSLB showed license 874454 as current and active under Alpha Plumbing & Rooter Inc, doing business as Alpha Rooter, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "new-flow-plumbing",
+      "name": "New Flow Plumbing",
+      "area": "Katherine Ave, Van Nuys",
+      "street_address": "6718 Katherine Ave, Van Nuys, CA 91405",
+      "website": "https://newflowplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 974766",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>New Flow Plumbing is a plumbing and rooter company on Katherine Avenue in Van Nuys that says it has been in business since 2003 and serves Los Angeles. Its website lists sewer line repair and replacement, trenchless pipe lining and pipe bursting, camera inspection, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 974766 as current and active under New Flow Plumbing and Rooter Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bbc-rooter-plumbing",
+      "name": "BBC Rooter and Plumbing",
+      "area": "Yolanda Ave, Northridge",
+      "street_address": "8635 Yolanda Ave #6, Northridge, CA 91324",
+      "website": "https://bbcrooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 720343",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Office 6am-6pm daily, 24/7 emergency phone (company site)",
+      "phone": "",
+      "summary": "<p>BBC Rooter and Plumbing is a sewer and plumbing company on Yolanda Avenue in Northridge that says it has 35 years of experience in the Los Angeles area. Its website lists sewer line repair and replacement, trenchless sewer work, pipe lining, pipe bursting, camera inspection, hydro jetting and drain cleaning. The CSLB showed license 720343 as current and active under BBC Rooter and Plumbing, with a general building (B), plumbing (C-36) and sanitation system (C-42) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "curtis-plumbing",
+      "name": "Curtis Plumbing",
+      "area": "Topanga Canyon Blvd, Woodland Hills",
+      "street_address": "5104 Topanga Canyon Blvd, Woodland Hills, CA 91364",
+      "website": "https://curtisplumbingsince1939.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 383946",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Curtis Plumbing is a plumbing company on Topanga Canyon Boulevard in Woodland Hills that says it has served Los Angeles and Ventura counties since 1939. Its website lists sewer inspection with a camera and drain cleaning, along with general plumbing, and offers emergency service around the clock. The CSLB showed license 383946 as current and active under Marva Enterprises Inc, doing business as Curtis Plumbing, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "camco-rooter",
+      "name": "Camco Rooter",
+      "area": "W 13th St, San Pedro",
+      "street_address": "249 W 13th St, San Pedro, CA 90731",
+      "website": "https://camcorooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1035527",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Camco Rooter is a sewer and drain company on West 13th Street in San Pedro that says it was founded in 2018 and serves the surrounding Los Angeles County area. Its website lists sewer line repair and replacement, trenchless pipe bursting, camera inspection, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 1035527 as current and active under Camco Rooter, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ez-plumbing-rooter",
+      "name": "EZ Plumbing & Rooter",
+      "area": "Burbank Blvd, North Hollywood",
+      "street_address": "11478 Burbank Blvd, North Hollywood, CA 91601",
+      "website": "https://ez-plumbing.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 583868",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>EZ Plumbing & Rooter is a plumbing company on Burbank Boulevard in North Hollywood that says it has been in business since 1989 and serves Los Angeles. Its website lists sewer line repair, hydro jetting and drain cleaning, along with general plumbing, with service around the clock. The CSLB showed license 583868 as current and active under E Z Plumbing and Rooter Inc, with a general building (B) and plumbing (C-36) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "oscars-plumbing-rooter",
+      "name": "Oscar's Plumbing & Rooter",
+      "area": "Magnolia Blvd, North Hollywood",
+      "street_address": "10659 Magnolia Blvd, North Hollywood, CA 91601",
+      "website": "https://oscarsplumbingandrooter.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1126182",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Oscar's Plumbing & Rooter is a plumbing and rooter company on Magnolia Boulevard in North Hollywood that says it dates back to 1979 and serves Hollywood and North Los Angeles. Its website lists sewer repair, drain cleaning, hydro jetting and sewer camera inspection, with service around the clock. The CSLB showed license 1126182 as current and active under Andersen Commercial Plumbing LLC, doing business as Oscar's Plumbing & Rooter, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drain-force-plumbing",
+      "name": "Drain Force Plumbing",
+      "area": "Pacific Coast Hwy, Harbor City",
+      "street_address": "1676 Pacific Coast Hwy, Harbor City, CA 90710",
+      "website": "https://drainforceplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1022967",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Sat 6am-6pm (map listing), 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Drain Force Plumbing is a sewer and drain company on Pacific Coast Highway in Harbor City, Los Angeles, that says it has more than 15 years of experience and serves San Pedro. Its website lists sewer line repair and replacement, trenchless sewer work, camera inspection, hydro jetting and drain cleaning. The CSLB showed license 1022967 as current and active under Drain Force Plumbing, with a plumbing (C-36) and sanitation system (C-42) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tonys-plumbing",
+      "name": "Tony's Plumbing",
+      "area": "Vermont Ave, Harbor City",
+      "street_address": "25039 Vermont Ave, Harbor City, CA 90710",
+      "website": "https://tonysplumbingpro.com/",
+      "services": [
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 685559",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Tony's Plumbing is a plumbing company on Vermont Avenue in Harbor City, Los Angeles, that says it has been in business since 1994 and serves Harbor City and San Pedro. Its website lists sewer line replacement, trenchless sewer work, hydro jetting and drain cleaning, with weekday hours. The CSLB showed license 685559 as current and active under Tony's Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

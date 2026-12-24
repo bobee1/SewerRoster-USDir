@@ -526,5 +526,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "ca/los-angeles",
+    "state": "ca",
+    "slug": "los-angeles",
+    "city": "Los Angeles",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>California law requires a contractor to show its state license number in its ads and on its website, so every company below shows its number on its own site, and that number came up as current and active in the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">California Contractors State License Board (CSLB) license check</a> on the day we checked. Each one lists sewer or drain work on its website and serves Los Angeles. Many are in city neighborhoods such as Eagle Rock, Silver Lake, Echo Park, Sun Valley, North Hollywood, Van Nuys, Northridge, Woodland Hills, San Pedro and Harbor City, and a few are in Pasadena, San Fernando, Culver City or Hawthorne and drive in. We left out companies whose CSLB record showed pending disciplinary action or a license number that does not exist. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> (2026 data) gives an average of $3,319, a normal range of $1,388 to $5,323 and $100 to $500 for a camera inspection. In Los Angeles the lower part of the lateral runs out to the middle of the street, and that part needs a city permit and a bonded sewer contractor, which can add to the price. Ask each company whether its written quote covers the street section, the permits and any trenchless work. A city rebate can help with the cost (see below).</p>",
+    "lateral_owner": "<p>LA Sanitation and Environment (LASAN) runs more than 6,700 miles of public sewer pipe. Its <a href=\"https://sanitation.lacity.gov/programs/managing-and-protecting-las-underground-sewer-system\" rel=\"noopener\">sewer system page</a> says property owners are responsible for maintaining and repairing their entire private sewer lateral. That covers the upper part from the building to the property line and the lower part from the property line to the middle of the street, and the page says lateral repairs cannot be paid for by the city's sewer ratepayers. LASAN's <a href=\"https://sanitation.lacity.gov/services/sewer-lateral-repair-rebate\" rel=\"noopener\">sewer lateral repair rebate</a> offers up to $2,500 to property owners who pay the city's sewer service charge, first come, first served until each year's funds run out. You need the contractor's invoice, the camera video and report, and the final signed city permit, so check with LASAN before work starts.</p>",
+    "permit_office": "<p>The LASAN page says a licensed plumber can repair the part of the lateral on private property, which is permitted and inspected by the Los Angeles Department of Building and Safety (LADBS). Work under the sidewalk or street needs a sewer permit from the Bureau of Engineering. Its <a href=\"https://engpermitmanual.lacity.org/sewer-s-permits/permit-overview/1-s-permit-purpose-definition\" rel=\"noopener\">S-permit guide</a> says an S-permit is needed to repair a damaged house connection lateral and that only an approved bonded sewer contractor can get one for work in the public right of way. Pasadena, Culver City, Hawthorne and San Fernando have their own building departments. Ask your contractor which permits the job needs, and check its license on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer lateral at a Los Angeles home?",
+        "a": "LASAN says the property owner is responsible for the whole private lateral, from the building out to the middle of the street (<a href=\"https://sanitation.lacity.gov/programs/managing-and-protecting-las-underground-sewer-system\" rel=\"noopener\">LA Sanitation</a>)."
+      },
+      {
+        "q": "Is there help paying for a sewer lateral repair in Los Angeles?",
+        "a": "LASAN offers a rebate of up to $2,500 for a lateral repair by a licensed and bonded sewer contractor, while each year's funds last (<a href=\"https://sanitation.lacity.gov/services/sewer-lateral-repair-rebate\" rel=\"noopener\">LASAN sewer lateral repair rebate</a>)."
+      },
+      {
+        "q": "Do I need a permit to fix my sewer line in Los Angeles?",
+        "a": "Yes. Work on private property is permitted by LADBS, and work under the street or sidewalk needs a Bureau of Engineering S-permit pulled by a bonded sewer contractor (<a href=\"https://engpermitmanual.lacity.org/sewer-s-permits/permit-overview/1-s-permit-purpose-definition\" rel=\"noopener\">Bureau of Engineering</a>)."
+      },
+      {
+        "q": "How do I check a contractor's license in California?",
+        "a": "Search the license number, business name or personnel name on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a>. It shows whether the license is active, its classifications and any complaint disclosure."
+      },
+      {
+        "q": "What does sewer line replacement cost in Los Angeles?",
+        "a": "Angi's national guide gives an average of $3,319 and a normal range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). Get two or three written quotes, and ask whether the street section is included."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 20 (2026-12-24): 20 listings; every license read live on the CSLB license detail page on 2026-12-24 (current and active, no complaint disclosure or discipline shown). C-42 (sanitation system) accepted alongside C-36 and A for this city (The Sewer Company holds C-42 only). Left out: Sewer Pros (pending disciplinary action, licensed under another name), Rapid Plumbing (license number does not exist), and brands with no license number on their own site; see STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
