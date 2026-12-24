@@ -19,6 +19,7 @@ import argparse
 import datetime as dt
 import html
 import json
+import zlib
 import re
 import shutil
 import sys
@@ -371,7 +372,7 @@ class Site:
         name = f'<a href="{bpath(city, x)}">{esc(x["name"])}</a>' if link else esc(x["name"])
         filt = " ".join(x["services"] + (["emergency"] if x.get("emergency_24_7") else []))
         more = (f'<a class="btn btn-ghost btn-sm" href="{bpath(city, x)}">Details{icon("arrow", 16)}</a>' if link else "")
-        hue = sum(map(ord, x["name"])) % 6
+        hue = zlib.crc32(x["name"].encode()) % 6
         return (f'<article class="listing{" is-featured" if x.get("featured") else ""}" data-services="{esc(filt)}">'
                 f'<div class="l-top"><span class="l-badge h{hue}" aria-hidden="true">{esc(x["name"][:1].upper())}</span>'
                 f'<div class="l-name"><h3>{name}</h3><p class="area">{icon("pin", 15)}<span>{esc(x["area"])}</span></p></div></div>'
@@ -495,13 +496,13 @@ class Site:
                 + self.cost_chart_sec()
                 + sec(sec_head("How every listing is checked", "A company is listed only if it passes all five checks.", "", "shield") + steps_html
                       + f'<p class="center"><a class="btn btn-ghost" href="/how-we-check-listings/">Read the full method{icon("arrow", 16)}</a></p>', "band-dark")
-                + sec(f'<div class="split split-photo rv"><div class="photo-stack">{photo("trench", caption="An open trench with new pipe on a gravel bed.")}'
-                      f'{photo("dug", cls="photo photo-float", caption="Old pipes dug up for replacement.")}</div>'
+                + sec(f'<div class="split split-photo rv"><div class="photo-stack">{photo("trench", caption="An open trench with new pipe on a gravel bed.", crop=(640, 512))}'
+                      f'{photo("dug", cls="photo photo-float", caption="Old pipes dug up for replacement.", crop=(360, 240))}</div>'
                       f'<div>{sec_head("Which part of the sewer line is yours?", "", "", "house", left=True)}'
                       f'<p>In most cities you own the pipe from your house out toward the street, and the city owns the main under the street. '
                       f'Where the split falls changes from city to city, so each city page links to the local rule.</p>'
                       f'{owner_art("most cities")}</div></div>', "band-soft")
-                + sec(f'<div class="cta-band has-photo rv">{photo("pro", sizes="(max-width: 860px) 100vw, 360px", cls="photo cta-photo")}'
+                + sec(f'<div class="cta-band has-photo rv">{photo("pro", cls="photo cta-photo", crop=(400, 320))}'
                       f'<div><p class="eyebrow eyebrow-light">For sewer companies</p><h2>Run a sewer company?</h2><p>Listings are free. Add, claim or correct your business at any time.</p>'
                       f'<p><a class="btn btn-call" href="/add-your-business/">{icon("plus", 18)}<span>Add your business</span></a></p></div></div>'))
 
@@ -530,7 +531,7 @@ class Site:
         return sec(f'<div class="split cost-split rv"><div>{sec_head("What a sewer line job costs", "Typical price ranges by city, from the low end to the high end, with the average marked.", "cost", "dollar", left=True)}'
                    f'<ul class="cost-chart">{lis}</ul><p class="small-note">Figures from Angi\'s sewer line cost guides: {srcs}. Las Vegas uses Angi\'s national guide. '
                    f'Your quote depends on depth, length and what sits on top of the pipe.</p></div>'
-                   f'<div>{photo("suburb", sizes="(max-width: 860px) 100vw, 480px", cls="photo photo-tall", caption="Digging the yard is a big part of the cost.")}</div></div>')
+                   f'<div>{photo("suburb", cls="photo photo-tall", caption="Digging the yard is a big part of the cost.", crop=(560, 640))}</div></div>')
 
     def city_credits(self, cities):
         seen, parts = set(), []
@@ -597,7 +598,7 @@ class Site:
             hero = head(f'<h1>Sewer Line Repair in {esc(label)}: {n} Checked Companies ({year})</h1>',
                         lead=f'<p class="lead">Licensed sewer pros who serve {esc(c["city"])}, checked by hand. Compare services, license status and 24/7 options.</p>',
                         crumbs="{{crumbs}}", extra=ctas + stats + self.call_box(c), cls="hero-city", bg=bg_img(ph, eager=True), bg_credit=credit(ph))
-            checks = [("badge", f'License matched on {esc(s.get("license_check") or s["license_board"])}'),
+            checks = [("badge", f'License matched with the {esc(s["license_board"])}'),
                       ("globe", "Sewer work named on the company's own website"),
                       ("pin", f'{esc(c["city"])} named in its own service area'),
                       ("refresh", f'Checked again every {SITE["recheck_days"]} days')]
@@ -609,7 +610,7 @@ class Site:
                 sub.append(("cost", "Cost"))
                 info += sec(f'<div class="split cost-split rv"><div>{sec_head(f"What sewer line repair costs in {c["city"]}", "", "cost", "dollar", left=True)}'
                             f'{cost_meter(c)}<div class="src-text">{c["cost_range"]}</div></div>'
-                            f'<div>{photo("suburb", sizes="(max-width: 860px) 100vw, 480px", cls="photo photo-tall", caption="Digging the yard is a big part of the cost of a sewer line job.")}</div></div>', "band-soft")
+                            f'<div>{photo("suburb", cls="photo photo-tall", caption="Digging the yard is a big part of the cost of a sewer line job.", crop=(560, 640))}</div></div>', "band-soft")
             cards2 = ""
             if c.get("permit_office"):
                 sub.append(("permits", "Permits"))
@@ -692,7 +693,7 @@ class Site:
         tiles_html = '<ul class="tiles">' + "".join(f'<li><span class="t-ic">{icon(i, 22)}</span><span><small>{k}</small><b>{v}</b></span></li>' for i, k, v in tiles) + "</ul>"
         ctas = (f'<div class="hero-ctas"><a class="btn btn-call" href="{esc(x["website"])}" rel="nofollow noopener" target="_blank">{icon("ext", 18)}<span>Visit website</span></a>'
                 f'<a class="btn btn-line" href="{cpath(c)}">All {len(ls)} in {esc(c["city"])}</a></div>')
-        hue = sum(map(ord, x["name"])) % 6
+        hue = zlib.crc32(x["name"].encode()) % 6
         ph = city_photo(c["key"])
         hero = head(f'<div class="biz-id"><span class="l-badge l-badge-xl h{hue}" aria-hidden="true">{esc(x["name"][:1].upper())}</span>'
                     f'<div><h1>{esc(x["name"])}: Sewer Line Repair in {esc(c["city"])}</h1>'

@@ -138,13 +138,21 @@ PHOTOS = {
 }
 
 
-def photo(key, sizes="(max-width: 860px) 100vw, 50vw", cls="photo", caption=""):
+def photo(key, sizes="(max-width: 860px) 100vw, 50vw", cls="photo", caption="", crop=None):
     pid, who, slug, w, h, alt = PHOTOS[key]
     base = f"https://images.pexels.com/photos/{pid}/pexels-photo-{pid}.jpeg?auto=compress&cs=tinysrgb"
-    srcset = ", ".join(f"{base}&w={x} {x}w" for x in (480, 800, 1200))
+    if crop:
+        cw, ch = crop
+        src = f"{base}&w={cw}&h={ch}&fit=crop"
+        srcset = f"{src} 1x, {base}&w={cw * 2}&h={ch * 2}&fit=crop 2x"
+        w, h, sz = cw, ch, ""
+    else:
+        src = f"{base}&w=800"
+        srcset = ", ".join(f"{base}&w={x} {x}w" for x in (480, 800, 1200))
+        sz = f' sizes="{sizes}"'
     cap = (f'{caption + " " if caption else ""}<span class="credit">Photo: '
            f'<a href="https://www.pexels.com/photo/{slug}/" rel="nofollow noopener" target="_blank">{who}</a> on Pexels</span>')
-    return (f'<figure class="{cls}"><img src="{base}&w=800" srcset="{srcset}" sizes="{sizes}" width="{w}" height="{h}" '
+    return (f'<figure class="{cls}"><img src="{src}" srcset="{srcset}"{sz} width="{w}" height="{h}" '
             f'alt="{alt}" loading="lazy" decoding="async"><figcaption>{cap}</figcaption></figure>')
 
 

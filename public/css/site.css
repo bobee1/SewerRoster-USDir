@@ -76,7 +76,7 @@ p{margin:0 0 1em}
 .hero-stats{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:760px}
 .hero-stats li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px);border-radius:16px;padding:14px 16px}
 .hero-stats b{display:block;font-family:var(--display);font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1;color:var(--amber);font-weight:800}
-.hero-stats span{font-size:.86rem;color:#dbe5f0}
+.hero-stats span{display:block;font-size:.86rem;line-height:1.35;color:#dbe5f0}
 .finder{display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:7px 7px 7px 20px;max-width:600px;margin:26px 0 14px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
 .finder .f-ic{color:var(--green);display:flex}
 .finder select{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:1.05rem;font-weight:600;color:var(--navy);padding:10px 4px;appearance:none;cursor:pointer}
@@ -141,7 +141,8 @@ p{margin:0 0 1em}
 .sy-next:hover{background:var(--green);color:#fff}
 
 /* repair options */
-.options{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.options{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:16px}
+.opt{grid-column:span 3}
 .opt{background:#fff;border-radius:var(--r);padding:22px 20px;border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
 .opt:hover{transform:translateY(-4px);box-shadow:var(--shadow-h)}
 .opt .svc-ic{display:grid;place-items:center;width:54px;height:54px;border-radius:14px;background:var(--navy);color:var(--amber);margin-bottom:14px}
@@ -153,10 +154,10 @@ p{margin:0 0 1em}
 .dots{display:inline-flex;gap:4px}
 .dots i{width:22px;height:8px;border-radius:4px;background:var(--line)}
 .dots i.on{background:linear-gradient(90deg,var(--amber),var(--coral))}
-.opt-mini{grid-column:span 5;display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:6px 16px;padding:14px 18px;box-shadow:none;background:transparent;border-style:dashed}
+.opt-mini{grid-column:span 5;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 16px;padding:14px 18px;box-shadow:none;background:transparent;border-style:dashed}
 .opt-mini .svc-ic{width:42px;height:42px;margin:0;background:var(--tint);color:var(--green)}
 .opt-mini h3{margin:0;font-size:1rem}
-.opt-mini .opt-what{margin:0 !important}
+.opt-mini .opt-what{margin:0 !important;grid-column:1/-1}
 .opt-mini:hover{transform:none;box-shadow:none}
 
 /* cost */
@@ -204,7 +205,7 @@ p{margin:0 0 1em}
 .photo-stack .photo:first-child img{aspect-ratio:4/3.2}
 .photo-float{position:absolute;right:-12px;bottom:0;width:55%;background:#fff;padding:8px 8px 4px;border-radius:calc(var(--r) + 6px);box-shadow:var(--shadow-h)}
 .photo-float img{box-shadow:none;aspect-ratio:3/2}
-.photo-tall img{aspect-ratio:4/4.6}
+.photo-tall img{aspect-ratio:7/8}
 .photo-duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .art{width:100%;height:auto;display:block}
 .art-owner{margin-top:14px}
@@ -353,7 +354,7 @@ p{margin:0 0 1em}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}*{transition:none !important}}
 
 @media (max-width:1060px){
-  .options{grid-template-columns:repeat(3,minmax(0,1fr))}.opt-mini{grid-column:span 3}
+  .options{grid-template-columns:repeat(6,minmax(0,1fr))}.opt{grid-column:span 2}.opt-mini{grid-column:span 2}
   .steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:34px}.steps::before{display:none}
   .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -380,7 +381,7 @@ p{margin:0 0 1em}
   .finder select{flex-basis:calc(100% - 40px)}
   .finder .btn{width:100%}
   .trust,.symptoms,.svc-tiles{grid-template-columns:1fr}
-  .options{grid-template-columns:1fr}.opt-mini{grid-column:auto;grid-template-columns:auto 1fr}.opt-mini .opt-what{grid-column:1/-1}
+  .options{grid-template-columns:1fr}.opt,.opt-mini{grid-column:auto}
   .steps{grid-template-columns:1fr 1fr}
   .listings{grid-template-columns:1fr}
   .cost-chart li{grid-template-columns:1fr auto;gap:6px 10px}.cost-chart .bar{grid-column:1/-1;grid-row:2}
