@@ -121,3 +121,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 111 | 2026-12-24 | 18 | Owner picked Portland as the next city | Closed | |
 | 112 | 2026-12-24 | 18 | Oregon check set up: Building Codes Division active license data (data.oregon.gov vhbr-cuaq), plumbing contractor licenses, read in the cloud browser | Done | Site number must match when shown |
 | 113 | 2026-12-24 | 18 | Portland: 20 companies checked and listed; city copy from City of Portland, Environmental Services and Angi | Done | Live at /or/portland/ |
+| 114 | 2026-12-24 | 19 | Owner picked Sacramento as the next city | Closed | |
+| 115 | 2026-12-24 | 19 | Every Sacramento license read live on the CSLB detail page; stored copies can be stale (Rapid First showed active in a copy but is canceled) | Done | Read CSLB live for California cities |
+| 116 | 2026-12-24 | 19 | Sacramento: 21 companies checked and listed; city copy from SacSewer, City of Sacramento, Sacramento County and Angi | Done | Live at /ca/sacramento/ |

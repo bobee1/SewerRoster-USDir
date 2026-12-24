@@ -174,6 +174,7 @@ CITY_PHOTOS = {
     "tx/dallas": (2051002, "Huihui Zhang", "aerial-photo-of-city-buildings-2051002", "Aerial view of the Dallas skyline and downtown skyscrapers"),
     "wa/seattle": (1796730, "Chait Goli", "photo-of-seattle-skyline-1796730", "Seattle skyline with the Space Needle and Mount Rainier behind"),
     "or/portland": (3551175, "Aleksey Kuprikov", "aerial-view-of-city-buildings-near-mountain-3551175", "Portland skyline at sunset with Mount Hood behind"),
+    "ca/sacramento": (34276099, "Stephen Leonardi", "sacramento-tower-bridge-and-downtown-aerial-view-34276099", "Aerial view of the gold Tower Bridge over the Sacramento River with downtown Sacramento behind"),
     "in/indianapolis": (9317443, "Kelly", "aerial-view-of-a-metropolitan-area-9317443", "Aerial view of the Indianapolis skyline at sunset"),
 }
 HOME_BG = (34873755, "Chris The Island", "aerial-view-of-residential-neighborhood-in-arizona-34873755",

@@ -1,0 +1,646 @@
+{
+  "city_key": "ca/sacramento",
+  "listings": [
+    {
+      "slug": "honest-sewer-drain",
+      "name": "Honest Sewer & Drain",
+      "area": "Q St, Midtown",
+      "street_address": "1808 Q St, Sacramento, CA 95811",
+      "website": "http://www.callhonest.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1080171",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Sun 7:30am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Honest Sewer & Drain is a sewer and drain company on Q Street in Midtown Sacramento that says it has more than a decade of experience. Its website lists sewer line repair, sewer line replacement, trenchless sewer work and pipe bursting, sewer camera inspection, hydro jetting and drain cleaning. The CSLB showed license 1080171 as current and active under Honest Sewer & Drain LLC when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "armstrong-plumbing-sacramento",
+      "name": "Armstrong Plumbing",
+      "area": "Albatross Way, Northgate",
+      "street_address": "2551 Albatross Way, Sacramento, CA 95815",
+      "website": "https://www.armstrongplumbing.net/",
+      "services": [
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 364321",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Armstrong Plumbing is a Sacramento plumbing company on Albatross Way that says it has served the area since 1964. Its website lists sewer line cleaning, sewer camera inspection and trenchless sewer repair, along with general plumbing, and says its plumbers are available around the clock. The CSLB showed license 364321 as current and active under Armstrong Plumbing Inc, with a plumbing (C-36) and sanitation system (C-42) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "the-trenchless-company",
+      "name": "The Trenchless Company",
+      "area": "Elvas Ave, East Sacramento",
+      "street_address": "6201 Elvas Ave, Sacramento, CA 95819",
+      "website": "https://www.dontdig.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 775703",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>The Trenchless Company is a sewer specialist on Elvas Avenue in East Sacramento. Its website lists cured-in-place pipe lining, trenchless sewer replacement, conventional sewer replacement, sewer video inspection, hydro jetting and drain cleaning, and says it takes calls around the clock. The CSLB showed license 775703 as current and active under Greenberg Clark Inc, doing business as The Trenchless Company, with a plumbing (C-36), sanitation system (C-42) and general engineering (A) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "a1-plumbing-drains-sacramento",
+      "name": "A1 Plumbing & Drains",
+      "area": "44th St, South Sacramento",
+      "street_address": "6520 44th St #310, Sacramento, CA 95823",
+      "website": "https://www.a1plumbinganddrains.org/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1096072",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>A1 Plumbing & Drains is a plumbing and drain company on 44th Street in South Sacramento. Its website lists trenchless sewer repair, sewer relining, sewer camera inspection and hydro jetting, along with drain and leak repairs, and says emergency service is available around the clock. The CSLB showed license 1096072 as current and active under A1 Plumbing and Drains when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "us-trenchless-sacramento",
+      "name": "US Trenchless",
+      "area": "Fair Oaks Blvd, Arden-Arcade",
+      "street_address": "3626 Fair Oaks Blvd Ste 190, Sacramento, CA 95864",
+      "website": "https://ustrenchless.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 971065",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>US Trenchless is a sewer lateral contractor on Fair Oaks Boulevard in the Arden-Arcade area of Sacramento. Its website lists sewer camera inspection, hydro jetting and sewer cleaning, sewer line repair, sewer line replacement and pipe bursting, with weekday office hours. The CSLB showed license 971065 as current and active under U S Trenchless Inc, with a general engineering (A) and plumbing (C-36) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "express-sewer-drain",
+      "name": "Express Sewer & Drain",
+      "area": "Fitzgerald Rd, Rancho Cordova",
+      "street_address": "3285 Fitzgerald Rd, Rancho Cordova, CA 95742",
+      "website": "http://www.expresssewer.com/",
+      "services": [
+        "repair",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 882660",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Express Sewer & Drain is a sewer and drain contractor on Fitzgerald Road in Rancho Cordova, east of Sacramento, that works for homes, businesses and public sewer agencies. Its website lists sewer camera inspection, hydro jetting, drain cleaning, pipe bursting, sewer pipe lining and point repairs, with emergency service around the clock. The CSLB showed license 882660 as current and active under Express Sewer & Drain Inc, with a general engineering (A), plumbing (C-36) and sanitation system (C-42) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "shields-plumbing",
+      "name": "Shields Plumbing",
+      "area": "Auburn Blvd, Citrus Heights",
+      "street_address": "6009 Auburn Blvd Ste 100, Citrus Heights, CA 95621",
+      "website": "https://shieldsplumbing.net/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 779715",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Office 6:30am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Shields Plumbing is a plumbing company on Auburn Boulevard in Citrus Heights, northeast of Sacramento, that says it has more than 15 years in business and serves the Sacramento area. Its website lists drain cleaning, sewer video inspection and hydro jetting, with emergency service around the clock. The CSLB showed license 779715 as current and active under Shields Plumbing when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rhino-rooter-plumbing",
+      "name": "Rhino Rooter Plumbing Sewer & Drain",
+      "area": "Muricatia Dr, Orangevale",
+      "street_address": "6937 Muricatia Dr, Orangevale, CA 95662",
+      "website": "https://rhinorooter.org/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1101039",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Rhino Rooter Plumbing Sewer & Drain is a sewer and drain company based in Orangevale, northeast of Sacramento, that lists Sacramento in its service area. Its website lists sewer rooter service, hydro jetting, drain cleaning and sewer camera inspection, and says it answers calls around the clock. The CSLB showed license 1101039 as current and active under Rhino Rooter Plumbing Sewer & Drain Inc when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "crown-plumbing-construction",
+      "name": "Crown Plumbing & Construction",
+      "area": "Fair Oaks Blvd, Carmichael",
+      "street_address": "5920 Fair Oaks Blvd, Carmichael, CA 95608",
+      "website": "http://crownplumbingsac.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 934139",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 8am-5pm, phones answered 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Crown Plumbing & Construction is a plumbing, heating and construction company on Fair Oaks Boulevard in Carmichael, just east of Sacramento. Its website lists sewer camera inspection, drain cleaning, hydro jetting and sewer line repair, and says its phones are answered around the clock. The CSLB showed license 934139 as current and active under Crown Plumbing & Construction, with a general building (B) and plumbing (C-36) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "specialized-plumbing-sewer-repair",
+      "name": "Specialized Plumbing & Sewer Repair",
+      "area": "Sun Blossom Ct, Roseville",
+      "street_address": "401 Sun Blossom Ct, Roseville, CA 95678",
+      "website": "https://specializedplumbingandsewer.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 940558",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Sat open 24 hours, closed Sunday (company site)",
+      "phone": "",
+      "summary": "<p>Specialized Plumbing & Sewer Repair is a family-owned plumbing company in Roseville, northeast of Sacramento, that says it has been in business since 2009 and serves the Sacramento area. Its website lists sewer camera inspection, sewer repair, sewer replacement, trenchless sewer work, hydro jetting and drain cleaning. The CSLB showed license 940558 as current and active under Sanctified Plumbing & Rooter Co Inc, doing business as Specialized Plumbing & Sewer Repair when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drain-time-plumbing",
+      "name": "Drain Time Plumbing",
+      "area": "Waterman Rd, Elk Grove",
+      "street_address": "9880 Waterman Rd Ste 140, Elk Grove, CA 95624",
+      "website": "http://draintime.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1106923",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Drain Time Plumbing is a drain and plumbing company on Waterman Road in Elk Grove, south of Sacramento, that says it has more than 30 years of experience and serves Sacramento. Its website lists sewer line repair and replacement, sewer camera inspection, trenchless sewer work, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 1106923 as current and active under Drain Time Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "millennium-plumbing-specialist",
+      "name": "Millennium Plumbing Specialist",
+      "area": "Franklin Blvd, South Sacramento",
+      "street_address": "7000 Franklin Blvd #665, Sacramento, CA 95823",
+      "website": "https://theplumbingspecialist.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1083645",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Millennium Plumbing Specialist is a family-owned plumbing company on Franklin Boulevard in South Sacramento whose owner says he has more than 20 years in the sewer and drain trade. Its website lists sewer line repair, sewer line replacement, trenchless sewer work and hydro jetting, with emergency service around the clock. The CSLB showed license 1083645 as current and active under Millennium Plumbing Specialist, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "domco-plumbing",
+      "name": "Domco Plumbing",
+      "area": "Reading St, Folsom",
+      "street_address": "809 Reading St, Folsom, CA 95630",
+      "website": "https://www.domcoplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 828505",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Domco Plumbing is a plumbing company on Reading Street in Folsom, east of Sacramento, that lists Sacramento among its coverage areas. Its website lists sewer line repair, trenchless sewer repair and replacement, sewer relining, sewer TV inspection, hydro jetting and drain cleaning. The CSLB showed license 828505 as current and active under Domco Plumbing Inc, with a plumbing (C-36) and sanitation system (C-42) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "premier-rooter-plumbing",
+      "name": "Premier Rooter and Plumbing",
+      "area": "Atherton Rd, Rocklin",
+      "street_address": "3845 Atherton Rd, Rocklin, CA 95765",
+      "website": "https://premierrooterandplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1125928",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Premier Rooter and Plumbing is a sewer, drain and plumbing company based in Rocklin, northeast of Sacramento, that says it has 14 years of experience and lists Sacramento in its service area. Its website lists sewer line repair and installation, trenchless sewer work, sewer camera inspection, hydro jetting and drain clearing, with service around the clock. The CSLB showed license 1125928 as current and active under Premier Sewer and Drain Inc, doing business as Premier Rooter and Plumbing, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "beaver-brothers-plumbing",
+      "name": "Beaver Brothers Plumbing",
+      "area": "Striker Ave, Natomas",
+      "street_address": "1020 Striker Ave Ste 100, Sacramento, CA 95834",
+      "website": "https://beaverbrothers.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1137645",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 7:30am-5:30pm (company site)",
+      "phone": "",
+      "summary": "<p>Beaver Brothers Plumbing is a plumbing company on Striker Avenue in the Natomas area of Sacramento that says its team has more than 25 years of experience. Its website lists sewer line repair, sewer line replacement, drain cleaning and sewer camera inspection, with weekday office hours. The CSLB showed license 1137645 as current and active under Beaver Brothers Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "doggonit-plumbing-drain",
+      "name": "Doggonit Plumbing and Drain",
+      "area": "Corporate Way, Pocket-Greenhaven",
+      "street_address": "1104 Corporate Way Ste 249, Sacramento, CA 95831",
+      "website": "http://calldoggonit.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1120114",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Doggonit Plumbing and Drain is a family-owned plumbing company on Corporate Way in the Pocket-Greenhaven area of Sacramento. Its website lists sewer line repair, sewer camera inspection, hydro jetting and drain cleaning, along with leak detection and water heaters, with service around the clock. The CSLB showed license 1120114 as current and active under Our Family Rooter and Plumbing, doing business as Doggonit Plumbing and Drain, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-x-plumbing-drain",
+      "name": "Mr X Plumbing & Drain",
+      "area": "Promenade Cir, Natomas",
+      "street_address": "180 Promenade Cir #314, Sacramento, CA 95834",
+      "website": "https://www.mrxplumbingservices.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1130283",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mr X Plumbing & Drain is a drain and plumbing company on Promenade Circle in the Natomas area of Sacramento that says it has more than 8 years of experience. Its website lists sewer camera inspection, hydro jetting and drain cleaning, along with general plumbing repairs, with service around the clock. The CSLB showed license 1130283 as current and active under Mr X Plumbing & Drain, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sac-val-plumbing",
+      "name": "Sac-Val Plumbing",
+      "area": "Industrial Pkwy, Florin",
+      "street_address": "8121 Industrial Pkwy #2, Sacramento, CA 95824",
+      "website": "http://www.sacvalplumbing.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 663804",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Office Mon-Fri 8am-5pm, 24/7 emergency dispatch (company site)",
+      "phone": "",
+      "summary": "<p>Sac-Val Plumbing is a residential, commercial and industrial plumbing company on Industrial Parkway in Sacramento that says it has been in business since 1993. Its website lists sewer cleaning and hydro jetting, along with general plumbing repairs and replacements, and offers emergency dispatch around the clock. The CSLB showed license 663804 as current and active under United Valley Inc, doing business as Sac-Val Plumbing, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "amigos-plumbing-drain-cleaning",
+      "name": "Amigos Plumbing and Drain Cleaning",
+      "area": "Rockhurst Way, South Sacramento",
+      "street_address": "7816 Rockhurst Way, Sacramento, CA 95828",
+      "website": "https://amigosplumbinganddrain.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1150558",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Amigos Plumbing and Drain Cleaning is a plumbing and drain company on Rockhurst Way in South Sacramento. Its website lists sewer services, drain cleaning, hydro jetting and sewer camera inspection, along with leak and water line repairs, and says it offers emergency service around the clock. The CSLB showed license 1150558 as current and active under Amigos Plumbing and Drain Cleaning Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "eams-plumbing",
+      "name": "EAMS Plumbing",
+      "area": "Truman St, Elk Grove",
+      "street_address": "8967 Truman St, Elk Grove, CA 95624",
+      "website": "https://eamsplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1040749",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>EAMS Plumbing is a locally owned plumbing company on Truman Street in Elk Grove, south of Sacramento, that says it has been in business since 2018 and has a Sacramento service area page. Its website lists sewer line repair, sewer camera inspection, hydro jetting and drain cleaning. The CSLB showed license 1040749 as current and active under EAMS Plumbing Inc, with a general building (B) and plumbing (C-36) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "super-brothers-plumbing-elk-grove",
+      "name": "Super Brothers Plumbing, Heating and Air",
+      "area": "Laguna Springs Dr, Elk Grove",
+      "street_address": "9245 Laguna Springs Dr Suite 200, Elk Grove, CA 95758",
+      "website": "https://www.superbrothers.com/cities/elk-grove/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 986303",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 7:30am-6pm, Sat 8am-4pm, emergency service day and night (company site and map listing)",
+      "phone": "",
+      "summary": "<p>Super Brothers Plumbing, Heating and Air is a plumbing, heating and electrical company with an office on Laguna Springs Drive in Elk Grove that says it has served the greater Sacramento area since 2013. Its website lists sewer line inspection, sewer camera inspection, hydro jetting and drain cleaning, with emergency service day and night. The CSLB showed license 986303 as current and active under Super Brothers Plumbing Heating & Air, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

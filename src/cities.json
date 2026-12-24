@@ -482,5 +482,49 @@
       "source": "Angi's Portland guide",
       "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/or/portland"
     }
+  },
+  {
+    "key": "ca/sacramento",
+    "state": "ca",
+    "slug": "sacramento",
+    "city": "Sacramento",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>California law requires a contractor to show its state license number in its ads and on its website, so every company below shows its number on its own site, and that number came up as current and active in the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">California Contractors State License Board (CSLB) license check</a> on the day we checked. Each one lists sewer or drain work on its website and serves Sacramento. Some are based in Elk Grove, Rancho Cordova, Citrus Heights, Carmichael, Orangevale, Folsom, Roseville or Rocklin and drive in. We left out companies whose CSLB record showed a canceled license, a pending citation or a complaint disclosure when we checked. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> (2026 data) gives an average of $3,319, a normal range of $1,388 to $5,323 and $100 to $500 for a camera inspection. Many Sacramento homes have older clay or cast iron laterals, and roots are a common cause of breaks, so ask each company whether its written quote assumes trenchless work or digging, and whether it includes the permit and a cleanout. If your home is in the SacSewer area, a low-interest loan can help with the cost (see below).</p>",
+    "lateral_owner": "<p>Most of the Sacramento area is served by SacSewer, the Sacramento Area Sewer District. Its <a href=\"https://www.sacsewer.com/upper-lateral-loan-program/\" rel=\"noopener\">upper lateral loan program page</a> says the property owner is responsible for the upper lateral, the private sewer pipe on your property, and that SacSewer owns and maintains the lower lateral under the sidewalk and street or in a utility easement. SacSewer offers owners in its area low-interest loans of up to $15,000, paid back within 5 years, to repair or replace the upper lateral. Its <a href=\"https://www.sacsewer.com/residential/\" rel=\"noopener\">residential page</a> says customers can report a sewer problem 24/7, and that it aims to arrive within two hours to check its part of the pipe. Call SacSewer before you hire a plumber for a backup. SacSewer's page also says that in some places it provides treatment only. Parts of the City of Sacramento are served by the city's own <a href=\"https://www.cityofsacramento.gov/content/dam/portal/dou/Reports/2018-2019-Sewer-System-Management-Plan-FINAL.pdf\" rel=\"noopener\">Department of Utilities sewer system</a>, so check your sewer bill to see who to call.</p>",
+    "permit_office": "<p>Inside city limits, the City of Sacramento's Community Development Department handles building and plumbing permits and inspections through its <a href=\"https://www.cityofsacramento.gov/community-development/building/permit-services\" rel=\"noopener\">Building Permit Services</a> office. In unincorporated Sacramento County, the county's <a href=\"https://development.saccounty.gov/content/cd/us/en/building-permits-inspection/frequently-asked-questions.html\" rel=\"noopener\">Building Permits and Inspection FAQ</a> lists sewer (new or replacement) among the projects that need a permit and says a residential sewer line repair or replacement permit can be issued over the counter online once it is paid for. Suburbs such as Elk Grove, Rancho Cordova, Citrus Heights and Folsom run their own building departments. Ask your contractor to pull the permit, and check its license on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer lateral at a Sacramento home?",
+        "a": "In the SacSewer area, the property owner is responsible for the upper lateral on private property, and SacSewer owns the lower lateral under the sidewalk and street (<a href=\"https://www.sacsewer.com/upper-lateral-loan-program/\" rel=\"noopener\">SacSewer</a>)."
+      },
+      {
+        "q": "Who do I call for a sewer backup in Sacramento?",
+        "a": "SacSewer customers can report a sewer problem 24/7, and SacSewer aims to arrive within two hours to check its part of the pipe (<a href=\"https://www.sacsewer.com/residential/\" rel=\"noopener\">SacSewer</a>). Call before you hire a plumber."
+      },
+      {
+        "q": "Is there help paying for a sewer lateral repair in Sacramento?",
+        "a": "SacSewer offers property owners in its service area low-interest loans of up to $15,000 for upper lateral repair or replacement, paid back within 5 years (<a href=\"https://www.sacsewer.com/upper-lateral-loan-program/\" rel=\"noopener\">SacSewer upper lateral loan program</a>)."
+      },
+      {
+        "q": "How do I check a contractor's license in California?",
+        "a": "Search the license number, business name or personnel name on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a>. It shows whether the license is active, its classifications and any complaint disclosure."
+      },
+      {
+        "q": "What does sewer line replacement cost in Sacramento?",
+        "a": "Angi's national guide gives an average of $3,319 and a normal range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). Get two or three written quotes."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 19 (2026-12-24): 21 listings; every license read live on the CSLB license detail page on 2026-12-24 (current and active, no complaint disclosure shown). Left out: Rapid First (license canceled 09/01/2026), Murray Plumbing (complaint disclosure), Roto-Rooter (pending citation), Rooter Hero, Dependable Rooter (site and map addresses differ), and brands with no license number on their own site; see STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
