@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-24 (Step 17 — Seattle live; 10 cities)
+Last updated: 2026-12-24 (Step 18 — Portland live; 11 cities)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,17 @@ Last updated: 2026-12-24 (Step 17 — Seattle live; 10 cities)
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 18: Portland listings and city copy (2026-12-24)
+- **20 checked companies**, page at https://sewerroster.pages.dev/or/portland/ (258 pages in all, 218 indexable). Owner first picked Salt Lake City, then Portland after the Utah check was blocked.
+- **Salt Lake City on hold:** Utah's only license lookup (DOPL, secure.utah.gov/llv) needs a reCAPTCHA picture check on every search; the cloud browser failed it three times, and Utah has no open license data. Revisit only if the owner passes the checks in Chrome.
+- **Oregon rule:** each company holds an ACTIVE plumbing contractor license (PB or PM) in the Oregon Building Codes Division active license data (data.oregon.gov dataset vhbr-cuaq, read 2026-12-24), under its own name or an assumed business name listed on the license. Five sites show the license number (Henco, West Side Drain, Sewer Renewal, Proline, Roto-Rooter), and it matches; the rest were matched by business name. Pipeline Plumbing and Henco both sit under Sunset Heating Cooling & Plumbing LLC (PB2795). Each lists sewer or drain work and serves Portland. Name and street address match the map listing.
+- **Left out:** Smitty's Sewer Service and Reynolds Sewers (licensed, but no street address on the map listing), Diligent Plumbing and Service Plus Plumbing (licensed, but no sewer work listed on their sites), Apollo (Portland and sewer work not shown on its site), Kamakoa (site and license addresses differ), Clog Pro, OC Drain, CT Drains, Zoom Drain, AAA Drain Cleaning and Absolute Plumbing (no Oregon plumbing contractor license found under their names), Ability Plus (drainage and waterproofing only).
+- **Thin pages (noindex, under 3 services):** River City Environmental, Pro Drain & Rooter.
+- **City copy sources:** City of Portland "Broken sewer and drain lines" (owner responsible from house to curb, including under the sidewalk; City maintains the public main; PT permit on private property, UR permit in the right-of-way), Environmental Services "Guide to UR and UC permits" ($384 sewer connect permit, $57 bond fee, $376.61 repair inspection fee; CCB-licensed sewer contractor with city bond), Angi Portland guide for costs and the cost meter ($2,046 / $4,478 / $7,146).
+- **Photo:** Portland skyline with Mount Hood, Aleksey Kuprikov, Pexels 3551175.
+- New state: Oregon (`src/states.json`).
+- Checks: audit PASS 0 issues (258 pages); tests pass.
 
 ## Done — Step 17: Seattle listings and city copy (2026-12-24)
 - **20 checked companies**, page at https://sewerroster.pages.dev/wa/seattle/ (236 pages in all, 198 indexable). Owner picked Seattle.
@@ -193,6 +204,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 18 — next city:** Salt Lake City (about 690 searches a month, Utah license check) or Portland (about 570, Oregon CCB check). Each new city needs a Pexels city photo and `cost_bar` figures.
+**Step 19 — next city:** Sacramento (about 730 searches a month across phrasings, California CSLB check as San Diego) or San Antonio (about 780, Texas plumbing board list, which needs the owner's Chrome). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas and Seattle by 2027-03-24.
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle and Portland by 2027-03-24.

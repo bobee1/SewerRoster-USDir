@@ -438,5 +438,49 @@
       "source": "Angi's Seattle guide",
       "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/wa/seattle"
     }
+  },
+  {
+    "key": "or/portland",
+    "state": "or",
+    "slug": "portland",
+    "city": "Portland",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>In Oregon, a company that does plumbing work, including sewer lines on private property, needs a plumbing contractor license from the Building Codes Division. Every company below matched an active plumbing contractor license in the division's <a href=\"https://catalog.data.gov/dataset/building-codes-division-active-contractor-licenses\" rel=\"noopener\">active license data</a>, under its own name or an assumed business name on the license. Each one lists sewer or drain work and serves Portland. Some are based in Tigard, Beaverton, Hillsboro, Milwaukie, Lake Oswego or Fairview and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/or/portland\" rel=\"noopener\">Portland sewer line cost guide</a> puts a Portland sewer line job at $2,046 to $7,146, with an average of $4,478, and lists $50 to $250 per foot. If the work reaches the strip between your property line and the curb, the City lists about $818 in permit and inspection fees on top. Ask each company what its written quote includes, and compare at least three.</p>",
+    "lateral_owner": "<p>The City of Portland's <a href=\"https://www.portland.gov/ppd/residential-permitting/broken-sewer-and-drain-lines\" rel=\"noopener\">broken sewer and drain lines page</a> says the property owner is responsible for the sewer line from the house to the curb. That includes the stretch under the sidewalk and parking strip. The City maintains the public sewer under the street. If the City finds a broken line and the owner does not fix it within 30 days of notice, the City can do the repair and put a lien on the property.</p>",
+    "permit_office": "<p>Portland splits sewer line permits at the property line. Work between the house and the property line needs a plumbing permit (PT) from Portland Permitting &amp; Development. Work between the property line and the curb needs a UR permit, and only a sewer contractor with an active Oregon Construction Contractors Board license and city street-use bond can do it. Environmental Services' <a href=\"https://www.portland.gov/bes/ur-uc-permit-guide\" rel=\"noopener\">UR and UC permit guide</a> lists a $384 sewer connect permit, a $57 bond processing fee and a $376.61 inspection fee for repairs, and says lateral repair applications usually take 1 to 2 business days.</p>",
+    "faq": [
+      {
+        "q": "Who owns the sewer line at a Portland home?",
+        "a": "The property owner is responsible for the line from the house to the curb, including the part under the sidewalk; the City maintains the public sewer under the street (<a href=\"https://www.portland.gov/ppd/residential-permitting/broken-sewer-and-drain-lines\" rel=\"noopener\">City of Portland</a>)."
+      },
+      {
+        "q": "What permits does a Portland sewer repair need?",
+        "a": "A plumbing permit for work on private property, and a UR permit for work between the property line and the curb; a repair that crosses both needs both (<a href=\"https://www.portland.gov/bes/ur-uc-permit-guide\" rel=\"noopener\">Portland Environmental Services</a>)."
+      },
+      {
+        "q": "How do I check a plumbing contractor in Oregon?",
+        "a": "Look up the company's plumbing contractor license with the Oregon Building Codes Division; its <a href=\"https://catalog.data.gov/dataset/building-codes-division-active-contractor-licenses\" rel=\"noopener\">active license data</a> lists each license's status and business names."
+      },
+      {
+        "q": "What does sewer line repair cost in Portland?",
+        "a": "Angi's Portland guide puts a sewer line job at $2,046 to $7,146, with an average of $4,478 (<a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/or/portland\" rel=\"noopener\">Angi cost guide</a>)."
+      },
+      {
+        "q": "What are the City fees for a sewer repair under the sidewalk?",
+        "a": "Environmental Services lists a $384 sewer connect permit, a $57 bond processing fee and a $376.61 repair inspection fee for UR permits (<a href=\"https://www.portland.gov/bes/ur-uc-permit-guide\" rel=\"noopener\">Portland Environmental Services</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 18 (2026-12-24): plumbing contractor licenses checked in Oregon BCD active license data (data.oregon.gov vhbr-cuaq); see STATUS.md.",
+    "cost_bar": {
+      "low": 2046,
+      "high": 7146,
+      "avg": 4478,
+      "source": "Angi's Portland guide",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/or/portland"
+    }
   }
 ]

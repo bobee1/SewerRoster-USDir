@@ -1,0 +1,626 @@
+{
+  "city_key": "or/portland",
+  "listings": [
+    {
+      "slug": "lovett-inc",
+      "name": "Lovett Inc.",
+      "area": "NE 42nd Ave, Cully",
+      "street_address": "6920 NE 42nd Ave, Portland, OR 97218",
+      "website": "https://www.lovettservices.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD 26-773PB",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 7am-5pm, 24/7 emergency (company site)",
+      "phone": "",
+      "summary": "<p>Lovett Inc. is a Portland plumbing and excavation contractor on NE 42nd Avenue that says it was founded in 1997. Its website lists sewer line spot repair, full lateral replacement, trenchless work, pipe bursting, sewer camera inspection, and drain and sewer cleaning with high-pressure jetting, with emergency dispatch around the clock. Oregon Building Codes Division records showed plumbing contractor license 26-773PB as active under Lovett Inc (Lovett Services) when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "perfect-service-plumbing",
+      "name": "Perfect Service Plumbing and Drain Cleaning",
+      "area": "SE Oak St, Buckman",
+      "street_address": "1011 SE Oak St, Portland, OR 97214",
+      "website": "https://www.theperfectservice.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB3324",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Perfect Service Plumbing and Drain Cleaning is a Portland plumber on SE Oak Street that says it has more than 20 years of experience. Its website lists sewer line repair, trenchless sewer repair, trenchless pipe lining, sewer camera inspection, hydro jetting and drain cleaning, and says it is open around the clock. Oregon Building Codes Division records showed plumbing contractor license PB3324 as active under Perfect Service Plumbing and Drain Cleaning LLC when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pipeline-plumbing-drains",
+      "name": "Pipeline Plumbing & Drains",
+      "area": "SW Tigard St, Tigard",
+      "street_address": "9780 SW Tigard St, Tigard, OR 97223",
+      "website": "https://pipelineplumbing.net/",
+      "services": [
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB2795",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Pipeline Plumbing & Drains is a plumbing company on SW Tigard Street in Tigard, southwest of Portland, that says it was started in 2004 and lists Portland in its service area. Its website lists no-dig trenchless sewer replacement, sewer camera inspection, hydro jetting and main line drain cleaning. Oregon Building Codes Division records showed plumbing contractor license PB2795 as active under Sunset Heating Cooling & Plumbing LLC, which lists Pipeline Plumbing as an assumed business name when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "henco-plumbing-services",
+      "name": "Henco Plumbing Services",
+      "area": "SE Grand Ave, Central Eastside",
+      "street_address": "1801 SE Grand Ave Ste 110, Portland, OR 97214",
+      "website": "https://www.hencoplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB2795",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Phones answered 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Henco Plumbing Services is a Portland plumbing company with an office on SE Grand Avenue. Its website lists sewer line repair, trenchless pipe repair, sewer video inspection, hydro jetting and drain cleaning, says its phones are answered around the clock, and shows its Oregon plumbing license number. Oregon Building Codes Division records showed plumbing contractor license PB2795 as active under Sunset Heating Cooling & Plumbing LLC, which lists Henco Plumbing as an assumed business name when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "west-side-drain-septic",
+      "name": "West Side Drain and Septic",
+      "area": "SW Tigard St, Tigard",
+      "street_address": "9460 SW Tigard St Ste 102 A, Tigard, OR 97223",
+      "website": "http://westsidedrain.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB1466",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>West Side Drain and Septic is a family-owned drain and septic company with an office on SW Tigard Street that says it has been family-owned since 2008 and serves the Portland metro area. Its website lists sewer repair, sewer cleaning, sewer video inspection, sewer smoke testing and drain cleaning, and shows its Oregon plumbing license number. Oregon Building Codes Division records showed plumbing contractor license PB1466 as active under West Side Drain Company when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbing-sewer-renewal-specialists",
+      "name": "Plumbing and Sewer Renewal Specialists",
+      "area": "SW Tigard St, Tigard",
+      "street_address": "9350 SW Tigard St, Portland, OR 97223",
+      "website": "https://plumbingrenewal.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB2308",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 8am-6:30pm, Sat-Sun 8am-5pm, 24/7 emergency (company site)",
+      "phone": "",
+      "summary": "<p>Plumbing and Sewer Renewal Specialists is a sewer and plumbing company on SW Tigard Street that says it has served the Portland area for over two decades. Its website lists sewer repair, sewer replacement, trenchless excavation, CIPP pipe lining, sewer inspections, hydro jetting and drain cleaning, and shows its Oregon plumbing license number. Oregon Building Codes Division records showed plumbing contractor license PB2308 as active under Sewer Renewal Specialists LLC when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "proline-plumbing-sewer",
+      "name": "Proline Plumbing",
+      "area": "SE Martins Ct, Lents",
+      "street_address": "8023 SE Martins Ct, Portland, OR 97206",
+      "website": "https://www.portlandoregonplumber.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB1785",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Proline Plumbing is a plumbing and sewer company with a Portland office on SE Martins Court that says it has been locally owned since 2016. Its website lists camera inspection, sewer cleaning, sewer repair and replacement, pipe bursting, CIPP pipe lining, open trench repair and hydro jetting, and shows its Oregon plumbing license number. Oregon Building Codes Division records showed plumbing contractor license PB1785 as active under Proline Plumbing LLC (Proline Plumbing & Sewer) when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pdx-sewer-solutions",
+      "name": "PDX Sewer Solutions",
+      "area": "SW Oak St, Tigard",
+      "street_address": "7886 SW Oak St, Portland, OR 97223",
+      "website": "https://sewercontractortigard.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB2497",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>PDX Sewer Solutions is a sewer contractor on SW Oak Street near Tigard that says it has more than a decade of experience in the sewer trade and serves the Portland metro area. Its website lists sewer repair, sewer replacement, sewer jetting, sewer cleaning and emergency sewer repair, with weekday hours. Oregon Building Codes Division records showed plumbing contractor license PB2497 as active under PDX Sewer Solutions LLC when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "clog-busters-llc",
+      "name": "Clog Busters LLC",
+      "area": "SE Cornelius Pass Rd, Hillsboro",
+      "street_address": "2900 SE Cornelius Pass Rd Ste 549, Hillsboro, OR 97123",
+      "website": "https://clogbustersllc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB1383",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 8am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Clog Busters LLC is a sewer and drain company in Hillsboro, west of Portland, that lists Portland among the areas it serves. Its website lists sewer repair, sewer line replacement, trenchless sewer repair, CIPP lining, pipe bursting, video sewer inspection and hydro jetting, with weekday contact hours. Oregon Building Codes Division records showed plumbing contractor license PB1383 as active under Clog Busters LLC when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "river-city-environmental",
+      "name": "River City Environmental",
+      "area": "NE 109th Ave, Parkrose",
+      "street_address": "5410 NE 109th Ave, Portland, OR 97220",
+      "website": "https://rivercityusa.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD 26-789PB",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>River City Environmental is a septic, sewer and plumbing company in Northeast Portland that says it has been in business since 1995 and serves the Portland and Vancouver metro area. Its website lists sewer repair, emergency sewer bypasses and drain cleaning, and says its team is available around the clock. Oregon Building Codes Division records showed plumbing contractor license 26-789PB as active under River City Environmental Inc when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-portland",
+      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "area": "SW Park Ave, Downtown",
+      "street_address": "519 SW Park Ave #303, Portland, OR 97205",
+      "website": "https://www.rotorooter.com/portland/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB2271",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup is the Portland branch of the national Roto-Rooter company, which dates to 1935, and says it serves the whole Portland metro area. Its Portland page lists sewer line cleaning, video camera inspection, conventional and trenchless sewer repair, sewer line replacement and hydro jetting, and shows its Oregon plumbing license number. Oregon Building Codes Division records showed plumbing contractor license PB2271 as active under Roto Rooter Services Company when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-west-portland",
+      "name": "Mr. Rooter Plumbing",
+      "area": "SE Cornelius Pass Rd, Hillsboro",
+      "street_address": "2900 SE Cornelius Pass Rd Ste 101, Hillsboro, OR 97123",
+      "website": "https://www.mrrooter.com/west-portland/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PM29",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 response (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of West Portland is a local franchise of the Mr. Rooter brand with an office in Hillsboro that lists Portland, Beaverton, Tigard and other west-side towns in its service area. Its website lists sewer line repair, trenchless sewer repair, pipe lining, sewer camera inspection, hydro jetting and drain cleaning. Oregon Building Codes Division records showed plumbing contractor license PM29 as active under Couffley Home Services Corp, which lists Mr Rooter Plumbing of West Portland as an assumed business name when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pro-drain-rooter",
+      "name": "Pro Drain & Rooter Service",
+      "area": "SW Allen Blvd, Beaverton",
+      "street_address": "10200 SW Allen Blvd Ste H, Beaverton, OR 97005",
+      "website": "http://prodrainpdx.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD 26-776PB",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Sat 8am-5pm, 24-hour service (company site)",
+      "phone": "",
+      "summary": "<p>Pro Drain & Rooter Service is a drain cleaning company on SW Allen Boulevard in Beaverton that says it has been in business since 1995 and serves the entire Portland metro area. Its website lists main sewer line cleaning and jetting, and says 24-hour service is available. Oregon Building Codes Division records showed plumbing contractor license 26-776PB as active under Pro Drain & Rooter Service Inc when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "3-mountains-plumbing",
+      "name": "3 Mountains Home Services",
+      "area": "SE McBrod Ave, Milwaukie",
+      "street_address": "9800 SE McBrod Ave, Milwaukie, OR 97222",
+      "website": "https://www.3mountainsplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB99",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>3 Mountains Home Services, also known as 3 Mountains Plumbing, is a plumbing company on SE McBrod Avenue in Milwaukie, just south of Portland, that says it has more than 25 years in business. Its website lists sewer line services, trenchless sewer lines, camera inspection, hydro jetting and drain clearing, with emergency service around the clock. Oregon Building Codes Division records showed plumbing contractor license PB99 as active under Treble Seven LLC, which lists 3 Mountains Plumbing as an assumed business name when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "axiom-plumbing-sewers",
+      "name": "Axiom Plumbing + Sewers",
+      "area": "N Macrum Ave, St. Johns",
+      "street_address": "10405 N Macrum Ave, Portland, OR 97203",
+      "website": "https://www.axiompdx.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB1769",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Axiom Plumbing + Sewers is a plumbing and sewer company in North Portland that says it has served the Portland area since 2014. Its website lists sewer line installation, sewer line repair and replacement, trenchless pipe repair, sewer drain cleaning and septic-to-sewer conversions, with weekday office hours. Oregon Building Codes Division records showed plumbing contractor license PB1769 as active under PDX Property Innovations LLC, which lists Axiom PDX as an assumed business name when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "black-rock-underground",
+      "name": "Black Rock Underground",
+      "area": "SW Shaw St, Beaverton",
+      "street_address": "16770 SW Shaw St Ste C, Beaverton, OR 97007",
+      "website": "http://www.blackrockunderground.com/",
+      "services": [
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB1455",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Black Rock Underground is an underground utility and sewer contractor in Beaverton that says it has served Portland since 2012. Its website lists trenchless sewer replacement, residential pipe bursting, sewer line replacement and sewer scope inspections, along with storm sewer and drainage work, with weekday hours. Oregon Building Codes Division records showed plumbing contractor license PB1455 as active under Black Rock Underground LLC when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "superior-underground",
+      "name": "Superior Underground",
+      "area": "SE 101st Ave, Lents",
+      "street_address": "6400 SE 101st Ave Unit 3, Portland, OR 97266",
+      "website": "http://superiorunderground.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB2026",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 7am-5:30pm, Sat 8am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Superior Underground is an excavation and sewer contractor in Southeast Portland that says it has been in the trade for over 15 years and serves Portland and Southwest Washington. Its website lists sewer repair and replacement for roots, breaks and separations, trenchless options and camera sewer inspections. Oregon Building Codes Division records showed plumbing contractor license PB2026 as active under Superior Underground LLC when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "environmental-works",
+      "name": "Environmental Works",
+      "area": "NE Sandy Blvd, Fairview",
+      "street_address": "22820 NE Sandy Blvd, Fairview, OR 97024",
+      "website": "https://www.eworksnw.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB1756",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 8am-5:30pm (company site)",
+      "phone": "",
+      "summary": "<p>Environmental Works is a plumbing, sewer and radon company in Fairview, east of Portland, that says it has served the Portland area since 2008. Its website lists sewer inspection, sewer cleaning, sewer installation, CIPP pipe lining, sewer repair and trenchless sewer repair, plus hydro jetting and drain camera work. Oregon Building Codes Division records showed plumbing contractor license PB1756 as active under Environmental Works LLC when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "realistic-rooter-plumbing",
+      "name": "Realistic Rooter & Plumbing",
+      "area": "SE McLoughlin Blvd, Oak Grove",
+      "street_address": "18809 SE McLoughlin Blvd, Portland, OR 97267",
+      "website": "http://realisticrooter.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB2219",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Sat 7am-7pm (company site)",
+      "phone": "",
+      "summary": "<p>Realistic Rooter & Plumbing is a drain, sewer and plumbing company on SE McLoughlin Boulevard south of Portland that says it has more than 15 years of experience and serves the Portland metro and Vancouver areas. Its website lists sewer jetting, sewer scopes, camera drain inspections and drain cleaning. Oregon Building Codes Division records showed plumbing contractor license PB2219 as active under Realistic Rooter LLC when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "alchemy-plumbing-drain",
+      "name": "Alchemy Plumbing & Drain Cleaning",
+      "area": "SW McEwan Rd, Lake Oswego",
+      "street_address": "6615 SW McEwan Rd, Lake Oswego, OR 97035",
+      "website": "https://alchemy-plumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "OR BCD PB2723",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Alchemy Plumbing & Drain Cleaning is a plumbing company in Lake Oswego, just south of Portland, that says it has more than 25 years of experience and lists Portland in its service area. Its website lists sewer line inspection, trenchless sewer line replacement, drain pipe repair, hydro jetting and drain cleaning, with emergency service around the clock. Oregon Building Codes Division records showed plumbing contractor license PB2723 as active under Alchemy Plumbing LLC when we checked. The company's website does not show the number, so we matched the license by business name.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Oregon Building Codes Division active license data",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

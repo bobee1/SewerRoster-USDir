@@ -117,3 +117,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 107 | 2026-12-24 | 17 | Owner picked Seattle as the next city | Closed | |
 | 108 | 2026-12-24 | 17 | Washington check set up: L&I contractor registration data (data.wa.gov m8qx-ubtq), read in the cloud browser | Done | Site number must match when shown |
 | 109 | 2026-12-24 | 17 | Seattle: 20 companies checked and listed; city copy from Seattle Public Utilities and Angi | Done | Live at /wa/seattle/ |
+| 110 | 2026-12-24 | 18 | Owner picked Salt Lake City; Utah DOPL lookup needs a reCAPTCHA picture check per search, failed three times in the cloud browser; no open data | On hold | Owner then picked Portland |
+| 111 | 2026-12-24 | 18 | Owner picked Portland as the next city | Closed | |
+| 112 | 2026-12-24 | 18 | Oregon check set up: Building Codes Division active license data (data.oregon.gov vhbr-cuaq), plumbing contractor licenses, read in the cloud browser | Done | Site number must match when shown |
+| 113 | 2026-12-24 | 18 | Portland: 20 companies checked and listed; city copy from City of Portland, Environmental Services and Angi | Done | Live at /or/portland/ |
