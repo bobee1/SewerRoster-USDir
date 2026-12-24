@@ -42,3 +42,51 @@
     });
   });
 })();
+
+// Design v2: city finder, scroll reveal, number count-up, sub-navigation highlight.
+(function () {
+  var root = document.documentElement;
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var finder = document.querySelector('[data-finder]');
+  if (finder) {
+    var sel = finder.querySelector('select');
+    var go = function (e) { if (e) e.preventDefault(); if (sel.value) location.href = sel.value; };
+    finder.addEventListener('submit', go);
+    sel.addEventListener('change', go);
+  }
+  if (!('IntersectionObserver' in window) || still) return;
+  root.classList.add('js');
+  var vh = window.innerHeight;
+  var items = document.querySelectorAll('.rv');
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  items.forEach(function (el, i) {
+    if (el.getBoundingClientRect().top < vh) { el.classList.add('in'); return; }
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    io.observe(el);
+  });
+  document.querySelectorAll('[data-count]').forEach(function (b) {
+    var end = parseInt(b.getAttribute('data-count'), 10), t0 = null;
+    if (!end) return;
+    var step = function (t) {
+      if (!t0) t0 = t;
+      var k = Math.min(1, (t - t0) / 1100);
+      b.textContent = Math.round(end * (1 - Math.pow(1 - k, 3)));
+      if (k < 1) requestAnimationFrame(step);
+    };
+    b.textContent = '0';
+    requestAnimationFrame(step);
+  });
+  var links = document.querySelectorAll('.subnav a');
+  if (links.length) {
+    var map = {};
+    links.forEach(function (a) { var t = document.getElementById(a.getAttribute('href').slice(1)); if (t) map[t.id] = a; });
+    var so = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { links.forEach(function (a) { a.classList.remove('on'); }); map[e.target.id].classList.add('on'); }
+      });
+    }, { rootMargin: '-140px 0px -60% 0px' });
+    Object.keys(map).forEach(function (id) { so.observe(document.getElementById(id)); });
+  }
+})();

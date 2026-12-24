@@ -34,7 +34,14 @@
       }
     ],
     "nearby": [],
-    "notes": "Step 3 (2026-12-23): 20 listings pass all checks; page live once the site is deployed."
+    "notes": "Step 3 (2026-12-23): 20 listings pass all checks; page live once the site is deployed.",
+    "cost_bar": {
+      "low": 1703,
+      "high": 6342,
+      "avg": 3956,
+      "source": "Angi's Indianapolis guide",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/in/indianapolis"
+    }
   },
   {
     "key": "co/denver",
@@ -71,7 +78,14 @@
       }
     ],
     "nearby": [],
-    "notes": "Step 4 (2026-12-23): 21 listings pass all checks; page live once the site is deployed."
+    "notes": "Step 4 (2026-12-23): 21 listings pass all checks; page live once the site is deployed.",
+    "cost_bar": {
+      "low": 2922,
+      "high": 7201,
+      "avg": 5029,
+      "source": "Angi's Denver guide",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/co/denver"
+    }
   },
   {
     "key": "az/phoenix",
@@ -108,7 +122,14 @@
       }
     ],
     "nearby": [],
-    "notes": "Step 5 (2026-12-23): 22 listings pass all checks; page live once the site is deployed. City of Phoenix only at launch."
+    "notes": "Step 5 (2026-12-23): 22 listings pass all checks; page live once the site is deployed. City of Phoenix only at launch.",
+    "cost_bar": {
+      "low": 1078,
+      "high": 4671,
+      "avg": 2874,
+      "source": "Angi's Phoenix guide",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/az/phoenix"
+    }
   },
   {
     "key": "nv/las-vegas",
@@ -145,7 +166,14 @@
       }
     ],
     "nearby": [],
-    "notes": "Step 6 (2026-12-23): 21 listings pass all checks; page live once the site is deployed. City of Las Vegas copy; Henderson and North Las Vegas companies listed where they serve the city."
+    "notes": "Step 6 (2026-12-23): 21 listings pass all checks; page live once the site is deployed. City of Las Vegas copy; Henderson and North Las Vegas companies listed where they serve the city.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   },
   {
     "key": "il/chicago",
@@ -182,7 +210,14 @@
       }
     ],
     "nearby": [],
-    "notes": "Step 8 (2026-12-23): 20 listings pass all checks; first wave-2 city. Licenses checked on the City of Chicago licensed plumbing contractor list (Chicago licenses its own plumbing contractors)."
+    "notes": "Step 8 (2026-12-23): 20 listings pass all checks; first wave-2 city. Licenses checked on the City of Chicago licensed plumbing contractor list (Chicago licenses its own plumbing contractors).",
+    "cost_bar": {
+      "low": 1014,
+      "high": 3979,
+      "avg": 2460,
+      "source": "Angi's Chicago guide",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/il/chicago"
+    }
   },
   {
     "key": "ga/atlanta",
@@ -219,7 +254,14 @@
       }
     ],
     "nearby": [],
-    "notes": "Step 9-10 (2026-12-23): 21 listings pass all checks. Licenses checked on the Georgia Secretary of State GOALS licensee search; Georgia licenses master plumbers as individuals, so the rule is: the company site shows an MP number and GOALS shows it active."
+    "notes": "Step 9-10 (2026-12-23): 21 listings pass all checks. Licenses checked on the Georgia Secretary of State GOALS licensee search; Georgia licenses master plumbers as individuals, so the rule is: the company site shows an MP number and GOALS shows it active.",
+    "cost_bar": {
+      "low": 1042,
+      "high": 3643,
+      "avg": 2269,
+      "source": "Angi's Atlanta guide",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/ga/atlanta"
+    }
   },
   {
     "key": "tx/houston",
@@ -256,6 +298,13 @@
       }
     ],
     "nearby": [],
-    "notes": "Step 11 (2026-12-23): 20 listings pass all checks. Licenses checked on the TSBPE Responsible Master Plumber list (current status and company name), read in the owner's Chrome because the cloud browser was refused."
+    "notes": "Step 11 (2026-12-23): 20 listings pass all checks. Licenses checked on the TSBPE Responsible Master Plumber list (current status and company name), read in the owner's Chrome because the cloud browser was refused.",
+    "cost_bar": {
+      "low": 1169,
+      "high": 4692,
+      "avg": 2913,
+      "source": "Angi's Houston guide",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/tx/houston"
+    }
   }
 ]

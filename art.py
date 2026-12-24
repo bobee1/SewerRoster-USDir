@@ -27,6 +27,16 @@ _P = {
     "ext": '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
     "city": '<path d="M3 21h18"/><path d="M5 21V10l5-3v14M10 21V4l6 3v14M16 21v-9l3 1.5V21"/><path d="M7.5 12v.01M7.5 15v.01M13 9v.01M13 12v.01M13 15v.01"/>',
     "question": '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 0 1 5 1c0 1.8-2.5 2.2-2.5 4"/><path d="M12 17.5v.01"/>',
+    "smell": '<path d="M8 20c0-3 2-3 2-6s-2-3-2-6"/><path d="M12 20c0-3 2-3 2-6s-2-3-2-6"/><path d="M16 20c0-3 2-3 2-6s-2-3-2-6"/>',
+    "slow": '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/>',
+    "gurgle": '<circle cx="8" cy="15" r="3.5"/><circle cx="15.5" cy="9" r="2.5"/><circle cx="17.5" cy="16.5" r="1.6"/><circle cx="9.5" cy="6" r="1.4"/>',
+    "puddle": '<path d="M12 3.5s-5 5.6-5 9a5 5 0 0 0 10 0c0-3.4-5-9-5-9z"/><path d="M3 20.5c2 0 2-1 4.5-1s2.5 1 4.5 1 2-1 4.5-1 2.5 1 4.5 1"/>',
+    "backup": '<path d="M12 20V7"/><path d="M7 11l5-5 5 5"/><path d="M4 20.5h16"/>',
+    "roots": '<path d="M12 3v7"/><path d="M12 10c-3 1-5 3-6 7M12 10c3 1 5 3 6 7M12 10v10"/><path d="M8 4.5c1.2-1 2.5-1.4 4-1.5 1.5.1 2.8.5 4 1.5"/>',
+    "bolt": '<path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z"/>',
+    "badge": '<path d="M12 2.5l2.2 1.7 2.8-.2.9 2.6 2.4 1.5-.8 2.7.8 2.7-2.4 1.5-.9 2.6-2.8-.2L12 19.6l-2.2-1.7-2.8.2-.9-2.6-2.4-1.5.8-2.7-.8-2.7 2.4-1.5.9-2.6 2.8.2z"/><path d="M8.8 11.2l2.2 2.2 4.2-4.3"/>',
+    "chevron": '<path d="M9 6l6 6-6 6"/>',
+    "shovel": '<path d="M14 4l6 6"/><path d="M17 7l-7.5 7.5"/><path d="M9.5 14.5l-2 -2-4 4a2.8 2.8 0 0 0 4 4l4-4z"/>',
     "plus": '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
 }
 
@@ -136,3 +146,68 @@ def photo(key, sizes="(max-width: 860px) 100vw, 50vw", cls="photo", caption=""):
            f'<a href="https://www.pexels.com/photo/{slug}/" rel="nofollow noopener" target="_blank">{who}</a> on Pexels</span>')
     return (f'<figure class="{cls}"><img src="{base}&w=800" srcset="{srcset}" sizes="{sizes}" width="{w}" height="{h}" '
             f'alt="{alt}" loading="lazy" decoding="async"><figcaption>{cap}</figcaption></figure>')
+
+
+def pex(pid, w, h=None):
+    """Pexels CDN url, compressed; with h it is cropped to that size."""
+    u = f"https://images.pexels.com/photos/{pid}/pexels-photo-{pid}.jpeg?auto=compress&cs=tinysrgb&w={w}"
+    return u + (f"&h={h}&fit=crop" if h else "")
+
+
+# City photos (Pexels). key -> (id, photographer, page slug, alt)
+CITY_PHOTOS = {
+    "tx/houston": (29781715, "Tanya G", "modern-houston-skyline-in-daylight-29781715", "Downtown Houston skyscrapers under a clear blue sky"),
+    "co/denver": (16108565, "Noel Aph", "denver-downtown-at-sunset-16108565", "Downtown Denver skyline under a colorful sunset sky"),
+    "az/phoenix": (32371656, "Nicole Seidl", "scenic-phoenix-desert-landscape-at-sunset-32371656", "Phoenix at sunset, with the city spread below desert hills"),
+    "nv/las-vegas": (2036432, "Prime Cinematics", "three-gray-concrete-buildings-2036432", "Las Vegas skyline at dusk with mountains behind"),
+    "il/chicago": (26821665, "Kelly", "chicago-skyline-26821665", "Chicago skyline reflected in calm water under a clear sky"),
+    "ga/atlanta": (33133738, "Kelly", "aerial-view-of-atlanta-skyline-on-a-sunny-day-33133738", "Aerial view of the Atlanta skyline on a sunny day"),
+    "in/indianapolis": (9317443, "Kelly", "aerial-view-of-a-metropolitan-area-9317443", "Aerial view of the Indianapolis skyline at sunset"),
+}
+HOME_BG = (34873755, "Chris The Island", "aerial-view-of-residential-neighborhood-in-arizona-34873755",
+           "Aerial view of a residential neighborhood of single-family homes")
+DEFAULT_CITY = HOME_BG
+
+
+def credit(p):
+    pid, who, slug = p[0], p[1], p[2]
+    return (f'<span class="credit">Photo: <a href="https://www.pexels.com/photo/{slug}/" rel="nofollow noopener" '
+            f'target="_blank">{who}</a> on Pexels</span>')
+
+
+def bg_img(p, eager=False):
+    """Full-bleed background photo for a hero (decorative crop, with real alt text)."""
+    pid, _, _, alt = p[:4]
+    srcset = ", ".join(f"{pex(pid, w, round(w * .5))} {w}w" for w in (640, 1024, 1600, 2200))
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return (f'<img class="bg" src="{pex(pid, 1600, 800)}" srcset="{srcset}" sizes="100vw" width="1600" height="800" '
+            f'alt="{alt}" {load} decoding="async">')
+
+
+def card_img(p, w=640, h=400):
+    pid, _, _, alt = p[:4]
+    return (f'<img src="{pex(pid, w, h)}" srcset="{pex(pid, w, h)} 1x, {pex(pid, w * 2, h * 2)} 2x" width="{w}" height="{h}" '
+            f'alt="{alt}" loading="lazy" decoding="async">')
+
+
+def city_photo(key):
+    return CITY_PHOTOS.get(key, DEFAULT_CITY)
+
+
+SYMPTOMS = [
+    ("smell", "Sewage smell", "A smell in the yard or basement can mean a cracked line.", "camera", "Camera inspection"),
+    ("slow", "Many slow drains", "When several drains slow down at once, the main line is the usual suspect.", "cleaning", "Main line cleaning"),
+    ("gurgle", "Gurgling toilet", "Bubbling when water runs often means air is trapped by a blockage.", "camera", "Camera inspection"),
+    ("puddle", "Soggy yard patches", "A leaking line can leave wet or extra green strips above it.", "repair", "Line repair"),
+    ("backup", "Sewage backing up", "Water coming up a floor drain or tub means the line is blocked. Stop using water.", "cleaning", "Call a pro today"),
+    ("roots", "Big trees nearby", "Roots grow into small cracks and joints in older clay pipe.", "jetting", "Jetting, then lining"),
+]
+
+OPTIONS = [
+    ("repair", "Spot repair", 2, "One damaged section of an otherwise sound pipe."),
+    ("replacement", "Dig and replace", 3, "A collapsed pipe, or breaks along much of the line."),
+    ("lining", "Pipe lining", 1, "Cracks, leaks and root entry in a pipe that still holds its shape."),
+    ("bursting", "Pipe bursting", 1, "A full new pipe without opening the whole yard."),
+    ("jetting", "Hydro jetting", 0, "Grease, scale and roots clogging the inside of the pipe."),
+]
+DIG_WORDS = ["No digging", "Little digging", "Some digging", "Lots of digging"]
