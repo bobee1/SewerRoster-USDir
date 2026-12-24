@@ -350,5 +350,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/dallas",
+    "state": "tx",
+    "slug": "dallas",
+    "city": "Dallas",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, and shows that license number on its own website. Each one lists sewer work and names Dallas in its service area. Some are based in Richardson, Carrollton, Garland, Mesquite, Rowlett, Irving or DeSoto and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/tx/dallas\" rel=\"noopener\">Dallas sewer line cost guide</a> puts a Dallas sewer line job at $652 to $3,553, with an average of $2,013. It lists $50 to $250 per foot for installation, $1,250 to $6,250 for a 25-foot dig-and-replace and $2,500 to $12,500 for 50 feet, and permits at $400 to $1,600. HomeGuide's <a href=\"https://homeguide.com/tx/dallas/sewer-line-repair/\" rel=\"noopener\">Dallas sewer line repair page</a> puts a repair at $150 to $3,800 and a 40-foot replacement at $2,000 to $10,000. Ask each company what its written quote includes.</p>",
+    "lateral_owner": "<p>Section 49-24 of the <a href=\"https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-125444\" rel=\"noopener\">Dallas City Code</a> says the city maintains wastewater service from the main to the property line. The building lateral, the pipe from the house to the property line, is the owner's side, so a break or root blockage there is a job for a licensed plumber. If you think the problem is past your property line, call Dallas 311 before you pay for a dig.</p>",
+    "permit_office": "<p>The City of Dallas brochure <a href=\"https://dallascityhall.com:443/departments/sustainabledevelopment/buildinginspection/DCH%20documents/pdf/How-to_plumbing.pdf\" rel=\"noopener\">How to Get a Plumbing Permit</a> says licensed contractors must be registered with the city, the registered Responsible Master Plumber validates the permit, and the minimum permit fee is $100. Permits are issued by Building Inspection at 320 E. Jefferson Blvd. or a district office. Ask your plumber to pull the permit, and check the license in the state's <a href=\"https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do\" rel=\"noopener\">public license search</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Dallas home?",
+        "a": "The city maintains wastewater service from the main to the property line. The building lateral on your side of the property line is yours (<a href=\"https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-125444\" rel=\"noopener\">Dallas City Code, Sec. 49-24</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Search the Texas State Board of Plumbing Examiners <a href=\"https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do\" rel=\"noopener\">public license search</a>, or its <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name."
+      },
+      {
+        "q": "What does sewer line repair cost in Dallas?",
+        "a": "Angi's Dallas guide puts a sewer line job at $652 to $3,553, with an average of $2,013, plus permits of $400 to $1,600. Get two or three written quotes (<a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/tx/dallas\" rel=\"noopener\">Angi cost guide</a>)."
+      },
+      {
+        "q": "Does sewer work in Dallas need a permit?",
+        "a": "Plumbing work needs a city permit validated by a registered Responsible Master Plumber, and the minimum fee is $100 (<a href=\"https://dallascityhall.com:443/departments/sustainabledevelopment/buildinginspection/DCH%20documents/pdf/How-to_plumbing.pdf\" rel=\"noopener\">City of Dallas</a>)."
+      },
+      {
+        "q": "Can a Dallas homeowner do their own sewer work?",
+        "a": "A homeowner with a homestead exemption who lives in the house may pull a permit and do the work, but must follow state law and Dallas codes (<a href=\"https://dallascityhall.com:443/departments/sustainabledevelopment/buildinginspection/DCH%20documents/pdf/How-to_plumbing.pdf\" rel=\"noopener\">City of Dallas</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 16 (2026-12-24): licenses checked on the TSBPE list; see STATUS.md.",
+    "cost_bar": {
+      "low": 652,
+      "high": 3553,
+      "avg": 2013,
+      "source": "Angi's Dallas guide",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/tx/dallas"
+    }
   }
 ]

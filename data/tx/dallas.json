@@ -1,0 +1,628 @@
+{
+  "city_key": "tx/dallas",
+  "listings": [
+    {
+      "slug": "metro-flow-plumbing",
+      "name": "Metro Flow Plumbing",
+      "area": "Dilido Rd, east Dallas",
+      "street_address": "3730 Dilido Rd #422, Dallas, TX 75228",
+      "website": "https://metroflowplumbing.com/",
+      "services": [
+        "repair",
+        "lining",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 16620",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Metro Flow Plumbing is a Dallas plumbing company on Dilido Road in east Dallas that says it has served the area since 1989. Its website lists sewer line repair, pipe lining and sewer and drain cleaning, and advertises emergency plumbing around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 16620 as current under Metro Flow Inc when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mother-plumbing-dallas",
+      "name": "Mother Modern Plumbing, Sewer & Drain",
+      "area": "N Central Expy, north Dallas",
+      "street_address": "6060 N Central Expy Ste 770, Dallas, TX 75206",
+      "website": "https://www.callmother.com/locations/dallas",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43457",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mother Modern Plumbing, Sewer & Drain runs its Dallas location from North Central Expressway. Its Dallas page lists sewer line repair and replacement, hydro jetting and sewer and drain cleaning, and says it is available around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43457 as current under Plum Pros LLC, doing business as Mother Plumbing when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "accurate-leak-and-line-dallas",
+      "name": "Accurate Leak and Line (Dallas)",
+      "area": "Turtle Creek Blvd, Oak Lawn",
+      "street_address": "2911 Turtle Creek Blvd Suite 300, Dallas, TX 75219",
+      "website": "https://www.accurateleak.com/dallas/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38912",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Accurate Leak and Line is a leak detection and sewer line company with a Dallas office on Turtle Creek Boulevard. Its Dallas page lists sewer line repair, sewer line replacement and trenchless sewer work, and names Dallas in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38912 as current under Corporate Enterprises, doing business as Accurate Leak and Line when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "all-masters-plumbing",
+      "name": "All Masters Plumbing",
+      "area": "Shady Trail, northwest Dallas",
+      "street_address": "11117 Shady Trail, Dallas, TX 75229",
+      "website": "https://allmastersplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42303",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>All Masters Plumbing is a Dallas plumbing company on Shady Trail in northwest Dallas. Its website names Ray Allen Brewer as its Responsible Master Plumber and lists sewer line repair and replacement, trenchless sewer repair, pipe lining, camera inspection, hydro jetting and main line cleaning, with service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42303 as current under Brewer Plumbing LLC when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "fixxer-company-plumbing",
+      "name": "Fixxer Company Plumbing",
+      "area": "S Sam Houston Rd, Mesquite",
+      "street_address": "1124 S Sam Houston Rd, Mesquite, TX 75149",
+      "website": "https://www.fixxercompany.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38904",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 8am-5pm; phones answered 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Fixxer Company Plumbing is a plumbing company on South Sam Houston Road in Mesquite, east of Dallas, and names Dallas in its service area. Its website lists sewer camera inspection, hydro jetting and sewer line repair and replacement, with weekday office hours and a phone line answered around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38904 as current under Fixxer Company when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jims-plumbing-now",
+      "name": "Jim's Plumbing Now",
+      "area": "Marsh Ln, Carrollton",
+      "street_address": "2418 Marsh Ln #106, Carrollton, TX 75006",
+      "website": "https://www.jimsplumbingnow.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 36694",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Jim's Plumbing Now is a plumbing company on Marsh Lane in Carrollton, north of Dallas, that names Dallas in its service area. Its website lists sewer line repair, trenchless sewer work, sewer camera inspection and hydro jetting. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 36694 as current under Plumbing Now LLC, doing business as Jim's Plumbing Now when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pure-plumbing",
+      "name": "Pure Plumbing",
+      "area": "Sterling Dr, Richardson",
+      "street_address": "521 Sterling Dr, Richardson, TX 75081",
+      "website": "https://www.pureplumbingdfw.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43576",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Pure Plumbing is a plumbing company on Sterling Drive in Richardson, just north of Dallas, that serves Dallas and the surrounding cities. Its website lists sewer line repair and replacement, sewer camera inspection and hydro jetting, and says it is available around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43576 as current under Pure Plumbing when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "anchor-plumbing-company",
+      "name": "Anchor Plumbing Company",
+      "area": "Ross Ave, Old East Dallas",
+      "street_address": "3008 Ross Ave Ste 119, Dallas, TX 75204",
+      "website": "https://www.anchorplumbingcompany.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45338",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Anchor Plumbing Company is a Dallas plumbing company that says it has served the area since 1973. Its website lists sewer line repair, sewer camera inspection and hydro jetting, and offers emergency service around the clock. Its street address comes from its map listing, because its website does not show one. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45338 as current under Anchor Plumbing Company when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "james-armstrong-plumbing",
+      "name": "James Armstrong Plumbing",
+      "area": "Dalworth Dr, Mesquite",
+      "street_address": "844 Dalworth Dr Ste 10, Mesquite, TX 75149",
+      "website": "https://www.jamesarmstrongplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 39428",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>James Armstrong Plumbing is a plumbing company on Dalworth Drive in Mesquite, east of Dallas, that names Dallas in its service area. Its website lists sewer line repair and replacement, trenchless sewer work, hydro jetting and sewer cleaning, and offers emergency service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 39428 as current under James Armstrong Plumbing when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "total-plumbing-service",
+      "name": "Total Plumbing Service",
+      "area": "Big A Rd, Rowlett",
+      "street_address": "3706 Big A Rd, Rowlett, TX 75089",
+      "website": "https://www.totalplumbing.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 39319",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Total Plumbing Service is a plumbing company on Big A Road in Rowlett, northeast of Dallas, that says it has worked in the area since 1996 and names Dallas in its service area. Its website lists sewer line repair and replacement, sewer camera inspection and hydro jetting, with service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 39319 as current under Total Plumbing Service Inc when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "saving-grace-plumbing",
+      "name": "Saving Grace Plumbing",
+      "area": "Gordon Smith Dr, Rowlett",
+      "street_address": "5210 Gordon Smith Dr, Rowlett, TX 75088",
+      "website": "https://savinggraceplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41430",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Saving Grace Plumbing is a plumbing company on Gordon Smith Drive in Rowlett, northeast of Dallas, that names Dallas in its service area. Its website lists sewer line repair and replacement, cured-in-place pipe lining, sewer camera inspection and hydro jetting, and says it is available around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41430 as current under Saving Grace Plumbing Inc when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "military-plumbing",
+      "name": "Military Plumbing",
+      "area": "LBJ Fwy, Garland",
+      "street_address": "13509 LBJ Fwy Ste 200, Garland, TX 75041",
+      "website": "https://www.militaryplumbing.com/",
+      "services": [
+        "trenchless",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40564",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Military Plumbing is a plumbing company on the LBJ Freeway in Garland, northeast of Dallas, that says it started in 2012 and names Dallas in its service area. Its website lists trenchless sewer work, sewer camera inspection and hydro jetting, and says it is available around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40564 as current under Military Plumbing LLC when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "anytime-plumbing-365",
+      "name": "Anytime Plumbing 365",
+      "area": "Decker Dr, Irving",
+      "street_address": "320 Decker Dr Ste 102-08, Irving, TX 75062",
+      "website": "https://www.anytimeplumbing365.com/",
+      "services": [
+        "repair",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 37912",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Anytime Plumbing 365 is a plumbing and drain company with offices in Irving and Garland that names Dallas in its service area. Its website lists sewer line repair and hydro jetting, and says it is open around the clock, every day of the year. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 37912 as current under Anytime Plumbing 365 LLC when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "aaa-auger-plumbing",
+      "name": "AAA Auger Plumbing Services",
+      "area": "E Union Bower Rd, Irving",
+      "street_address": "2437 E Union Bower Rd, Irving, TX 75061",
+      "website": "https://www.aaa-auger.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 37445",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>AAA Auger Plumbing Services is a plumbing and drain company on East Union Bower Road in Irving, west of Dallas, run by Augerman, Inc. Its website says it handles sewer problems and drain cleaning. Its street address comes from its map listing, because its website does not show one. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 37445 as current under Augerman Inc, doing business as AAA Auger when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ars-rescue-rooter-dallas",
+      "name": "ARS / Rescue Rooter (Dallas)",
+      "area": "Campus Circle Dr W, Irving",
+      "street_address": "6029 Campus Circle Dr W Ste 150, Irving, TX 75063",
+      "website": "https://www.ars.com/dallas",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40979",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 7 days (company site)",
+      "phone": "",
+      "summary": "<p>ARS / Rescue Rooter is a national heating, cooling and plumbing company whose Dallas-area office is on Campus Circle Drive West in Irving. Its page lists sewer line repair, sewer line installation and main line cleaning, and names Dallas in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40979 as current under ARS Rescue Rooter when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "deans-plumbing",
+      "name": "Dean's Plumbing",
+      "area": "Presidential Dr, Richardson",
+      "street_address": "610 Presidential Dr #110, Richardson, TX 75081",
+      "website": "http://www.deansplumbingtx.com/",
+      "services": [
+        "repair",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40795",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Weekdays; same-day emergency service, no nights or weekends (company site)",
+      "phone": "",
+      "summary": "<p>Dean's Plumbing is a plumbing company on Presidential Drive in Richardson, north of Dallas, with a second office in Hurst, and names Dallas in its service area. Its website names Ronnie Dean as its master plumber and lists sewer repair and sewer camera inspection. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40795 as current under Deans Plumbing Solutions Inc when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-desoto",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (DeSoto)",
+      "area": "Dalton Dr, DeSoto",
+      "street_address": "215 Dalton Dr C-4, DeSoto, TX 75115",
+      "website": "https://www.rotorooter.com/desototx/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43414",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter runs a branch on Dalton Drive in DeSoto, south of Dallas, that lists Dallas County in its service area. Its page lists sewer line repair and full replacement, pipe lining and trenchless repair, hydro jetting, main drain line cleaning and camera inspection, and says it is open 24/7. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43414 as current under Roto-Rooter Services Company when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "brooks-plumbing",
+      "name": "Brooks Plumbing",
+      "area": "Walnut Cir E, Garland",
+      "street_address": "627 E Walnut Cir, Garland, TX 75040",
+      "website": "https://brooksplumbingtexas.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 9837",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Phones answered 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Brooks Plumbing is a plumbing company on East Walnut Circle in Garland, northeast of Dallas, that says it has served Garland families for more than 65 years and names Dallas in its service area. Its website lists sewer line repair and drain cleaning, and says its phones are answered around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 9837 as current under Brooks Plumbing when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "baker-brothers-plumbing",
+      "name": "Baker Brothers Plumbing, Air & Electric",
+      "area": "Big Town Blvd, Mesquite",
+      "street_address": "2615 Big Town Blvd, Mesquite, TX 75150",
+      "website": "https://bakerbrothersplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 36735",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Sun 7am-7pm (company site)",
+      "phone": "",
+      "summary": "<p>Baker Brothers Plumbing, Air & Electric is a large Dallas-area home services company on Big Town Boulevard in Mesquite. Its sewer page is written for Dallas homeowners and lists sewer line repair, trenchless sewer line repair, hydro jetting and drain cleaning, with service seven days a week. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 36735 as current under Baker Brothers Plumbing, Air & Electric when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "berkeys-plumbing-dallas",
+      "name": "Berkeys Plumbing, A/C & Electrical (Dallas)",
+      "area": "Belmont Ave, east Dallas",
+      "street_address": "4311 Belmont Ave Ste 125, Dallas, TX 75204",
+      "website": "https://www.berkeys.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 37968",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Berkeys Plumbing, A/C & Electrical is a home services company based in Southlake with a Dallas office on Belmont Avenue. Its Dallas sewer page lists sewer line repair and replacement, sewer line inspection, hydro jetting and drain cleaning, and says emergency service is available around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 37968 as current under Berkeys Plumbing Air and Electric when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plano-plumbing-leak-detection",
+      "name": "Plano Plumbing & Leak Detection",
+      "area": "W Parker Rd, Plano",
+      "street_address": "2828 W Parker Rd #106c, Plano, TX 75075",
+      "website": "https://planoplumbingtx.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38783",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Plano Plumbing & Leak Detection is a plumbing company on West Parker Road in Plano that says it has served the area for over twenty years and names North Dallas in its service area. Its website lists sewer line locating and repair. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38783 as current under Plano Plumbing & Leak Detection when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

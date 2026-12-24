@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-24 (Step 15 — San Diego live; design v2 is the live design)
+Last updated: 2026-12-24 (Step 16 — Dallas live; 9 cities)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,15 @@ Last updated: 2026-12-24 (Step 15 — San Diego live; design v2 is the live desi
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 16: Dallas listings and city copy (2026-12-24)
+- **21 checked companies**, page at https://sewerroster.pages.dev/tx/dallas/ (214 pages in all, 179 indexable). Owner picked Dallas.
+- **Texas rule (as Houston):** each company shows its master plumber license number on its own site, and that number is Current on the Texas State Board of Plumbing Examiners Responsible Master Plumber list (https://tsbpe.texas.gov/free-licensee-list/) under the company's own or legal name. All 21 were Current on 2026-12-24 (list read in the owner's Chrome; the board's site turned the cloud browser away and its public search failed its reCAPTCHA). Each lists sewer work and names Dallas (Plano Plumbing: North Dallas) in its service area. Name and street address match the map listing; Anchor and AAA Auger addresses come from the map listing because their sites show none.
+- **Left out:** Public Service Plumbers (its site shows M-2250, but the board list shows that license under A#1 Air Plumbing & Electrical LLC), 1-855-MegaPro (license listed under Concept Facility Services LLC), Carrollton Plumbing, Benjamin Franklin Duncanville and Speake's (Dallas not in their service areas), Texas Plumbing Solutions (no sewer work listed), and companies whose site shows no license number (Plumbing Dynamics, Flush Hour, Plumber On Call, Ernie's, A1 Integrity, Milestone, Mr. Rooter, Tribeca, Plumbing Unit, Riddell, Premier, Carey, Black Tie, Plumber True, Harmony, Trenchless Pipe Lining, Nu Flow DFW).
+- **Thin pages (noindex, under 3 services):** Anytime Plumbing 365, AAA Auger, Dean's, Brooks, Plano Plumbing.
+- **City copy sources:** Dallas City Code Sec. 49-24 (city maintains wastewater service from the main to the property line), City of Dallas "How to Get a Plumbing Permit" brochure (registered Responsible Master Plumber validates the permit; $100 minimum fee; homestead owners may pull their own), Angi Dallas guide for costs and the cost meter ($652 / $2,013 / $3,553; permits $400 to $1,600), HomeGuide Dallas.
+- **Photo:** Dallas skyline, Huihui Zhang, Pexels 2051002.
+- Checks: audit PASS 0 issues (214 pages); tests pass.
 
 ## Done — Step 15: San Diego listings and city copy (2026-12-24)
 - **21 checked companies**, page live at https://sewerroster.pages.dev/ca/san-diego/ (192 pages in all, 162 indexable). Owner picked San Diego after the polish pass was undone.
@@ -174,6 +183,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 16 — next city:** Dallas (about 1,200 searches a month, Texas check already in place) or Seattle (about 1,070, Washington license check). Each new city needs a Pexels city photo and `cost_bar` figures.
+**Step 17 — next city:** Seattle (about 1,070 searches a month, Washington license check) or Salt Lake City (about 690). Each new city needs a Pexels city photo and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24.
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas by 2027-03-24.

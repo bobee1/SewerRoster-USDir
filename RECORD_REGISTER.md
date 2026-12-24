@@ -110,3 +110,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 100 | 2026-12-24 | 15 | California license check set up: CSLB license check (status, class, business name, complaint disclosure) | Done | Rule: license number shown on the company's own site |
 | 101 | 2026-12-24 | 15 | San Diego: 21 companies checked and listed; city copy from City of San Diego, Development Services, HomeGuide and Angi | Done | Live at /ca/san-diego/ |
 | 102 | 2026-12-24 | 15 | Left out: E-Drains (pending discipline), Rooter Hero, Elite Rooter (complaint disclosure), Roto-Rooter (pending citation), Pipe Dream (B-2 only) | Open | Owner to say whether complaint-disclosure companies may be listed |
+| 103 | 2026-12-24 | 16 | Owner picked Dallas as the next city | Closed | |
+| 104 | 2026-12-24 | 16 | Texas license check: board site and public search refused the cloud browser; owner opened Chrome; Responsible Master Plumber list read there | Done | All 21 Current |
+| 105 | 2026-12-24 | 16 | Dallas: 21 companies checked and listed; city copy from Dallas City Code 49-24, City of Dallas permit brochure, Angi and HomeGuide | Done | Live at /tx/dallas/ |
+| 106 | 2026-12-24 | 16 | Left out Public Service Plumbers and 1-855-MegaPro: board list shows their license under another company name | Done | Can be added if the owner confirms the link |
