@@ -292,7 +292,7 @@ p{margin:0 0 1em}
 /* business page */
 .biz-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:start}
 .biz-side{display:grid;gap:20px;position:sticky;top:90px}
-.tiles{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tiles{list-style:none;margin:0 0 34px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
 .tiles li{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--shadow)}
 .tiles .t-ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--tint);color:var(--green)}
 .tiles small{display:block;font-size:.76rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:700}
@@ -356,7 +356,6 @@ p{margin:0 0 1em}
 @media (max-width:1060px){
   .options{grid-template-columns:repeat(6,minmax(0,1fr))}.opt{grid-column:span 2}.opt-mini{grid-column:span 2}
   .steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:34px}.steps::before{display:none}
-  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:860px){
   .h-row>nav,.h-cta{display:none}.m-menu{display:block;margin-left:auto}
@@ -385,7 +384,6 @@ p{margin:0 0 1em}
   .steps{grid-template-columns:1fr 1fr}
   .listings{grid-template-columns:1fr}
   .cost-chart li{grid-template-columns:1fr auto;gap:6px 10px}.cost-chart .bar{grid-column:1/-1;grid-row:2}
-  .tiles{grid-template-columns:1fr 1fr}
   .biz-id{flex-direction:column;align-items:flex-start;gap:14px}
   .l-badge-xl{width:64px;height:64px;font-size:1.8rem}
   .photo-float{position:static;width:auto;margin-top:12px;padding:0;box-shadow:none}
