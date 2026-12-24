@@ -103,4 +103,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 93 | 2026-12-24 | 14 | Waiting for owner: apply design v2 or ask for changes | Closed | Owner said apply it |
 | 94 | 2026-12-24 | 14 | Design v2 merged into main and checked live on sewerroster.pages.dev | Done | Next: San Diego, Dallas or Seattle |
 | 95 | 2026-12-24 | 14 | Polish pass built on branch polish (hero drawing card, headline highlight, centered city cards, color accents, footer city finder, back-to-top) | Preview | polish.sewerroster.pages.dev |
-| 96 | 2026-12-24 | 14 | Waiting for owner: apply the polish pass or ask for changes | Open |  |
+| 96 | 2026-12-24 | 14 | Waiting for owner: apply the polish pass or ask for changes | Closed | Owner said apply it |
+| 97 | 2026-12-24 | 14 | Polish pass merged into main and live on sewerroster.pages.dev | Done | Next: San Diego, Dallas or Seattle |

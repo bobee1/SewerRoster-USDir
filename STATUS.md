@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-24 (Step 14 — design v2 live; polish pass on a preview, waiting for the owner's OK)
+Last updated: 2026-12-24 (Step 14 — design v2 and polish pass live on sewerroster.pages.dev)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -33,7 +33,7 @@ Last updated: 2026-12-24 (Step 14 — design v2 live; polish pass on a preview, 
 - New city data: `cost_bar` (low, high, average, source) in `src/cities.json` for the cost visuals.
 - Checks: 169 pages, 0 issues; tests pass. Scroll animations switch off for people who turn off motion.
 
-- **Polish pass (owner: "Make it more beautiful and polished"):** on branch `polish`, preview https://polish.sewerroster.pages.dev/. Adds a glass card with the sewer line drawing beside the home headline, an amber highlight on "checked", city cards centered in rows with a light sweep on hover, colored icons on the warning-sign cards, glass step cards, tilted photo collage, header shadow on scroll, a "Find a checked sewer pro" city finder above the footer on every page but home, and a back-to-top button. Waiting for the owner to apply it.
+- **Polish pass (owner: "Make it more beautiful and polished"):** on branch `polish`, preview https://polish.sewerroster.pages.dev/. Adds a glass card with the sewer line drawing beside the home headline, an amber highlight on "checked", city cards centered in rows with a light sweep on hover, colored icons on the warning-sign cards, glass step cards, tilted photo collage, header shadow on scroll, a "Find a checked sewer pro" city finder above the footer on every page but home, and a back-to-top button. The owner said "Apply it" (05:12Z); merged into main and live.
 
 ## Done — Step 13: redesign applied with Pexels photos (2026-12-23)
 - **The owner approved the redesign and asked for free Pexels photos.** Branch `redesign` merged into main (commit 6e34f98) and live on https://sewerroster.pages.dev/ (checked on desktop and phone).
@@ -164,6 +164,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 15:** apply the polish pass if the owner OKs it, then the **next city:** San Diego (1,260 a month, California license check), Dallas (1,200, Texas check already in place) or Seattle (1,070, Washington license check). New city pages get the design v2 layout automatically; each new city needs a Pexels city photo and `cost_bar` figures.
+**Step 15 — next city:** San Diego (1,260 a month, California license check), Dallas (1,200, Texas check already in place) or Seattle (1,070, Washington license check). New city pages get the design v2 layout automatically; each new city needs a Pexels city photo and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
 Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23.
