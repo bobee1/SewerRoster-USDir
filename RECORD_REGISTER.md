@@ -114,3 +114,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 104 | 2026-12-24 | 16 | Texas license check: board site and public search refused the cloud browser; owner opened Chrome; Responsible Master Plumber list read there | Done | All 21 Current |
 | 105 | 2026-12-24 | 16 | Dallas: 21 companies checked and listed; city copy from Dallas City Code 49-24, City of Dallas permit brochure, Angi and HomeGuide | Done | Live at /tx/dallas/ |
 | 106 | 2026-12-24 | 16 | Left out Public Service Plumbers and 1-855-MegaPro: board list shows their license under another company name | Done | Can be added if the owner confirms the link |
+| 107 | 2026-12-24 | 17 | Owner picked Seattle as the next city | Closed | |
+| 108 | 2026-12-24 | 17 | Washington check set up: L&I contractor registration data (data.wa.gov m8qx-ubtq), read in the cloud browser | Done | Site number must match when shown |
+| 109 | 2026-12-24 | 17 | Seattle: 20 companies checked and listed; city copy from Seattle Public Utilities and Angi | Done | Live at /wa/seattle/ |

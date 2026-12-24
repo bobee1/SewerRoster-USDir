@@ -394,5 +394,49 @@
       "source": "Angi's Dallas guide",
       "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/tx/dallas"
     }
+  },
+  {
+    "key": "wa/seattle",
+    "state": "wa",
+    "slug": "seattle",
+    "city": "Seattle",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Washington contractors must register with the Department of Labor &amp; Industries, so every company below matched an active registration in L&amp;I's <a href=\"https://catalog.data.gov/dataset/li-contractor-license-data-general\" rel=\"noopener\">contractor license data</a>. Where a company's website shows its registration number, that number had to be the active one. Each one lists sewer work and names Seattle in its service area. Some are based in Lynnwood, Edmonds, Mountlake Terrace, Burien, Renton, Kent or SeaTac and drive in. In Seattle the pipe from your house to the street is called the side sewer. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/wa/seattle\" rel=\"noopener\">Seattle sewer line cost guide</a> puts a Seattle sewer line job at $2,209 to $7,347, with an average of $4,682, and lists $50 to $250 per foot for installation. Seattle Public Utilities lists a side sewer repair permit at about $280 for a sanitary line. Ask each company what its written quote includes, and get at least three bids, as the city suggests.</p>",
+    "lateral_owner": "<p>Seattle Public Utilities' <a href=\"https://seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers\" rel=\"noopener\">Your Side Sewer page</a> says that if you own your home or building, you own your side sewer all the way to the public sewer main, which usually runs under the street. That includes the part under the sidewalk and street. Where pipes from neighboring houses join, the owners share upkeep from that junction to the main. Repair rules are in Seattle Municipal Code Chapter 21.16.</p>",
+    "permit_office": "<p>Seattle Public Utilities now issues side sewer permits through the Seattle Services Portal, according to its <a href=\"https://seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits\" rel=\"noopener\">Side Sewer Permits page</a>. A sanitary side sewer repair permit generally costs $280 and a drainage repair permit $375, and repair permits are usually processed by the end of the next business day. Ask your contractor to pull the permit and book the city inspection.</p>",
+    "faq": [
+      {
+        "q": "Who owns the side sewer at a Seattle home?",
+        "a": "The property owner owns the side sewer from the building all the way to the public sewer main under the street, and shares upkeep with neighbors where lines join (<a href=\"https://seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers\" rel=\"noopener\">Seattle Public Utilities</a>)."
+      },
+      {
+        "q": "Does side sewer repair in Seattle need a permit?",
+        "a": "Yes. Seattle Public Utilities issues side sewer permits; a sanitary repair permit generally costs $280 (<a href=\"https://seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits\" rel=\"noopener\">Seattle Public Utilities</a>)."
+      },
+      {
+        "q": "How do I check a contractor in Washington?",
+        "a": "Search the contractor's name or registration number with the Washington Department of Labor &amp; Industries; its <a href=\"https://catalog.data.gov/dataset/li-contractor-license-data-general\" rel=\"noopener\">contractor license data</a> shows each registration's status."
+      },
+      {
+        "q": "What does sewer line repair cost in Seattle?",
+        "a": "Angi's Seattle guide puts a sewer line job at $2,209 to $7,347, with an average of $4,682 (<a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/wa/seattle\" rel=\"noopener\">Angi cost guide</a>)."
+      },
+      {
+        "q": "How many bids should I get for a side sewer repair?",
+        "a": "Seattle Public Utilities suggests getting at least three bids from contractors before any repair work starts (<a href=\"https://seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers\" rel=\"noopener\">Seattle Public Utilities</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 17 (2026-12-24): registrations checked in WA L&I contractor data (data.wa.gov m8qx-ubtq); see STATUS.md.",
+    "cost_bar": {
+      "low": 2209,
+      "high": 7347,
+      "avg": 4682,
+      "source": "Angi's Seattle guide",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/wa/seattle"
+    }
   }
 ]

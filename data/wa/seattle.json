@@ -1,0 +1,625 @@
+{
+  "city_key": "wa/seattle",
+  "listings": [
+    {
+      "slug": "pro-sewer-repair",
+      "name": "Pro Sewer Repair",
+      "area": "Lake City Way NE, Lake City",
+      "street_address": "9824 Lake City Way NE, Lower, Seattle, WA 98115",
+      "website": "https://prosewerrepair.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I PROSESR814OC",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Pro Sewer Repair is a Seattle sewer company on Lake City Way NE that says it started in 2017. Its website lists side sewer repair and replacement, trenchless repair, pipe bursting, sewer lining, camera inspection, hydro jetting and sewer cleaning, and says it is open around the clock. Washington Labor & Industries records showed contractor registration PROSESR814OC as active under Pro Sewer Repair when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-seattle",
+      "name": "Zoom Drain of Seattle",
+      "area": "Greenwood Ave N, north Seattle",
+      "street_address": "10011 Greenwood Ave N, Seattle, WA 98133",
+      "website": "https://zoomdrain.com/seattle",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "WA L&I ZOOMDDW763L6",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Zoom Drain of Seattle is the Zoom Drain franchise on Greenwood Avenue North. Its page lists sewer repair and replacement, trenchless drain and sewer work, hydro jetting, sewer cleaning and video inspection, and names Seattle in its service area. Washington Labor & Industries records showed contractor registration ZOOMDDW763L6 as active under Zoom Drain Washington when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jafco-plumbing-sewer",
+      "name": "Jafco Plumbing & Sewer",
+      "area": "Aurora Ave N, Bitter Lake",
+      "street_address": "14058 Aurora Ave N, Seattle, WA 98133",
+      "website": "https://jafcocompany.com/service-areas/seattle-wa/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I JAFCOCL797O2",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Jafco Plumbing & Sewer is part of Jafco Company on Aurora Avenue North and says it has served the Seattle area since 1989. Its Seattle page lists sewer repair, trenchless sewer repair, excavation and shoring, sewer camera inspection, hydro jetting and main line cleaning, with service around the clock. Washington Labor & Industries records showed contractor registration JAFCOCL797O2 as active under Jafco Company LLC when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "raymark-plumbing-sewer",
+      "name": "Raymark Plumbing & Sewer",
+      "area": "Lake City Way NE, Lake City",
+      "street_address": "10710 Lake City Way NE, Seattle, WA 98125",
+      "website": "https://www.raymarkplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I RAYMAPS773T8",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Raymark Plumbing & Sewer is a Seattle plumbing company on Lake City Way NE that says it was founded in 1977. Its website lists side sewer service, sewer line repair and replacement, trenchless work, sewer scopes with video and hydro jetting, and offers emergency service around the clock. Washington Labor & Industries records showed contractor registration RAYMAPS773T8 as active under Raymark Plumbing & Sewer when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewer-friendly",
+      "name": "Sewer Friendly",
+      "area": "Highway 99, Edmonds",
+      "street_address": "23930 Highway 99, Edmonds, WA 98026",
+      "website": "https://sewerfriendly.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I SEWERFL916MS",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Sewer Friendly is a sewer company on Highway 99 in Edmonds, north of Seattle, that says it started in 2002 and names Seattle in its service area. Its website lists sewer inspections, trenchless sewer repair, sewer lining, spot repair, open trench repair, hydro jetting and drain cleaning. Washington Labor & Industries records showed contractor registration SEWERFL916MS as active under Sewer Friendly LLC when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "price-busters-plumbing-sewer",
+      "name": "Price Busters Plumbing & Sewer",
+      "area": "Highway 99, Lynnwood",
+      "street_address": "20907 Hwy 99, Lynnwood, WA 98036",
+      "website": "http://www.pricebustersplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I PRICEBP869MA",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Price Busters Plumbing & Sewer is a plumbing company on Highway 99 in Lynnwood, north of Seattle, that says it started in 2014 and names Seattle in its service area. Its website lists sewer repair and replacement, dig-free sewer line repair, sewer cleaning and camera inspection. Its street address comes from its map listing. Washington Labor & Industries records showed contractor registration PRICEBP869MA as active under Price Busters Plumbing when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jim-dandy-sewer-plumbing",
+      "name": "Jim Dandy Sewer & Plumbing",
+      "area": "214th St SW, Mountlake Terrace",
+      "street_address": "6202 214th St SW, Mountlake Terrace, WA 98043",
+      "website": "https://www.jimdandysewerandplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "WA L&I JIMDADS879B3",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Jim Dandy Sewer & Plumbing is a sewer and plumbing company in Mountlake Terrace, north of Seattle, that dates its start to 1908 and lists Seattle in its service area. Its website lists sewer inspection with a camera, sewer repair and replacement, and trenchless sewer repair and replacement. Washington Labor & Industries records showed contractor registration JIMDADS879B3 as active under Jim Dandy Sewer & Plumbing when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pipers-drain-repair",
+      "name": "Pipers Drain Repair",
+      "area": "S 216th St, Kent",
+      "street_address": "4611 S 216th St Ste B, Kent, WA 98032",
+      "website": "https://www.pipersdrainrepair.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I PIPERDR755DG",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Pipers Drain Repair is a drain and sewer company on South 216th Street in Kent, south of Seattle, that names Seattle neighborhoods such as Ballard, Queen Anne and Magnolia in its service area. Its website lists sewer repair, installation and replacement, pipe lining, pipe bursting, camera inspection, hydro jetting and drain cleaning. Washington Labor & Industries records showed contractor registration PIPERDR755DG as active under Pipers Drain Repair LLC when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "the-plumbing-joint",
+      "name": "The Plumbing Joint",
+      "area": "Union Ave NE, Renton",
+      "street_address": "351 Union Ave NE, Renton, WA 98059",
+      "website": "https://www.plumbingjoint.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I TPJIN**981NR",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>The Plumbing Joint is a plumbing company on Union Avenue NE in Renton, southeast of Seattle, that says it started in 1973 and names Seattle in its service area. Its website lists sewer repair and replacement and sewer cleaning, and says its plumbing service is available around the clock. Washington Labor & Industries records showed contractor registration TPJIN**981NR as active under TPJ Inc when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "puget-sound-plumbing-heating",
+      "name": "Puget Sound Plumbing & Heating",
+      "area": "Des Moines Memorial Dr S, Burien",
+      "street_address": "11803 Des Moines Memorial Dr S, Burien, WA 98168",
+      "website": "https://pugetsoundplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I PUGETSP791OB",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Puget Sound Plumbing & Heating is a plumbing company on Des Moines Memorial Drive South in Burien, just south of Seattle, that serves Seattle and the surrounding area. Its website lists sewer line and drain cleaning, hydro jetting, sewer repair and replacement, trenchless repair, pipe bursting, pipe lining and video camera inspection. Washington Labor & Industries records showed contractor registration PUGETSP791OB as active under Puget Sound Plumbing & Heating Inc when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "steady-flow-sewer-drain",
+      "name": "Steady Flow Sewer & Drain",
+      "area": "26th Ave S, SeaTac",
+      "street_address": "20615 26th Ave S, SeaTac, WA 98198",
+      "website": "https://steadyflowdrainco.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I STEADFS750QG",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Steady Flow Sewer & Drain is a sewer company with offices in SeaTac and Federal Way, south of Seattle, that says it started in 2021 and names Seattle in its service area. Its website lists sewer repair, trenchless sewer repair, trenchless pipe lining, sewer line camera inspection, hydro jetting and drain cleaning. Washington Labor & Industries records showed contractor registration STEADFS750QG as active under Steady Flow Sewer & Drain Co when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ocean-plumbing",
+      "name": "Ocean Plumbing",
+      "area": "Lynnwood Ave NE, Renton",
+      "street_address": "838 Lynnwood Ave NE, Renton, WA 98056",
+      "website": "https://oceanplumbingsea.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "WA L&I OCEANPL773OJ",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Ocean Plumbing is a plumbing company on Lynnwood Avenue NE in Renton that says it serves Seattle and the Eastside. Its website lists drain and sewer repairs, sewer line repairs and drain cleaning, along with emergency plumbing. Washington Labor & Industries records showed contractor registration OCEANPL773OJ as active under Ocean Plumbing LLC when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewer-solutions-nw",
+      "name": "Sewer Solutions NW",
+      "area": "44th Ave W, Mukilteo",
+      "street_address": "7929 44th Ave W, Mukilteo, WA 98275",
+      "website": "https://sewersolutionss.com/",
+      "services": [
+        "trenchless",
+        "lining"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "WA L&I SEWERSN760K3",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Sun 7am-7pm (company site)",
+      "phone": "",
+      "summary": "<p>Sewer Solutions NW is a sewer company that works out of Mukilteo and Fife and serves the Seattle and Tacoma areas. Its website lists trenchless sewer line repair and sewer pipe lining, and shows daily hours from 7 AM to 7 PM. Washington Labor & Industries records showed contractor registration SEWERSN760K3 as active under Sewer Solutions NW when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "salish-plumbing-co",
+      "name": "Salish Plumbing Co",
+      "area": "67th Ave W, Lynnwood",
+      "street_address": "21307 67th Ave W C, Lynnwood, WA 98036",
+      "website": "https://www.salishplumbingco.com/",
+      "services": [
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "WA L&I SALISPC788OM",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Mon-Fri 7am-7pm (company site)",
+      "phone": "",
+      "summary": "<p>Salish Plumbing Co is a plumbing company in Lynnwood, north of Seattle, that lists several Seattle neighborhoods in its service area. Its website lists sewer camera inspection among its plumbing services, with weekday hours. Its street address comes from its map listing. Washington Labor & Industries records showed contractor registration SALISPC788OM as active under Salish Plumbing Co PLLC when we checked.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bob-oates-sewer-rooter",
+      "name": "Bob Oates Plumbing, Sewer & Rooter",
+      "area": "Queen Anne Ave N, Queen Anne",
+      "street_address": "1817 Queen Anne Ave N #312, Seattle, WA 98109",
+      "website": "https://boboates.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I BOBOAOS899L4",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Available 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Bob Oates Plumbing, Sewer & Rooter is a Seattle company with an office on Queen Anne Avenue North that says it has served Seattle since 1991 and calls itself a registered side sewer contractor. Its website lists sewer repair, trenchless repair, pipe lining, pipe bursting, excavation, camera inspection, hydro jetting and sewer cleaning. Washington Labor & Industries records showed contractor registration BOBOAOS899L4 as active under Bob Oates Sewer Rooter LLC when we checked. The company's website does not show the number, so we matched the registration by business name and address.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "clearline-sewer-repair",
+      "name": "Clearline Sewer Repair",
+      "area": "NW 54th St, Ballard",
+      "street_address": "1417 NW 54th St Ste 248, Seattle, WA 98107",
+      "website": "https://clearlinesewerrepair.com/service-areas/seattle-wa",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I CLEARSR788OL",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Office Mon-Fri 6am-5pm; 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Clearline Sewer Repair is a Seattle sewer company on NW 54th Street in Ballard that says it started in 2017. Its Seattle page lists sewer repair, trenchless sewer repair, sewer pipe lining, drain line repair and replacement, camera inspection, hydro jetting and drain cleaning, with emergency service around the clock. Washington Labor & Industries records showed contractor registration CLEARSR788OL as active under Clearline Sewer Repair LLC when we checked. The company's website does not show the number, so we matched the registration by business name and address.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "done-right-plumbing-sewer",
+      "name": "Done Right Plumbing, Heating & Sewer Repair",
+      "area": "204th St SW, Lynnwood",
+      "street_address": "331 204th St SW, Lynnwood, WA 98036",
+      "website": "https://donerightplumber.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I DONERRP798O7",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Done Right Plumbing, Heating & Sewer Repair is a plumbing company on 204th Street SW in Lynnwood, north of Seattle, that says it started in 2011 and lists Seattle in its service area. Its website lists sewer line repair and replacement, trenchless sewer repair and trenchless sewer lining. Washington Labor & Industries records showed contractor registration DONERRP798O7 as active under Done Right Plumbing & Sewer Repair LLC when we checked. The company's website does not show the number, so we matched the registration by business name and address.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "professional-plumbing-lynnwood",
+      "name": "Professional Plumbing",
+      "area": "196th St SW, Lynnwood",
+      "street_address": "2100 196th St SW #108, Lynnwood, WA 98036",
+      "website": "https://www.professionalplumbingllc.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I PROFEPL781PQ",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Professional Plumbing is a plumbing company on 196th Street SW in Lynnwood, north of Seattle, that says it started in 2017 and lists Seattle and West Seattle in its service area. Its website lists sewer cleaning, sewer line repair, sewer camera inspection, trenchless sewer work and hydro jetting. Washington Labor & Industries records showed contractor registration PROFEPL781PQ as active under Professional Plumbing LLC when we checked. The company's website does not show the number, so we matched the registration by business name and address.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pacific-custom-sewer-drainage",
+      "name": "Pacific Custom Sewer & Drainage",
+      "area": "14th Ave NE, Roosevelt",
+      "street_address": "8001 14th Ave NE Ste A, Seattle, WA 98115",
+      "website": "https://seattleseweranddrainage.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "WA L&I PACIFCS762RP",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Pacific Custom Sewer & Drainage is a Seattle sewer company on 14th Avenue NE that serves Seattle homes and businesses. Its website lists sewer line repair and replacement, trenchless sewer repair and sewer line installation. Its street address comes from its map listing. Washington Labor & Industries records showed contractor registration PACIFCS762RP as active under Pacific Custom Sewer & Drainage when we checked. The company's website does not show the number, so we matched the registration by business name and address.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "i-need-a-plumber-now",
+      "name": "I Need A Plumber Now Plumbing & Sewer Services",
+      "area": "70th Ave S, Kent",
+      "street_address": "19648 70th Ave S, Kent, WA 98032",
+      "website": "https://www.ineedaplumbernow.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "WA L&I INEEDNP775C8",
+        "status": "active",
+        "checked": "2026-12-24"
+      },
+      "hours": "6am-10pm daily (company site)",
+      "phone": "",
+      "summary": "<p>I Need A Plumber Now is a plumbing and sewer company based in Kent, south of Seattle, that says it has served the Puget Sound area for over 20 years and lists Seattle in its service area. Its website lists trenchless sewer line repair and replacement, sewer cleaning and hydro jetting. Its street address comes from its map listing. Washington Labor & Industries records showed contractor registration INEEDNP775C8 as active under I Need A Plumber Now when we checked. The company's website does not show the number, so we matched the registration by business name and address.</p>",
+      "last_checked": "2026-12-24",
+      "sources": [
+        "Washington L&I contractor registration data",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
