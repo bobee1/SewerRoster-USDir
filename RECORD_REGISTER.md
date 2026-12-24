@@ -100,4 +100,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 90 | 2026-12-24 | 14 | Design v2 built on branch redesign-v2 (photo heroes, finder, city photo cards, warning signs, repair options, cost charts, new fonts) | Preview | redesign-v2.sewerroster.pages.dev |
 | 91 | 2026-12-24 | 14 | 8 more Pexels photos (7 cities, home hero), credited | Done | Hotlinked from images.pexels.com |
 | 92 | 2026-12-24 | 14 | Preview checked on desktop and phone; screenshots sent | Done | 169 pages, 0 issues |
-| 93 | 2026-12-24 | 14 | Waiting for owner: apply design v2 or ask for changes | Open |  |
+| 93 | 2026-12-24 | 14 | Waiting for owner: apply design v2 or ask for changes | Closed | Owner said apply it |
+| 94 | 2026-12-24 | 14 | Design v2 merged into main and checked live on sewerroster.pages.dev | Done | Next: San Diego, Dallas or Seattle |
