@@ -508,3 +508,5 @@ body{background:#fff}
 @media (max-width:860px){.pf-grid{grid-template-columns:1fr}.city-grid>li{flex-basis:calc(50% - 10px);min-width:0}.glass-card{transform:none}}
 @media (max-width:560px){.city-grid>li{flex-basis:100%}.photo-stack .photo:first-child,.photo-float{transform:none}.to-top{right:14px;bottom:14px}}
 @media (prefers-reduced-motion:reduce){.city-card::before{display:none}}
+.site-footer{background:#07152a}
+.far .to-top{box-shadow:0 0 0 2px rgba(245,184,46,.5),0 12px 30px rgba(0,0,0,.35)}
