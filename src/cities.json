@@ -966,5 +966,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "ca/bakersfield",
+    "state": "ca",
+    "slug": "bakersfield",
+    "city": "Bakersfield",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>California law requires a contractor to show its state license number in its ads and on its website, so every company below shows its number on its own site, and that number came up as current and active in the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">California Contractors State License Board (CSLB) license check</a> on the day we checked. Each one lists sewer or drain work on its website and serves Bakersfield. We left out companies whose CSLB record showed a complaint disclosure, a disciplinary bond or pending disciplinary action, companies whose license is held under a different business name, and companies that do not show a license number on their own site. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>We found no Bakersfield cost survey we could trust, so we use Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> (2026 data). It gives an average of $3,319, a normal range of $1,388 to $5,323 and $100 to $500 for a camera inspection. In Bakersfield the owner is responsible for the whole house connection out to the public sewer, so ask each company whether its written quote covers the part under the street, the city sewer permit and any trenchless work.</p>",
+    "lateral_owner": "<p>The Bakersfield Municipal Code, <a href=\"https://bakersfield.municipal.codes/Code/14.12.195\" rel=\"noopener\">section 14.12.195</a>, says property owners must maintain the house connection sewer from every point on their property to the public sewer, and must repair any blockage or damage in it. At the owner's request, the city will repair the part between the improved city right-of-way and the public sewer and bill the owner for time and materials. That makes it worth asking the city for a price before you pay a contractor to dig in the street.</p>",
+    "permit_office": "<p>Anyone connecting to a city sewer needs a sewer permit, and under <a href=\"https://bakersfield.municipal.codes/Code/14.12.160\" rel=\"noopener\">section 14.12.160</a> of the city code the permit is not issued until the city engineer approves the application. Building permits and inspections in Bakersfield go through the Building Division of the city's <a href=\"https://en.wikipedia.org/wiki/Bakersfield_Department_of_Development_Services\" rel=\"noopener\">Development Services department</a>, in the Civic Center downtown. Areas outside city limits are handled by Kern County. Ask your contractor which permits the job needs, and check its license on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer lateral at a Bakersfield home?",
+        "a": "The owner is responsible for the house connection sewer from every point on the property to the public sewer, including repairs to any blockage or damage (<a href=\"https://bakersfield.municipal.codes/Code/14.12.195\" rel=\"noopener\">Bakersfield Municipal Code 14.12.195</a>)."
+      },
+      {
+        "q": "Will the City of Bakersfield fix the part under the street?",
+        "a": "On the owner's request, the city will repair the part between the improved right-of-way and the public sewer and bill the owner for time and materials (<a href=\"https://bakersfield.municipal.codes/Code/14.12.195\" rel=\"noopener\">Bakersfield Municipal Code 14.12.195</a>)."
+      },
+      {
+        "q": "Do I need a permit for sewer work in Bakersfield?",
+        "a": "A connection to a city sewer needs a sewer permit, and the city engineer must approve the application first (<a href=\"https://bakersfield.municipal.codes/Code/14.12.160\" rel=\"noopener\">Bakersfield Municipal Code 14.12.160</a>). Your contractor should pull the permits the job needs."
+      },
+      {
+        "q": "How do I check a contractor's license in California?",
+        "a": "Search the license number, business name or personnel name on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a>. It shows whether the license is active, its classifications and any complaint disclosure."
+      },
+      {
+        "q": "What does sewer line replacement cost in Bakersfield?",
+        "a": "Angi's national guide gives an average of $3,319 and a normal range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). A job that runs under the street can cost more, so get two or three written quotes."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 32 (2026-12-25): 9 listings, hidden until 20. Every license read live on the CSLB license detail page on 2026-12-25 (current and active, no complaint disclosure or discipline shown). Left out: A-1 Plumbing (pending discipline), Rescue Hero (complaint disclosure), Do It Right Plumbing (disciplinary bond, complaint disclosure), All Pro Plumbing Heating & Air and Gametime Plumbing (license under a different name), Rooter Hero, and brands with no license number on their own site. Waiting on owner: board addresses for Ron's Speedy Rooter, Top Grade, A3 and Louie's (no address on site or map); see STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

@@ -160,3 +160,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 150 | 2026-12-25 | 31 | Owner chose to use CSLB board addresses for Fresno companies with no street address on their site or map listing | Closed | |
 | 151 | 2026-12-25 | 31 | Fresno: Clovis Plumbing Services (board address) and Leedway Plumbing pass; Yang's Drain left out (PO Box only) | Done | Read in the cloud browser on 2026-12-25 |
 | 152 | 2026-12-25 | 31 | Fresno page live with 20 companies; 22 cities, 496 pages, 0 issues | Done | Live at /ca/fresno/; default photo |
+| 153 | 2026-12-25 | 32 | Bakersfield: 9 companies pass the CSLB check with a street address that fits (Roto-Rooter x2, Forward Bound, Cisneros Brothers, Superior Septic, Stan's, Tommy's, Liberty, America's Best) | Done | All read in the cloud browser on 2026-12-25 |
+| 154 | 2026-12-25 | 32 | Bakersfield left out: A-1 (pending discipline), Rescue Hero (complaint), Do It Right (disciplinary bond, complaint), All Pro and Gametime (license under another name) | Done | |
+| 155 | 2026-12-25 | 32 | Bakersfield city copy (Municipal Code 14.12.195 and 14.12.160, Development Services, Angi) in place; page not live until 20; Ron's, Top Grade, A3, Louie's need a board address | Open | Owner to pick board addresses + nearby towns, or move on |
