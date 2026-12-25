@@ -139,3 +139,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 129 | 2026-12-25 | 24 | Owner picked Raleigh as the next city | Closed | |
 | 130 | 2026-12-25 | 24 | Raleigh NC board checks: 22 pass; Certified Plumbing (Garner) left out over banned wording in its name; Sola and Benjamin Plumbing left out (no sewer services) | Done | All read in the cloud browser on 2026-12-25; 3 licenses run to 12/31/2026 |
 | 131 | 2026-12-25 | 24 | Raleigh: 21 companies checked and listed; city copy from Raleigh Water Know Your Pipes and sewer FAQ, City of Raleigh residential permit guide and Angi Raleigh cost page | Done | Live at /nc/raleigh/ |
+| 132 | 2026-12-25 | 25 | Owner picked Durham as the next city | Closed | |
+| 133 | 2026-12-25 | 25 | Durham NC board checks: 20 pass; Streamline and Acme left out (license numbers on their sites are not the company's), Thor's left out (no sewer services) | Done | All read in the cloud browser on 2026-12-25; 4 licenses run to 12/31/2026 |
+| 134 | 2026-12-25 | 25 | Durham: 20 companies checked and listed; city copy from City of Durham sewer backups page, City-County Building and Safety and Angi national guide | Done | Live at /nc/durham/ |

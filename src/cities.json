@@ -746,5 +746,49 @@
       "source": "Angi's Raleigh cost page",
       "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/nc/raleigh"
     }
+  },
+  {
+    "key": "nc/durham",
+    "state": "nc",
+    "slug": "durham",
+    "city": "Durham",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>North Carolina licenses plumbing contractors through its State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors, so every company below matched an active Plumbing Contractor license on the board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. Most Durham plumbers do not print a license number on their websites, so we matched each company by its own name or trade name, and checked the number where the site shows one. Each one lists sewer or drain work and serves Durham. Most are inside the city, and some are in Carrboro, Hillsborough, Mebane, Creedmoor, Youngsville or Raleigh and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi has no Durham page for sewer line work, so we use its <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a>: an average of about $3,319 and a usual range of $1,388 to $5,323. A long, deep or root-filled line costs more, and so does digging under a driveway or patio. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The City of Durham runs the public sewer. Its <a href=\"https://durhamnc.gov/1346/Report-Sewer-Overflows-Backupsv\" rel=\"noopener\">sewer overflows and backups page</a> asks you to call Water and Sewer Maintenance first at 919-560-4344 when a home or business has a blockage or backup, and an on-call crew answers outside office hours. It also says that if you call a plumber first and the blockage turns out to be the city's, the city will not pay the plumber's bill. So call the city before you pay for work, and hire a plumber when the problem is in your own line.</p>",
+    "permit_office": "<p>Durham's City-County Building and Safety department handles permits, plan review and inspections for both the City and County of Durham. Its <a href=\"https://dconc.gov/county-departments/departments-a-e/city-county-inspections\" rel=\"noopener\">department page</a> says plumbing inspections are booked through the Land Development Office portal by the permit holder. Ask your plumber to pull the permit and book the inspection, and check the company on the state board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a> before work starts. Carrboro, Hillsborough, Mebane and other towns outside Durham County issue their own permits.</p>",
+    "faq": [
+      {
+        "q": "Who should I call first about a sewer backup in Durham?",
+        "a": "The City of Durham asks you to call Water and Sewer Maintenance at 919-560-4344 first, and says it will not repay a plumber's bill if the blockage was on the city's side (<a href=\"https://durhamnc.gov/1346/Report-Sewer-Overflows-Backupsv\" rel=\"noopener\">City of Durham</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in North Carolina?",
+        "a": "Search the company or license number on the State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. It shows each license's company, expiration date and active classifications, such as Plumbing Class I Contractor."
+      },
+      {
+        "q": "What does sewer line work cost in Durham?",
+        "a": "Angi has no Durham figure, and its national guide puts the average at about $3,319, with a usual range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). Get two or three written quotes."
+      },
+      {
+        "q": "Does sewer line work in Durham need a permit?",
+        "a": "Plumbing work in the City and County of Durham goes through City-County Building and Safety, which handles permits and inspections (<a href=\"https://dconc.gov/county-departments/departments-a-e/city-county-inspections\" rel=\"noopener\">Durham County</a>). Your plumber can pull the permit and book the inspection."
+      },
+      {
+        "q": "Why do some companies here sit outside Durham?",
+        "a": "A few licensed companies based in Carrboro, Hillsborough, Mebane, Creedmoor, Youngsville or Raleigh list Durham in their service area and drive in. Each one's address is on its listing."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 25 (2026-12-25): 20 listings; all on the NC plumbing board license search with active Plumbing Contractor classifications, checked 2026-12-25 in the cloud browser. Harmon, Drain Express, Drains Emporium and Poseidon licenses run to 12/31/2026; recheck in early January. Left out: Streamline Services (license numbers on its site belong to an individual and another company), Acme Plumbing Co. (number on its site is an individual's license), Thor's Plumbing (no sewer services named on its site); see STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

@@ -180,6 +180,7 @@ CITY_PHOTOS = {
     "nc/charlotte": (20018783, "andres Nino", "skyline-of-charlotte-at-sunset-north-carolina-usa-20018783", "Charlotte skyline at sunset"),
     "ca/san-jose": (17727331, "Giona Mason", "san-jose-17727331", "San Jose skyline at sunset seen from the rolling hills above the city"),
     "nc/raleigh": (5489599, "Curtis Adams", "an-aerial-shot-of-a-city-5489599", "Downtown Raleigh skyline with green trees around it"),
+    "nc/durham": (36777595, "Curtis Adams", "aerial-view-of-downtown-durham-north-carolina-36777595", "Aerial view of the downtown Durham skyline on a sunny day"),
     "in/indianapolis": (9317443, "Kelly", "aerial-view-of-a-metropolitan-area-9317443", "Aerial view of the Indianapolis skyline at sunset"),
 }
 HOME_BG = (34873755, "Chris The Island", "aerial-view-of-residential-neighborhood-in-arizona-34873755",

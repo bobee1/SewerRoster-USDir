@@ -1,0 +1,591 @@
+{
+  "city_key": "nc/durham",
+  "listings": [
+    {
+      "slug": "bar-d-plumbing-durham",
+      "name": "Bar D Plumbing",
+      "area": "N Duke St, north Durham",
+      "street_address": "3917 N Duke St, Durham, NC 27704",
+      "website": "https://bardplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.20740",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Bar D Plumbing is a Durham plumbing company on North Duke Street that says it has more than 30 years in the trade. Its website lists drain and sewer repair, sewer line repair and replacement, clearing sewer line blockages and drain and sewer cleaning, with service around the clock. The North Carolina plumbing board's license search showed license L.20740 active, with a Plumbing Contractor classification, under D Bar Construction & Plumbing when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jordan-plumbing-maintenance-durham",
+      "name": "Jordan Plumbing and Maintenance",
+      "area": "Dominion St, north Durham",
+      "street_address": "2200 Dominion St Ste B, Durham, NC 27704",
+      "website": "https://www.jordanplumbingnc.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.18419",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sun 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Jordan Plumbing and Maintenance is a women-owned Durham plumbing company on Dominion Street that serves Durham, Mebane, Burlington and Raleigh. Its website lists drain cleaning and emergency help for sewer backups, and says it offers emergency service around the clock. The North Carolina plumbing board's license search showed license L.18419 active, with a Plumbing Contractor classification, under Jordan Plumbing & Maintenance, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "quality-service-today-durham",
+      "name": "Quality Service Today Plumbing & Septic",
+      "area": "US-70, west Durham",
+      "street_address": "5412 US-70 Ste A, Durham, NC 27705",
+      "website": "https://www.getqualityservicetoday.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.32329",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Quality Service Today Plumbing & Septic is a plumbing, septic and electrical company with offices in west Durham and Mebane that says it has served central North Carolina for more than 10 years. Its website lists sewer line repair, sewer replacement, trenchless work and hydro jetting. The North Carolina plumbing board's license search showed license L.32329 active, with a Plumbing Contractor classification, under Quality Service Today, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "harmon-plumbing-durham",
+      "name": "Harmon Plumbing",
+      "area": "Old Oxford Rd, north Durham",
+      "street_address": "1408 Old Oxford Rd Ste B, Durham, NC 27704",
+      "website": "https://www.harmonplumbingservices.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.13561",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Office 7am-8pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Harmon Plumbing is a women-owned Durham plumbing company on Old Oxford Road that says it was founded in 1989 and has served the Research Triangle for more than 35 years. Its website lists sewer line services with camera inspections to find and repair problems, and hydro jetting. The North Carolina plumbing board's license search showed license L.13561 active, with a Plumbing Contractor classification, under Harmon Plumbing Services, Inc. when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "shelton-plumbing-durham",
+      "name": "Shelton Plumbing Co",
+      "area": "Bravehart Ct, south Durham",
+      "street_address": "3 Bravehart Ct, Durham, NC 27713",
+      "website": "http://www.sheltonplumbingcompany.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.23025",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Shelton Plumbing Co is a family-owned Durham plumbing company in south Durham that says it has been in business since 1999. Its website lists sewer cleaning and sewer drain and pipe work, and it offers emergency service around the clock. The North Carolina plumbing board's license search showed license L.23025 active, with a Plumbing Contractor classification, under Shelton Plumbing Co. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-durham-north",
+      "name": "Mr. Rooter Plumbing of Durham North",
+      "area": "N Roxboro St, north Durham",
+      "street_address": "4210 N Roxboro St Ste 120-D, Durham, NC 27704",
+      "website": "https://www.mrrooter.com/durham-north/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.37576",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 scheduling (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Durham North is an independently owned branch of the Mr. Rooter brand on North Roxboro Street. Its website lists sewer line repair and replacement, trenchless sewer line repair, pipe lining, sewer camera inspection, drain jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.37576 active, with a Plumbing Contractor classification, under Mr. Rooter Plumbing of Durham North when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-durham",
+      "name": "Roto-Rooter Durham",
+      "area": "W Main St, downtown Durham",
+      "street_address": "331 W Main St #307, Durham, NC 27701",
+      "website": "https://www.rotorooter.com/durhamnc/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36460",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup runs a Durham branch from West Main Street downtown. Its Durham page lists sewer line repair with digging or trenchless methods, sewer line replacement, sewer line inspections, hydro jetting and sewer line cleaning, with service around the clock. The North Carolina plumbing board's license search showed license L.36460 active, with a Plumbing Contractor classification, under Roto Rooter Services Company when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-chapel-hill",
+      "name": "Roto-Rooter Chapel Hill",
+      "area": "Durham-Chapel Hill Blvd, southwest Durham",
+      "street_address": "3329 Durham-Chapel Hill Blvd Ste 200G, Durham, NC 27707",
+      "website": "https://www.rotorooter.com/chapelhillnc/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36460",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup has a Chapel Hill area branch on Durham-Chapel Hill Boulevard that lists Durham County in its service area. Its page lists sewer line inspection and repair, trenchless pipe repair, video camera sewer inspection, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.36460 active, with a Plumbing Contractor classification, under Roto Rooter Services Company when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "joseph-rose-plumbing-durham",
+      "name": "Joseph Rose Plumbing",
+      "area": "Ellis Rd, southeast Durham",
+      "street_address": "1015 Ellis Rd, Durham, NC 27703",
+      "website": "http://josephroseplumbing.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36580",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Joseph Rose Plumbing is a Durham plumbing company that serves Durham, Chapel Hill, Apex and Raleigh. Its website lists drain cleaning and scoping, with hydro jetting and snaking to clear blockages in drain and sewer lines. The North Carolina plumbing board's license search showed license L.36580 active, with a Plumbing Contractor classification, under Joseph Rose Plumbing LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drain-express-carrboro",
+      "name": "Drain Express",
+      "area": "Barnes St, Carrboro",
+      "street_address": "104 Barnes St, Carrboro, NC 27510",
+      "website": "https://drain-express.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.21697",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Drain Express is a plumbing and drain company on Barnes Street in Carrboro, west of Durham, that says it serves Durham and the nearby area. Its website lists sewer inspection, drain video inspection, hydro jetting and drain cleaning, with calls taken around the clock. The North Carolina plumbing board's license search showed license L.21697 active, with a Plumbing Contractor classification, under Drain Express, Inc. when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "teds-plumbing-hillsborough",
+      "name": "Ted's Air, Plumbing, & Electric",
+      "area": "Valley Forge Rd, Hillsborough",
+      "street_address": "620 Valley Forge Rd, Hillsborough, NC 27278",
+      "website": "https://tedshvacservice.com/service-area/hillsborough/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.22626",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Ted's Air, Plumbing, & Electric is a heating, plumbing and electrical company with offices in Hillsborough and Roxboro that says it serves Durham and nearby areas. Its website lists sewer line repair, sewer line installation and replacement, main line clearing, hydro jetting and sewer and drain camera inspections. The North Carolina plumbing board's license search showed license L.22626 active, with a Plumbing Contractor classification, under Ted's Heating, Cooling, Plumbing & Electrical, LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "whites-plumbing-youngsville",
+      "name": "White's Plumbing and Electrical",
+      "area": "Park Ave, Youngsville",
+      "street_address": "730 Park Ave, Youngsville, NC 27596",
+      "website": "https://whitesplumbingnc.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.30233",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>White's Plumbing and Electrical is a plumbing and electrical company on Park Avenue in Youngsville, northeast of Durham, that lists Durham among the places it serves. Its website lists sewer line repair, new sewer service installs and drain cleaning. The North Carolina plumbing board's license search showed license L.30233 active, with a Plumbing Contractor classification, under White's Plumbing, LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "carolina-plumbing-water-systems",
+      "name": "Carolina Plumbing & Water Systems",
+      "area": "Mattress Factory Rd, Mebane",
+      "street_address": "719 Mattress Factory Rd, Mebane, NC 27302",
+      "website": "https://carolina-plumbing.com/",
+      "services": [
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.09212",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Carolina Plumbing & Water Systems is a veteran-founded plumbing company in Mebane, west of Durham, that says it was founded in 1984 and serves Mebane, Burlington and Durham. Its website lists water and sewer line replacements, septic sewer maintenance and drain cleaning. The North Carolina plumbing board's license search showed license L.09212 active, with a Plumbing Contractor classification, under Carolina Plumbing & Water Systems, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drains-emporium-creedmoor",
+      "name": "Drains Emporium",
+      "area": "Clifton Ave, Creedmoor",
+      "street_address": "2798 Clifton Ave, Creedmoor, NC 27522",
+      "website": "https://www.drainsemporium.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.37362",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sun 8am-5pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Drains Emporium is a septic and plumbing company on Clifton Avenue in Creedmoor, north of Durham, that lists Durham among the places it serves. Its website lists sewer repair and sewer line installation, along with septic work, and offers emergency service around the clock. The North Carolina plumbing board's license search showed license L.37362 active, with a Plumbing Contractor classification, under Drains Emporium Inc. when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sparrow-and-sons-plumbing",
+      "name": "Sparrow & Sons Plumbing",
+      "area": "W Weaver St, Carrboro",
+      "street_address": "305 W Weaver St, Carrboro, NC 27510",
+      "website": "https://sparrowsonsplumbingnc.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.04403",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-4:30pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Sparrow & Sons Plumbing is a family plumbing company on West Weaver Street in Carrboro that says it started in 1942 and lists Durham among the places it serves. Its website lists sewer and drain cleaning to clear lines, with emergency service around the clock. The North Carolina plumbing board's license search showed license L.04403 active, with a Plumbing Contractor classification, under Sparrow & Sons, Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "out-the-door-plumbing-durham",
+      "name": "Out The Door Plumbing (Triangle)",
+      "area": "Pylon Dr, west Raleigh",
+      "street_address": "517 Pylon Dr Ste 223, Raleigh, NC 27606",
+      "website": "https://outthedoorplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.34998",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Out The Door Plumbing is a veteran-owned plumbing company based on Pylon Drive in west Raleigh that says it serves Raleigh, Durham and the Triangle. Its website lists sewer line repair and replacement, sewer and septic systems work and drain cleaning. The North Carolina plumbing board's license search showed license L.34998 active, with a Plumbing Contractor classification, under Out the Door Plumbing when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "poseidon-plumbing-mebane",
+      "name": "Poseidon Plumbing (Mebane)",
+      "area": "E Center St, Mebane",
+      "street_address": "105 E Center St Ste B-16, Mebane, NC 27302",
+      "website": "https://www.poseidonplumbingnc.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.35589",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Poseidon Plumbing is a veteran-owned plumbing company whose licensed office is on East Center Street in Mebane, west of Durham, and which lists Durham among its service areas. Its website lists sewer line repairs, help with sewer backups and damaged sewer lines, and drain cleaning. The North Carolina plumbing board's license search showed license L.35589 active, with a Plumbing Contractor classification, under Poseidon Plumbing LLC when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "happy-home-services-durham",
+      "name": "Happy Home Services",
+      "area": "Neal Rd, west Durham",
+      "street_address": "5112 Neal Rd, Durham, NC 27705",
+      "website": "https://happyhomeheatingandcooling.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36245",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Happy Home Services is a heating, cooling and plumbing company on Neal Road in west Durham that says it has served Raleigh and Durham since 1955. Its website lists sewer line repair, sewer lines, hydro jetting, drain cleaning and camera and video inspection. The North Carolina plumbing board's license search showed license L.36245 active, with a Plumbing Contractor classification, under Happy Home Services when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jd-service-now-durham",
+      "name": "JD Service Now",
+      "area": "Bennett Memorial Rd, west Durham",
+      "street_address": "4416 Bennett Memorial Rd STE 108, Durham, NC 27705",
+      "website": "https://www.jdservicenow.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.24828",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>JD Service Now is a heating, plumbing and electrical company on Bennett Memorial Road in west Durham that says it was founded in 2005. Its website lists drain and sewer repair, sewer and water line replacement, trenchless pipe lining, hydro jetting, drain cleaning and video inspections. The North Carolina plumbing board's license search showed license L.24828 active, with a Plumbing Contractor classification, under JD Service Now, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "progressive-plumbing-triangle",
+      "name": "Progressive Plumbing, Heating & Air",
+      "area": "Fortune Way, northwest Raleigh",
+      "street_address": "110 Fortune Way, Raleigh, NC 27617",
+      "website": "https://www.callprogressive.com/",
+      "services": [
+        "repair",
+        "lining",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.02112",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Progressive Plumbing, Heating & Air is a family-owned Triangle company, founded in 1983, with its main office on Fortune Way near Research Triangle Park and a second office on Cheek Road in Durham. Its website lists drain and sewer services, sewer main repair, pipe lining and drain cleaning. The North Carolina plumbing board's license search showed license L.02112 active, with a Plumbing Contractor classification, under Progressive Plumbing, Heating & Air, Electrical when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
