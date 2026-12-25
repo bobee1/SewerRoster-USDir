@@ -136,3 +136,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 126 | 2026-12-25 | 23 | Owner picked San Jose as the next city | Closed | |
 | 127 | 2026-12-25 | 23 | San Jose CSLB checks: 21 pass; left out Mike Counsil, Rooter Solutions, Rooter Hero, United HVAC (complaint disclosure or discipline), Drain Doctor (address mismatch) and brands with no license number on their site | Done | All read live on cslb.ca.gov on 2026-12-25 |
 | 128 | 2026-12-25 | 23 | San Jose: 21 companies checked and listed; city copy from City of San José DOT sewers page, sewer backup page, sewer projects permit page and Angi national guide | Done | Live at /ca/san-jose/ |
+| 129 | 2026-12-25 | 24 | Owner picked Raleigh as the next city | Closed | |
+| 130 | 2026-12-25 | 24 | Raleigh NC board checks: 22 pass; Certified Plumbing (Garner) left out over banned wording in its name; Sola and Benjamin Plumbing left out (no sewer services) | Done | All read in the cloud browser on 2026-12-25; 3 licenses run to 12/31/2026 |
+| 131 | 2026-12-25 | 24 | Raleigh: 21 companies checked and listed; city copy from Raleigh Water Know Your Pipes and sewer FAQ, City of Raleigh residential permit guide and Angi Raleigh cost page | Done | Live at /nc/raleigh/ |

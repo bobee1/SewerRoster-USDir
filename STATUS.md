@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-25 (Step 23 — San Jose live; 16 cities)
+Last updated: 2026-12-25 (Step 24 — Raleigh live; 17 cities)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,14 @@ Last updated: 2026-12-25 (Step 23 — San Jose live; 16 cities)
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 24: Raleigh (2026-12-25)
+- **21 companies** in `data/nc/raleigh.json`, live at /nc/raleigh/. Rule: company name or trade name on the NC plumbing board license search with an active Plumbing Contractor classification; where the site shows a number (CK's, William Parrish, Roto-Rooter, Benjamin Franklin, Rooter & Sons, Unlimited, ARS) it matched the board. All read in the cloud browser on 2026-12-25.
+- Mostly Raleigh, plus Cary (Unlimited, Cary Plumbing Co., Legacy), Garner (Arbor) and Fuquay-Varina (Rooter & Sons).
+- **Left out:** Certified Plumbing of Garner (licensed, but its name uses the word "certified", which the site's wording check bans), Sola Plumbing (no sewer services, two addresses on its site), Benjamin Plumbing (no services or address on its site). Not checked: Redco, Quick Drain (no map address), Sweetwater, ARC Plumbing, Michael & Son (not needed).
+- **City copy:** Raleigh Water "Know Your Pipes" and sewer service FAQ (owner has the lateral, city has mains in the right-of-way, backwater valves), City of Raleigh residential permit guide, Angi Raleigh cost page ($1,089 to $3,762, average $2,322). Photo: Pexels 5489599 by Curtis Adams.
+- Licenses that run to 12/31/2026: Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing, Poseidon Plumbing. Recheck in early January 2027.
+- Build: 391 pages, 17 of 17 cities live, 353 listings; audit PASS 0 issues (335 indexable); tests PASS.
 
 ## Done — Step 23: San Jose (2026-12-25)
 - **21 companies** in `data/ca/san-jose.json`, same California rule as Los Angeles, San Diego and Sacramento: the company shows its CSLB number on its own website, and the CSLB license detail page (read live in the cloud browser on 2026-12-25) says the license is current and active with no complaint disclosure or discipline. Accepted classifications: C-36, C-42 or A.
@@ -250,6 +258,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 24 — next city:** Austin (Texas plumbing board list in the owner's Chrome), Raleigh (same North Carolina board, works in the cloud browser; search volume not checked yet) or another California city such as Fresno (same CSLB check; search volume not checked yet). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
+**Step 25 — next city:** Austin (Texas plumbing board list in the owner's Chrome), Fresno (California CSLB check, works in the cloud browser; search volume not checked yet) or Durham (same North Carolina board; search volume not checked yet). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte and San Jose by 2027-03-25 (all San Jose CSLB records read 2026-12-25); Winn's Plumbing (Charlotte) license in early January 2027.
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte, San Jose and Raleigh by 2027-03-25 (all San Jose CSLB and Raleigh NC board records read 2026-12-25); in early January 2027, the licenses that run to 12/31/2026: Winn's Plumbing (Charlotte), Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing and Poseidon Plumbing (Raleigh).

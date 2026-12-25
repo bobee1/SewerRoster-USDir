@@ -702,5 +702,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "nc/raleigh",
+    "state": "nc",
+    "slug": "raleigh",
+    "city": "Raleigh",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>North Carolina licenses plumbing contractors through its State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors, so every company below matched an active Plumbing Contractor license on the board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. Most Raleigh plumbers do not print a license number on their websites, so we matched each company by its own name or trade name, and checked the number where the site shows one. Each one lists sewer or drain work and serves Raleigh. Most are inside the city, and a few are in Cary, Garner or Fuquay-Varina and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/nc/raleigh\" rel=\"noopener\">Raleigh sewer line cost page</a> gives an average of about $2,322 for sewer line work in Raleigh and a usual range of $1,089 to $3,762. A long, deep or root-filled line costs more, and so does digging under a driveway or patio. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Raleigh Water runs the public sewer. Its <a href=\"https://raleighnc.gov/water-and-sewer/news/know-your-pipes\" rel=\"noopener\">Know Your Pipes page</a> says you are responsible for the sewer lateral that runs from your home, and the city maintains the main sewer lines in the public right-of-way. Its <a href=\"https://raleighnc.gov/sewer-service-faq\" rel=\"noopener\">sewer service FAQ</a> says the owner pays to fix breaks and blockages between the house and the city main, and suggests asking your plumber to clear a blockage all the way to the main. If you think the problem is on the city's side, Raleigh Water's customer care line takes backup reports at any hour, so the city can check its main before you pay for work.</p>",
+    "permit_office": "<p>The City of Raleigh issues residential plumbing permits. Its <a href=\"https://raleighnc.gov/node/40186\" rel=\"noopener\">residential permit guide</a> lists a plumbing permit for repairing or altering existing plumbing, and says trade permits go through the city's Permit and Development Portal. A homeowner who does the work without a trade license applies by email with an owner exemption form. Ask your plumber to pull the permit and book the inspection, and check the company on the state board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a> before work starts. Cary, Garner and Fuquay-Varina issue their own permits.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Raleigh home?",
+        "a": "The owner is responsible for the sewer lateral from the house, and Raleigh Water maintains the main sewer lines in the public right-of-way (<a href=\"https://raleighnc.gov/water-and-sewer/news/know-your-pipes\" rel=\"noopener\">Raleigh Water</a>). Report a backup you think is on the city side to Raleigh Water first."
+      },
+      {
+        "q": "How do I check a plumber's license in North Carolina?",
+        "a": "Search the company or license number on the State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. It shows each license's company, expiration date and active classifications, such as Plumbing Class I Contractor."
+      },
+      {
+        "q": "What does sewer line work cost in Raleigh?",
+        "a": "Angi puts the Raleigh average at about $2,322, with a usual range of $1,089 to $3,762 (<a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/nc/raleigh\" rel=\"noopener\">Angi</a>). Get two or three written quotes."
+      },
+      {
+        "q": "Does sewer line work in Raleigh need a permit?",
+        "a": "Yes. Repairing or altering existing plumbing needs a city plumbing permit (<a href=\"https://raleighnc.gov/node/40186\" rel=\"noopener\">City of Raleigh</a>), and your plumber can usually apply through the city's online portal."
+      },
+      {
+        "q": "Do I need a backwater valve in Raleigh?",
+        "a": "Raleigh Water says you likely need one if your lowest floor sits lower than the nearest upstream sewer manhole, and suggests having a plumber confirm it (<a href=\"https://raleighnc.gov/sewer-service-faq\" rel=\"noopener\">sewer service FAQ</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 24 (2026-12-25): 21 listings; all on the NC plumbing board license search with active Plumbing Contractor classifications, checked 2026-12-25 in the cloud browser. Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing and Poseidon Plumbing licenses run to 12/31/2026; recheck in early January. Left out: Certified Plumbing of Garner (licensed, but its name uses a word the site does not print), Sola Plumbing (no sewer services, two addresses on its site), Benjamin Plumbing (no services or address on its site); see STATUS.md.",
+    "cost_bar": {
+      "low": 1089,
+      "high": 3762,
+      "avg": 2322,
+      "source": "Angi's Raleigh cost page",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/nc/raleigh"
+    }
   }
 ]

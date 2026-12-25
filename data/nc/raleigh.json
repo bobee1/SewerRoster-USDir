@@ -1,0 +1,626 @@
+{
+  "city_key": "nc/raleigh",
+  "listings": [
+    {
+      "slug": "westover-plumbing-raleigh",
+      "name": "Westover Plumbing",
+      "area": "Hillsborough St, west Raleigh",
+      "street_address": "5211 Hillsborough St, Raleigh, NC 27606",
+      "website": "https://westoverplumbing.com/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.33570",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Westover Plumbing is a family plumbing company on Hillsborough Street in west Raleigh whose owner says he grew up working in the trade with his father. Its website lists sewer repair and complex sewer line replacement, with regular weekday hours and emergency calls around the clock. The North Carolina plumbing board's license search showed license L.33570 active, with a Plumbing Contractor classification, under Westover Plumbing LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jr-lane-plumbing-raleigh",
+      "name": "J.R. Lane Plumbing",
+      "area": "Sunnybrook Rd, east Raleigh",
+      "street_address": "805 Sunnybrook Rd, Raleigh, NC 27610",
+      "website": "https://laneplumbingraleigh.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.10067",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>J.R. Lane Plumbing is a Raleigh plumbing company on Sunnybrook Road in east Raleigh that says it has worked as licensed plumbers since 1986. Its website lists drain cleaning for clogs, sewer lines and main lines, with service seven days a week. The North Carolina plumbing board's license search showed license L.10067 active, with a Plumbing Contractor classification, under JR Lane Plumbing, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tcr-rooter-plumbing-raleigh",
+      "name": "T.C.R. Rooter & Plumbing",
+      "area": "Departure Dr, northeast Raleigh",
+      "street_address": "5020 Departure Dr Ste J, Raleigh, NC 27616",
+      "website": "https://tcrplumbing.com/",
+      "services": [
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.29177",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>T.C.R. Rooter & Plumbing is a Triangle plumbing company with a shop on Departure Drive in northeast Raleigh and another in Apex, and its owner says he founded it in 1993. Its website shows sewer lateral line replacement work and lists drain cleaning. The North Carolina plumbing board's license search showed license L.29177 active, with a Plumbing Contractor classification, under TCR Rooter & Plumbing, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "modern-plumbing-backflow-raleigh",
+      "name": "Modern Plumbing and Backflow",
+      "area": "Sherwee Dr, south Raleigh",
+      "street_address": "313 Sherwee Dr, Raleigh, NC 27603",
+      "website": "https://www.modernbackflow.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.33103",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 service (company site)",
+      "phone": "",
+      "summary": "<p>Modern Plumbing and Backflow is a Raleigh plumbing company on Sherwee Drive in south Raleigh that says it has been in business since 2003. Its website lists sewer and drain repairs for damaged lines, video camera line inspection and drain cleaning, with service around the clock. The North Carolina plumbing board's license search showed license L.33103 active, with a Plumbing Contractor classification, under Modern Plumbing & Backflow, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-raleigh-northwest",
+      "name": "Zoom Drain Raleigh Northwest",
+      "area": "Pylon Dr, west Raleigh",
+      "street_address": "510 Pylon Dr, Raleigh, NC 27606",
+      "website": "https://www.zoomdrain.com/raleigh-northwest",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.30107",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sun 8am-11pm (map listing)",
+      "phone": "",
+      "summary": "<p>Zoom Drain Raleigh Northwest is an independently owned branch of the Zoom Drain brand on Pylon Drive in west Raleigh. Its page lists sewer repair and replacement, including root intrusion and backup repair, video inspection, hydro jetting, sewer cleaning and drain cleaning. The North Carolina plumbing board's license search showed license L.30107 active, with a Plumbing Contractor classification, under Zoom Drain Raleigh NW when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "poseidon-plumbing-raleigh",
+      "name": "Poseidon Plumbing",
+      "area": "Fayetteville St, downtown Raleigh",
+      "street_address": "209 Fayetteville St Ste 002, Raleigh, NC 27601",
+      "website": "https://www.poseidonplumbingnc.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.35589",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Poseidon Plumbing is a veteran-owned plumbing company with a downtown Raleigh office on Fayetteville Street that serves Raleigh and nearby towns. Its website lists sewer line repairs, help with sewer backups and damaged sewer lines, and drain cleaning. The North Carolina plumbing board's license search showed license L.35589 active, with a Plumbing Contractor classification, under Poseidon Plumbing LLC when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "william-parrish-plumbing-raleigh",
+      "name": "William Parrish Plumbing",
+      "area": "New Bern Pl, downtown Raleigh",
+      "street_address": "235 New Bern Pl Suite 301, Raleigh, NC 27601",
+      "website": "https://www.williamparrishplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.27049",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 5am-7pm, Sat 7am-1pm (map listing)",
+      "phone": "",
+      "summary": "<p>William Parrish Plumbing is a Raleigh plumbing company on New Bern Place that says it has served customers since 2015. Its website lists sewer repairs, sewer installation, trenchless sewers, CIPP trenchless pipe lining, sewer cleaning and hydro jetting, and it says it takes calls around the clock. The North Carolina plumbing board's license search showed license L.27049 active, with a Plumbing Contractor classification, under William Parrish Plumbing Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cks-plumbing-backflow-raleigh",
+      "name": "CK's Plumbing & Backflow",
+      "area": "Greywood Dr, north Raleigh",
+      "street_address": "3800 Greywood Dr, Raleigh, NC 27604",
+      "website": "https://cksplumbing.com/",
+      "services": [
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.28692",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7:30am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>CK's Plumbing & Backflow is a Raleigh plumbing and backflow company on Greywood Drive that says it has served the area since 2010. Its website lists sewer jetting among its services and offers emergency calls around the clock. The North Carolina plumbing board's license search showed license L.28692 active, with a Plumbing Contractor classification, under CK's Plumbing & Backflow, LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pipe-techs-plumbing-raleigh",
+      "name": "Pipe Techs Plumbing",
+      "area": "Mt Herman Rd, northwest Raleigh",
+      "street_address": "6600 Mt Herman Rd, Raleigh, NC 27617",
+      "website": "http://www.pipetechsplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.32162",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 emergency support (company site)",
+      "phone": "",
+      "summary": "<p>Pipe Techs Plumbing is a Raleigh plumbing company on Mount Herman Road in northwest Raleigh that says it has worked since 1993. Its website lists trenchless sewer repair, sewer repair and installs, trenchless pipe lining, video pipe inspection, hydro jetting, root cutting and drain cleaning. The North Carolina plumbing board's license search showed license L.32162 active, with a Plumbing Contractor classification, under Pipe Techs Plumbing, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-raleigh",
+      "name": "Roto-Rooter Raleigh",
+      "area": "Midway West Rd, northwest Raleigh",
+      "street_address": "8820 Midway West Rd, Raleigh, NC 27617",
+      "website": "https://www.rotorooter.com/raleigh/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36460",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup runs its Raleigh branch from Midway West Road in northwest Raleigh. Its Raleigh page lists sewer line repair with digging or trenchless methods, sewer line replacement, video camera inspection, hydro jetting and sewer line cleaning, with service around the clock. The North Carolina plumbing board's license search showed license L.36460 active, with a Plumbing Contractor classification, under Roto Rooter Services Company when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-raleigh",
+      "name": "Mr. Rooter Plumbing of Raleigh",
+      "area": "Mt Vernon Rd, west Raleigh",
+      "street_address": "805 Mt Vernon Rd Ste X, Raleigh, NC 27607",
+      "website": "https://www.mrrooter.com/raleigh/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36469",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 scheduling (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Raleigh is an independently owned branch of the Mr. Rooter brand on Mount Vernon Road that serves Raleigh and Wake County. Its website lists sewer line repair, sewer camera inspection, drain jetting and drain cleaning, with scheduling around the clock. The North Carolina plumbing board's license search showed license L.36469 active, with a Plumbing Contractor classification, under Mr. Rooter Plumbing of Raleigh when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "benjamin-franklin-plumbing-raleigh",
+      "name": "Benjamin Franklin Plumbing of Raleigh",
+      "area": "Wellington Ct, north Raleigh",
+      "street_address": "3209 Wellington Ct Ste 107, Raleigh, NC 27615",
+      "website": "https://www.benjaminfranklinplumbing.com/raleigh/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.29147",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Office Mon-Sat 8am-5pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing of Raleigh is an independently owned branch of the Benjamin Franklin Plumbing brand on Wellington Court in north Raleigh. Its website lists sewer line repair, sewer line replacement and installation, trenchless sewers, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.29147 active, with a Plumbing Contractor classification, under Benjamin Franklin Plumbing of Raleigh when we checked, running through 12/31/2026. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rooter-and-sons-plumbing",
+      "name": "Rooter & Sons Plumbing",
+      "area": "N Main St, Fuquay-Varina",
+      "street_address": "3205 N Main St, Fuquay-Varina, NC 27526",
+      "website": "https://rooterandsonsplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34051",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sun 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Rooter & Sons Plumbing is a family plumbing company on North Main Street in Fuquay-Varina, south of Raleigh, that says it has been family owned for four generations. Its website lists sewer line repair and replacement, trenchless pipe replacement, camera inspection, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.34051 active, with a Plumbing Contractor classification, under Rooter & Sons Plumbing LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "unlimited-plumbing-drain-cary",
+      "name": "Unlimited Plumbing & Drain Services",
+      "area": "E Chatham St, Cary",
+      "street_address": "605 E Chatham St, Cary, NC 27511",
+      "website": "https://unlimitedplumbingnc.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.30294",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Unlimited Plumbing & Drain Services is a plumbing company on East Chatham Street in Cary that says it has been licensed since 2010 and serves Raleigh. Its website lists main sewer line repair, sewer line video camera service, hydro jetting for roots and clogs, and main line drain cleaning. The North Carolina plumbing board's license search showed license L.30294 active, with a Plumbing Contractor classification, under Unlimited Plumbing Corp when we checked, running through 12/31/2026. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ars-rescue-rooter-raleigh",
+      "name": "ARS / Rescue Rooter Raleigh",
+      "area": "S New Hope Rd, east Raleigh",
+      "street_address": "641 S New Hope Rd, Raleigh, NC 27610",
+      "website": "https://www.ars.com/raleigh",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.16701",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>ARS / Rescue Rooter is a national heating, cooling and plumbing company that says it has worked since 1975 and runs a Raleigh branch on South New Hope Road. Its Raleigh page lists sewer line repair and sewer and drain clog clearing. The North Carolina plumbing board's license search showed license L.16701 active, with a Plumbing Contractor classification, under American Residential Services L.L.C., doing business as ARS when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cary-plumbing-company",
+      "name": "Cary Plumbing Co.",
+      "area": "E Cedar St, Cary",
+      "street_address": "226 E Cedar St, Cary, NC 27511",
+      "website": "https://www.caryplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.10844",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Cary Plumbing Co. is a plumbing company on East Cedar Street in Cary that says it has served the greater Raleigh area since 1982. Its website lists sewer line repair and replacement, video inspection and drain cleaning, with after-hours emergency service. The North Carolina plumbing board's license search showed license L.10844 active, with a Plumbing Contractor classification, under Cary Plumbing Co. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "legacy-plumbing-company",
+      "name": "Legacy Plumbing Company",
+      "area": "Chapel Hill Rd, west of Raleigh",
+      "street_address": "7416 Chapel Hill Rd Ste C, Cary, NC 27513",
+      "website": "http://legacyplumbingnc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.25075",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Legacy Plumbing Company is a plumbing company on Chapel Hill Road between Raleigh and Cary that says it was founded in 2004. Its sewer page lists camera inspections, trenchless repairs, full sewer line replacements, root removal and sewer maintenance, and it also lists drain cleaning. The North Carolina plumbing board's license search showed license L.25075 active, with a Plumbing Contractor classification, under Legacy Plumbing Company, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "arbor-plumbing-nc-backflow",
+      "name": "Arbor Plumbing & NC Backflow",
+      "area": "Vandora Springs Rd, Garner",
+      "street_address": "1002 Vandora Springs Rd Ste 111, Garner, NC 27529",
+      "website": "http://arborplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.31736",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 9am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Arbor Plumbing & NC Backflow is a plumbing and backflow company on Vandora Springs Road in Garner, just south of Raleigh. Its website says it installs and repairs underground water and sewer lines, and it lists sewer camera inspections and drain cleaning. The North Carolina plumbing board's license search showed license L.31736 active, with a Plumbing Contractor classification, under Arbor Plumbing & NC Backflow Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "out-the-door-plumbing-raleigh",
+      "name": "Out The Door Plumbing",
+      "area": "Pylon Dr, west Raleigh",
+      "street_address": "517 Pylon Dr Ste 223, Raleigh, NC 27606",
+      "website": "https://outthedoorplumbing.com/plumber-near-me-in-raleigh-north-carolina/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.34998",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Out The Door Plumbing is a veteran-owned plumbing company on Pylon Drive in west Raleigh that serves Raleigh, Durham and the Triangle. Its website lists sewer line repair and replacement, sewer and septic systems work and drain cleaning. The North Carolina plumbing board's license search showed license L.34998 active, with a Plumbing Contractor classification, under Out the Door Plumbing when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbing-fixologist-raleigh",
+      "name": "Plumbing Fixologist",
+      "area": "Mourning Dove Rd, north Raleigh",
+      "street_address": "7511 Mourning Dove Rd #102, Raleigh, NC 27615",
+      "website": "https://plumbingfixologist.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36385",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Plumbing Fixologist is a family-owned plumbing company on Mourning Dove Road in north Raleigh. Its website lists sewer and pipe repairs for cracked, leaking, blocked or damaged lines, sewer camera inspection and drain cleaning, and it says it is open around the clock. The North Carolina plumbing board's license search showed license L.36385 active, with a Plumbing Contractor classification, under Plumbing Fixologist, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "optimal-plumbing-solutions-raleigh",
+      "name": "Optimal Plumbing Solutions",
+      "area": "Berks Way, north Raleigh",
+      "street_address": "3041 Berks Way Ste 102-G, Raleigh, NC 27614",
+      "website": "https://www.theoptimalplumber.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34419",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Optimal Plumbing Solutions is a residential plumbing company on Berks Way in north Raleigh that says it opened in 2018. Its website lists sewer repair, sewer camera inspection, jetting services and drain cleaning, with an emergency phone line around the clock. The North Carolina plumbing board's license search showed license L.34419 active, with a Plumbing Contractor classification, under Optimal Plumbing Solutions, Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
