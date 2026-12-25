@@ -410,6 +410,180 @@
         "company website",
         "map listing"
       ]
+    },
+    {
+      "slug": "coastal-care-plumbing-wilmington",
+      "name": "Coastal Care Plumbing",
+      "area": "Robert E Lee Dr, south Wilmington",
+      "street_address": "605 Robert E Lee Dr, Wilmington, NC 28412",
+      "website": "https://coastalcareplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.35641",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Coastal Care Plumbing is a family-owned Wilmington plumbing company led by master plumber Andy Long. Its website lists drain cleaning that reaches all the way to the city sewer or septic system and repair of broken and leaky drain pipes. Its map listing hides its address, so the address is from its website and its state board record. The North Carolina plumbing board's license search showed license L.35641 active, with a Plumbing Contractor classification, under Coastal Care Plumbing, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "edgewater-plumbing-wilmington",
+      "name": "Edgewater Plumbing",
+      "area": "Giles Marshburn Rd, Burgaw",
+      "street_address": "308 Giles Marshburn Rd, Burgaw, NC 28425",
+      "website": "https://www.edgewater-plumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36171",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Emergency service around the clock (company site)",
+      "phone": "",
+      "summary": "<p>Edgewater Plumbing is a locally owned plumbing company that says it has worked in Wilmington and the nearby beach towns for more than a decade. Its website lists sewer line repair and replacement, trenchless repair, main line clearing, camera inspections and hydro jetting. Its map listing hides its address, so the Burgaw address is from its state board record. The North Carolina plumbing board's license search showed license L.36171 active, with a Plumbing Contractor classification, under Edgewater Plumbing, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "vantage-plumbing-wilmington",
+      "name": "Vantage Plumbing",
+      "area": "Washington St, Wilmington",
+      "street_address": "2221 Washington St, Wilmington, NC 28401",
+      "website": "http://www.vantageplumbing.net/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.35875",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Vantage Plumbing is a veteran-owned Wilmington plumbing and drain company run by Brian Gray. Its website lists drain cleaning and sewer service that clears main lines, drain camera inspections and repair of cracked or damaged drain lines across New Hanover, Brunswick and Pender counties. Its map listing hides its address, so the address is from its state board record. The North Carolina plumbing board's license search showed license L.35875 active, with a Plumbing Contractor classification, under Vantage Plumbing LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-wilmington-brunswick",
+      "name": "Mr. Rooter Plumbing of Wilmington and Brunswick County",
+      "area": "Culbreth Dr, Wilmington",
+      "street_address": "1213 Culbreth Dr Suite 319, Wilmington, NC 28405",
+      "website": "https://www.mrrooter.com/wilmington-nc/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.26502",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 scheduling (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Wilmington and Brunswick County is an independently owned Mr. Rooter branch that its website says Mark Gonzales has owned and run for more than 13 years. It lists sewer repair, trenchless sewer line repair, pipe lining, sewer camera inspection and drain cleaning. The state board lists the license under the same owner at an Oak Island address. The North Carolina plumbing board's license search showed license L.26502 active, with a Plumbing Contractor classification, under Mr. Rooter Plumbing of Cape Fear (dba) when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "milam-plumbing-leland",
+      "name": "Milam Plumbing",
+      "area": "Ploof Rd SE, Leland",
+      "street_address": "9545 Ploof Rd SE, Leland, NC 28451",
+      "website": "https://milamplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.23986",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Office Mon-Fri 8am-5pm, emergency service 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Milam Plumbing is a family-owned plumbing and electrical contractor on Ploof Road in Leland that says it has served the Wilmington and Cape Fear region since February 1996. Its website lists drainage cleaning and emergency help with clogged drains across New Hanover, Pender and Brunswick counties. The North Carolina plumbing board's license search showed license L.23986 active, with a Plumbing Contractor classification, under Milam Plumbing, Inc. when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "seaside-plumbing-wilmington",
+      "name": "Seaside Plumbing",
+      "area": "Winter Moss Ln, north Wilmington",
+      "street_address": "2105 Winter Moss Ln, Wilmington, NC 28411",
+      "website": "https://www.myseasideplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.25085",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Seaside Plumbing is a family-run Wilmington plumbing company that its website says Mark Harrell founded in 2004. It lists drain cleaning for backed-up kitchen, bathroom and shower drains and serves Wilmington, Wrightsville Beach, Leland and other nearby towns. The North Carolina plumbing board's license search showed license L.25085 active, with a Plumbing Contractor classification, under Seaside Plumbing LLC when we checked, running through 12/31/2026. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
     }
   ]
 }
