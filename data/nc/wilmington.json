@@ -1,0 +1,415 @@
+{
+  "city_key": "nc/wilmington",
+  "listings": [
+    {
+      "slug": "dimone-parlier-plumbing-wilmington",
+      "name": "DiMone-Parlier Plumbing & Irrigation",
+      "area": "Oleander Dr, Wilmington",
+      "street_address": "5903 Oleander Dr, Wilmington, NC 28403",
+      "website": "https://dimoneparlierplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.33066",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Office Mon-Fri 8am-4pm, 24-hour emergency line (company site)",
+      "phone": "",
+      "summary": "<p>DiMone-Parlier Plumbing & Irrigation is a Wilmington plumbing and irrigation company on Oleander Drive. Its website says the family business has run for more than 70 years and joined two older companies when Al DiMone bought Parlier. It lists sewer line repair and replacement and drain cleaning. The North Carolina plumbing board's license search showed license L.33066 active, with a Plumbing Contractor classification, under DiMone-Parlier Plumbing, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bluewater-plumbing-wilmington",
+      "name": "Bluewater Plumbing Heating & Air",
+      "area": "Orville Wright Way, north Wilmington",
+      "street_address": "2909 Orville Wright Way, Wilmington, NC 28405",
+      "website": "https://www.bluewaterplumbingnc.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.17557",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Bluewater Plumbing Heating & Air is a family-run plumbing, heating and air company that says it has worked in the Wilmington area for 13 years and opened a Myrtle Beach office in 2020. Its website lists sewer line repair, sewer and drain cleaning, camera inspections, hydro jetting and water and sewer hookups. The North Carolina plumbing board's license search showed license L.17557 active, with a Plumbing Contractor classification, under Bluewater Plumbing Services Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "eastern-plumbing-wilmington",
+      "name": "Eastern Plumbing Co. of Wilmington",
+      "area": "Netherlands Dr, north Wilmington",
+      "street_address": "6740 Netherlands Dr Suite A, Wilmington, NC 28405",
+      "website": "https://easternplumbingco.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.16855",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Eastern Plumbing Co. of Wilmington is a plumbing company on Netherlands Drive that its website says Mark Pool founded in 1985. It lists sewer jetting that cleans lines up to 350 feet at 3,000 psi, video drain inspections, drain cleaning and sewer back-up valves. The North Carolina plumbing board's license search showed license L.16855 active, with a Plumbing Contractor classification, under Eastern Plumbing Co. of Wilmington, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "east-atlantic-plumbing-wilmington",
+      "name": "East Atlantic Plumbing",
+      "area": "Shipyard Blvd, south Wilmington",
+      "street_address": "413 Shipyard Blvd, Wilmington, NC 28412",
+      "website": "https://eastatlanticplumbing.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.27975",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>East Atlantic Plumbing is a local, family-owned Wilmington plumbing company on Shipyard Boulevard that says it has been in business since 1985. Its website lists sewer line repairs and replacements, sewer drain cleaning, cabling and hydro jetting for clogged lines and camera inspections. The North Carolina plumbing board's license search showed license L.27975 active, with a Plumbing Contractor classification, under East Atlantic Plumbing Company, LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "benjamin-franklin-plumbing-wilmington",
+      "name": "Benjamin Franklin Plumbing of Wilmington",
+      "area": "Netherlands Dr, north Wilmington",
+      "street_address": "6721 Netherlands Dr, Wilmington, NC 28405",
+      "website": "https://www.benjaminfranklinplumbing.com/wilmington-nc/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.31950",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing of Wilmington is a locally owned branch of the Benjamin Franklin brand on Netherlands Drive. Its website lists sewer line repair, sewer line replacement and installation, drain cleaning and hydro jetting, and names Wilmington, Leland, Hampstead and the beach towns in its service area. The North Carolina plumbing board's license search showed license L.31950 active, with a Plumbing Contractor classification, under Benjamin Franklin Plumbing (dba) when we checked, running through 12/31/2026. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "powells-plumbing-air-wilmington",
+      "name": "Powell's Plumbing & Air Wilmington",
+      "area": "Marguerite Dr, Wilmington",
+      "street_address": "5742 Marguerite Dr, Wilmington, NC 28403",
+      "website": "https://callpowells.com/wilmington/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36732",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Office Mon-Thu 7:30am-4:30pm, Fri 7:30am-3pm, phones answered 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Powell's Plumbing & Air Wilmington was Batts Heating & Air, which its website says has served Wilmington since 2008 and joined Powell's in 2023. Its Wilmington page lists sewer line repair and replacement, sewer camera inspection, emergency sewer backup help, hydrojetting and drain cleaning, and says it does not serve Southport. The North Carolina plumbing board's license search showed license L.36732 active, with a Plumbing Contractor classification, under Batts Heating and Air Conditioning, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "js-mintz-plumbing-wilmington",
+      "name": "J.S. Mintz Plumbing Service",
+      "area": "Switchyard Ln, Wilmington",
+      "street_address": "105 Switchyard Ln, Wilmington, NC 28403",
+      "website": "http://mintzplumbing.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.04756",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Office Mon-Fri 8am-4pm, 24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>J.S. Mintz Plumbing Service is a family-owned Wilmington plumbing company on Switchyard Lane that serves New Hanover, Brunswick, Pender and Columbus counties. Its website lists drain line hydro jetting, drain cleaning, repair and replacement and camera inspections of drain lines. The North Carolina plumbing board's license search showed license L.04756 active, with a Plumbing Contractor classification, under J. S. Mintz Plumbing Service, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "great-day-plumbing-air-hampstead",
+      "name": "Great Day Plumbing and Air",
+      "area": "US-17, Hampstead",
+      "street_address": "14685 US-17, Hampstead, NC 28443",
+      "website": "http://callgreatday.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.20541",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat 8am-8pm (company site)",
+      "phone": "",
+      "summary": "<p>Great Day Plumbing and Air is a family-owned plumbing and air company that its website says Matthew Hord started in Hampstead in 2022. It lists drain cleaning, sewer line repair and sewer camera inspections, and names Wilmington, including the north side of the city, in its service area. The North Carolina plumbing board's license search showed license L.20541 active, with a Plumbing Contractor classification, under Great Day Plumbing and Air (dba) when we checked, running through 12/31/2026. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "odyssey-mechanical-wilmington",
+      "name": "Odyssey Mechanical",
+      "area": "Hall Watters Dr, north Wilmington",
+      "street_address": "3030 Hall Watters Dr, Wilmington, NC 28405",
+      "website": "https://odysseymechanical.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.08261",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Office Mon-Fri 8am-4pm, emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Odyssey Mechanical is a heating, air and plumbing company on Hall Watters Drive that says it has served Wilmington and the North Carolina coast since 2017. Its website lists sewer repair and installation, sewer line camera inspections, hydro jetting and drain cleaning across New Hanover, Brunswick and Pender counties. The North Carolina plumbing board's license search showed license L.08261 active, with a Plumbing Contractor classification, under Odyssey Mechanical, LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "blaze-plumbing-cape-fear-wilmington",
+      "name": "Blaze Heating, Cooling, Electrical & Plumbing (Cape Fear)",
+      "area": "N 23rd St, Wilmington",
+      "street_address": "1306 N 23rd St, Wilmington, NC 28405",
+      "website": "https://blazeair.com/cape-fear/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.24405",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Blaze Heating, Cooling, Electrical & Plumbing runs its Cape Fear office on North 23rd Street in Wilmington, which its website says came from Wilmington Air. The company says it has been family owned since 1979. Its page lists sewer line work, trenchless sewer line repair, camera inspections, drain cleaning and rooter service. The North Carolina plumbing board's license search showed license L.24405 active, with a Plumbing Contractor classification, under Blaze Heating, Cooling, Electrical & Plumbing-Cape Fear (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "wrightsville-beach-plumbing",
+      "name": "Wrightsville Beach Plumbing",
+      "area": "Hinton Ave, Wilmington",
+      "street_address": "146 Hinton Ave, Wilmington, NC 28403",
+      "website": "http://www.wrightsvillebeachplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.32036",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Wrightsville Beach Plumbing is a locally owned plumbing company on Hinton Avenue in Wilmington that says it has worked for more than 40 years. Its website lists sewer repair, sewer video inspections, sewer and drain cleaning and hydro-jet sewer cleaning, from Wrightsville Beach and Wilmington to Carolina Beach and Castle Hayne. The North Carolina plumbing board's license search showed license L.32036 active, with a Plumbing Contractor classification, under Wrightsville Beach Plumbing Co., Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "michael-son-services-wilmington",
+      "name": "Michael & Son Services (Wilmington)",
+      "area": "Castle Hayne Rd, Castle Hayne",
+      "street_address": "6304 Castle Hayne Rd, Castle Hayne, NC 28429",
+      "website": "https://michaelandson.com/wilmington",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.32412",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Michael & Son Services runs its Wilmington-area branch from Castle Hayne Road in Castle Hayne, just north of the city. The home services company lists sewer line repair and drain and sewer replacement on its Wilmington page, along with heating, air and electrical work. The North Carolina plumbing board's license search showed license L.32412 active, with a Plumbing Contractor classification, under MOF LLC DBA Michael & Son Services of North Carolina LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ashore-plumbing-wilmington",
+      "name": "Ashore Plumbing",
+      "area": "Jackson St, Wilmington",
+      "street_address": "2113 Jackson St, Wilmington, NC 28401",
+      "website": "http://ashore-plumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34613",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Emergency service available (company site)",
+      "phone": "",
+      "summary": "<p>Ashore Plumbing is a Wilmington plumbing company that its website says is led by David Siedlarz, with nearly 20 years of plumbing work. It lists sewer line services, drain cleaning and emergency help with sewer stoppages, and serves Wilmington, Leland, Carolina Beach and Wrightsville Beach. The North Carolina plumbing board's license search showed license L.34613 active, with a Plumbing Contractor classification, under Ashore Plumbing LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "little-city-plumbing-wilmington",
+      "name": "Little City Plumbing",
+      "area": "Ridgeway Dr, south Wilmington",
+      "street_address": "142 Ridgeway Dr, Wilmington, NC 28409",
+      "website": "https://www.littlecityplumbing.com/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.35205",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-8pm, Sat 8am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>Little City Plumbing is a veteran-owned Wilmington plumbing company on Ridgeway Drive. Its website lists main water and sewer line repair along with water heater work, water filtration and leak repair, and names Wilmington, Leland and Hampstead as its service area. The North Carolina plumbing board's license search showed license L.35205 active, with a Plumbing Contractor classification, under Little City Plumbing LLC when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

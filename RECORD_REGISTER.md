@@ -148,3 +148,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 138 | 2026-12-25 | 27 | Owner picked Winston-Salem as the next city | Closed | |
 | 139 | 2026-12-25 | 27 | Winston-Salem NC board checks: 20 pass; Forsyth Septic & Rooter left out (no plumbing license under its name), Benjamin Franklin East Winston-Salem left out (one site number is an individual's license) | Done | All read in the cloud browser on 2026-12-25 |
 | 140 | 2026-12-25 | 27 | Winston-Salem: 20 companies checked and listed; city copy from City of Winston-Salem backup and overflow pages, Inspections Division and Angi national guide | Done | Live at /nc/winston-salem/; default photo |
+| 141 | 2026-12-25 | 28 | Owner picked Wilmington NC as the next city | Closed | |
+| 142 | 2026-12-25 | 28 | Wilmington NC board checks: 14 pass; Roto-Rooter Wilmington left out (site license number not on the board), Coastal Sewer and Drain left out (no license under its name); about 12 more left out because the map listing hides the street address | Done | All read in the cloud browser on 2026-12-25 |
+| 143 | 2026-12-25 | 28 | Wilmington: 14 companies and city copy (CFPUA backup page and welcome book, City of Wilmington building permits page, Angi national guide) in place; page not live until 20 | Open | Owner to pick: widen rules, widen area, or move on |

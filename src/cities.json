@@ -878,5 +878,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "nc/wilmington",
+    "state": "nc",
+    "slug": "wilmington",
+    "city": "Wilmington",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>North Carolina licenses plumbing contractors through its State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors, so every company below matched an active Plumbing Contractor license on the board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. Where a company's website shows a license number we checked that number, and otherwise we matched the company by its own name. Each one lists sewer or drain work and serves Wilmington. Most are in Wilmington, and some are in Castle Hayne or Hampstead and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi has no Wilmington page for sewer line work, so we use its <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a>: an average of about $3,319 and a usual range of $1,388 to $5,323. For a simple clog, the Cape Fear Public Utility Authority's <a href=\"https://www.cfpua.org/733/Preventing-Sewer-Backups\" rel=\"noopener\">sewer backup page</a> says a plumber typically charges $75 to $350 to unclog a private sewer line. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The Cape Fear Public Utility Authority (CFPUA) runs water and sewer service in Wilmington. Its <a href=\"https://www.cfpua.org/733/Preventing-Sewer-Backups\" rel=\"noopener\">sewer backup page</a> calls the pipe on your property your private sewer line and says you hire a plumber to unclog it. The page does not say where CFPUA's part of the line begins, so for a backup or a sewer spill call CFPUA's 24-hour emergency line at 910-332-6565 first, as its <a href=\"https://cfpua.org/DocumentCenter/View/14953/Welcome-Book?bidId=\" rel=\"noopener\">customer welcome book</a> advises. The emergency line is not for billing questions.</p>",
+    "permit_office": "<p>The New Hanover County Department of Permits & Inspections issues all building permits in the city of Wilmington, the <a href=\"https://wilmingtonnc.gov/Development-Business/Zoning/Building-Permits\" rel=\"noopener\">City of Wilmington building permits page</a> says. Applications go through the county's COAST online permit portal, or in person at 230 Government Center Drive, Suite 170 (910-798-7308). Ask your plumber to pull the permit, and check the company on the state board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a> first. Zoning questions go to the City of Wilmington's zoning team.</p>",
+    "faq": [
+      {
+        "q": "Who should I call first about a sewer backup in Wilmington?",
+        "a": "Call the Cape Fear Public Utility Authority's 24-hour emergency line at 910-332-6565. Its <a href=\"https://cfpua.org/DocumentCenter/View/14953/Welcome-Book?bidId=\" rel=\"noopener\">welcome book</a> lists sewer spills among the emergencies that line takes."
+      },
+      {
+        "q": "Who pays to clear the sewer line on my property?",
+        "a": "CFPUA's sewer backup page calls the line on your property your private sewer line and says you hire a plumber to unclog it, typically for $75 to $350 (<a href=\"https://www.cfpua.org/733/Preventing-Sewer-Backups\" rel=\"noopener\">CFPUA</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in North Carolina?",
+        "a": "Search the company or license number on the State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. It shows each license's company, expiration date and active classifications, such as Plumbing Class I Contractor."
+      },
+      {
+        "q": "What does sewer line work cost in Wilmington?",
+        "a": "Angi has no Wilmington figure, and its national guide puts the average at about $3,319, with a usual range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). Get two or three written quotes."
+      },
+      {
+        "q": "Who issues plumbing permits in Wilmington?",
+        "a": "New Hanover County's Department of Permits & Inspections issues all building permits in the city, through its COAST online portal (<a href=\"https://wilmingtonnc.gov/Development-Business/Zoning/Building-Permits\" rel=\"noopener\">City of Wilmington</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 28 (2026-12-25): 14 listings, below the 20 a city page needs, so the page stays off. All on the NC plumbing board license search with active Plumbing Contractor classifications, checked 2026-12-25 in the cloud browser. Many Wilmington companies hide their street address on the map listing; see STATUS.md for who was left out. No Wilmington Pexels photo, so the default photo.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
