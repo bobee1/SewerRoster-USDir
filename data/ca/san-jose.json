@@ -1,0 +1,666 @@
+{
+  "city_key": "ca/san-jose",
+  "listings": [
+    {
+      "slug": "jb-rooter-plumbing-san-jose",
+      "name": "JB Rooter and Plumbing",
+      "area": "Mt Clare Dr, Evergreen",
+      "street_address": "2982 Mt Clare Dr, San Jose, CA 95148",
+      "website": "https://jbrooterandplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1087742",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (map listing)",
+      "phone": "",
+      "summary": "<p>JB Rooter and Plumbing is a local plumbing and rooter company on Mt Clare Drive in the Evergreen area of East San Jose that says it has served San Jose since 2021. Its website lists sewer line repair, sewer camera inspection and drain cleaning, with service around the clock. The CSLB showed license 1087742 as current and active under J B Rooter and Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "trenchfree",
+      "name": "TrenchFree",
+      "area": "Stone Ave, San Jose",
+      "street_address": "1941 Stone Ave, San Jose, CA 95125",
+      "website": "https://www.trenchfree.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 971016",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>TrenchFree is a trenchless pipe company on Stone Avenue in San Jose that works for homes, businesses and public agencies around the South Bay. Its website lists sewer line repair and replacement, trenchless replacement, pipe lining, pipe bursting and sewer camera inspection, with weekday hours. The CSLB showed license 971016 as current and active under TrenchFree Inc, with a plumbing (C-36), sanitation system (C-42) and general engineering (A) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "freedom-underground-plumbing",
+      "name": "Freedom Underground Plumbing",
+      "area": "McKendrie St, San Jose",
+      "street_address": "546 McKendrie St, San Jose, CA 95110",
+      "website": "https://builtwithfreedom.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 995136",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7am-3:30pm, after-hours line 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Freedom Underground Plumbing is an underground plumbing contractor in San Jose that says it has more than 17 years in the trade and focuses on sewer, water and conduit lines. Its website lists sewer line repair and replacement, trenchless replacement, camera inspection and hydro jetting, with an after-hours emergency line. The CSLB showed license 995136 as current and active under Freedom Underground Plumbing Inc, with a plumbing (C-36) and general engineering (A) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "knockout-plumbing-repipe",
+      "name": "Knockout Plumbing & Repipe",
+      "area": "Dillon Ave, Campbell",
+      "street_address": "191 Dillon Ave, Campbell, CA 95008",
+      "website": "https://www.knockoutplumbingrepipe.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1090643",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open daily 7am-8pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Knockout Plumbing & Repipe is a plumbing company on Dillon Avenue in Campbell, next to San Jose, that serves the South Bay. Its website lists trenchless sewer line repair and replacement, camera inspection, hydro jetting and drain cleaning, with emergency service around the clock. The CSLB showed license 1090643 as current and active under Knockout Plumbing & Repipe Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pipe-thru-trenchless",
+      "name": "Pipe-Thru Trenchless Plumbing",
+      "area": "Canon Vista Ave, Alum Rock",
+      "street_address": "11166 Canon Vista Ave, San Jose, CA 95127",
+      "website": "https://www.pipethrutrenchless.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1037264",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat 6am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Pipe-Thru Trenchless Plumbing is a trenchless plumbing company in the Alum Rock area of East San Jose. Its website lists sewer line repair and replacement, trenchless replacement, pipe bursting and sewer camera inspection, and says its crews put new pipe under driveways and yards without digging long trenches. The CSLB showed license 1037264 as current and active under Pipe-Thru Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "gomez-sewer-and-drain",
+      "name": "Gomez Sewer and Drain",
+      "area": "Sunol St, San Jose",
+      "street_address": "255 Sunol St, San Jose, CA 95126",
+      "website": "https://www.gomezseweranddrain.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1007487",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (map listing)",
+      "phone": "",
+      "summary": "<p>Gomez Sewer and Drain is a family-owned sewer and drain company on Sunol Street in San Jose that says it has served the city since 2005. Its website lists sewer line repair and replacement, trenchless repair, camera inspection, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 1007487 as current and active under Jose Santos Gomez Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drain-and-water",
+      "name": "Drain And Water",
+      "area": "Stone Ave, San Jose",
+      "street_address": "1913 Stone Ave, San Jose, CA 95125",
+      "website": "https://www.drainandwater.com/san-jose-ca/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1026232",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Drain And Water is a sewer and drain company on Stone Avenue in San Jose that says it has worked in the area since 2017. Its website lists sewer line repair and replacement, trenchless work, pipe lining, pipe bursting, camera inspection, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 1026232 as current and active under Drain And Water Inc, with a plumbing (C-36) and sanitation system (C-42) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "comet-plumbing-sewer",
+      "name": "Comet Plumbing & Sewer",
+      "area": "S Murphy Ave, Sunnyvale",
+      "street_address": "100 S Murphy Ave Suite 200, Sunnyvale, CA 94086",
+      "website": "https://www.call-comet.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 951887",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat 7:30am-8pm, Sun 8am-8pm (map listing)",
+      "phone": "",
+      "summary": "<p>Comet Plumbing & Sewer is a plumbing and sewer company on South Murphy Avenue in Sunnyvale that says it has 22 years in the trade and serves San Jose. Its website lists sewer line repair and replacement, trenchless work, pipe bursting, camera inspection, hydro jetting and drain cleaning, open seven days a week. The CSLB showed license 951887 as current and active under Comet Plumbing and Sewer Company, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "superior-plumbing-san-jose",
+      "name": "Superior Plumbing & Drain",
+      "area": "Tully Rd, San Jose",
+      "street_address": "1430 Tully Rd #405, San Jose, CA 95121",
+      "website": "https://superiorplumbing.net/service-areas/san-jose-plumber/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 839662",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Phones answered 24/7 (map listing)",
+      "phone": "",
+      "summary": "<p>Superior Plumbing & Drain Cleaning is a plumbing company with an office on Tully Road in San Jose that says it has worked in the area since 2004. Its San Jose page lists sewer camera inspection, hydro jetting and drain and sewer cleaning, and its phones are answered around the clock. The CSLB showed license 839662 as current and active under Superior Plumbing LLC, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "simply-green-plumbing",
+      "name": "Simply Green Plumbing",
+      "area": "Capri Dr, Los Gatos",
+      "street_address": "14125 Capri Dr, Los Gatos, CA 95032",
+      "website": "https://simplygreenplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 943556",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Simply Green Plumbing is a plumbing company on Capri Drive in Los Gatos, just south of San Jose, that says its roots go back to 1988. Its website lists sewer line repair and replacement, trenchless sewer work, camera inspection and drain cleaning, with service around the clock. The CSLB showed license 943556 as current and active under Simply Green Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ribbs-plumbing-sewer",
+      "name": "Ribbs Plumbing & Sewer",
+      "area": "Daylight Way, San Jose",
+      "street_address": "2912 Daylight Way, San Jose, CA 95111",
+      "website": "https://ribbspremierservices.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1023081",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat 24 hours, Sun emergencies only (company site)",
+      "phone": "",
+      "summary": "<p>Ribbs Plumbing & Sewer is a family plumbing and sewer company on Daylight Way in South San Jose that says the family has been in the trade since 1927. Its website lists sewer line repair and replacement, trenchless work, camera inspection, hydro jetting and drain cleaning. The CSLB showed license 1023081 as current and active under R P S Ribbs Premier Services Plumbing Rooter Inc, doing business as RPS Ribbs Plumbing and Sewer, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bailey-plumbing",
+      "name": "Bailey Plumbing",
+      "area": "Winchester Blvd, Los Gatos",
+      "street_address": "15750 Winchester Blvd Ste 204, Los Gatos, CA 95030",
+      "website": "http://www.baileyplumbinginc.com/los-gatos",
+      "services": [
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1044290",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Bailey Plumbing is a plumbing company with an office on Winchester Boulevard in Los Gatos that serves San Jose and the South Bay. Its Los Gatos page lists trenchless sewer line replacement alongside general plumbing work, with emergency service around the clock. The CSLB showed license 1044290 as current and active under Bailey Plumbing Incorporated, with a plumbing (C-36) and general engineering (A) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cms-plumbing",
+      "name": "CMS Plumbing",
+      "area": "Westchester Dr, Campbell",
+      "street_address": "545 Westchester Dr Ste D, Campbell, CA 95008",
+      "website": "https://www.cmsplumbers.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 883701",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 9am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>CMS Plumbing is a plumbing company on Westchester Drive in Campbell, next to San Jose. Its website lists sewer line repair and replacement, trenchless sewer work, pipe lining, camera inspection and hydro jetting, with weekday office hours and emergency service around the clock. The CSLB showed license 883701 as current and active under C M S Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbtree-plumbing-rooter",
+      "name": "Plumbtree Plumbing & Rooter",
+      "area": "Paraiso Ct, Santa Teresa",
+      "street_address": "210 Paraiso Ct, San Jose, CA 95119",
+      "website": "https://plumbtreeplumbing.com/",
+      "services": [
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1073826",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open day or night (company site)",
+      "phone": "",
+      "summary": "<p>Plumbtree Plumbing & Rooter is a plumbing and rooter company on Paraiso Court in South San Jose. Its website lists trenchless sewer work, sewer camera inspection, hydro jetting and drain and sewer cleaning, and says it takes calls day or night. The CSLB showed license 1073826 as current and active under Plumbtree Plumbing and Rooter Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "boxers-plumbing",
+      "name": "Boxers Plumbing",
+      "area": "Perry St, Milpitas",
+      "street_address": "136 Perry St, Milpitas, CA 95035",
+      "website": "https://boxersplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1118575",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Boxers Plumbing is a plumbing company on Perry Street in Milpitas, just north of San Jose. Its website lists sewer line repair and replacement, trenchless sewer work, camera inspection, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 1118575 as current and active under Boxers Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "venture-plumbing",
+      "name": "Venture Plumbing",
+      "area": "Prospect Rd, Saratoga",
+      "street_address": "18488 Prospect Rd Ste 11, Saratoga, CA 95070",
+      "website": "https://www.ventureplumbinginc.net/areas-we-serve/saratoga-ca",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 934775",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Venture Plumbing is a family-owned plumbing company founded in 2009 with an office on Prospect Road in Saratoga and its main office on San Jose Avenue in San Jose. Its website lists sewer line repair and replacement, trenchless sewer work, camera inspection, hydro jetting and drain cleaning, with 24-hour emergency service. The CSLB showed license 934775 as current and active under Venture Plumbing Inc, doing business as Venture Plumbing & Rooter, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ej-home-services",
+      "name": "EJ Home Services",
+      "area": "Parker Ct, Santa Clara",
+      "street_address": "985 Parker Ct, Santa Clara, CA 95050",
+      "website": "https://www.ejplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 826797",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7am-6pm, Sun 7am-4:30pm (company site)",
+      "phone": "",
+      "summary": "<p>EJ Home Services is a plumbing and electrical company on Parker Court in Santa Clara that says it has more than 20 years of experience and serves San Jose. Its website lists sewer line repair and replacement, trenchless work, pipe lining, pipe bursting, camera inspection, hydro jetting and drain cleaning. The CSLB showed license 826797 as current and active under EJ Plumbing LLC, with a plumbing (C-36) and general building (B) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cupertino-plumbing",
+      "name": "Cupertino Plumbing",
+      "area": "Dillon Ave, Campbell",
+      "street_address": "74 Dillon Ave, Campbell, CA 95008",
+      "website": "https://www.cupertinoplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 624905",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon 8am-8pm, Tue-Fri 8am-6pm, 24/7 emergency service (map listing and company site)",
+      "phone": "",
+      "summary": "<p>Cupertino Plumbing is a plumbing company on Dillon Avenue in Campbell that says it was founded in 1965 and has a San Jose service page. Its website lists sewer repair and replacement, trenchless sewer work, camera inspection, hydro jetting and drain cleaning, with emergency service around the clock. The CSLB showed license 624905 as current and active under Cupertino Plumbing Inc, with a plumbing (C-36) and general building (B) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jetpipe-plumbing",
+      "name": "JetPipe Plumbing",
+      "area": "Stewart Dr, Sunnyvale",
+      "street_address": "830 Stewart Dr Ste 207, Sunnyvale, CA 94085",
+      "website": "https://jetpipeplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1139033",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Daily 7am-10pm (company site)",
+      "phone": "",
+      "summary": "<p>JetPipe Plumbing is a plumbing company with an office on Stewart Drive in Sunnyvale that lists San Jose among its service areas. Its website lists sewer line repair and full replacement, trenchless replacement, pipe bursting, camera inspection, hydro jetting and drain cleaning, open every day from morning to late evening. The CSLB showed license 1139033 as current and active under JetPipe Plumbing LLC, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "lucky-plumbing-rooter",
+      "name": "Lucky Plumbing & Rooter",
+      "area": "Lincoln Ave, Willow Glen",
+      "street_address": "1047 Lincoln Ave Ste 102-A, San Jose, CA 95125",
+      "website": "https://luckyplumbingandrooter.com/san-jose/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1116184",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Phones answered 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Lucky Plumbing & Rooter is a family-owned plumbing company with an office on Lincoln Avenue in Willow Glen, San Jose. Its San Jose page lists sewer camera inspection, spot repairs, trenchless sewer replacement, drain cleaning and jetting, and its phones are answered around the clock. The CSLB showed license 1116184 as current and active under Lucky Plumbing & Rooter LLC, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "valles-plumbing-rooter",
+      "name": "Valle's Plumbing and Rooter",
+      "area": "Ruttner Pl, San Jose",
+      "street_address": "4937 Ruttner Pl, San Jose, CA 95111",
+      "website": "https://vallesplumbingandrooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1146987",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Emergency calls day and night (company site)",
+      "phone": "",
+      "summary": "<p>Valle's Plumbing and Rooter is a locally owned plumbing company in South San Jose that says it has more than a decade of hands-on experience. Its website lists sewer line repair and replacement, sewer lateral replacement, hydro jetting and drain cleaning, and says it answers emergency calls day and night. The CSLB showed license 1146987 as current and active under Valle's Plumbing and Rooter LLC, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

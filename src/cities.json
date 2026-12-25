@@ -658,5 +658,49 @@
       "source": "Angi's Charlotte cost page",
       "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/nc/charlotte"
     }
+  },
+  {
+    "key": "ca/san-jose",
+    "state": "ca",
+    "slug": "san-jose",
+    "city": "San Jose",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>California law requires a contractor to show its state license number in its ads and on its website, so every company below shows its number on its own site, and that number came up as current and active in the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">California Contractors State License Board (CSLB) license check</a> on the day we checked. Each one lists sewer or drain work on its website and serves San Jose. Most are in San Jose neighborhoods such as Willow Glen, Evergreen, Alum Rock and Santa Teresa, and the rest are in Campbell, Los Gatos, Saratoga, Santa Clara, Sunnyvale or Milpitas and drive in. We left out companies whose CSLB record showed a complaint disclosure or pending disciplinary action, and companies that do not show a license number on their own site. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>We found no San Jose cost survey we could trust, so we use Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> (2026 data). It gives an average of $3,319, a normal range of $1,388 to $5,323 and $100 to $500 for a camera inspection. Bay Area labor costs are well above the national average, so expect San Jose quotes to sit at the higher end. Ask each company whether its written quote covers a property line cleanout, the city permit and any trenchless work.</p>",
+    "lateral_owner": "<p>The city's <a href=\"https://www.sanjoseca.gov/your-government/departments-offices/transportation/sewers-storm-drains\" rel=\"noopener\">sewers and storm drains page</a> splits the lateral at the cleanout, which should sit within five feet of the sidewalk. The City of San José repairs the lateral from an approved cleanout out to the sewer main in the street, and it is not responsible for the part between the house and the cleanout. The city's <a href=\"https://www.sanjoseca.gov/businesses/development-services-permit-center/start-your-project/sewer-backup-prevention-backwater-valves\" rel=\"noopener\">sewer backup page</a> adds that property owners are responsible for keeping sewage flowing through their pipe and must call a plumber to clear a blockage in it. If your home has no approved cleanout, you can have one installed with a permit, and the city lists a fee for doing it itself.</p>",
+    "permit_office": "<p>The city's <a href=\"https://www.sanjoseca.gov/businesses/development-services-permit-center/start-your-project/sewer-projects\" rel=\"noopener\">sewer projects page</a> says a plumbing permit is required to repair or replace a building drain or building sewer, the pipe that runs from just outside the house to the city sewer. You can apply on SJPermits.org, and a city inspector checks the work. The page warns that insurance companies may deny claims for unpermitted work. Campbell, Los Gatos, Saratoga, Santa Clara, Sunnyvale and Milpitas have their own building departments. Ask your contractor which permits the job needs, and check its license on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer lateral at a San Jose home?",
+        "a": "The owner is responsible for the pipe from the house to the cleanout near the sidewalk. The City of San José repairs the part from an approved cleanout to the main (<a href=\"https://www.sanjoseca.gov/your-government/departments-offices/transportation/sewers-storm-drains\" rel=\"noopener\">City of San José</a>)."
+      },
+      {
+        "q": "What if my San Jose home has no sewer cleanout?",
+        "a": "The city says single-family owners can install one with a permit, hire a contractor with a permit, or have the city install it for a fee (<a href=\"https://www.sanjoseca.gov/your-government/departments-offices/transportation/sewers-storm-drains\" rel=\"noopener\">City of San José</a>)."
+      },
+      {
+        "q": "Do I need a permit to fix my sewer line in San Jose?",
+        "a": "Yes. The city requires a plumbing permit to repair or replace a building sewer, and you can apply on SJPermits.org (<a href=\"https://www.sanjoseca.gov/businesses/development-services-permit-center/start-your-project/sewer-projects\" rel=\"noopener\">City of San José</a>)."
+      },
+      {
+        "q": "How do I check a contractor's license in California?",
+        "a": "Search the license number, business name or personnel name on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a>. It shows whether the license is active, its classifications and any complaint disclosure."
+      },
+      {
+        "q": "What does sewer line replacement cost in San Jose?",
+        "a": "Angi's national guide gives an average of $3,319 and a normal range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). Bay Area prices run higher, so get two or three written quotes."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 23 (2026-12-25): 21 listings; every license read live on the CSLB license detail page on 2026-12-25 (current and active, no complaint disclosure or discipline shown). Left out: Mike Counsil, Rooter Solutions (complaint disclosure), Rooter Hero (disciplinary bond and complaint disclosure), United HVAC Plumbing & Electrical (pending disciplinary action), Drain Doctor (site and map addresses differ), and brands with no license number on their own site; see STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

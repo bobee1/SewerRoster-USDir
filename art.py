@@ -178,6 +178,7 @@ CITY_PHOTOS = {
     "ca/los-angeles": (28738232, "Simon Steiner", "stunning-los-angeles-skyline-at-sunset-28738232", "Downtown Los Angeles skyscrapers under a warm sunset sky"),
     "tx/san-antonio": (10886795, "Jorge Villarreal", "city-with-high-rise-buildings-10886795", "Aerial view of the San Antonio skyline at sunset"),
     "nc/charlotte": (20018783, "andres Nino", "skyline-of-charlotte-at-sunset-north-carolina-usa-20018783", "Charlotte skyline at sunset"),
+    "ca/san-jose": (17727331, "Giona Mason", "san-jose-17727331", "San Jose skyline at sunset seen from the rolling hills above the city"),
     "in/indianapolis": (9317443, "Kelly", "aerial-view-of-a-metropolitan-area-9317443", "Aerial view of the Indianapolis skyline at sunset"),
 }
 HOME_BG = (34873755, "Chris The Island", "aerial-view-of-residential-neighborhood-in-arizona-34873755",

@@ -133,3 +133,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 123 | 2026-12-25 | 22 | Owner picked Charlotte as the next city | Closed | |
 | 124 | 2026-12-25 | 22 | North Carolina rule added: company name or trade name on the NC plumbing board license search with an active Plumbing Contractor classification; number must match where the site shows one | Done | Board search works in the cloud browser |
 | 125 | 2026-12-25 | 22 | Charlotte: 21 companies checked and listed; city copy from Charlotte Water, Mecklenburg County Code Enforcement and Angi | Done | Live at /nc/charlotte/; Winn's license to 12/31/2026, recheck in January |
+| 126 | 2026-12-25 | 23 | Owner picked San Jose as the next city | Closed | |
+| 127 | 2026-12-25 | 23 | San Jose CSLB checks: 21 pass; left out Mike Counsil, Rooter Solutions, Rooter Hero, United HVAC (complaint disclosure or discipline), Drain Doctor (address mismatch) and brands with no license number on their site | Done | All read live on cslb.ca.gov on 2026-12-25 |
+| 128 | 2026-12-25 | 23 | San Jose: 21 companies checked and listed; city copy from City of San José DOT sewers page, sewer backup page, sewer projects permit page and Angi national guide | Done | Live at /ca/san-jose/ |

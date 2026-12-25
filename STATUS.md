@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-25 (Step 22 — Charlotte live; 15 cities)
+Last updated: 2026-12-25 (Step 23 — San Jose live; 16 cities)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,14 @@ Last updated: 2026-12-25 (Step 22 — Charlotte live; 15 cities)
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 23: San Jose (2026-12-25)
+- **21 companies** in `data/ca/san-jose.json`, same California rule as Los Angeles, San Diego and Sacramento: the company shows its CSLB number on its own website, and the CSLB license detail page (read live in the cloud browser on 2026-12-25) says the license is current and active with no complaint disclosure or discipline. Accepted classifications: C-36, C-42 or A.
+- Listed: JB Rooter and Plumbing, TrenchFree, Freedom Underground Plumbing, Knockout Plumbing & Repipe, Pipe-Thru Trenchless Plumbing, Gomez Sewer and Drain, Drain And Water, Comet Plumbing & Sewer, Superior Plumbing & Drain, Simply Green Plumbing, Ribbs Plumbing & Sewer, Bailey Plumbing, CMS Plumbing, Plumbtree Plumbing & Rooter, Boxers Plumbing, Venture Plumbing, EJ Home Services, Cupertino Plumbing, JetPipe Plumbing, Lucky Plumbing & Rooter, Valle's Plumbing and Rooter. Bailey (2 services) is a thin noindex page.
+- **Left out:** Mike Counsil and Rooter Solutions (CSLB complaint disclosure), Rooter Hero (disciplinary bond and complaint disclosure; also left out in San Diego and Sacramento), United HVAC Plumbing & Electrical (pending disciplinary action), Drain Doctor (site and map addresses differ), Roto-Rooter Sunnyvale (site does not name San Jose), Gladiator Repipe and PlumbRight (address mismatch), Plumbing Point (site hijacked), and brands with no license number on their own site (Rayne, $15 Sewer, Moor, Simply Drain, West Peak, MTZ, All Go, Universal, Roto-Rooter San Jose, Ben Franklin San Jose, Mr. Rooter, Smart Plumbers, J. McCabe, Abarcas, Miracle, Atlantic OJ, Lujan's, Plumbing Tech). Jose's, Platinum, Dyer, Allstar, Gogo, Redwood and Bay Area Trenchless have no address on the map listing.
+- **City copy:** sewer lateral split at the cleanout from the City of San José sewers and storm drains page (city repairs cleanout to main; owner house to cleanout); owner clears blockages (city sewer backup page); plumbing permit for building sewer work via SJPermits.org (city sewer projects page). No San Jose cost survey with real figures found (HomeGuide and Angi city pages give only national figures), so `cost_bar` uses Angi's national guide, as Los Angeles does.
+- **Photo:** Pexels 17727331, San Jose skyline at sunset, by Giona Mason.
+- Build: 369 pages, 319 indexable, audit PASS 0 issues, tests pass.
 
 ## Done — Step 22: Charlotte listings and city copy (2026-12-25)
 - **21 checked companies**, page at https://sewerroster.pages.dev/nc/charlotte/ (347 pages in all, 298 indexable). Owner picked Charlotte.
@@ -242,6 +250,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 23 — next city:** San Jose (same California CSLB check; search volume not checked yet), Austin (Texas plumbing board list in the owner's Chrome) or Raleigh (same North Carolina board, works in the cloud browser; search volume not checked yet). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
+**Step 24 — next city:** Austin (Texas plumbing board list in the owner's Chrome), Raleigh (same North Carolina board, works in the cloud browser; search volume not checked yet) or another California city such as Fresno (same CSLB check; search volume not checked yet). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio and Charlotte by 2027-03-25; Winn's Plumbing (Charlotte) license in early January 2027.
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte and San Jose by 2027-03-25 (all San Jose CSLB records read 2026-12-25); Winn's Plumbing (Charlotte) license in early January 2027.
