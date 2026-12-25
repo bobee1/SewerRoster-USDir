@@ -127,3 +127,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 117 | 2026-12-24 | 20 | Owner picked Los Angeles as the next city | Closed | |
 | 118 | 2026-12-24 | 20 | Every Los Angeles license read live on the CSLB detail page; C-42 (sanitation system) accepted alongside C-36 and A | Done | Sewer Pros (pending discipline) and Rapid Plumbing (no such license) left out |
 | 119 | 2026-12-24 | 20 | Los Angeles: 20 companies checked and listed; city copy from LA Sanitation, Bureau of Engineering and Angi | Done | Live at /ca/los-angeles/ |
+| 120 | 2026-12-25 | 21 | Owner picked San Antonio as the next city | Closed | |
+| 121 | 2026-12-25 | 21 | TSBPE RMP list read in the owner's Chrome (first load showed an error page until the owner opened the site); 23 of 24 numbers Current | Done | A & A Sewer Contractors 18787 not on the list |
+| 122 | 2026-12-25 | 21 | San Antonio: 22 companies checked and listed; city copy from SAWS, City of San Antonio DSD, HomeGuide and Angi | Done | Live at /tx/san-antonio/ |

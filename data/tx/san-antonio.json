@@ -1,0 +1,673 @@
+{
+  "city_key": "tx/san-antonio",
+  "listings": [
+    {
+      "slug": "alamo-plumbing-solutions",
+      "name": "Alamo Plumbing Solutions",
+      "area": "El Mio Dr, north central San Antonio",
+      "street_address": "126 El Mio Dr, San Antonio, TX 78216",
+      "website": "http://www.alamoplumbingsolutions.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 39431",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Alamo Plumbing Solutions is a drain and sewer company on El Mio Drive in north central San Antonio that says it has more than 17 years of plumbing experience. Its website lists sewer line repair and replacement, sewer camera inspection, sewer cleaning and tunneling under slabs. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 39431 as current under Alamo Plumbing Solutions when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "longoria-plumbing-drain",
+      "name": "Longoria Plumbing, Drain & Tunneling",
+      "area": "Naco Perrin Blvd, northeast San Antonio",
+      "street_address": "3918 Naco Perrin Blvd Suite 104, San Antonio, TX 78217",
+      "website": "https://www.longoriapdt.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38558",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Longoria Plumbing, Drain & Tunneling is a plumbing and drain company on Naco Perrin Boulevard in northeast San Antonio. Its website lists sewer line repair, camera inspection, hydro jetting, drain cleaning and tunneling and excavation, and offers emergency service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38558 as current under Longoria Plumbing and Drain Services when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "king-of-drains-tx",
+      "name": "King of Drains TX",
+      "area": "Desert Sands St, north San Antonio",
+      "street_address": "10221 Desert Sands St, San Antonio, TX 78216",
+      "website": "http://callkingofdrains.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44521",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>King of Drains TX is a drain and sewer company in north San Antonio whose owner says he has more than 14 years in plumbing. Its website lists sewer line repair and replacement, sewer tunneling, camera inspection with hydrostatic testing, hydro jetting and main sewer line cleaning. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44521 as current under King of Drains TX when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewertv-hydro-jetting-plumbing",
+      "name": "SewerTV Hydro Jetting and Plumbing",
+      "area": "Via del Arbol, Shavano Park area",
+      "street_address": "17922 Via del Arbol, San Antonio, TX 78257",
+      "website": "https://sewertvplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44506",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>SewerTV Hydro Jetting and Plumbing is a sewer and drain company near Shavano Park in north San Antonio that says it was founded in 2002. Its website lists sewer repair, trenchless pipe lining and pipe bursting, sewer camera inspection, hydro jetting and drain cleaning, with emergency service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44506 as current under SewerTV when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "accurate-leak-and-line-san-antonio",
+      "name": "Accurate Leak and Line (San Antonio)",
+      "area": "NW Loop 410, north central San Antonio",
+      "street_address": "1100 Northwest Loop 410 #700, San Antonio, TX 78213",
+      "website": "https://www.accurateleak.com/san-antonio/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 39096",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Accurate Leak and Line is a leak detection and sewer line company with a San Antonio office on Northwest Loop 410 that says it has been in business since 2002. Its San Antonio page lists sewer system replacement, sewer repair, trenchless pipe lining and video camera inspection. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 39096 as current under The Veach Company, doing business as Accurate Leak and Line when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "american-auger-plumbing",
+      "name": "American Auger Plumbing & Drain Services",
+      "area": "Marbach Rd, west San Antonio",
+      "street_address": "9207 Marbach Rd Suite 100B, San Antonio, TX 78245",
+      "website": "https://www.americanaugerplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42563",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>American Auger Plumbing & Drain Services is a family-owned plumbing company on Marbach Road in west San Antonio. Its website lists sewer line repair and replacement and drain and sewer line clearing, along with leak repairs and water heaters. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42563 as current under American Auger Plumbing and Drain Services when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "eager-plumbing-san-antonio",
+      "name": "Eager Plumbing (San Antonio)",
+      "area": "W Hausman Rd, northwest San Antonio",
+      "street_address": "8131 W Hausman Rd Ste 111, San Antonio, TX 78249",
+      "website": "https://eagerplumbingtx.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 46497",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat 8am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>Eager Plumbing is a plumbing company with offices in Kerrville, San Antonio, Boerne and Fredericksburg that says it has more than three decades of experience. Its website lists sewer line repair and replacement, sewer camera inspection, hydro jetting and clearing sewer backups. Its San Antonio street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 46497 as current under Eager Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jilly-plumbing",
+      "name": "Jilly Plumbing",
+      "area": "N Loop 1604 W, north San Antonio",
+      "street_address": "1846 N Loop 1604 W, San Antonio, TX 78248",
+      "website": "https://jillyplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43626",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours Mon-Sat (company site)",
+      "phone": "",
+      "summary": "<p>Jilly Plumbing is a veteran-owned plumbing company in north San Antonio that says it has served the area for nearly three decades. Its site gives its legal name as Olde Town Plumbing, doing business as Jilly Plumbing. Its website lists sewer line repair and installation, plumbing camera inspection and drain cleaning by snaking and hydro jetting. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43626 as current under Old Town Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "san-antonio-plumbing-company",
+      "name": "San Antonio Plumbing Company",
+      "area": "Old FM 1560, Helotes",
+      "street_address": "12682 Old FM 1560 #103, Helotes, TX 78023",
+      "website": "https://www.sanantonioplumbing.co/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 18953",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat 8am-8pm, phones answered 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>San Antonio Plumbing Company is a locally owned plumbing company on Old FM 1560 in Helotes, on the northwest edge of San Antonio, that says it started in 1992. Its website lists sewer line inspections, repairs and replacements, sewer cleaning and hydro jetting. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 18953 as current under San Antonio Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mulder-plumbing-services",
+      "name": "Mulder Plumbing Services",
+      "area": "Wye Dr, northeast San Antonio",
+      "street_address": "10927 Wye Dr #106, San Antonio, TX 78217",
+      "website": "https://mulderservices.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 15992",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Mulder Plumbing Services is a family-owned plumbing company on Wye Drive in northeast San Antonio that says it has served the city since 2013. Its website lists sewer line cleaning, hydro jetting, sewer camera inspection, hydrostatic testing, sewer repair and replacement and trenchless pipe replacement. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 15992 as current under Mulder Plumbing Services LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tietze-plumbing",
+      "name": "Tietze Plumbing, Heating and Air",
+      "area": "FM 1560 N, northwest San Antonio",
+      "street_address": "10545 FM1560 N, San Antonio, TX 78254",
+      "website": "http://www.tietzeplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42545",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Tietze Plumbing, Heating and Air is a plumbing, heating and air company with a San Antonio office on FM 1560 and others in Boerne and Aransas Pass. Its website lists sewer line repair and replacement, sewer camera inspection, sewer tunneling and under-slab repair, and drain cleaning, with emergency service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42545 as current under Tietze Plumbing, Heating and Air when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "george-plumbing-co",
+      "name": "George Plumbing Co.",
+      "area": "Burwood Ln, north central San Antonio",
+      "street_address": "12 Burwood Ln, San Antonio, TX 78216",
+      "website": "https://yell4george.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 1527",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>George Plumbing Co. is a plumbing company on Burwood Lane in north central San Antonio that says it has been in business since 1947. Its website lists drain cleaning, hydro jetting, drain and sewer leak repair and tree root problems in sewer lines. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 1527 as current under George Plumbing Co. Inc. when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "air-and-drain-works",
+      "name": "Air & Drain Works",
+      "area": "NE Loop 410, east San Antonio",
+      "street_address": "8106 NE Interstate 410 Loop Ste 2, San Antonio, TX 78219",
+      "website": "https://www.drainworkstx.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43180",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "On call 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Air & Drain Works is a plumbing and air conditioning company on the northeast Loop 410 in east San Antonio. Its website lists sewer line repair, sewer camera inspection, hydro jetting and main line drain cleaning, and says it is on call around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43180 as current under Drainworks Inc, doing business as Air & Drain Works when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drain-connection",
+      "name": "Drain Connection",
+      "area": "W Interstate 10, north central San Antonio",
+      "street_address": "7001 W Interstate 10 Ste 404, San Antonio, TX 78213",
+      "website": "https://drainconnection.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43966",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 service (company site)",
+      "phone": "",
+      "summary": "<p>Drain Connection is the drain cleaning division of Aguirre Plumbing Systems, with an office on West Interstate 10 in San Antonio. Its website lists trenchless and traditional sewer line repair and replacement, epoxy pipe lining, sewer camera inspection, hydro jetting and main sewer line cleaning. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43966 as current under Aguirre Plumbing Systems, Inc. when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-san-antonio",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (San Antonio)",
+      "area": "W Commerce St, near downtown",
+      "street_address": "1426 W Commerce St, San Antonio, TX 78207",
+      "website": "https://www.rotorooter.com/sanantonio/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38680",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup runs its San Antonio branch from West Commerce Street, just west of downtown. Its San Antonio page lists sewer line repair and replacement, trenchless pipe repair, video camera sewer inspection, hydro jetting and main sewer line cleaning, with service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38680 as current under Roto-Rooter Services Company when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roadrunner-plumbing-air",
+      "name": "Roadrunner Plumbing & Air",
+      "area": "College Park, northwest San Antonio",
+      "street_address": "4706 College Park, San Antonio, TX 78249",
+      "website": "https://www.callroadrunnerplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41397",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Roadrunner Plumbing & Air is a plumbing and air company on College Park in northwest San Antonio that says it has served the city since 2015. Its website lists sewer line repair using camera inspection, hydro jetting and trenchless methods, and advertises emergency service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41397 as current under C&K Solutions Inc, doing business as Roadrunner Plumbing & Air when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "reliant-plumbing-san-antonio",
+      "name": "Reliant Plumbing",
+      "area": "Whirlwind Dr, northeast San Antonio",
+      "street_address": "4848 Whirlwind Dr, San Antonio, TX 78217",
+      "website": "https://reliantplumbing.com/recent-projects-san-antonio-area/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42389",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Reliant Plumbing is a plumbing company on Whirlwind Drive in northeast San Antonio that says it has worked in plumbing since 2014. Its website lists sewer repair, sewer replacement, trenchless sewer line replacement, camera inspections and sewer and drain cleaning, with emergency service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42389 as current under Reliant Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "foundation-plumbing-services",
+      "name": "Foundation Plumbing Services",
+      "area": "US Hwy 87 E, southeast San Antonio",
+      "street_address": "9546 US Hwy 87 E Suite 2B, San Antonio, TX 78263",
+      "website": "https://foundationplumbingservices.com/home",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44548",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7:30am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Foundation Plumbing Services is a women-owned plumbing company on US Highway 87 East in southeast San Antonio that focuses on plumbing under slab foundations. Its website lists sewer line repair and replacement and sewer line cleaning, along with leak detection and hydrostatic testing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44548 as current under Foundation Plumbing Services when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "benjamin-franklin-plumbing-ne-san-antonio",
+      "name": "Benjamin Franklin Plumbing Northeast San Antonio",
+      "area": "O'Connor Rd, northeast San Antonio",
+      "street_address": "12712 O'Connor Rd, San Antonio, TX 78233",
+      "website": "https://www.benjaminfranklinplumbing.com/northeast-san-antonio/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42652",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing Northeast San Antonio is an independently owned branch of the Benjamin Franklin Plumbing brand. Its page lists sewer line repair, sewer line replacement, trenchless sewer work, hydro jetting and drain cleaning, and says it answers the phone around the clock. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42652 as current under Ben Franklin Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "local-plumbing-schertz",
+      "name": "Local Plumbing",
+      "area": "Royal Palm Ave, Schertz",
+      "street_address": "1668 Royal Palm Ave, Schertz, TX 78154",
+      "website": "https://localplumbingllc.net/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44069",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Local Plumbing is a plumbing company on Royal Palm Avenue in Schertz, northeast of San Antonio, that says it has 13 years of experience and lists San Antonio in its service area. Its website lists sewer line repair, hydro jetting and drain cleaning, with emergency service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44069 as current under Local Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jc-enriquez-and-son-plumbing",
+      "name": "J.C. Enriquez and Son Plumbing",
+      "area": "Sebastian Pl, northwest San Antonio",
+      "street_address": "5828 Sebastian Pl Ste 102, San Antonio, TX 78249",
+      "website": "https://jcenriquezplumbing.com/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 13237",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>J.C. Enriquez and Son Plumbing is a family plumbing company on Sebastian Place in northwest San Antonio that says it has served the area since 1968, across three generations. Its website lists sewer line repair and replacement, and says it is available around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 13237 as current under JC Enriquez and Son Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ambition-plumbing-drain",
+      "name": "Ambition Plumbing & Drain Services",
+      "area": "W Montgomery, southwest San Antonio",
+      "street_address": "6901 Wt Montgomery, San Antonio, TX 78252",
+      "website": "http://www.ambitionplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42467",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Ambition Plumbing & Drain Services is a plumbing company in southwest San Antonio that says it has more than 20 years of experience. Its website lists sewer repair, tunneling and drain cleaning, along with leak repairs. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42467 as current under Ambition Plumbing & Drain Services when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

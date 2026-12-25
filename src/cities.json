@@ -570,5 +570,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/san-antonio",
+    "state": "tx",
+    "slug": "san-antonio",
+    "city": "San Antonio",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves San Antonio. Most are inside the city, and a few are in Helotes or Schertz and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>HomeGuide's <a href=\"https://homeguide.com/tx/san-antonio/sewer-line-repair/\" rel=\"noopener\">San Antonio sewer line repair page</a> puts a sewer line replacement at $50 to $250 per linear foot, or $2,000 to $10,000 for a 40-foot line, and a repair at $150 to $3,800 depending on the method. Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> (2026 data) gives an average of $3,319 and a normal range of $1,388 to $5,323. Many San Antonio homes sit on slab foundations, so a break under the house can mean tunneling, which costs more. Ask each company what its written quote includes.</p>",
+    "lateral_owner": "<p>San Antonio Water System (SAWS) runs the public sewer. Its <a href=\"https://www.saws.org/service/plumbing-backed-up/\" rel=\"noopener\">sewer backup page</a> says a licensed plumber should camera the line and clear any blockage on your side of the main, and that SAWS clears and repairs a blockage or collapsed pipe on its side. Call SAWS at 210-704-7297 so it can check the main. If your plumber finds the blockage beyond your property, in the street, alley or an easement, SAWS's Sewer Lateral Reimbursement Program may pay back some costs. The plumber has to locate the line, mark the spot with a green paint X and call SAWS, and SAWS says to allow 4 to 6 weeks.</p>",
+    "permit_office": "<p>Inside city limits, plumbing permits and inspections go through the City of San Antonio Development Services Department (DSD). Its <a href=\"https://docsonline.sanantonio.gov/FileUploads/DSD/IB121c.pdf\" rel=\"noopener\">limited service and repair permit bulletin</a> covers small jobs such as water heaters and says other work needs a general plumbing permit and DSD inspections, which is the route for sewer line work. The bulletin also says these permits are for licensed plumbing contractors. Helotes and Schertz have their own permit offices. Ask your plumber to pull the permit, and check the license on the state's <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a San Antonio home?",
+        "a": "The plumber clears the line on your side of the main, and SAWS clears and repairs blockages on its side (<a href=\"https://www.saws.org/service/plumbing-backed-up/\" rel=\"noopener\">SAWS</a>). Call SAWS at 210-704-7297 if you think the main is the problem."
+      },
+      {
+        "q": "Will SAWS pay if the blockage is past my property?",
+        "a": "SAWS's Sewer Lateral Reimbursement Program may pay back some costs when your plumber finds the blockage in the street, alley or an easement and marks it. A blockage on your side is not covered (<a href=\"https://www.saws.org/service/plumbing-backed-up/\" rel=\"noopener\">SAWS</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "What does sewer line repair cost in San Antonio?",
+        "a": "HomeGuide puts a repair at $150 to $3,800 and a 40-foot replacement at $2,000 to $10,000 (<a href=\"https://homeguide.com/tx/san-antonio/sewer-line-repair/\" rel=\"noopener\">HomeGuide</a>). Get two or three written quotes."
+      },
+      {
+        "q": "Does sewer work in San Antonio need a permit?",
+        "a": "Yes. Work outside the city's limited repair permit list needs a general plumbing permit and Development Services inspections (<a href=\"https://docsonline.sanantonio.gov/FileUploads/DSD/IB121c.pdf\" rel=\"noopener\">City of San Antonio</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 21 (2026-12-25): 22 listings; all licenses Current on the TSBPE RMP list read in the owner's Chrome on 2026-12-25. Left out: A & A Sewer Contractors (number not on the RMP list), Beyer Plumbing (no sewer services named), and companies with no license number on their own site; see STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

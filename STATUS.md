@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-24 (Step 20 — Los Angeles live; 13 cities)
+Last updated: 2026-12-25 (Step 21 — San Antonio live; 14 cities)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,15 @@ Last updated: 2026-12-24 (Step 20 — Los Angeles live; 13 cities)
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 21: San Antonio listings and city copy (2026-12-25)
+- **22 checked companies**, page at https://sewerroster.pages.dev/tx/san-antonio/ (324 pages in all, 279 indexable). Owner picked San Antonio.
+- **Texas rule (as Houston and Dallas):** each company shows its master plumber license number on its own website, and that number is Current on the TSBPE Responsible Master Plumber list (https://tsbpe.texas.gov/free-licensee-list/) under the company's own, legal or DBA name. All 22 were Current on 2026-12-25 (list read in the owner's Chrome after the owner opened the page; my first load there showed an error page). Each lists sewer or drain work and serves San Antonio. Name and street address match the map listing; King of Drains, Eager, Jilly, Benjamin Franklin Northeast San Antonio and Ambition addresses come from the map listing because their sites show none (Eager's site shows only Kerrville). Jilly's site name is Olde Town Plumbing; the board list says Old Town Plumbing.
+- **Left out:** A & A Sewer Contractors (number 18787 not on the RMP list; no address or San Antonio on its page), Beyer Plumbing (no sewer services named), New Braunfels Plumbing & Drain and Cowboy Plumbing (San Antonio not in their service areas), and companies with no license number on their own site (1-Tom-Plumber, Andre's Pro Plumbing, All Plumbing Services & Rooter, Big City Plumbing, A & M Plumbing). Plumbit and Gill sites could not be read.
+- **Thin pages (noindex, under 3 services):** J.C. Enriquez and Son Plumbing, Ambition Plumbing & Drain Services.
+- **City copy sources:** SAWS "plumbing backed up" page (plumber clears your side of the main, SAWS clears and repairs its side; call 210-704-7297; Sewer Lateral Reimbursement Program for blockages beyond the property, green X mark, 4 to 6 weeks), City of San Antonio DSD limited service and repair permit bulletin IB121c (other work needs a general plumbing permit and DSD inspections; licensed contractors), HomeGuide San Antonio ($50 to $250 a foot, $2,000 to $10,000 for 40 feet, repair $150 to $3,800), Angi national guide for the cost meter ($1,388 / $3,319 / $5,323).
+- **Photo:** San Antonio skyline at sunset, Jorge Villarreal, Pexels 10886795.
+- Checks: audit PASS 0 issues (324 pages); tests pass.
 
 ## Done — Step 20: Los Angeles listings and city copy (2026-12-24)
 - **20 checked companies**, page at https://sewerroster.pages.dev/ca/los-angeles/ (301 pages in all, 258 indexable). Owner picked Los Angeles.
@@ -223,6 +232,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 21 — next city:** San Antonio (about 780 searches a month across phrasings, Texas plumbing board list, needs the owner's Chrome as for Houston and Dallas), Charlotte (about 690, North Carolina plumbing board) or another California city with the same CSLB check (for example San Jose). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
+**Step 22 — next city:** Charlotte (about 690 searches a month across phrasings, North Carolina plumbing board), San Jose (same California CSLB check; search volume not checked yet) or Austin (Texas plumbing board list in the owner's Chrome). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24).
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio by 2027-03-25.
