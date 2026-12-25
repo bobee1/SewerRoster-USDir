@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-25 (Step 25 — Durham live; 18 cities)
+Last updated: 2026-12-25 (Step 26 — Greensboro live; 19 cities)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,14 @@ Last updated: 2026-12-25 (Step 25 — Durham live; 18 cities)
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 26: Greensboro (2026-12-25)
+- **20 companies** in `data/nc/greensboro.json`, live at /nc/greensboro/. Same North Carolina rule as Charlotte, Raleigh and Durham; where the site shows a number (Roto-Rooter, Porchlight, Wright Choice, Transou's, Martin Bradley, Webster & Sons, Cardinal, Benjamin Franklin, Go Green, Enduric, Swift Brothers) it matched the board. All read in the cloud browser on 2026-12-25.
+- Mostly Greensboro, plus High Point (Wright Choice, Transou's), Kernersville (Carolina Plumbing & Remodel, Martin Bradley, Webster & Sons, Cardinal, Benjamin Franklin, Enduric), Archdale (Swift Brothers, Jimmy's), Colfax and Graham (Roto-Rooter branches, same license L.34901).
+- **Left out:** Zoom Drain Greensboro (its site number L.35508 is held by "Blue Anchor Plumbing (dba)"), Owens Plumbing Company and Eller Sewer & Drain (no license found under their names), Able Sewer & Drain (drain cleaning only), Rush Rooter (no sewer services), The Plumbing & Air Service Co. (site and map addresses differ), A Southern Plumber, Associated Plumbing, C and L, J.T.'s (Greensboro not named), Smiley (no sewer services), Piedmont Plumbing (no sewer services).
+- **City copy:** City of Greensboro Water Resources backups page (24-hour dispatch), Sanitary Sewer Backup Policy (main line vs service line, backwater valve), Building Permits FAQ (permit for sewer service replacement; Development Services), Angi national guide. No Greensboro photo on Pexels, so the page uses the default photo.
+- License that runs to 12/31/2026: Mr. Rooter East Greensboro. Recheck in early January 2027.
+- Build: 433 pages, 19 of 19 cities live, 393 listings; audit PASS 0 issues (365 indexable); tests PASS.
 
 ## Done — Step 25: Durham (2026-12-25)
 - **20 companies** in `data/nc/durham.json`, live at /nc/durham/. Same North Carolina rule as Charlotte and Raleigh; where the site shows a number (Bar D, Roto-Rooter, Joseph Rose, Ted's, White's, Happy Home) it matched the board. All read in the cloud browser on 2026-12-25.
@@ -267,6 +275,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 26 — next city:** Austin (Texas plumbing board list in the owner's Chrome), Fresno (California CSLB check, works in the cloud browser; search volume not checked yet) or Greensboro (same North Carolina board; search volume not checked yet). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
+**Step 27 — next city:** Winston-Salem (same North Carolina board; search volume not checked yet), Austin (Texas plumbing board list in the owner's Chrome) or Fresno (California CSLB check, works in the cloud browser; search volume not checked yet). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo (or the default) and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte, San Jose, Raleigh and Durham by 2027-03-25 (all San Jose CSLB and Raleigh and Durham NC board records read 2026-12-25); in early January 2027, the licenses that run to 12/31/2026: Winn's Plumbing (Charlotte), Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing, Poseidon Plumbing (Raleigh and Durham), Harmon Plumbing, Drain Express and Drains Emporium (Durham).
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte, San Jose, Raleigh, Durham and Greensboro by 2027-03-25 (all San Jose CSLB and Raleigh, Durham and Greensboro NC board records read 2026-12-25); in early January 2027, the licenses that run to 12/31/2026: Winn's Plumbing (Charlotte), Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing, Poseidon Plumbing (Raleigh and Durham), Harmon Plumbing, Drain Express and Drains Emporium (Durham), Mr. Rooter East Greensboro (Greensboro).

@@ -790,5 +790,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "nc/greensboro",
+    "state": "nc",
+    "slug": "greensboro",
+    "city": "Greensboro",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>North Carolina licenses plumbing contractors through its State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors, so every company below matched an active Plumbing Contractor license on the board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. Where a company's website shows a license number we checked that number, and otherwise we matched the company by its own name. Each one lists sewer or drain work and serves Greensboro. Most are in Greensboro, and some are in High Point, Kernersville, Colfax, Archdale or Graham and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi has no Greensboro page for sewer line work, so we use its <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a>: an average of about $3,319 and a usual range of $1,388 to $5,323. A long, deep or root-filled line costs more, and so does digging under a driveway or patio. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The City of Greensboro's Water Resources department runs the public sewer main, and the service line from the main to your home is yours. Its <a href=\"https://www.greensboro-nc.gov/departments/water-resources/customer-service-for-residents-and-businesses/frequently-asked-questions/water-leaks-sewer-backups-and-overflows\" rel=\"noopener\">sewer backups page</a> asks you to call Water Resources' 24-hour dispatch at 336-373-2033 when sewage backs up. Under its <a href=\"https://greensboro-nc.gov/departments/water-resources/customer-service-for-residents-and-businesses/sanitary-sewer-backup-policy\" rel=\"noopener\">sanitary sewer backup policy</a>, the city may help with cleanup costs only when the blockage was in the main line, not in your home's service line, and it asks owners who qualify to put a backwater valve on their service line.</p>",
+    "permit_office": "<p>Greensboro's <a href=\"https://greensboro-nc.gov/departments/engineering-inspections/residents-home-owners/residential-construction/building-permits-faqs\" rel=\"noopener\">building permits page</a> says a permit is needed to install or replace a sewer or water service line, and for changes to a home's drain, waste and vent pipes. Permits go through the city's Development Services office at 300 W. Washington St., and inspections can be booked by phone at 336-373-2400. Ask your plumber to pull the permit and book the inspection, and check the company on the state board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a> first. High Point, Kernersville and towns outside Greensboro issue their own permits.</p>",
+    "faq": [
+      {
+        "q": "Who should I call first about a sewer backup in Greensboro?",
+        "a": "Call the City of Greensboro Water Resources 24-hour dispatch at 336-373-2033, so the city can check its main line before you pay a plumber (<a href=\"https://www.greensboro-nc.gov/departments/water-resources/customer-service-for-residents-and-businesses/frequently-asked-questions/water-leaks-sewer-backups-and-overflows\" rel=\"noopener\">City of Greensboro</a>)."
+      },
+      {
+        "q": "Does Greensboro pay for sewer backup damage?",
+        "a": "Its sanitary sewer backup policy covers some cleanup costs only when the blockage was in the city's main line, not in your home's service line, and the city's adjuster reviews estimates first (<a href=\"https://greensboro-nc.gov/departments/water-resources/customer-service-for-residents-and-businesses/sanitary-sewer-backup-policy\" rel=\"noopener\">City of Greensboro</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in North Carolina?",
+        "a": "Search the company or license number on the State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. It shows each license's company, expiration date and active classifications, such as Plumbing Class I Contractor."
+      },
+      {
+        "q": "What does sewer line work cost in Greensboro?",
+        "a": "Angi has no Greensboro figure, and its national guide puts the average at about $3,319, with a usual range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). Get two or three written quotes."
+      },
+      {
+        "q": "Does sewer line replacement in Greensboro need a permit?",
+        "a": "Yes. The city's building permits page lists installing or replacing sewer and water service lines as permit work (<a href=\"https://greensboro-nc.gov/departments/engineering-inspections/residents-home-owners/residential-construction/building-permits-faqs\" rel=\"noopener\">City of Greensboro</a>). Your plumber can pull the permit and book the inspection."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 26 (2026-12-25): 20 listings; all on the NC plumbing board license search with active Plumbing Contractor classifications, checked 2026-12-25 in the cloud browser. Mr. Rooter East Greensboro license runs to 12/31/2026; recheck in early January. Left out: Zoom Drain Greensboro (license number on its site belongs to another company name), Owens Plumbing Company and Eller Sewer & Drain (no license found under their names); see STATUS.md. No Greensboro Pexels photo found, so the page uses the default photo.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

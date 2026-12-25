@@ -1,0 +1,605 @@
+{
+  "city_key": "nc/greensboro",
+  "listings": [
+    {
+      "slug": "all-plumbing-services-triad",
+      "name": "All Plumbing Services of the Triad",
+      "area": "Dundas Cir, west Greensboro",
+      "street_address": "8 Dundas Cir Ste J & K, Greensboro, NC 27407",
+      "website": "http://allplumbingservicesofthetriad.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.24160",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Weekdays 7:30am-5pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>All Plumbing Services of the Triad is a Greensboro plumbing company on Dundas Circle that says it has worked across the Triad for more than two decades. Its website lists hydro jetting and drain and sewer cleaning for Greensboro, Winston-Salem and High Point, with emergency calls taken around the clock. The North Carolina plumbing board's license search showed license L.24160 active, with a Plumbing Contractor classification, under All Plumbing Services of the Triad, Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-greensboro",
+      "name": "Roto-Rooter Greensboro",
+      "area": "W Cone Blvd, north Greensboro",
+      "street_address": "2309 W Cone Blvd Ste 126, Greensboro, NC 27408",
+      "website": "https://www.rotorooter.com/greensboro/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34901",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup runs a Greensboro branch on West Cone Boulevard. Its Greensboro page lists sewer line repair with digging or trenchless methods, sewer line replacement, camera inspections, high-pressure water jetting and sewer line cleaning, with service around the clock. The North Carolina plumbing board's license search showed license L.34901 active, with a Plumbing Contractor classification, under Roto-Rooter (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-colfax",
+      "name": "Roto-Rooter Colfax",
+      "area": "National Service Rd, Colfax",
+      "street_address": "8007 National Service Rd #101, Colfax, NC 27235",
+      "website": "https://www.rotorooter.com/kernersvillenc/colfax/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34901",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup has a branch on National Service Road in Colfax, west of Greensboro, that lists Guilford County in its service area. Its page lists sewer camera inspections, high-pressure water jetting for sewer lines and drain cleaning, with technicians sent out around the clock. The North Carolina plumbing board's license search showed license L.34901 active, with a Plumbing Contractor classification, under Roto-Rooter (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-graham",
+      "name": "Roto-Rooter Graham",
+      "area": "NE Court Square, Graham",
+      "street_address": "4 NE Court Square Unit E, Graham, NC 27253",
+      "website": "https://www.rotorooter.com/grahamnc/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34901",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup has a branch on Court Square in Graham, east of Greensboro, whose page says its service area reaches Greensboro, High Point and Winston-Salem. Its page lists sewer line inspection and repair, camera inspections, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.34901 active, with a Plumbing Contractor classification, under Roto-Rooter (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rob-and-sons-plumbing-greensboro",
+      "name": "Rob & Son's Plumbing and Drain Cleaning",
+      "area": "Wiley Lewis Rd, southeast Greensboro",
+      "street_address": "1330 Wiley Lewis Rd, Greensboro, NC 27406",
+      "website": "http://robsonsplumbing.pro/",
+      "services": [
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34562",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sun 9am-5pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Rob & Son's Plumbing and Drain Cleaning is a Greensboro plumbing company that serves Greensboro, Burlington, Kernersville, Summerfield and Randleman. Its website lists complete sewer line replacement, video inspection of drain lines, high-pressure hydro jetting and drain cleaning for homes and businesses. The North Carolina plumbing board's license search showed license L.34562 active, with a Plumbing Contractor classification, under Rob and Son's Plumbing when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "michael-and-son-greensboro",
+      "name": "Michael & Son Services (Greensboro)",
+      "area": "W Friendly Ave, west Greensboro",
+      "street_address": "7341 W Friendly Ave, Greensboro, NC 27409",
+      "website": "https://michaelandson.com/greensboro",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.35024",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Michael & Son Services is a home services company founded in 1976 with a Greensboro office on West Friendly Avenue. Its Greensboro page lists sewer line repair and drain and sewer replacement among its plumbing services, alongside heating, cooling and electrical work, with emergency service around the clock. The North Carolina plumbing board's license search showed license L.35024 active, with a Plumbing Contractor classification, under Michael & Son Services of North Carolina (dba) when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "porchlight-plumbing-greensboro",
+      "name": "Porchlight Plumbing",
+      "area": "Cessna Dr, west Greensboro",
+      "street_address": "7302 Cessna Dr, Greensboro, NC 27409",
+      "website": "https://porchlightnc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.33412",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Porchlight Plumbing is a family-owned Greensboro plumbing company on Cessna Drive, founded by John Eanes and formerly called Practical Plumbing. Its website lists sewer line inspection, sewer line repair and replacement, trenchless sewer line repair, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.33412 active, with a Plumbing Contractor classification, under Porchlight Plumbing (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sunshine-plumbing-greensboro",
+      "name": "Sunshine Plumbing & Home Services",
+      "area": "N O. Henry Blvd, northeast Greensboro",
+      "street_address": "1112 N O Henry Blvd, Greensboro, NC 27405",
+      "website": "http://sunshinephs.com/",
+      "services": [
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.36058",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Sunshine Plumbing & Home Services is a veteran-owned, family-owned Greensboro plumbing company on North O. Henry Boulevard that says it has operated locally since 2022. Its website lists sewer camera inspection, hydro jetting, no-dig sewer repair and lining, and full sewer line replacement. The North Carolina plumbing board's license search showed license L.36058 active, with a Plumbing Contractor classification, under Sunshine Plumbing & Home Services, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-east-greensboro",
+      "name": "Mr. Rooter Plumbing of East Greensboro",
+      "area": "Lendew St, north Greensboro",
+      "street_address": "1901 Lendew St, Greensboro, NC 27408",
+      "website": "https://mrrooter.com/east-greensboro-burlington/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.22527",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 scheduling (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of East Greensboro and Burlington is a locally owned branch of the Mr. Rooter brand with an office on Lendew Street. Its website lists sewer repair, sewer line replacement, trenchless sewer line repair, pipe lining, sewer camera inspection, drain jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.22527 active, with a Plumbing Contractor classification, under Mr. Rooter Plumbing of East Greensboro-Burlington (dba) when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "wright-choice-plumbing",
+      "name": "Wright Choice Plumbing",
+      "area": "Greensboro Rd, High Point",
+      "street_address": "1005 Greensboro Rd, High Point, NC 27260",
+      "website": "https://callwrightchoiceplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.35560",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat, closed Sunday (company site)",
+      "phone": "",
+      "summary": "<p>Wright Choice Plumbing is a locally owned plumbing company on Greensboro Road in High Point that lists Greensboro, Jamestown, Oak Ridge and Summerfield among its service areas. Its website lists sewer line repair, sewer line replacement, sewer camera inspection, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.35560 active, with a Plumbing Contractor classification, under Wright Choice Plumbing LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "transous-plumbing-high-point",
+      "name": "Transou's Plumbing & Septic",
+      "area": "Chestnut Dr, High Point",
+      "street_address": "1407 Chestnut Dr B, High Point, NC 27262",
+      "website": "https://www.plumbwithfamily.com/high-point/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.35393",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Transou's Plumbing & Septic is a family plumbing and septic company founded in 1951, with offices in Winston-Salem, Clemmons and High Point, that lists Greensboro in its service area. Its website lists sewer line repair and replacement, trenchless sewer replacement, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.35393 active, with a Plumbing Contractor classification, under Transou's Rooter & Plumbing, LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "carolina-plumbing-remodel-kernersville",
+      "name": "Carolina Plumbing & Remodel",
+      "area": "Snow Bridge Ln, Kernersville",
+      "street_address": "1130 Snow Bridge Ln Unit C, Kernersville, NC 27284",
+      "website": "https://callcarolinaplumbing.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34869",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Carolina Plumbing & Remodel, formerly Coretech Plumbing Services, is a Kernersville plumbing company on Snow Bridge Lane that serves Winston-Salem, Greensboro and High Point. Its website lists sewer clearing and sewer cleaning, and offers a sewer camera inspection with drain cleaning, with emergency help around the clock. The North Carolina plumbing board's license search showed license L.34869 active, with a Plumbing Contractor classification, under Carolina Plumbing & Remodel (dba) when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "martin-bradley-plumbing",
+      "name": "Martin Bradley Plumbing",
+      "area": "McCracken Rd, Kernersville",
+      "street_address": "4892 McCracken Rd, Kernersville, NC 27284",
+      "website": "https://www.martinbradleyplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34502",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Martin Bradley Plumbing is a family-owned Kernersville plumbing company that says it has 35 years in the trade and serves Greensboro, High Point, Summerfield and Winston-Salem. Its website lists sewer line repair and replacement, sewer and water jetting, video pipe inspection and drain cleaning. The North Carolina plumbing board's license search showed license L.34502 active, with a Plumbing Contractor classification, under Martin Bradley Plumbing, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "webster-and-sons-plumbing",
+      "name": "Webster & Sons Plumbing",
+      "area": "E Bodenhamer St, Kernersville",
+      "street_address": "105 E Bodenhamer St, Kernersville, NC 27284",
+      "website": "https://www.websterandsonsplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.32541",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Office Mon-Thu 8am-5pm, Fri 8am-3pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Webster & Sons Plumbing is a family-owned Kernersville plumbing company that says it has operated since 2008 and lists Greensboro among its service areas. Its website lists full sewer line inspection, repair and replacement, smoke testing to find hidden leaks and sewer gas, and drain cleaning. The North Carolina plumbing board's license search showed license L.32541 active, with a Plumbing Contractor classification, under Webster & Sons Plumbing, Inc when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cardinal-plumbing-drain-kernersville",
+      "name": "Cardinal Plumbing & Drain Services",
+      "area": "E Mountain St, Kernersville",
+      "street_address": "1047 E Mountain St Ste 113, Kernersville, NC 27284",
+      "website": "https://call-cardinal.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.35827",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Service Mon-Fri 8am-5pm, phones answered 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Cardinal Plumbing & Drain Services is a locally owned, family-run plumbing company in Kernersville that says it has more than 15 years of experience and serves Kernersville, Greensboro and High Point. Its website lists sewer line repair and replacement, sewer video inspection, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.35827 active, with a Plumbing Contractor classification, under Cardinal Plumbing & Drain Services LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "benjamin-franklin-plumbing-triad",
+      "name": "Benjamin Franklin Plumbing of the Triad",
+      "area": "E Bodenhamer St, Kernersville",
+      "street_address": "121 E Bodenhamer St, Kernersville, NC 27284",
+      "website": "https://www.benjaminfranklinplumbing.com/triad/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.39031",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing of the Triad is a veteran-owned, locally owned branch of the Benjamin Franklin brand based in Kernersville, with a Greensboro service page. It lists sewer line repair, sewer line replacement and installation, trenchless sewers, hydro jetting, drain cleaning and sewer camera inspection. The North Carolina plumbing board's license search showed license L.39031 active, with a Plumbing Contractor classification, under Benjamin Franklin Plumbing of the Triad (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "go-green-plumbing-greensboro",
+      "name": "Go Green Plumbing, Heating, Air & Electrical",
+      "area": "Pomona Dr, west Greensboro",
+      "street_address": "300 Pomona Dr, Greensboro, NC 27407",
+      "website": "https://www.gogreenplumb.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.33086",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sun 7am-8pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Go Green Plumbing, Heating, Air & Electrical is a Greensboro home services company with its office on Pomona Drive. Its website lists sewer and drain cleaning among its plumbing services, alongside heating, cooling and electrical work, and says it offers emergency service around the clock. The North Carolina plumbing board's license search showed license L.33086 active, with a Plumbing Contractor classification, under Go Green Plumbing, Heating & Air (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "enduric-plumbing-kernersville",
+      "name": "Enduric Plumbing Services",
+      "area": "S Park Dr, Kernersville",
+      "street_address": "1319 S Park Dr, Kernersville, NC 27284",
+      "website": "https://enduricplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.33376",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7:30am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Enduric Plumbing Services is a Kernersville plumbing company that says it serves Greensboro, High Point, Winston-Salem and Kernersville with upfront flat-rate pricing. Its website lists sewer line work and drain cleaning among its residential services, along with commercial plumbing and storm drainage work. The North Carolina plumbing board's license search showed license L.33376 active, with a Plumbing Contractor classification, under Enduric Plumbing Services, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "swift-brothers-plumbing-archdale",
+      "name": "Swift Brothers Plumbing, Heating & Air",
+      "area": "Archdale Rd, Archdale",
+      "street_address": "3705 Archdale Rd, Archdale, NC 27263",
+      "website": "https://www.swiftbrothers.com/greensboro-nc",
+      "services": [
+        "trenchless",
+        "lining",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.30734",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Swift Brothers Plumbing, Heating & Air is a plumbing and heating company that says it has served the area since 1983, with a Triad office on Archdale Road and a Greensboro service page. That page lists trenchless pipe lining, hydro jetting and drain cleaning among its plumbing services. The North Carolina plumbing board's license search showed license L.30734 active, with a Plumbing Contractor classification, under Swift Brothers Plumbing Heating & Air LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jimmys-plumbing-archdale",
+      "name": "Jimmy's Plumbing & Repair",
+      "area": "Seminole Dr, Archdale",
+      "street_address": "109 Seminole Dr, Archdale, NC 27263",
+      "website": "https://jimmysplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.22702",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Jimmy's Plumbing & Repair is a family-owned plumbing company founded in 1983, with an office on Seminole Drive in Archdale, that serves High Point, Greensboro and Winston-Salem. Its website lists drain and sewer service from drain cleaning to sewer line repairs, and camera and video drain inspections. The North Carolina plumbing board's license search showed license L.22702 active, with a Plumbing Contractor classification, under Jimmy's Plumbing & Repair, Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

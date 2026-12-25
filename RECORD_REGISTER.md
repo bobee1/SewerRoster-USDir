@@ -142,3 +142,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 132 | 2026-12-25 | 25 | Owner picked Durham as the next city | Closed | |
 | 133 | 2026-12-25 | 25 | Durham NC board checks: 20 pass; Streamline and Acme left out (license numbers on their sites are not the company's), Thor's left out (no sewer services) | Done | All read in the cloud browser on 2026-12-25; 4 licenses run to 12/31/2026 |
 | 134 | 2026-12-25 | 25 | Durham: 20 companies checked and listed; city copy from City of Durham sewer backups page, City-County Building and Safety and Angi national guide | Done | Live at /nc/durham/ |
+| 135 | 2026-12-25 | 26 | Owner picked Greensboro as the next city | Closed | |
+| 136 | 2026-12-25 | 26 | Greensboro NC board checks: 20 pass; Zoom Drain left out (site number held under another company name), Owens and Eller left out (no license found under their names) | Done | All read in the cloud browser on 2026-12-25; 1 license runs to 12/31/2026 |
+| 137 | 2026-12-25 | 26 | Greensboro: 20 companies checked and listed; city copy from Greensboro Water Resources, its sewer backup policy, building permits FAQ and Angi national guide | Done | Live at /nc/greensboro/; default photo |
