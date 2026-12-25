@@ -1,0 +1,531 @@
+{
+  "city_key": "ca/fresno",
+  "listings": [
+    {
+      "slug": "roto-rooter-fresno",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Fresno)",
+      "area": "E Olive Ave, Fresno",
+      "street_address": "5493 E Olive Ave, Fresno, CA 93727",
+      "website": "https://www.rotorooter.com/fresno/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1001120",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup in Fresno is an independently operated Roto-Rooter location on East Olive Avenue. Its website lists sewer line repair and replacement, trenchless sewer repair, sewer camera inspection, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 1001120 as current and active under Rooter King Inc (dba Roto Rooter Lake Tahoe), with a plumbing (C-36) and pipeline (C-34) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "all-star-plumbing-fresno",
+      "name": "All Star Plumbing",
+      "area": "W Barstow Ave, northwest Fresno",
+      "street_address": "5639 W Barstow Ave, Fresno, CA 93722",
+      "website": "https://www.allstarplumbingfresno.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 977185",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7am-7pm (map listing)",
+      "phone": "",
+      "summary": "<p>All Star Plumbing is a Fresno plumbing company on West Barstow Avenue in northwest Fresno. Its website lists sewer line repair, sewer camera inspection, hydro jetting and drain cleaning for homes and businesses around Fresno and Clovis. The CSLB showed license 977185 as current and active under Precious Jewel Inc (dba All Star Plumbing), with a plumbing (C-36) and general building (B) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "above-all-plumbing-pros-fresno",
+      "name": "Above All Plumbing Pros",
+      "area": "E Escalon Ave, north Fresno",
+      "street_address": "66 E Escalon Ave #108, Fresno, CA 93710",
+      "website": "https://aboveallplumbingpros.com/",
+      "services": [
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1053057",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Phones answered 5am to midnight (company site)",
+      "phone": "",
+      "summary": "<p>Above All Plumbing Pros is a family-owned Fresno plumbing company that its website says Justin Malave started in 2019. It lists sewer line replacement, sewer camera inspection, hydro jetting and drain cleaning. Its website shows no street address, so the address is from its map listing. The CSLB showed license 1053057 as current and active under Above All Plumbing Pros Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "snake-n-laterals-clovis",
+      "name": "Snake 'N' Laterals",
+      "area": "Barstow Ave, Clovis",
+      "street_address": "1327 Barstow Ave, Clovis, CA 93612",
+      "website": "https://snakenlaterals.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1029952",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 6am-6pm, Sat 8am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Snake 'N' Laterals is a drain and sewer lateral company in Clovis that serves Clovis and Fresno and says it has more than 25 years in the trade. Its website lists sewer line inspections, hydro jetting and drain and sewer line cleaning. Its website shows no street address, so the address is from its map listing. The CSLB showed license 1029952 as current and active under Snake N Laterals, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "fresno-plumbing-heating",
+      "name": "Fresno Plumbing & Heating",
+      "area": "N Larkin Ave, east Fresno",
+      "street_address": "2585 N Larkin Ave, Fresno, CA 93727",
+      "website": "https://www.fresnoplumbinginc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 424352",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7am-5pm, Sat 8am-4pm, 24-hour line (company site)",
+      "phone": "",
+      "summary": "<p>Fresno Plumbing & Heating is an employee-owned Fresno company on North Larkin Avenue that traces its roots to 1945. Its website lists sewer line repair and replacement, trenchless sewer work, sewer camera inspection, hydro jetting and drain cleaning, with a phone line answered around the clock. The CSLB showed license 424352 as current and active under Fresno Plumbing & Heating Inc (dba Fresno Plumbing), with a plumbing (C-36), general building (B), fire protection (C-16) and heating and air conditioning (C-20) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "noels-plumbing-fresno",
+      "name": "Noel's Plumbing Company",
+      "area": "S Van Ness Ave, Fresno",
+      "street_address": "2141 S Van Ness Ave, Fresno, CA 93721",
+      "website": "https://noelsplumbingcompany.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1118220",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sun 8am-8pm (map listing)",
+      "phone": "",
+      "summary": "<p>Noel's Plumbing Company is a plumbing company that serves Fresno and Clovis. Its website lists sewer line repair, hydro flushing of sewer and drain lines and sewer camera inspection. Its map listing hides its street address, so the South Van Ness Avenue address is from its website. The CSLB showed license 1118220 as current and active under Noel's Plumbing Company Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "art-douglas-plumbing-fresno",
+      "name": "Art Douglas Plumbing",
+      "area": "E Clinton Ave, east Fresno",
+      "street_address": "5855 E Clinton Ave, Fresno, CA 93727",
+      "website": "https://www.artdouglasplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 699348",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat 6am-9pm (map listing)",
+      "phone": "",
+      "summary": "<p>Art Douglas Plumbing is a Fresno plumbing, heating and air company on East Clinton Avenue that says it has served the Fresno area since 1971. Its website lists drain cleaning for clogged kitchen, bathroom and main drain lines. The CSLB showed license 699348 as current and active under Art Douglas Plumbing Inc (dba Art Douglas Plumbing Heating & Air Conditioning), with a plumbing (C-36) and heating and air conditioning (C-20) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "allbritten-fresno",
+      "name": "Allbritten Heating, Air Conditioning, Plumbing and Electrical",
+      "area": "N Business Park Ave, Fresno",
+      "street_address": "2842 N Business Park Ave, Fresno, CA 93727",
+      "website": "https://www.allbritten.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 382383",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (map listing)",
+      "phone": "",
+      "summary": "<p>Allbritten is a Fresno home services company on North Business Park Avenue that says it has served the Central Valley since 1932. Its website has a sewer services page and lists drain cleaning, hydro jetting and sewer line camera inspection, with service around the clock. The CSLB showed license 382383 as current and active under ABC Cooling & Heating Services LLC (dba Allbritten), with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pds-plumbing-air-clovis",
+      "name": "PDS Plumbing and Air",
+      "area": "Brookhaven Dr, Clovis",
+      "street_address": "1063 Brookhaven Dr #101, Clovis, CA 93612",
+      "website": "https://pdsplumbingandair.com/clovis/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1019286",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>PDS Plumbing and Air is a veteran-owned plumbing, drain and air company with an office on Brookhaven Drive in Clovis that serves Fresno. Its website lists sewer line repair, trenchless sewer repair, sewer camera inspection, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 1019286 as current and active under Pro Plumbing & Drain Solutions Inc (dba PDS Plumbing & Air), with a plumbing (C-36), heating and air conditioning (C-20) and sanitation system (C-42) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "costless-plumbing-fresno",
+      "name": "Costless Plumbing Heating & Air Conditioning",
+      "area": "N Cypress Ave, east Fresno",
+      "street_address": "1143 N Cypress Ave, Fresno, CA 93727",
+      "website": "https://costlessplumbing.net/",
+      "services": [
+        "repair",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 859543",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (map listing)",
+      "phone": "",
+      "summary": "<p>Costless Plumbing Heating & Air Conditioning is a Fresno company on North Cypress Avenue that says it has worked in the area for more than 22 years. Its website lists sewer line repair, trenchless sewer repair, hydro jetting and drain cleaning, with service around the clock. The CSLB showed license 859543 as current and active under Costless Plumbing Heating & Air Conditioning, with a plumbing (C-36), general building (B) and heating and air conditioning (C-20) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "911-plumbing-electric-fresno",
+      "name": "911 Plumbing & Electric",
+      "area": "N Milburn Ave, northwest Fresno",
+      "street_address": "6371 N Milburn Ave, Fresno, CA 93722",
+      "website": "https://911plumbingelectric.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1051002",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>911 Plumbing & Electric is a Fresno plumbing and electrical company on North Milburn Avenue in northwest Fresno. Its website lists drain clearing for clogged sinks, tubs, toilets and main lines, with emergency service around the clock. The CSLB showed license 1051002 as current and active under 911 Plumbing & Electric Inc, with a plumbing (C-36), general building (B), electrical (C-10), heating and air conditioning (C-20) and roofing (C-39) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "kims-plumbing-fresno",
+      "name": "Kim's Plumbing",
+      "area": "W Bullard Ave, northwest Fresno",
+      "street_address": "3071 W Bullard Ave #107, Fresno, CA 93711",
+      "website": "https://kimsplumbing.net/",
+      "services": [
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 618155",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Daily 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Kim's Plumbing is a Fresno plumbing company that says it was founded in 1980. Its website lists sewer line replacement, sewer camera inspection, hydro jetting and drain cleaning. Its map listing hides its street address, so the West Bullard Avenue address is from its website. The CSLB showed license 618155 as current and active under Kim Williamson Inc (dba Kim's Plumbing), with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "big-bore-drilling-fresno",
+      "name": "Big Bore Drilling",
+      "area": "W Pine Ave, Fresno",
+      "street_address": "1522 W Pine Ave, Fresno, CA 93728",
+      "website": "https://www.bigboredrilling.com/",
+      "services": [
+        "repair",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 579423",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 6am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Big Bore Drilling is a Fresno septic, sewer and drilling contractor on West Pine Avenue that says it has worked in the Central Valley since 1959. Its website lists sewer hook-ups, sewer line repair and hydroflushing of sewer and septic lines. The CSLB showed license 579423 as current and active under Big Bore Drilling, with a sanitation system (C-42) and general engineering (A) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "nelson-plumbing-fresno",
+      "name": "Nelson Plumbing",
+      "area": "E Lamona Ave, east Fresno",
+      "street_address": "5494 E Lamona Ave, Fresno, CA 93727",
+      "website": "https://nelsonplumbing.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1052824",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>Nelson Plumbing is a Fresno plumbing company run by fourth-generation plumber Joe Nelson. Its website lists sewer line inspections and drain cleaning for homes around Fresno. Its website shows no street address, so the address is from its map listing. The CSLB showed license 1052824 as current and active under Nelson Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "willie-ds-plumbing-kingsburg",
+      "name": "Willie D's Plumbing",
+      "area": "W Orange St, Kingsburg",
+      "street_address": "256 W Orange St, Kingsburg, CA 93631",
+      "website": "https://williedsplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1121840",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Willie D's Plumbing is a plumbing company on West Orange Street in Kingsburg, south of Fresno, that lists Fresno in its service area. Its website lists drain cleaning and shows underground sewer repair among its sample projects. The CSLB showed license 1121840 as current and active under Willie D's Plumbing, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "american-leak-detection-fresno",
+      "name": "American Leak Detection of Central California",
+      "area": "W Holland Ave, Fresno",
+      "street_address": "3602 W Holland Ave, Fresno, CA 93722",
+      "website": "https://www.americanleakdetection.com/fresno/",
+      "services": [
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 527380",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>American Leak Detection of Central California is the Fresno location of a leak detection brand that says it started in 1974. Its website lists sewer pipe video inspection along with water and slab leak detection. Its website shows no street address, so the address is from its map listing. The CSLB showed license 527380 as current and active under American Leak Detection Inc, with a plumbing (C-36) and nonspecialized (D-64) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "goode-plumbing-clovis",
+      "name": "Goode Plumbing",
+      "area": "San Jose Ave, Clovis",
+      "street_address": "1044 San Jose Ave Ste 102, Clovis, CA 93612",
+      "website": "https://goodeplumbingca.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 941110",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7am-7pm, Sat 7am-2pm (company site)",
+      "phone": "",
+      "summary": "<p>Goode Plumbing is a Clovis plumbing company run by owner Travis Goode that serves Clovis and the nearby Central Valley, Fresno included. Its website lists sewer repairs and replacements, sewer video inspections and drain cleaning. The CSLB showed license 941110 as current and active under Goode Plumbing Inc, with a plumbing (C-36) and water conditioning (C-55) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "boxer-plumbing-madera",
+      "name": "Boxer Plumbing",
+      "area": "Howard Rd, Madera",
+      "street_address": "1625 Howard Rd #118, Madera, CA 93637",
+      "website": "https://boxerplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 761865",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-6pm, Sat 8am-noon (company site)",
+      "phone": "",
+      "summary": "<p>Boxer Plumbing is a plumbing company on Howard Road in Madera that lists Fresno among the towns it serves. Its website lists sewer and drain line repair, new sewer line installation and drain cleaning for homes and businesses. The CSLB showed license 761865 as current and active under Boxer Plumbing, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

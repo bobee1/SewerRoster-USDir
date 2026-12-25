@@ -922,5 +922,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "ca/fresno",
+    "state": "ca",
+    "slug": "fresno",
+    "city": "Fresno",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>California law requires a contractor to show its state license number in its ads and on its website, so every company below shows its number on its own site, and that number came up as current and active in the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">California Contractors State License Board (CSLB) license check</a> on the day we checked. Each one lists sewer or drain work on its website and serves Fresno. Most are in Fresno itself, and the rest are in Clovis, Madera or Kingsburg and drive in. We left out companies whose CSLB record showed a complaint disclosure or pending disciplinary action, companies that do not show a license number on their own site, and companies whose website and map listing give different addresses. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>We found no Fresno cost survey we could trust, so we use Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> (2026 data). It gives an average of $3,319, a normal range of $1,388 to $5,323 and $100 to $500 for a camera inspection. In Fresno the owner pays for the whole lateral, out to the main in the street, so ask each company whether its written quote covers the part under the sidewalk and street, the city permit and any trenchless work.</p>",
+    "lateral_owner": "<p>The City of Fresno's <a href=\"https://www.fresno.gov/publicutilities/sewer-wastewater/property-owners-contractors/\" rel=\"noopener\">property owners and contractors page</a> says property owners must maintain and repair their own sewer lateral from the house up to the point where it joins the public sewer main. The city's <a href=\"https://www.fresno.gov/wp-content/uploads/2023/03/Property-Owner-Responsibility-Document.pdf\" rel=\"noopener\">property owner responsibility document</a> adds that this covers the part on private property and the part under the sidewalk and street. If sewage backs up, the city asks you to call 311 first: city staff check whether the blockage is in the main or in your lateral, and if it is in the lateral, you call a licensed plumber.</p>",
+    "permit_office": "<p>Building permits and inspections in Fresno go through the city's <a href=\"https://www.fresno.gov/darm/building/\" rel=\"noopener\">Building and Safety division</a> in Planning and Development. You can apply, pay fees and track a permit online through the city's <a href=\"https://www.fresno.gov/news/city-launches-new-online-permitting-and-planning-system/\" rel=\"noopener\">FAASTER online permit system</a>, and the division offers same-day express plumbing permits in person. Clovis, Madera, Kingsburg and Fresno County have their own building departments. Ask your contractor which permits the job needs, and check its license on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer lateral at a Fresno home?",
+        "a": "The owner is responsible for the whole lateral, from the house to where it meets the public main, including the part under the sidewalk and street (<a href=\"https://www.fresno.gov/wp-content/uploads/2023/03/Property-Owner-Responsibility-Document.pdf\" rel=\"noopener\">City of Fresno</a>)."
+      },
+      {
+        "q": "What should I do first if my sewer backs up in Fresno?",
+        "a": "Call the city's 311 center. City staff check whether the blockage is in the main or in your lateral, and a blockage in your lateral is yours to have cleared by a plumber (<a href=\"https://www.fresno.gov/publicutilities/sewer-wastewater/property-owners-contractors/\" rel=\"noopener\">City of Fresno</a>)."
+      },
+      {
+        "q": "How do I get a plumbing permit in Fresno?",
+        "a": "Apply online through the city's FAASTER system, or in person at Building and Safety, which offers same-day express plumbing permits (<a href=\"https://www.fresno.gov/darm/building/\" rel=\"noopener\">City of Fresno</a>)."
+      },
+      {
+        "q": "How do I check a contractor's license in California?",
+        "a": "Search the license number, business name or personnel name on the <a href=\"https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx\" rel=\"noopener\">CSLB license check</a>. It shows whether the license is active, its classifications and any complaint disclosure."
+      },
+      {
+        "q": "What does sewer line replacement cost in Fresno?",
+        "a": "Angi's national guide gives an average of $3,319 and a normal range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). A job that runs under the sidewalk or street can cost more, so get two or three written quotes."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 30 (2026-12-25): 18 listings (page hidden until 20); every license read live on the CSLB license detail page on 2026-12-25 (current and active, no complaint disclosure or discipline shown). Left out: Lee's Air Plumbing & Heating (pending citation, complaint disclosure), Stedman's and General Drain (site and map addresses differ), Suck It Up Septic (shares All Star's license at another address), Rapid Rooter (no street address anywhere), Rooter Hero, and brands with no license number on their own site; see STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

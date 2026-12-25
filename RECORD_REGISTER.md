@@ -154,3 +154,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 144 | 2026-12-25 | 29 | Owner chose to use NC board addresses for Wilmington companies whose map listing hides the street address | Closed | |
 | 145 | 2026-12-25 | 29 | Wilmington: 6 more pass (Coastal Care, Edgewater, Vantage, Mr. Rooter Wilmington and Brunswick, Milam, Seaside); Sewer & Drain Medic, Trenchless Pipe Restoration and Original Cape Fear Rooter have no license under their names | Done | All read in the cloud browser on 2026-12-25 |
 | 146 | 2026-12-25 | 29 | Wilmington page live with 20 companies; 21 cities, 475 pages, 0 issues | Done | Live at /nc/wilmington/; default photo |
+| 147 | 2026-12-25 | 30 | Owner picked Fresno CA as the next city | Closed | |
+| 148 | 2026-12-25 | 30 | Fresno: 18 companies pass the CSLB check (license on site, current and active, no complaint or discipline); Lee's Air Plumbing & Heating left out (pending citation); Stedman's and General Drain left out (site and map addresses differ) | Done | All read in the cloud browser on 2026-12-25 |
+| 149 | 2026-12-25 | 30 | Fresno city copy (City of Fresno property owner sewer page and responsibility document, Building and Safety, FAASTER, Angi national guide) in place; page not live until 20 | Open | Owner to pick how to find 2 more (Clovis Plumbing Services needs a board address) |
