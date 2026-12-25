@@ -1,0 +1,641 @@
+{
+  "city_key": "nc/charlotte",
+  "listings": [
+    {
+      "slug": "michael-and-son-charlotte",
+      "name": "Michael & Son Services (Charlotte)",
+      "area": "Dupree St, west Charlotte",
+      "street_address": "140 Dupree St, Charlotte, NC 28208",
+      "website": "https://www.michaelandson.com/charlotte",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.32412",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Michael & Son Services is a plumbing, heating, cooling and electrical company with a Charlotte office on Dupree Street that says it was founded in 1976. Its Charlotte site lists sewer line repair, sewer line replacement and sewer and drain cleaning, with emergency service around the clock. The North Carolina plumbing board's license search showed license L.32412 active, with a Plumbing Contractor classification, under MOF LLC, doing business as Michael & Son Services of North Carolina when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-charlotte",
+      "name": "Mr. Rooter Plumbing of Charlotte",
+      "area": "Monroe Rd, east Charlotte",
+      "street_address": "9305 Monroe Rd Unit G, Charlotte, NC 28270",
+      "website": "https://www.mrrootercharlotte.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.29897",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Charlotte is an independently owned branch of the Mr. Rooter brand on Monroe Road in east Charlotte. Its website lists sewer line repair, trenchless sewer repair, hydro jetting and sewer and drain cleaning, and it takes calls around the clock. The North Carolina plumbing board's license search showed license L.29897 active, with a Plumbing Contractor classification, under Mr. Rooter Plumbing of Charlotte when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-west-charlotte",
+      "name": "Mr. Rooter Plumbing of West Charlotte",
+      "area": "Arrow Pine Dr, southwest Charlotte",
+      "street_address": "1251 Arrow Pine Dr Ste C145, Charlotte, NC 28273",
+      "website": "https://www.mrrooter.com/west-charlotte/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36887",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 scheduling (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of West Charlotte is a separately owned Mr. Rooter branch on Arrow Pine Drive in southwest Charlotte. Its sewer page lists sewer line repair, excavation and pipe bursting replacement, trenchless pipe relining, sewer camera inspection, hydro jetting and sewer cleaning. The North Carolina plumbing board's license search showed license L.36887 active, with a Plumbing Contractor classification, under Mr. Rooter Plumbing of West Charlotte when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "md-plumbing-charlotte",
+      "name": "M.D. Plumbing, Water Heater & Sewer Repair",
+      "area": "Ashmore Dr, east Charlotte",
+      "street_address": "833-B Ashmore Dr, Charlotte, NC 28212",
+      "website": "https://mdplumbingco.com/area/charlotte-nc-office/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.32793",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-8pm, Sat 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>M.D. Plumbing, Water Heater & Sewer Repair is a women-owned plumbing company with offices in Matthews and on Ashmore Drive in east Charlotte. Its website lists sewer line repair and replacement, trenchless sewer repair, sewer line camera inspection, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.32793 active, with a Plumbing Contractor classification, under MD Plumbing & Mechanical LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "swift-brothers-charlotte",
+      "name": "Swift Brothers Plumbing, Heating & Air (Charlotte)",
+      "area": "Marshall Air Dr, southwest Charlotte",
+      "street_address": "5317 Marshall Air Dr, Charlotte, NC 28217",
+      "website": "https://www.swiftbrothers.com/charlotte-nc/",
+      "services": [
+        "repair",
+        "lining",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.30734",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Swift Brothers Plumbing, Heating & Air is a plumbing and air company on Marshall Air Drive in southwest Charlotte that says it has been in business since 1983. Its Charlotte page lists sewer line repair, pipe lining, hydro jetting and drain and sewer cleaning. The North Carolina plumbing board's license search showed license L.30734 active, with a Plumbing Contractor classification, under Swift Brothers Plumbing Heating & Air LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-charlotte",
+      "name": "Roto-Rooter Charlotte",
+      "area": "Orr Industrial Ct, northeast Charlotte",
+      "street_address": "1700 Orr Industrial Ct, Charlotte, NC 28213",
+      "website": "https://www.rotorooter.com/charlotte/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.33040",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup runs its Charlotte branch from Orr Industrial Court in northeast Charlotte. Its Charlotte page lists sewer line repair and replacement with excavation, trenchless repair, video camera sewer inspection, hydro jetting and sewer line cleaning, with service around the clock. The North Carolina plumbing board's license search showed license L.33040 active, with a Plumbing Contractor classification, under Roto Rooter Services Company when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-huntersville",
+      "name": "Roto-Rooter Huntersville",
+      "area": "Northcross Center Ct, Huntersville",
+      "street_address": "9820 Northcross Center Ct #131, Huntersville, NC 28078",
+      "website": "https://www.rotorooter.com/huntersvillenc/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.33040",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup has a north Mecklenburg branch on Northcross Center Court in Huntersville that lists Charlotte among the places it serves. Its page lists sewer line repair and replacement, trenchless repair, video camera inspection, root removal, hydro jetting and sewer line cleaning. The North Carolina plumbing board's license search showed license L.33040 active, with a Plumbing Contractor classification, under Roto Rooter Services Company when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "benjamin-franklin-plumbing-charlotte",
+      "name": "Benjamin Franklin Plumbing of Charlotte",
+      "area": "Whitehall Park Dr, southwest Charlotte",
+      "street_address": "3030 Whitehall Park Dr Ste 2, Charlotte, NC 28273",
+      "website": "https://dependaworthyplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.35215",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing of Charlotte is an independently owned branch of the Benjamin Franklin Plumbing brand on Whitehall Park Drive in southwest Charlotte, and its owner group says it has worked in plumbing since 1971. Its website lists sewer line repair and drain and sewer cleaning. The North Carolina plumbing board's license search showed license L.35215 active, with a Plumbing Contractor classification, under Benjamin Franklin Plumbing of Charlotte when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dilling-plumbing-drains-charlotte",
+      "name": "Dilling Plumbing & Drains (Charlotte)",
+      "area": "Stuart Andrew Blvd, southwest Charlotte",
+      "street_address": "4301 Stuart Andrew Blvd Suite E, Charlotte, NC 28217",
+      "website": "https://dillingnc.com/locations/4301-stuart-andrew-blvd-suite-e-charlotte-nc-28217/",
+      "services": [
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.38384",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 service (company site)",
+      "phone": "",
+      "summary": "<p>Dilling Plumbing & Drains is the Charlotte branch of Dilling, a heating, cooling, plumbing and electrical company that says it was founded in 1955. Its Charlotte location on Stuart Andrew Boulevard lists sewer line replacement and drain and sewer cleaning. The North Carolina plumbing board's license search showed license L.38384 active, with a Plumbing Contractor classification, under Dilling Heating Cooling Plumbing & Electrical LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "queen-city-plumbing-charlotte",
+      "name": "Queen City Heating, Air & Plumbing",
+      "area": "Graham Park Dr, southwest Charlotte",
+      "street_address": "2209 Graham Park Dr, Charlotte, NC 28273",
+      "website": "http://www.queencityplumbingcharlotte.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.32340",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 service (company site)",
+      "phone": "",
+      "summary": "<p>Queen City Heating, Air & Plumbing is a plumbing, heating and air company in southwest Charlotte. Its website lists sewer line repair and replacement and drain and sewer cleaning, with emergency service around the clock. Its street address comes from its map listing. The North Carolina plumbing board's license search showed license L.32340 active, with a Plumbing Contractor classification, under Queen City Heating, Air & Plumbing when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "morris-jenkins-charlotte",
+      "name": "Morris-Jenkins",
+      "area": "S Ridge Dr, southwest Charlotte",
+      "street_address": "13725 S Ridge Dr, Charlotte, NC 28273",
+      "website": "https://morrisjenkins.com/plumbing/sewer-line-replacement",
+      "services": [
+        "repair",
+        "replacement",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.33619",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open daily until midnight (company site)",
+      "phone": "",
+      "summary": "<p>Morris-Jenkins is a heating, cooling, plumbing and electrical company on South Ridge Drive in southwest Charlotte that says it has served the area since 1958. Its website lists sewer line repair, sewer line replacement and camera inspection of the main line. The North Carolina plumbing board's license search showed license L.33619 active, with a Plumbing Contractor classification, under Morris-Jenkins when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "wyattworks-charlotte",
+      "name": "WyattWorks (Charlotte)",
+      "area": "Remount Rd, west Charlotte",
+      "street_address": "900 Remount Rd, Charlotte, NC 28203",
+      "website": "https://wyattworks.com/charlotte",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.34145",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7am-6pm, Sat 7:30am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>WyattWorks is a family-owned plumbing company on Remount Road in west Charlotte that says it has operated since 1980. Its Charlotte page lists sewer line restoration and excavation, trenchless sewer repair and camera inspection of drain lines. The North Carolina plumbing board's license search showed license L.34145 active, with a Plumbing Contractor classification, under Wyattworks Plumbing, Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "winns-plumbing-charlotte",
+      "name": "Winn's Plumbing",
+      "area": "Toringdon Way, south Charlotte",
+      "street_address": "3540 Toringdon Way, Charlotte, NC 28277",
+      "website": "https://www.winnsplumbing.com/sewer-line-repair-and-replacement",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.32999",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Winn's Plumbing is a plumbing company on Toringdon Way in the Ballantyne area of south Charlotte. Its sewer page lists spot repair, pipe lining, pipe bursting and camera inspections of sewer lines. Its street address comes from its map listing. The North Carolina plumbing board's license search showed license L.32999 active, with a Plumbing Contractor classification, under Winn's Plumbing, LLC when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dees-drain-cleaning-plumbing-charlotte",
+      "name": "Dee's Drain Cleaning & Plumbing",
+      "area": "E Independence Blvd, east Charlotte",
+      "street_address": "2925 E Independence Blvd Ste 117, Charlotte, NC 28205",
+      "website": "https://deesdraincleaning.com/charlotte-plumbers/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36272",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Dee's Drain Cleaning & Plumbing is a drain and plumbing company with a Charlotte branch on East Independence Boulevard. Its Charlotte page lists sewer repair, sewer camera inspection, sewer cleaning and drain cleaning, and says the branch is open around the clock. The North Carolina plumbing board's license search showed license L.36272 active, with a Plumbing Contractor classification, under Dee's Drain Cleaning & Plumbing LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "nadi-plumbing",
+      "name": "Nadi Plumbing",
+      "area": "Smith Farm Rd, Matthews",
+      "street_address": "3662 Smith Farm Rd, Matthews, NC 28104",
+      "website": "https://www.nadiplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.32220",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 service (company site)",
+      "phone": "",
+      "summary": "<p>Nadi Plumbing, run by NADI Services, is a plumbing company near Matthews in southeast Mecklenburg County that serves Charlotte. Its website lists sewer line repair and replacement, manhole jetting for commercial clients and clearing backed-up sewer lines. Its street address comes from its map listing. The North Carolina plumbing board's license search showed license L.32220 active, with a Plumbing Contractor classification, under NADI Services Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "superior-plumbing-drains-monroe",
+      "name": "Superior Plumbing & Drains",
+      "area": "Miller St, Monroe",
+      "street_address": "1506 Miller St, Monroe, NC 28110",
+      "website": "https://superiorplumbinganddrains.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.24001",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Superior Plumbing & Drains is a veteran-owned plumbing company on Miller Street in Monroe, southeast of Charlotte, that serves the Charlotte area. Its website lists hydro jetting and drain and sewer cleaning, and it offers service around the clock. The North Carolina plumbing board's license search showed license L.24001 active, with a Plumbing Contractor classification, under Superior Plumbing & Drains, LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "boda-plumbing",
+      "name": "Boda Plumbing",
+      "area": "Tower Industrial Dr, Monroe",
+      "street_address": "1909 Tower Industrial Dr, Monroe, NC 28110",
+      "website": "https://bodaplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.30352",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 6am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Boda Plumbing is a family plumbing company on Tower Industrial Drive in Monroe, southeast of Charlotte, that says it was founded in 1988. Its website lists sewer line work and drain cleaning, along with water heaters and bathroom remodels. The North Carolina plumbing board's license search showed license L.30352 active, with a Plumbing Contractor classification, under Boda Plumbing, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbing-connection-gastonia",
+      "name": "Plumbing Connection",
+      "area": "Wren Rd, Gastonia",
+      "street_address": "827 Wren Rd, Gastonia, NC 28056",
+      "website": "https://plumbing-connection.com/",
+      "services": [
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.15981",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Plumbing Connection is a plumbing company on Wren Road in Gastonia, west of Charlotte, that says it has worked since May 1991. Its website lists sewer camera inspection, trenchless pipe lining and pipe bursting, and drain and sewer cleaning. Its street address comes from its map listing. The North Carolina plumbing board's license search showed license L.15981 active, with a Plumbing Contractor classification, under Plumbing Connection when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "service-pro-plumbing-concord",
+      "name": "Service Pro Plumbing",
+      "area": "Old Charlotte Rd SW, Concord",
+      "street_address": "398 Old Charlotte Rd SW, Concord, NC 28027",
+      "website": "http://www.serviceproplumbing.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.29258",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7am-5pm, Sat 7am-12pm (map listing)",
+      "phone": "",
+      "summary": "<p>Service Pro Plumbing is a plumbing company on Old Charlotte Road in Concord, northeast of Charlotte, that says it was founded in 2008. Its website lists sewer line repair and replacement, trenchless sewer work, sewer camera inspection, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.29258 active, with a Plumbing Contractor classification, under Service Pro Plumbing, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "three-way-plumbing-concord",
+      "name": "Three Way Plumbing",
+      "area": "Church St NE, Concord",
+      "street_address": "174 Church St NE, Concord, NC 28025",
+      "website": "https://3wayplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.20518",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7:30am-7:30pm, Sat 8am-1pm (map listing)",
+      "phone": "",
+      "summary": "<p>Three Way Plumbing is a women-owned plumbing company on Church Street in Concord that says it has served Charlotte and the area since 1997. Its website lists sewer line repair and replacement, trenchless sewer line repair, main sewer line repair and sewer cleaning. The North Carolina plumbing board's license search showed license L.20518 active, with a Plumbing Contractor classification, under Three Way Plumbing Services Inc when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "z-plumberz-south-charlotte",
+      "name": "Z Plumberz of South Charlotte",
+      "area": "Tom Hall St, Fort Mill",
+      "street_address": "818 Tom Hall St #126, Fort Mill, SC 29715",
+      "website": "https://www.zplumberz.com/south-charlotte/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.38222",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Z Plumberz of South Charlotte is a locally owned branch of the Z Plumberz brand, based on Tom Hall Street in Fort Mill just across the South Carolina line. Its sewer page lists main sewer line repair, sewer pipe installation, trenchless repair, sewer line lining, camera inspection, hydro jetting and sewer cleaning. The North Carolina plumbing board's license search showed license L.38222 active, with a Plumbing Contractor classification, under Z Plumberz when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

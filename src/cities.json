@@ -614,5 +614,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "nc/charlotte",
+    "state": "nc",
+    "slug": "charlotte",
+    "city": "Charlotte",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>North Carolina licenses plumbing contractors through its State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors, so every company below matched an active Plumbing Contractor license on the board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. Most Charlotte plumbers do not print a license number on their websites, so we matched each company by its own name or trade name, and checked the number where the site shows one. Each one lists sewer or drain work and serves Charlotte. Most are inside the city, and a few are in Matthews, Monroe, Concord, Gastonia, Huntersville or Fort Mill and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/nc/charlotte\" rel=\"noopener\">Charlotte sewer line cost page</a> (2026 data) gives an average of about $2,489 for sewer line work in Charlotte and a usual range of $1,006 to $3,971. It puts the work at $50 to $250 per linear foot, so a long or deep line costs more, and trenching adds about $800 per 100 feet. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Charlotte Water runs the public sewer. Its <a href=\"https://charlottenc.gov/water/Customer-Care/Fixes-Troubleshooting\" rel=\"noopener\">fixes and troubleshooting page</a> says that when a backup comes from a blockage in a public manhole or sewer main, its crews clear the main or the part of your connection the city maintains. When the blockage is in your private plumbing, the city does not pay for it and you need a plumbing contractor. If you see a sewer overflow or think the main is backed up, call 311 or 704-336-7600 at any hour, so Charlotte Water can check its side before you pay for work.</p>",
+    "permit_office": "<p>Mecklenburg County Code Enforcement issues plumbing permits for Charlotte and the county. Its <a href=\"https://code.mecknc.gov/permitting\" rel=\"noopener\">permitting page</a> says plumbing changes need a permit, that trade contractors can get residential permits online, and that homeowners acting as their own contractor use a separate homeowner route. Ask your plumber to pull the permit and book the inspection, and check the company on the state board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a> before work starts. Concord, Gastonia, Monroe and Fort Mill are in other counties, so their permits go through their own offices.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Charlotte home?",
+        "a": "Charlotte Water clears blockages in the public main and the part of the connection it maintains, and the owner pays for blockages in private plumbing (<a href=\"https://charlottenc.gov/water/Customer-Care/Fixes-Troubleshooting\" rel=\"noopener\">Charlotte Water</a>). Call 311 if you think the main is the problem."
+      },
+      {
+        "q": "How do I check a plumber's license in North Carolina?",
+        "a": "Search the company or license number on the State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. It shows each license's company, expiration date and active classifications, such as Plumbing Class I Contractor."
+      },
+      {
+        "q": "What does sewer line work cost in Charlotte?",
+        "a": "Angi puts the Charlotte average at about $2,489, with a usual range of $1,006 to $3,971 and $50 to $250 per linear foot (<a href=\"https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/nc/charlotte\" rel=\"noopener\">Angi</a>). Get two or three written quotes."
+      },
+      {
+        "q": "Does sewer line work in Charlotte need a permit?",
+        "a": "Yes. Plumbing changes need a permit from Mecklenburg County Code Enforcement (<a href=\"https://code.mecknc.gov/permitting\" rel=\"noopener\">Mecklenburg County</a>), and your plumber can usually pull it online."
+      },
+      {
+        "q": "Why do some companies here sit outside Charlotte?",
+        "a": "A few licensed companies based in Matthews, Monroe, Concord, Gastonia, Huntersville or Fort Mill list Charlotte in their service area and drive in. Each one's address is on its listing."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 22 (2026-12-25): 21 listings; all on the NC plumbing board license search with active Plumbing Contractor classifications, checked 2026-12-25 in the cloud browser. Winn's Plumbing license runs to 12/31/2026; recheck in early January. Left out: AAA City Plumbing (site number belongs to an individual in York SC), Zoom Drain Charlotte, E.R. Services, Next Level Pipe Lining, Always Clear, American Plumbing and Drain, Art Fix (not on the board under their names), Parks (no sewer services), Clavey (no street address); see STATUS.md.",
+    "cost_bar": {
+      "low": 1006,
+      "high": 3971,
+      "avg": 2489,
+      "source": "Angi's Charlotte cost page",
+      "url": "https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/nc/charlotte"
+    }
   }
 ]

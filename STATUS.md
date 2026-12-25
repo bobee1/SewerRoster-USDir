@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-25 (Step 21 — San Antonio live; 14 cities)
+Last updated: 2026-12-25 (Step 22 — Charlotte live; 15 cities)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,16 @@ Last updated: 2026-12-25 (Step 21 — San Antonio live; 14 cities)
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 22: Charlotte listings and city copy (2026-12-25)
+- **21 checked companies**, page at https://sewerroster.pages.dev/nc/charlotte/ (347 pages in all, 298 indexable). Owner picked Charlotte.
+- **North Carolina rule (new state):** the company's own, legal or trade name is on the NC State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors license search (https://public.nclicensing.org/Public/Search) with an active Plumbing Class I or II Contractor classification. Most NC sites show no license number, so we match by company name (as Houston); where the site shows a number (Swift Brothers, both Roto-Rooters, Superior, Boda, Three Way, Z Plumberz) it must be the same license. Board read in the cloud browser on 2026-12-25. Each lists sewer or drain work and serves Charlotte. Name and street address match the map listing; Queen City, Plumbing Connection, Nadi and Winn's addresses come from the map listing (Winn's site says 3450 Toringdon Way, map and board say 3540).
+- **Watch:** Winn's Plumbing license L.32999 runs to 12/31/2026 (all others to 12/31/2027). Recheck in early January; if it lapses, take it off (20 left).
+- **Left out:** AAA City Plumbing (site number NC-30572 belongs to an individual in York SC, not the company), Zoom Drain Charlotte, E.R. Services, Next Level Pipe Lining, Always Clear Sewer and Drain, American Plumbing and Drain Services, Art Fix Plumbing (not on the board under their names), Parks Heating, Cooling, Plumbing (no sewer services named), Clavey Plumbing & Drains (no street address), Charlotte Plumbing (no sewer services), Master Tech (site and map suite differ), LG Plumbing (no map address), and the no-address or out-of-area sites from the first search (Precision Sewer, Option One, Sewer Shark, Happi, Barry's, Clog Masters, North Mecklenburg, Ultimate, Drain Express, Rapid Rooter).
+- **Thin pages (noindex, under 3 services):** Benjamin Franklin Plumbing of Charlotte, Dilling Plumbing & Drains, Superior Plumbing & Drains, Boda Plumbing.
+- **City copy sources:** Charlotte Water fixes and troubleshooting page (Charlotte Water clears the public main and the city-maintained part of the connection; private plumbing is the owner's; call 311 or 704-336-7600), Mecklenburg County Code Enforcement permitting page (plumbing changes need a permit; trade contractors permit online; homeowner route), Angi Charlotte sewer line cost page for costs and the cost meter ($1,006 / $2,489 / $3,971; $50 to $250 a foot).
+- **Photo:** Charlotte skyline at sunset, andres Nino, Pexels 20018783.
+- Checks: audit PASS 0 issues (347 pages); tests pass.
 
 ## Done — Step 21: San Antonio listings and city copy (2026-12-25)
 - **22 checked companies**, page at https://sewerroster.pages.dev/tx/san-antonio/ (324 pages in all, 279 indexable). Owner picked San Antonio.
@@ -232,6 +242,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 22 — next city:** Charlotte (about 690 searches a month across phrasings, North Carolina plumbing board), San Jose (same California CSLB check; search volume not checked yet) or Austin (Texas plumbing board list in the owner's Chrome). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
+**Step 23 — next city:** San Jose (same California CSLB check; search volume not checked yet), Austin (Texas plumbing board list in the owner's Chrome) or Raleigh (same North Carolina board, works in the cloud browser; search volume not checked yet). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio by 2027-03-25.
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio and Charlotte by 2027-03-25; Winn's Plumbing (Charlotte) license in early January 2027.

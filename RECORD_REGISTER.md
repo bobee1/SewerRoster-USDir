@@ -130,3 +130,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 120 | 2026-12-25 | 21 | Owner picked San Antonio as the next city | Closed | |
 | 121 | 2026-12-25 | 21 | TSBPE RMP list read in the owner's Chrome (first load showed an error page until the owner opened the site); 23 of 24 numbers Current | Done | A & A Sewer Contractors 18787 not on the list |
 | 122 | 2026-12-25 | 21 | San Antonio: 22 companies checked and listed; city copy from SAWS, City of San Antonio DSD, HomeGuide and Angi | Done | Live at /tx/san-antonio/ |
+| 123 | 2026-12-25 | 22 | Owner picked Charlotte as the next city | Closed | |
+| 124 | 2026-12-25 | 22 | North Carolina rule added: company name or trade name on the NC plumbing board license search with an active Plumbing Contractor classification; number must match where the site shows one | Done | Board search works in the cloud browser |
+| 125 | 2026-12-25 | 22 | Charlotte: 21 companies checked and listed; city copy from Charlotte Water, Mecklenburg County Code Enforcement and Angi | Done | Live at /nc/charlotte/; Winn's license to 12/31/2026, recheck in January |
