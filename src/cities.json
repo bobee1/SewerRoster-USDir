@@ -834,5 +834,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "nc/winston-salem",
+    "state": "nc",
+    "slug": "winston-salem",
+    "city": "Winston-Salem",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>North Carolina licenses plumbing contractors through its State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors, so every company below matched an active Plumbing Contractor license on the board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. Where a company's website shows a license number we checked that number, and otherwise we matched the company by its own name. Each one lists sewer or drain work and serves Winston-Salem. Most are in Winston-Salem, and some are in Clemmons, Kernersville, King, Colfax or High Point and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi has no Winston-Salem page for sewer line work, so we use its <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a>: an average of about $3,319 and a usual range of $1,388 to $5,323. A long, deep or root-filled line costs more, and so does digging under a driveway or patio. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Winston-Salem/Forsyth County Utilities is responsible for breaks in the water and sewer mains in the street, and owners are responsible for breaks on private property, its <a href=\"https://www.cityofws.org/1239/Overflows-Ruptures-Leaks\" rel=\"noopener\">overflows and leaks page</a> says. For a backup, call City Link at 311 or 336-727-8000 before you start cleanup. Its <a href=\"https://www.cityofws.org/2953/Sewer-Backup-Info-for-Plumbers\" rel=\"noopener\">sewer backup page for plumbers</a> says the city cleans the part of your service line in the public right-of-way, and when the line is clear to the right-of-way, you hire a plumber to clear the blockage all the way to the main.</p>",
+    "permit_office": "<p>The <a href=\"https://www.cityofws.org/343/Inspections-Division\" rel=\"noopener\">Inspections Division</a> of Winston-Salem's Planning and Development Services Department issues plumbing permits and inspects work in Winston-Salem and Forsyth County, apart from Kernersville. Permits are applied for online through the BuildIT system, and the office is in the Bryce A. Stuart Municipal Building at 100 E. First St. Ask your plumber to pull the permit, and check the company on the state board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a> first. Kernersville and other towns outside Forsyth County issue their own permits.</p>",
+    "faq": [
+      {
+        "q": "Who should I call first about a sewer backup in Winston-Salem?",
+        "a": "Call City Link at 311 or 336-727-8000 before you start cleanup. The city says not to use the 311 online form for a sewer backup (<a href=\"https://www.cityofws.org/1239/Overflows-Ruptures-Leaks\" rel=\"noopener\">City of Winston-Salem</a>)."
+      },
+      {
+        "q": "What part of the sewer line does the city clean?",
+        "a": "Winston-Salem/Forsyth County Utilities cleans the part of the service line in the public right-of-way at no cost. If the line is clear up to the right-of-way, a plumber clears the blockage to the main (<a href=\"https://www.cityofws.org/2953/Sewer-Backup-Info-for-Plumbers\" rel=\"noopener\">City of Winston-Salem</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in North Carolina?",
+        "a": "Search the company or license number on the State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. It shows each license's company, expiration date and active classifications, such as Plumbing Class I Contractor."
+      },
+      {
+        "q": "What does sewer line work cost in Winston-Salem?",
+        "a": "Angi has no Winston-Salem figure, and its national guide puts the average at about $3,319, with a usual range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). Get two or three written quotes."
+      },
+      {
+        "q": "Who issues plumbing permits in Winston-Salem?",
+        "a": "The city's Inspections Division issues plumbing permits for Winston-Salem and Forsyth County, apart from Kernersville, and takes applications through BuildIT (<a href=\"https://www.cityofws.org/343/Inspections-Division\" rel=\"noopener\">City of Winston-Salem</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 27 (2026-12-25): 20 listings; all on the NC plumbing board license search with active Plumbing Contractor classifications, checked 2026-12-25 in the cloud browser. Left out: Forsyth Septic & Rooter (no plumbing license found under its name), Benjamin Franklin Plumbing East Winston-Salem (one license number on its site belongs to an individual); see STATUS.md. No Winston-Salem Pexels photo found, so the page uses the default photo.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

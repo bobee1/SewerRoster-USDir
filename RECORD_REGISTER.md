@@ -145,3 +145,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 135 | 2026-12-25 | 26 | Owner picked Greensboro as the next city | Closed | |
 | 136 | 2026-12-25 | 26 | Greensboro NC board checks: 20 pass; Zoom Drain left out (site number held under another company name), Owens and Eller left out (no license found under their names) | Done | All read in the cloud browser on 2026-12-25; 1 license runs to 12/31/2026 |
 | 137 | 2026-12-25 | 26 | Greensboro: 20 companies checked and listed; city copy from Greensboro Water Resources, its sewer backup policy, building permits FAQ and Angi national guide | Done | Live at /nc/greensboro/; default photo |
+| 138 | 2026-12-25 | 27 | Owner picked Winston-Salem as the next city | Closed | |
+| 139 | 2026-12-25 | 27 | Winston-Salem NC board checks: 20 pass; Forsyth Septic & Rooter left out (no plumbing license under its name), Benjamin Franklin East Winston-Salem left out (one site number is an individual's license) | Done | All read in the cloud browser on 2026-12-25 |
+| 140 | 2026-12-25 | 27 | Winston-Salem: 20 companies checked and listed; city copy from City of Winston-Salem backup and overflow pages, Inspections Division and Angi national guide | Done | Live at /nc/winston-salem/; default photo |

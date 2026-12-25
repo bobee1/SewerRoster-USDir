@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-25 (Step 26 — Greensboro live; 19 cities)
+Last updated: 2026-12-25 (Step 27 — Winston-Salem live; 20 cities)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,14 @@ Last updated: 2026-12-25 (Step 26 — Greensboro live; 19 cities)
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 27: Winston-Salem (2026-12-25)
+- **20 companies** in `data/nc/winston-salem.json`, live at /nc/winston-salem/. Same North Carolina rule as the other NC cities; where the site shows a number (JJ's, Transou's, Roto-Rooter, PF, MAX, Martin Bradley, Carolina Plumbing & Remodel, Enduric, Webster & Sons, Go Green, Benjamin Franklin of the Triad, Wright Choice) it matched the board. All read in the cloud browser on 2026-12-25.
+- Mostly Winston-Salem, plus Clemmons (Transou's second office, MAX), King (County Line), Kernersville (Martin Bradley, Carolina Plumbing & Remodel, Enduric, Webster & Sons, Benjamin Franklin of the Triad), High Point (Wright Choice) and Colfax (Roto-Rooter). Companies shared with Greensboro have their own Winston-Salem listing with "(Winston-Salem)" in the name.
+- **Left out:** Forsyth Septic & Rooter (no plumbing license under its name; its site cites a septic pumper credential), Benjamin Franklin Plumbing East Winston-Salem (its site shows L.39031 and 22049; 22049 is an individual's license), Lewisville Plumbing Pros (no sewer services named), Newcomb Septic (septic only), NC Drainage (yard drainage), Kino's (site could not be read), Shallowford, R&R, Brandon, Taylors (no address on the site or map listing).
+- **City copy:** City of Winston-Salem sewer backup page for plumbers (city cleans the right-of-way part of the service line), overflows page (City Link 311 / 336-727-8000; owner responsible on private property), Inspections Division (BuildIT permits for city and county except Kernersville), Angi national guide. No Winston-Salem photo on Pexels, so the page uses the default photo.
+- No licenses here run to 12/31/2026.
+- Build: 454 pages, 20 of 20 cities live, 413 listings; audit PASS 0 issues (378 indexable); tests PASS.
 
 ## Done — Step 26: Greensboro (2026-12-25)
 - **20 companies** in `data/nc/greensboro.json`, live at /nc/greensboro/. Same North Carolina rule as Charlotte, Raleigh and Durham; where the site shows a number (Roto-Rooter, Porchlight, Wright Choice, Transou's, Martin Bradley, Webster & Sons, Cardinal, Benjamin Franklin, Go Green, Enduric, Swift Brothers) it matched the board. All read in the cloud browser on 2026-12-25.
@@ -275,6 +283,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 27 — next city:** Winston-Salem (same North Carolina board; search volume not checked yet), Austin (Texas plumbing board list in the owner's Chrome) or Fresno (California CSLB check, works in the cloud browser; search volume not checked yet). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo (or the default) and `cost_bar` figures.
+**Step 28 — next city:** Austin (Texas plumbing board list in the owner's Chrome), Fresno (California CSLB check, works in the cloud browser; search volume not checked yet) or Wilmington NC (same North Carolina board; search volume not checked yet). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo (or the default) and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
-Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte, San Jose, Raleigh, Durham and Greensboro by 2027-03-25 (all San Jose CSLB and Raleigh, Durham and Greensboro NC board records read 2026-12-25); in early January 2027, the licenses that run to 12/31/2026: Winn's Plumbing (Charlotte), Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing, Poseidon Plumbing (Raleigh and Durham), Harmon Plumbing, Drain Express and Drains Emporium (Durham), Mr. Rooter East Greensboro (Greensboro).
+Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte, San Jose, Raleigh, Durham, Greensboro and Winston-Salem by 2027-03-25 (all San Jose CSLB and Raleigh, Durham, Greensboro and Winston-Salem NC board records read 2026-12-25); in early January 2027, the licenses that run to 12/31/2026: Winn's Plumbing (Charlotte), Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing, Poseidon Plumbing (Raleigh and Durham), Harmon Plumbing, Drain Express and Drains Emporium (Durham), Mr. Rooter East Greensboro (Greensboro).

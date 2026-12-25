@@ -1,0 +1,588 @@
+{
+  "city_key": "nc/winston-salem",
+  "listings": [
+    {
+      "slug": "the-pipe-boss-winston-salem",
+      "name": "The Pipe Boss",
+      "area": "Cypress Cir, northwest Winston-Salem",
+      "street_address": "1100 Cypress Cir, Winston-Salem, NC 27106",
+      "website": "https://thepipeboss.com/",
+      "services": [
+        "trenchless",
+        "lining",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.38739",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Crews available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>The Pipe Boss is a Winston-Salem pipe repair company on Cypress Circle that also has a Greensboro office. Its website lists trenchless sewer repair, cured-in-place pipe lining, sewer camera inspections and rooter and drain cleaning, and says most trenchless repairs are finished in a single day. The North Carolina plumbing board's license search showed license L.38739 active, with a Plumbing Contractor classification, under The Pipe Boss (dba) when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jjs-plumbing-y2k-winston-salem",
+      "name": "JJ's Plumbing Y2K",
+      "area": "Avera Ave, northwest Winston-Salem",
+      "street_address": "3837 Avera Ave, Winston-Salem, NC 27106",
+      "website": "https://www.jjsplumbingy2k.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.27174",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 emergency response (company site)",
+      "phone": "",
+      "summary": "<p>JJ's Plumbing Y2K is a Winston-Salem plumbing company that says it has served the Triad for more than 25 years. Its website lists drain cleaning and repair, including diagnosing and clearing sewer line trouble and underground drain and sewer work, with emergency response around the clock. The North Carolina plumbing board's license search showed license L.27174 active, with a Plumbing Contractor classification, under J. J's Plumbing Y2K when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "transous-plumbing-winston-salem",
+      "name": "Transou's Plumbing & Septic (Winston-Salem)",
+      "area": "E Devonshire St, south Winston-Salem",
+      "street_address": "101 E Devonshire St, Winston-Salem, NC 27127",
+      "website": "https://www.plumbwithfamily.com/winston-salem/",
+      "services": [
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.35393",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Transou's Plumbing & Septic is a family plumbing and septic company founded in 1951 whose main office is on East Devonshire Street in Winston-Salem. Its Winston-Salem page lists hydro jetting, plumbing and rooter service, sewer replacement questions and septic repair, replacement and pumping. The North Carolina plumbing board's license search showed license L.35393 active, with a Plumbing Contractor classification, under Transou's Rooter & Plumbing, LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "transous-plumbing-clemmons",
+      "name": "Transou's Plumbing & Septic (Clemmons)",
+      "area": "Hampton Rd, Clemmons",
+      "street_address": "5752 Hampton Rd, Clemmons, NC 27012",
+      "website": "https://www.plumbwithfamily.com/clemmons/",
+      "services": [
+        "repair"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.35393",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Transou's Plumbing & Septic runs a second Forsyth County office on Hampton Road in Clemmons, southwest of Winston-Salem. Its Clemmons page lists sewer line repair among its residential services, along with septic tank pumping, septic inspection, septic repair and replacement and grease trap pumping. The North Carolina plumbing board's license search showed license L.35393 active, with a Plumbing Contractor classification, under Transou's Rooter & Plumbing, LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-winston-salem",
+      "name": "Mr. Rooter Plumbing of Winston-Salem",
+      "area": "Stratford Ct, west Winston-Salem",
+      "street_address": "163 Stratford Ct Ste 235, Winston-Salem, NC 27103",
+      "website": "https://www.mrrooter.com/winston-salem/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36197",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 scheduling (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Winston-Salem is an independently owned branch of the Mr. Rooter brand on Stratford Court. Its website lists sewer repair, trenchless sewer line repair, pipe lining, sewer camera inspection, drain jetting and drain cleaning, with upfront flat-rate pricing and no overtime fees. The North Carolina plumbing board's license search showed license L.36197 active, with a Plumbing Contractor classification, under Mr. Rooter Plumbing of Winston-Salem (dba) when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-winston-salem",
+      "name": "Roto-Rooter Winston-Salem",
+      "area": "Brownsboro Rd, northwest Winston-Salem",
+      "street_address": "4265 Brownsboro Rd #206, Winston-Salem, NC 27106",
+      "website": "https://www.rotorooter.com/winstonsalemnc/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34901",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup runs a Winston-Salem branch on Brownsboro Road that serves Winston-Salem, Clemmons, Lewisville and Kernersville. Its page lists sewer line inspection and repair, video camera sewer inspection, main sewer line cleaning and sewage cleanup, with service around the clock. The North Carolina plumbing board's license search showed license L.34901 active, with a Plumbing Contractor classification, under Roto-Rooter (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pf-plumbing-winston-salem",
+      "name": "PF Plumbing",
+      "area": "Hackers Bend Ct, southwest Winston-Salem",
+      "street_address": "6221 Hackers Bend Ct, Winston-Salem, NC 27103",
+      "website": "https://www.pfplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.24303",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm, 24/7 live answering (map listing and company site)",
+      "phone": "",
+      "summary": "<p>PF Plumbing is a locally operated Winston-Salem plumbing company that says it has served the area since 1985. Its website lists sewer line repair and new sewer line installs, camera inspections to find blockages, hydro jetting and same-day drain clearing. The North Carolina plumbing board's license search showed license L.24303 active, with a Plumbing Contractor classification, under PF Plumbing Contractors, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bodenheimer-plumbing-winston-salem",
+      "name": "Bodenheimer Plumbing Services",
+      "area": "Ridgewood Park Dr, east Winston-Salem",
+      "street_address": "2860 Ridgewood Park Dr, Winston-Salem, NC 27107",
+      "website": "http://bodenheimerplumbingservices.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.16975",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Thu 8am-5pm, Fri 8am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Bodenheimer Plumbing Services is a Winston-Salem plumbing company on Ridgewood Park Drive that says it has served the Triad since the 1930s. Its website lists water and sewer line work, sewer pump installation and repair, moving sewer lines during remodels and drain cleaning. The North Carolina plumbing board's license search showed license L.16975 active, with a Plumbing Contractor classification, under Bodenheimer Plumbing Services, Inc when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pendergrass-holder-plumbing",
+      "name": "Pendergrass & Holder Plumbing",
+      "area": "N Causeway Rd, northwest Winston-Salem",
+      "street_address": "5122 N Causeway Rd, Winston-Salem, NC 27106",
+      "website": "https://www.pendergrassplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.23847",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Pendergrass & Holder Plumbing is a family-owned Winston-Salem plumbing company on North Causeway Road that says it was founded in 1959. Its website lists sewer line repair under its water and sewer line services, along with drain cleaning and other residential plumbing work. The North Carolina plumbing board's license search showed license L.23847 active, with a Plumbing Contractor classification, under Pendergrass & Holder Plumbing (dba) when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cogar-plumbing-winston-salem",
+      "name": "Cogar Plumbing",
+      "area": "Haled St, south Winston-Salem",
+      "street_address": "320 Haled St, Winston-Salem, NC 27127",
+      "website": "http://www.cogarplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.33431",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7:30am-5pm, emergencies 24/7 (map listing and company site)",
+      "phone": "",
+      "summary": "<p>Cogar Plumbing is a family-owned Winston-Salem plumbing company that says it has more than 20 years of experience. Its website lists drain cleaning that clears main lines, fast response for sewer backups and septic tank services, with emergency help day or night. The North Carolina plumbing board's license search showed license L.33431 active, with a Plumbing Contractor classification, under Cogar Plumbing, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "county-line-plumbing-king",
+      "name": "County Line Plumbing",
+      "area": "Newsome Rd, King",
+      "street_address": "610 Newsome Rd, King, NC 27021",
+      "website": "https://www.countylineplbg.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.35213",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>County Line Plumbing is a plumbing company based on Newsome Road in King, north of Winston-Salem, that says it serves the Winston-Salem area. Its website lists water and sewer line installation, repair and replacement, trenchless pipe lining and drain cleaning, with emergency service around the clock. The North Carolina plumbing board's license search showed license L.35213 active, with a Plumbing Contractor classification, under County Line Plumbing Service (dba) when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "max-plumbing-clemmons",
+      "name": "MAX Plumbing",
+      "area": "Lewisville Clemmons Rd, Clemmons",
+      "street_address": "2554 Lewisville Clemmons Rd #208B, Clemmons, NC 27012",
+      "website": "https://maxplumbing-nc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.37600",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 6:30am-8:30pm, calls answered 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>MAX Plumbing is a family-owned plumbing company in Clemmons that lists Winston-Salem and Forsyth County as its service area. Its website lists sewer line repair and replacement, drain camera inspections and drain cleaning, and says its phones are answered around the clock. The North Carolina plumbing board's license search showed license L.37600 active, with a Plumbing Contractor classification, under Max Plumbing LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "martin-bradley-plumbing-winston-salem",
+      "name": "Martin Bradley Plumbing (Winston-Salem)",
+      "area": "McCracken Rd, Kernersville",
+      "street_address": "4892 McCracken Rd, Kernersville, NC 27284",
+      "website": "https://www.martinbradleyplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34502",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Martin Bradley Plumbing is a family-owned plumbing company in Kernersville, east of Winston-Salem, that names Winston-Salem among the Triad cities it serves and says it has 35 years in the trade. Its website lists sewer line repair and replacement, sewer jetting, video pipe inspection and drain cleaning. The North Carolina plumbing board's license search showed license L.34502 active, with a Plumbing Contractor classification, under Martin Bradley Plumbing, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "carolina-plumbing-remodel-winston-salem",
+      "name": "Carolina Plumbing & Remodel (Winston-Salem)",
+      "area": "Snow Bridge Ln, Kernersville",
+      "street_address": "1130 Snow Bridge Ln Unit C, Kernersville, NC 27284",
+      "website": "https://callcarolinaplumbing.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34869",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Carolina Plumbing & Remodel, formerly Coretech Plumbing Services, is a plumbing company in Kernersville whose website headline says it serves Winston-Salem, Greensboro and High Point. It lists sewer clearing and sewer cleaning, and offers a sewer camera inspection with drain cleaning, with emergency help around the clock. The North Carolina plumbing board's license search showed license L.34869 active, with a Plumbing Contractor classification, under Carolina Plumbing & Remodel (dba) when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "enduric-plumbing-winston-salem",
+      "name": "Enduric Plumbing Services (Winston-Salem)",
+      "area": "S Park Dr, Kernersville",
+      "street_address": "1319 S Park Dr, Kernersville, NC 27284",
+      "website": "https://enduricplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.33376",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Fri 7:30am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Enduric Plumbing Services is a plumbing company based in Kernersville, with its licensed address in Winston-Salem, that says it serves Winston-Salem, Greensboro, High Point and Kernersville. Its website lists sewer line work and drain cleaning among its residential services, with upfront flat-rate pricing. The North Carolina plumbing board's license search showed license L.33376 active, with a Plumbing Contractor classification, under Enduric Plumbing Services, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "webster-and-sons-plumbing-winston-salem",
+      "name": "Webster & Sons Plumbing (Winston-Salem)",
+      "area": "E Bodenhamer St, Kernersville",
+      "street_address": "105 E Bodenhamer St, Kernersville, NC 27284",
+      "website": "https://www.websterandsonsplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.32541",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Office Mon-Thu 8am-5pm, Fri 8am-3pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Webster & Sons Plumbing is a family-owned plumbing company in Kernersville, operating since 2008, that names Winston-Salem, Clemmons and Lewisville among its service areas. Its website lists full sewer line inspection, repair and replacement, smoke testing for hidden leaks and drain cleaning. The North Carolina plumbing board's license search showed license L.32541 active, with a Plumbing Contractor classification, under Webster & Sons Plumbing, Inc when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "go-green-plumbing-winston-salem",
+      "name": "Go Green Plumbing, Heating, Air & Electrical (Winston-Salem)",
+      "area": "Northgate Park Dr, north Winston-Salem",
+      "street_address": "106 Northgate Park Dr, Winston-Salem, NC 27106",
+      "website": "https://gogreenplumb.com/service-area/winston-salem-nc/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.33086",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Go Green Plumbing, Heating, Air & Electrical is a home services company with a Winston-Salem office on Northgate Park Drive and a Greensboro office. Its Winston-Salem page lists sewers and drains among its services, alongside heating, cooling and electrical work, with emergency service around the clock. The North Carolina plumbing board's license search showed license L.33086 active, with a Plumbing Contractor classification, under Go Green Plumbing, Heating & Air (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "benjamin-franklin-plumbing-triad-winston-salem",
+      "name": "Benjamin Franklin Plumbing of the Triad (Winston-Salem)",
+      "area": "E Bodenhamer St, Kernersville",
+      "street_address": "121 E Bodenhamer St, Kernersville, NC 27284",
+      "website": "https://www.benjaminfranklinplumbing.com/triad/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.39031",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing of the Triad is a veteran-owned branch of the Benjamin Franklin brand based in Kernersville that lists Winston-Salem among the areas it serves. It lists sewer line repair, sewer line replacement and installation, trenchless sewers, hydro jetting, drain cleaning and sewer camera inspection. The North Carolina plumbing board's license search showed license L.39031 active, with a Plumbing Contractor classification, under Benjamin Franklin Plumbing of the Triad (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "wright-choice-plumbing-winston-salem",
+      "name": "Wright Choice Plumbing (Winston-Salem)",
+      "area": "Greensboro Rd, High Point",
+      "street_address": "1005 Greensboro Rd, High Point, NC 27260",
+      "website": "https://callwrightchoiceplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.35560",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat, closed Sunday (company site)",
+      "phone": "",
+      "summary": "<p>Wright Choice Plumbing is a locally owned plumbing company in High Point that lists Winston-Salem, Clemmons, Kernersville and Lewisville among its service areas. Its website lists sewer line repair, sewer line replacement, sewer camera inspection, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.35560 active, with a Plumbing Contractor classification, under Wright Choice Plumbing LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-colfax-winston-salem",
+      "name": "Roto-Rooter Colfax (Forsyth County)",
+      "area": "National Service Rd, Colfax",
+      "street_address": "8007 National Service Rd #101, Colfax, NC 27235",
+      "website": "https://www.rotorooter.com/kernersvillenc/colfax/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34901",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup has a branch on National Service Road in Colfax, between Winston-Salem and Greensboro, that lists Forsyth County in its service area. Its page lists sewer camera inspections, high-pressure water jetting for sewer lines and drain cleaning, with technicians sent out around the clock. The North Carolina plumbing board's license search showed license L.34901 active, with a Plumbing Contractor classification, under Roto-Rooter (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
