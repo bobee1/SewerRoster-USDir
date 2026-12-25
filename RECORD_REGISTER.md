@@ -156,4 +156,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 146 | 2026-12-25 | 29 | Wilmington page live with 20 companies; 21 cities, 475 pages, 0 issues | Done | Live at /nc/wilmington/; default photo |
 | 147 | 2026-12-25 | 30 | Owner picked Fresno CA as the next city | Closed | |
 | 148 | 2026-12-25 | 30 | Fresno: 18 companies pass the CSLB check (license on site, current and active, no complaint or discipline); Lee's Air Plumbing & Heating left out (pending citation); Stedman's and General Drain left out (site and map addresses differ) | Done | All read in the cloud browser on 2026-12-25 |
-| 149 | 2026-12-25 | 30 | Fresno city copy (City of Fresno property owner sewer page and responsibility document, Building and Safety, FAASTER, Angi national guide) in place; page not live until 20 | Open | Owner to pick how to find 2 more (Clovis Plumbing Services needs a board address) |
+| 149 | 2026-12-25 | 30 | Fresno city copy (City of Fresno property owner sewer page and responsibility document, Building and Safety, FAASTER, Angi national guide) in place; page not live until 20 | Closed | Owner picked board addresses (row 150) |
+| 150 | 2026-12-25 | 31 | Owner chose to use CSLB board addresses for Fresno companies with no street address on their site or map listing | Closed | |
+| 151 | 2026-12-25 | 31 | Fresno: Clovis Plumbing Services (board address) and Leedway Plumbing pass; Yang's Drain left out (PO Box only) | Done | Read in the cloud browser on 2026-12-25 |
+| 152 | 2026-12-25 | 31 | Fresno page live with 20 companies; 22 cities, 496 pages, 0 issues | Done | Live at /ca/fresno/; default photo |

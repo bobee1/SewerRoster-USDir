@@ -526,6 +526,62 @@
         "company website",
         "map listing"
       ]
+    },
+    {
+      "slug": "clovis-plumbing-services",
+      "name": "Clovis Plumbing Services",
+      "area": "N Apricot Ave, east Fresno",
+      "street_address": "3393 N Apricot Ave, Fresno, CA 93727",
+      "website": "https://clovisplumbingservices.com/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1014216",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Mon-Sat 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Clovis Plumbing Services is a family-owned plumbing company that serves Clovis, Fresno and Sanger. Its website lists drain line repair, replacement and installation. Its website and map listing show no street address, so the address is from its state license record. The CSLB showed license 1014216 as current and active under Clovis Plumbing Services, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "leedway-plumbing-clovis",
+      "name": "Leedway Plumbing",
+      "area": "San Jose Ave, Clovis",
+      "street_address": "1050 San Jose Ave Ste 101, Clovis, CA 93612",
+      "website": "http://leedwayplumbinginc.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 952973",
+        "status": "active",
+        "checked": "2026-12-25"
+      },
+      "hours": "Emergency service 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Leedway Plumbing is a locally owned Clovis plumbing company run by its owner-operator, who the website says has more than 20 years of experience. It lists drain cleaning and hydro jetting across Fresno, Clovis and Madera. Its map listing hides its address, so the address is from its website, which matches its state license record. The CSLB showed license 952973 as current and active under Leedway Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-25",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
     }
   ]
 }

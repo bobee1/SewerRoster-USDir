@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-25 (Step 30 — Fresno 18 of 20, not live yet; 21 cities live)
+Last updated: 2026-12-25 (Step 31 — Fresno live; 22 cities)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,13 @@ Last updated: 2026-12-25 (Step 30 — Fresno 18 of 20, not live yet; 21 cities l
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 31: Fresno finished (2026-12-25)
+- **20 listings pass and the Fresno page is live** (whole site: 496 pages, 406 indexable; 22 of 22 cities live).
+- **Owner's choice:** use the CSLB board address for a company whose site and map listing show no street address.
+- **Added to `data/ca/fresno.json`:** Clovis Plumbing Services (1014216, C-36, runs to 05/31/2028; no address on site or map, listed at its CSLB address 3393 N Apricot Ave, Fresno; drain line repair and replacement) and Leedway Plumbing, Clovis (952973, C-36, runs to 10/31/2028; map hides its address, site address 1050 San Jose Ave Ste 101 matches its CSLB record; drain cleaning and hydro jetting; Fresno in its service area). Both read live on the CSLB detail page on 2026-12-25: current and active, no complaint disclosure or discipline.
+- **Also looked at and left out:** Yang's Drain and Plumbing (1096834, clean, but no street address anywhere; CSLB shows a PO Box), GD Professional Plumbing and Autry Plumbing, Sanger (no license number on site; Autry names no service towns), Artman Plumbing (no license or sewer services on site), Valley Star Plumbing (site down), Shellback Plumbing (Santa Clarita, does not serve Fresno), Clovis Plumbing at Herndon Ave (no website).
+- **Checks:** real build PASS 0 issues (496 pages, 406 indexable); fixtures PASS; form handler PASS.
 
 ## Done — Step 30: Fresno CA listings and city copy (2026-12-25) — partial
 - **Why Fresno:** the owner picked it after Wilmington (California CSLB check, works in the cloud browser).
@@ -308,6 +315,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 31 — finish Fresno or move on:** Fresno needs 2 more. Options: (a) use the CSLB board address for Clovis Plumbing Services (19) and look again for one more; (b) widen the search to more nearby towns (Clovis, Madera, Sanger, Selma, Reedley); (c) leave Fresno hidden and build the next city (Bakersfield CA, Fayetteville NC or Austin with the owner's Chrome). Salt Lake City stays on hold (Utah lookup picture check).
+**Step 32 — next city:** Bakersfield CA (CSLB check, works in the cloud browser), Fayetteville NC (same NC board) or Austin (Texas plumbing board list in the owner's Chrome). Salt Lake City stays on hold (Utah lookup picture check). Each new city needs a Pexels city photo (or the default) and `cost_bar` figures.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
 Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte, San Jose, Raleigh, Durham, Greensboro, Winston-Salem and Wilmington by 2027-03-25; Fresno by 2027-03-25 (all CSLB records read 2026-12-25) (all San Jose CSLB and Raleigh, Durham, Greensboro, Winston-Salem and Wilmington NC board records read 2026-12-25); in early January 2027, the licenses that run to 12/31/2026: Winn's Plumbing (Charlotte), Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing, Poseidon Plumbing (Raleigh and Durham), Harmon Plumbing, Drain Express and Drains Emporium (Durham), Mr. Rooter East Greensboro (Greensboro), Benjamin Franklin Plumbing of Wilmington, Great Day Plumbing and Air, Little City Plumbing, Milam Plumbing and Seaside Plumbing (Wilmington).
