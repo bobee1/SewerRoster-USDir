@@ -172,4 +172,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 162 | 2026-12-26 | 35 | Owner picked Fayetteville NC as the next city | Closed | |
 | 163 | 2026-12-26 | 35 | Fayetteville: 18 companies pass the NC plumbing board check (detail panels read 2026-12-26) | Done | |
 | 164 | 2026-12-26 | 35 | Fayetteville city copy: PWC sewer lateral brochure, city and county permits, Angi cost | Done | |
-| 165 | 2026-12-26 | 35 | Fayetteville page hidden at 18; Proflow and Affordable Plumbing clean but no street address on site or map | Open | Needs owner's OK for board addresses |
+| 165 | 2026-12-26 | 35 | Fayetteville page hidden at 18; Proflow and Affordable Plumbing clean but no street address on site or map | Closed | Owner chose board addresses (row 166) |
+| 166 | 2026-12-26 | 36 | Owner chose board addresses for Proflow and Affordable Plumbing | Closed | |
+| 167 | 2026-12-26 | 36 | Fayetteville page live with 20 companies; 24 cities, 531 pages, 0 issues | Done | |

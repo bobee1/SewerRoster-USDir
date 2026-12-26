@@ -521,6 +521,65 @@
         "company website",
         "map listing"
       ]
+    },
+    {
+      "slug": "proflow-plumbing-fayetteville",
+      "name": "Proflow Plumbing and Drain Solutions",
+      "area": "John Hall Rd, east Fayetteville",
+      "street_address": "2412 John Hall Rd, Fayetteville, NC 28312",
+      "website": "https://www.proflowplumbingsolutions.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.35493",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Proflow Plumbing and Drain Solutions is a locally owned Fayetteville plumbing company whose website says its master plumbers have more than 20 years of experience. It lists sewer line repair and replacement, drain and sewer camera inspections, hydro jetting and drain cleaning. Its website and map listing show no street address, so we show the address on its state board record. The North Carolina plumbing board's license search showed license L.35493 active, with a Plumbing Contractor classification, under Proflow Plumbing an Drain Solutions, LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "affordable-plumbing-spring-lake",
+      "name": "Affordable Plumbing Call Us 1st",
+      "area": "S Fourth St, Spring Lake",
+      "street_address": "109 S Fourth St, Spring Lake, NC 28390",
+      "website": "https://affordableplumbingco.com/",
+      "services": [
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.17435",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Sat 24 hours, Sun 2pm-9pm (company site)",
+      "phone": "",
+      "summary": "<p>Affordable Plumbing Call Us 1st is a plumbing company with a Spring Lake location that its website says has worked since 1993, and it names Fayetteville and Fort Bragg in its service area. It lists drain cleaning and water and sewer line replacement. Its website and map listing show no street address, so we show the address on its state board record. The North Carolina plumbing board's license search showed license L.17435 active, with a Plumbing Contractor classification, under Affordable Plumbing Call Us 1st, Inc. when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
     }
   ]
 }
