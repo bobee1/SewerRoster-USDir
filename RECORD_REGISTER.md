@@ -179,3 +179,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 169 | 2026-12-26 | 37 | Austin: 21 companies show a license number on their site; TSBPE RMP list read in the owner's Chrome; 20 pass | Done | Zoom Drain of Central Texas left out |
 | 170 | 2026-12-26 | 37 | Austin city copy: Austin Water Private Lateral Program, Development Services permits, Angi cost | Done | |
 | 171 | 2026-12-26 | 37 | Austin page live with 20 companies; 25 cities, 552 pages, 0 issues | Done | |
+| 172 | 2026-12-26 | 38 | Owner chose to top up Bakersfield | Closed | |
+| 173 | 2026-12-26 | 38 | Bakersfield: The Plumbing Doc, Hometown Plumbing Sewer & Drain and Titan Plumbing added (CSLB read 2026-12-26); 16 listings | Done | Hometown license runs to 12/31/2026 |

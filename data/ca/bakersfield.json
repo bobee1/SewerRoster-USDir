@@ -389,6 +389,98 @@
         "company website",
         "map listing"
       ]
+    },
+    {
+      "slug": "plumbing-doc-bakersfield",
+      "name": "The Plumbing Doc",
+      "area": "Lawson Rd, southeast Bakersfield",
+      "street_address": "1805 Lawson Rd, Bakersfield, CA 93304",
+      "website": "https://www.plumbingdoc.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 840190",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>The Plumbing Doc is a Bakersfield plumbing and drain company that its website says Kern County native Rick Clemmons started in 2004 with two trucks. It lists sewer repair, trenchless line replacement, pipe lining and pipe bursting, video inspection, hydro jetting and sewer and drain cleaning across Bakersfield, Lamont, Delano and Shafter. The CSLB showed license 840190 as current and active under Rick Clemmons, doing business as The Plumbing Doctor, with a general building (B), general engineering (A), plumbing (C-36) and structural steel (C-51) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hometown-plumbing-sewer-drain-bakersfield",
+      "name": "Hometown Plumbing Sewer & Drain",
+      "area": "E Norris Rd, north Bakersfield",
+      "street_address": "160 E Norris Rd Ste C, Bakersfield, CA 93308",
+      "website": "https://www.hometownplumbingbakersfield.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 850879",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Hometown Plumbing Sewer & Drain is a locally and family owned Bakersfield plumbing company that its website says has worked since 2003. It lists sewer line repair and replacement, sewer line inspection and drain cleaning. Its street address comes from its map listing because its website shows none. The CSLB showed license 850879 as current and active under Hometown Plumbing Sewer & Drain Inc, with a plumbing (C-36) and general building (B) classifications when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "titan-plumbing-bakersfield",
+      "name": "Titan Plumbing",
+      "area": "Bowman Ct, northwest Bakersfield",
+      "street_address": "3535 Bowman Ct, Bakersfield, CA 93308",
+      "website": "https://titanplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CA CSLB 1062191",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Office Mon-Fri 8am-5pm, emergency service available (company site)",
+      "phone": "",
+      "summary": "<p>Titan Plumbing is a Bakersfield plumbing company on Bowman Court that serves homes and businesses. Its website lists drain and sewer line work and drain cleaning for clogged kitchen, shower, sink and toilet drains, along with gas lines, fixture repair and septic services. The CSLB showed license 1062191 as current and active under Titan Plumbing Inc, with a plumbing (C-36) classification when we checked, and the company shows the number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "California Contractors State License Board license check",
+        "company website",
+        "map listing"
+      ]
     }
   ]
 }
