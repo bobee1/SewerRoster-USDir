@@ -169,3 +169,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 159 | 2026-12-26 | 34 | Owner chose to take Bakersfield live with 13 and add more companies later | Closed | |
 | 160 | 2026-12-26 | 34 | Per-city `min_listings` added to the build; Bakersfield set to 13; home page no longer promises 20 per city; Roto-Rooter names shortened | Done | |
 | 161 | 2026-12-26 | 34 | Bakersfield page live with 13 companies; 23 cities, 510 pages, 0 issues | Done | Top up toward 20 later |
+| 162 | 2026-12-26 | 35 | Owner picked Fayetteville NC as the next city | Closed | |
+| 163 | 2026-12-26 | 35 | Fayetteville: 18 companies pass the NC plumbing board check (detail panels read 2026-12-26) | Done | |
+| 164 | 2026-12-26 | 35 | Fayetteville city copy: PWC sewer lateral brochure, city and county permits, Angi cost | Done | |
+| 165 | 2026-12-26 | 35 | Fayetteville page hidden at 18; Proflow and Affordable Plumbing clean but no street address on site or map | Open | Needs owner's OK for board addresses |

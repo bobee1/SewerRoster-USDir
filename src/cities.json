@@ -1011,5 +1011,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "nc/fayetteville",
+    "state": "nc",
+    "slug": "fayetteville",
+    "city": "Fayetteville",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>North Carolina licenses plumbing contractors through its State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors, so every company below matched an active Plumbing Contractor license on the board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. Where a company's website shows a license number we checked that number, and otherwise we matched the company by its own name. Each one lists sewer or drain work and serves Fayetteville. Most are in Fayetteville, and a few are in Hope Mills, Raeford, Shannon or Lillington and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi has no Fayetteville page for sewer line work, so we use its <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a>: an average of about $3,319 and a usual range of $1,388 to $5,323. A clog cleared with a cable or a jetter usually costs far less than digging up and replacing a line. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The Fayetteville Public Works Commission (PWC) runs water and sewer service in Fayetteville. Its <a href=\"https://www.faypwc.com/wp-content/uploads/2025/03/construction-brochure-2025.pdf\" rel=\"noopener\">sewer construction brochure</a> says PWC maintains the mains and laterals within the right-of-way, and that the property owner installs the service line that runs from the home to the PWC lateral at the property line, where a cleanout sits at the edge of the property. So a blockage between the house and that cleanout is usually yours to fix with a plumber. For a sewer problem after hours, the brochure lists PWC Customer Service at 910-483-1382.</p>",
+    "permit_office": "<p>Inside city limits, the City of Fayetteville's <a href=\"https://www.fayettevillenc.gov/City-Departments/Development-Services/Permitting-Inspections\" rel=\"noopener\">Permitting & Inspections Division</a> handles permits, plan review and building inspections, at 433 Hay Street (910-433-1329), with applications through the city's E-Development Portal. Outside city limits, <a href=\"https://www.cumberlandcountync.gov/departments/planning-group/planning-and-inspections/inspections\" rel=\"noopener\">Cumberland County Inspections</a> handles permits. Ask your plumber to pull the permit, and check the company on the state board's <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a> first.</p>",
+    "faq": [
+      {
+        "q": "Who fixes the sewer line between my house and the street in Fayetteville?",
+        "a": "PWC's <a href=\"https://www.faypwc.com/wp-content/uploads/2025/03/construction-brochure-2025.pdf\" rel=\"noopener\">sewer construction brochure</a> says PWC maintains the mains and laterals within the right-of-way, and the owner installs the service line from the home to the lateral at the property line. A plumber handles the part on your property."
+      },
+      {
+        "q": "Who do I call about a sewer problem after hours?",
+        "a": "The PWC brochure lists PWC Customer Service at 910-483-1382 after hours and the Water Resources Engineering Department at 910-223-4730 during business hours (<a href=\"https://www.faypwc.com/wp-content/uploads/2025/03/construction-brochure-2025.pdf\" rel=\"noopener\">PWC</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in North Carolina?",
+        "a": "Search the company or license number on the State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors <a href=\"https://public.nclicensing.org/Public/Search\" rel=\"noopener\">license search</a>. It shows each license's company, expiration date and active classifications, such as Plumbing Class I Contractor."
+      },
+      {
+        "q": "What does sewer line work cost in Fayetteville?",
+        "a": "Angi has no Fayetteville figure, and its national guide puts the average at about $3,319, with a usual range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). Get two or three written quotes."
+      },
+      {
+        "q": "Who issues plumbing permits in Fayetteville?",
+        "a": "Inside city limits, the City of Fayetteville's Permitting & Inspections Division, through its E-Development Portal (<a href=\"https://www.fayettevillenc.gov/City-Departments/Development-Services/Permitting-Inspections\" rel=\"noopener\">City of Fayetteville</a>). Outside city limits, Cumberland County Inspections (<a href=\"https://www.cumberlandcountync.gov/departments/planning-group/planning-and-inspections/inspections\" rel=\"noopener\">Cumberland County</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 35 (2026-12-26): 18 listings; all on the NC plumbing board license search with active Plumbing Contractor classifications, checked 2026-12-26 in the cloud browser. Hidden until 20. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

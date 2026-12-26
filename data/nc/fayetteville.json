@@ -1,0 +1,526 @@
+{
+  "city_key": "nc/fayetteville",
+  "listings": [
+    {
+      "slug": "roto-rooter-fayetteville",
+      "name": "Roto-Rooter Fayetteville",
+      "area": "Dunn Rd, east Fayetteville",
+      "street_address": "315 Dunn Rd, Fayetteville, NC 28312",
+      "website": "https://www.rotorooter.com/fayetteville/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.37040",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Fayetteville is an independently operated Roto-Rooter location on Dunn Road. Its website lists sewer line cleaning, sewer camera inspections, sewer line repair by excavation or trenchless methods and sewer line replacement, with plumbers on call around the clock. The North Carolina plumbing board's license search showed license L.37040 active, with a Plumbing Contractor classification, under Roto-Rooter of Fayetteville (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "woods-plumbing-fayetteville",
+      "name": "Woods Plumbing Service",
+      "area": "Gillespie St, south Fayetteville",
+      "street_address": "1234 Gillespie St, Fayetteville, NC 28306",
+      "website": "https://woodsplumbingllc.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.33076",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Woods Plumbing Service is a family-owned Fayetteville plumbing company on Gillespie Street that its website says opened in 2015. It lists sewer line work, trenchless sewer repair, video camera inspections, hydro jetting and drain cleaning, with emergency service around the clock. The North Carolina plumbing board's license search showed license L.33076 active, with a Plumbing Contractor classification, under Woods Plumbing Service LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mckenzie-plumbing-fayetteville",
+      "name": "McKenzie Plumbing Co.",
+      "area": "Cedar Creek Rd, east Fayetteville",
+      "street_address": "414 Cedar Creek Rd, Fayetteville, NC 28312",
+      "website": "https://mckenzieplumbing.com/",
+      "services": [
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.13588",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>McKenzie Plumbing Co. is a residential and commercial plumbing company on Cedar Creek Road that its website says Bryan McKenzie founded in 1994. It lists drain and clog service and sewer line repiping, and it works on Monday to Friday office hours. The North Carolina plumbing board's license search showed license L.13588 active, with a Plumbing Contractor classification, under McKenzie Plumbing Co., Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "haire-plumbing-fayetteville",
+      "name": "Haire Plumbing & Mechanical",
+      "area": "Winslow St, downtown Fayetteville",
+      "street_address": "367 Winslow St, Fayetteville, NC 28301",
+      "website": "https://haireplumbing.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.04230",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Haire Plumbing & Mechanical is a veteran-owned, family-run plumbing and mechanical company on Winslow Street that its website says has served Fayetteville since 1947. It lists drain cleaning, sewer services and high-pressure water jetting, with service around the clock. The North Carolina plumbing board's license search showed license L.04230 active, with a Plumbing Contractor classification, under Haire Plumbing & Mechanical, Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mikes-plumbing-fayetteville",
+      "name": "Mike's Plumbing",
+      "area": "King Charles Rd, west Fayetteville",
+      "street_address": "3262 King Charles Rd, Fayetteville, NC 28306",
+      "website": "https://www.mikesplumbingnc.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.34706",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Office Mon-Fri 8am-5pm, 24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Mike's Plumbing is a Fayetteville plumbing company on King Charles Road that its website says started in 2018. It lists drain cleaning, hydro jetting, sewer line repair and sewer camera inspections, with a 24-hour emergency line. The North Carolina plumbing board's license search showed license L.34706 active, with a Plumbing Contractor classification, under Mike's Plumbing LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "wade-hardin-plumbing-fayetteville",
+      "name": "Wade Hardin Plumbing",
+      "area": "Gillespie St, south Fayetteville",
+      "street_address": "2520 Gillespie St, Fayetteville, NC 28306",
+      "website": "http://www.wadehardinplumbinginc.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.07320",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Wade Hardin Plumbing is a Fayetteville plumbing company on Gillespie Street that its website says has served the area since 1983. It lists drain cleaning and high-pressure water jetting for clogged drain and sewer lines in the Fayetteville area. The North Carolina plumbing board's license search showed license L.07320 active, with a Plumbing Contractor classification, under Wade Hardin Plumbing, Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bfw-services-fayetteville",
+      "name": "BFW Services",
+      "area": "Gillespie St, downtown Fayetteville",
+      "street_address": "561 Gillespie St, Fayetteville, NC 28301",
+      "website": "https://bfwsvcs.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.33211",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>BFW Services is a Fayetteville plumbing and septic company on Gillespie Street. Its website lists drain cleaning, including main line stoppages, along with septic work and general plumbing service for homes and businesses in the Fayetteville area. The North Carolina plumbing board's license search showed license L.33211 active, with a Plumbing Contractor classification, under BFW Services (dba) when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "heavenly-throne-plumbing-fayetteville",
+      "name": "Heavenly Throne Plumbing",
+      "area": "E Loch Haven Dr, west Fayetteville",
+      "street_address": "301 E Loch Haven Dr, Fayetteville, NC 28314",
+      "website": "https://heavenlythroneplumbing.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.36990",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Heavenly Throne Plumbing is a Fayetteville plumbing company on East Loch Haven Drive. Its website lists drain cleaning, hydro jetting and sewer line repair, with plumbers available around the clock for homes across Fayetteville. The North Carolina plumbing board's license search showed license L.36990 active, with a Plumbing Contractor classification, under Heavenly Throne Plumbing LLC when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "flow-rite-plumbing-fayetteville",
+      "name": "Flow-Rite Plumbing & Drain Service",
+      "area": "Tyson Plantation Rd, south Fayetteville",
+      "street_address": "3095 Tyson Plantation Rd, Fayetteville, NC 28306",
+      "website": "https://www.flowriteplumbinganddrain.com/",
+      "services": [
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.24095",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm, emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Flow-Rite Plumbing & Drain Service is a Fayetteville plumbing and drain company on Tyson Plantation Road. Its website lists drain cleaning, hydro jetting, video camera inspections and sewer line replacement, and it offers emergency service. The North Carolina plumbing board's license search showed license L.24095 active, with a Plumbing Contractor classification, under Flow-Rite Plumbing & Drain Service of Fayetteville, Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "budget-rooter-plumbing-fayetteville",
+      "name": "Budget Rooter Plumbing",
+      "area": "Wilkes Rd, south Fayetteville",
+      "street_address": "354 Wilkes Rd, Fayetteville, NC 28306",
+      "website": "https://budgetrooter.net/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.24752",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Budget Rooter Plumbing is a veteran-owned Fayetteville plumbing company on Wilkes Road that its website says has worked since 2000. It lists sewer services, water jetting and drain cleaning, with emergency service around the clock. The North Carolina plumbing board's license search showed license L.24752 active, with a Plumbing Contractor classification, under Budget Rooter Plumbing Company when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "blantons-plumbing-fayetteville",
+      "name": "Blanton's Air, Plumbing & Electric",
+      "area": "Bragg Blvd, north Fayetteville",
+      "street_address": "4514 Bragg Blvd, Fayetteville, NC 28303",
+      "website": "https://www.blantonsair.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.20688",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Blanton's Air, Plumbing & Electric is a heating, air, plumbing and electrical company on Bragg Boulevard that its website says was founded in 1951. Its plumbing pages list drain cleaning, sewer camera inspections and sewer line repair. The North Carolina plumbing board's license search showed license L.20688 active, with a Plumbing Contractor classification, under Blanton's Air, Plumbing & Electric, LLC when we checked, running through 12/31/2026. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "to-plumbing-service-fayetteville",
+      "name": "T. O. Plumbing Service",
+      "area": "Kingsley Rd, west Fayetteville",
+      "street_address": "1031 Kingsley Rd, Fayetteville, NC 28314",
+      "website": "https://toplumbingservicellc.com/",
+      "services": [
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.18908",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 7:30am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>T. O. Plumbing Service is a Fayetteville plumbing company on Kingsley Road that its website says has worked since 1978. It lists sewer line installs among its plumbing services and works weekday hours in the Fayetteville area. The North Carolina plumbing board's license search showed license L.18908 active, with a Plumbing Contractor classification, under T. O. Plumbing Service when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hedgpeth-plumbing-shannon",
+      "name": "Hedgpeth Plumbing Co.",
+      "area": "McPhaul Rd, Shannon",
+      "street_address": "1865 McPhaul Rd, Shannon, NC 28386",
+      "website": "https://hedgpethplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.33158",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Hedgpeth Plumbing Co. is a plumbing company based on McPhaul Road in Shannon that names Fayetteville in its service area. Its website lists drain cleaning and sewer repair among its plumbing services. The North Carolina plumbing board's license search showed license L.33158 active, with a Plumbing Contractor classification, under Hedgpeth Plumbing Company when we checked, running through 12/31/2026. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pipe-boss-plumbing-fayetteville",
+      "name": "Pipe Boss Plumbing",
+      "area": "Lakeway Dr, south Fayetteville",
+      "street_address": "6079 Lakeway Dr, Fayetteville, NC 28306",
+      "website": "https://pipebossplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.35605",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Pipe Boss Plumbing is a Fayetteville plumbing company that its website says has worked since 2018. It lists drain cleaning among its plumbing services, with an emergency line that answers around the clock. The North Carolina plumbing board's license search showed license L.35605 active, with a Plumbing Contractor classification, under Pipe Boss Plumbing llc when we checked, running through 12/31/2026. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "flex-plumbing-hope-mills",
+      "name": "FLEX Plumbing",
+      "area": "Missy Byrd Dr, Hope Mills",
+      "street_address": "130 Missy Byrd Dr Suite C, Hope Mills, NC 28348",
+      "website": "https://www.flexplumbingnc.com/",
+      "services": [
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.36858",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>FLEX Plumbing is a veteran-owned plumbing company in Hope Mills that its website says opened in May 2025 and serves Fayetteville. It lists drain clearing, sewer camera inspections and sewer line replacement. The North Carolina plumbing board's license search showed license L.36858 active, with a Plumbing Contractor classification, under Flex Plumbing LLC when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "shaw-plumbing-fayetteville",
+      "name": "Shaw Plumbing",
+      "area": "Shakerstone Dr, west Fayetteville",
+      "street_address": "213 Shakerstone Dr, Fayetteville, NC 28311",
+      "website": "https://shawplumbinginc.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.15062",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5:30pm (company site)",
+      "phone": "",
+      "summary": "<p>Shaw Plumbing is a Fayetteville plumbing company on Shakerstone Drive run by Jeffrey Shaw. Its website lists drain cleaning among its plumbing services, with weekday office hours for homes around Fayetteville. The North Carolina plumbing board's license search showed license L.15062 active, with a Plumbing Contractor classification, under Shaw Plumbing, Inc. when we checked, running through 12/31/2027. The company's website shows no license number, so we matched it by company name.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "thomas-plumbing-raeford",
+      "name": "Thomas Plumbing & Pipe Lining",
+      "area": "Aberdeen Rd, Raeford",
+      "street_address": "2598 Aberdeen Rd, Raeford, NC 28376",
+      "website": "https://www.thomasplumbingnc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "NC L.29700",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (map listing)",
+      "phone": "",
+      "summary": "<p>Thomas Plumbing & Pipe Lining is a plumbing company in Raeford that its website says Thomas Mewherter founded in 2008, and it names Fayetteville and Cumberland County in its service area. It lists sewer repair and replacement, cured-in-place pipe lining, trenchless repair, camera inspections, hydro jetting and drain cleaning. The North Carolina plumbing board's license search showed license L.29700 active, with a Plumbing Contractor classification, under Thomas Plumbing (dba) when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "top-flo-plumbing-lillington",
+      "name": "Top-Flo Plumbing",
+      "area": "Peach Farm Rd, Lillington",
+      "street_address": "1185 Peach Farm Rd, Lillington, NC 27546",
+      "website": "https://topfloplumbing.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "NC L.37661",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Top-Flo Plumbing is a plumbing company based near Lillington, run by Recardo and Jasmine Jackson, that names Fayetteville in its service area. Its website lists drain and sewer line clearing, camera inspections and hydro jetting. The North Carolina plumbing board's license search showed license L.37661 active, with a Plumbing Contractor classification, under Top-Flo Plumbing LLC when we checked, running through 12/31/2027. The company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors license search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
