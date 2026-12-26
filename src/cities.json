@@ -1099,5 +1099,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/fort-worth",
+    "state": "tx",
+    "slug": "fort-worth",
+    "city": "Fort Worth",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Fort Worth. Most are inside the city, and others are in North Richland Hills, Haltom City, Watauga, Hurst, Bedford, Benbrook, Kennedale, Mansfield, Burleson or Arlington and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Many Fort Worth homes sit on slab foundations, so a break under the house can mean tunneling, which costs more than a yard line. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Fort Worth Water's <a href=\"https://www.fortworthtexas.gov/departments/water/wastewater/sewer-faq\" rel=\"noopener\">sewer questions page</a> calls the pipe from a building to the public sewer main a sewer lateral, and says it is privately owned and maintained. The city is responsible for the sewer mains in rights of way and easements, and owners are responsible for the service lines that run to those mains. If the city finds no problem in its main, the page says you will need a plumber to clean your private sewer line. To report a sewer backup or sewage on the ground, the page lists the city's 24-hour line at 817-392-4477.</p>",
+    "permit_office": "<p>Inside city limits, plumbing permits go through Fort Worth Development Services. Its <a href=\"https://www.fortworthtexas.gov/departments/development-services/permits\" rel=\"noopener\">permits page</a> lists plumbing among the permits that may be applied for online through Accela Citizen Access, and lists Development Services at 817-392-2222. North Richland Hills, Haltom City, Benbrook, Burleson and the other nearby towns have their own permit offices. Ask your plumber to pull the permit, and check the license on the state's <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> first.</p>",
+    "faq": [
+      {
+        "q": "Who owns the sewer line at a Fort Worth home?",
+        "a": "Fort Worth Water says the sewer lateral from a building to the public main is privately owned and maintained, and the city is responsible for mains in rights of way and easements (<a href=\"https://www.fortworthtexas.gov/departments/water/wastewater/sewer-faq\" rel=\"noopener\">City of Fort Worth</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer backup in Fort Worth?",
+        "a": "Call the city's 24-hour line at 817-392-4477 to report a sewer backup or sewage on the ground (<a href=\"https://www.fortworthtexas.gov/departments/water/wastewater/sewer-faq\" rel=\"noopener\">City of Fort Worth</a>)."
+      },
+      {
+        "q": "What if the city's sewer main is clear?",
+        "a": "Fort Worth Water says that if the city does not have a problem, you will need a plumber to clean your private sewer line (<a href=\"https://www.fortworthtexas.gov/departments/water/wastewater/sewer-faq\" rel=\"noopener\">City of Fort Worth</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "Who issues plumbing permits in Fort Worth?",
+        "a": "Fort Worth Development Services, which lists plumbing among the permits that may be applied for online through Accela Citizen Access (<a href=\"https://www.fortworthtexas.gov/departments/development-services/permits\" rel=\"noopener\">City of Fort Worth</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 39 (2026-12-26): 20 listings; all on the TSBPE RMP list (CSV read 2026-12-26 in the owner's Chrome) with status Current under the company's own, legal or DBA name, and each site shows the number. NexDrain and Don the Plumber use map-only addresses (sites show none); Uncle's uses its site address (map hides it). See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

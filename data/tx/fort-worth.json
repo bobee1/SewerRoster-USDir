@@ -1,0 +1,609 @@
+{
+  "city_key": "tx/fort-worth",
+  "listings": [
+    {
+      "slug": "benjamin-franklin-plumbing-fort-worth",
+      "name": "Benjamin Franklin Plumbing Fort Worth",
+      "area": "Taylor St, downtown Fort Worth",
+      "street_address": "640 Taylor St Ste 1217, Fort Worth, TX 76102",
+      "website": "https://benjaminfranklinplumbingfortworth.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 17631",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing Fort Worth is the Benjamin Franklin Plumbing franchise with an office on Taylor Street in downtown Fort Worth and a second office in Arlington. Its website lists drain cleaning, hydro jetting, sewer line repair, inspection and replacement and trenchless sewer line replacement, and it serves 25 Tarrant County area towns. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 17631 as current under McDaniel & Son Plumbing Inc, doing business as Benjamin Franklin Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "accurate-leak-and-line-fort-worth",
+      "name": "Accurate Leak and Line (Fort Worth)",
+      "area": "River Run, near the Cultural District",
+      "street_address": "1751 River Run, Fort Worth, TX 76107",
+      "website": "https://www.accurateleak.com/fort-worth/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38912",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Accurate Leak and Line is a leak detection and sewer line company with a Fort Worth office on River Run that says it has worked since 2002. Its Fort Worth page lists complete sewer system replacement, minimally invasive sewer repair and trenchless repair of underground pipes, and names Fort Worth, Keller, Benbrook and Burleson. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38912 as current under Corporate Enterprises Inc, doing business as Accurate Leak and Line when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumb-shield-plumbing-fort-worth",
+      "name": "Plumb Shield Plumbing",
+      "area": "Hillwood Pkwy, far north Fort Worth",
+      "street_address": "9800 Hillwood Pkwy, Fort Worth, TX 76244",
+      "website": "https://www.plumbshieldplumbingllc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43438",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Plumb Shield Plumbing is a Fort Worth plumbing company with offices on Hillwood Parkway and River Run. Its website lists drain cleaning, hydro jetting, video camera inspection and water and sewer line work from camera checks and targeted repairs to full replacement, and it serves 26 towns across Tarrant County and nearby. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43438 as current under Plumb Shield Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mother-plumbing-fort-worth",
+      "name": "Mother Modern Plumbing, Sewer & Drain",
+      "area": "Muirwood Trail, north Fort Worth",
+      "street_address": "8350 Muirwood Trail, Fort Worth, TX 76137",
+      "website": "https://www.callmother.com/locations/fort-worth",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43457",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Calls taken 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mother Modern Plumbing, Sewer & Drain is a plumbing company with a Fort Worth office it built on Muirwood Trail. Its Fort Worth page lists sewer line repair and replacement, HD sewer camera inspections, drain cleaning, hydro jetting and sewer cleanout installation, and it serves Fort Worth and more than 40 nearby communities. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43457 as current under Plum Pros LLC, doing business as Mother Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "schrader-plumbing-north-richland-hills",
+      "name": "Schrader Plumbing",
+      "area": "Davis Blvd, North Richland Hills",
+      "street_address": "5520 Davis Blvd, North Richland Hills, TX 76180",
+      "website": "https://schraderplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40209",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 7am-8pm, Sat 7am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Schrader Plumbing is a family owned and operated plumbing company on Davis Boulevard in North Richland Hills. Its website lists sewer line repair and installation, sewer cleaning, drain cleaning and hydro jetting, and names Fort Worth, Keller, Haltom City and Arlington among the places it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40209 as current under Schrader Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "leak-wranglers-plumbing-north-richland-hills",
+      "name": "Leak Wranglers Plumbing",
+      "area": "Davis Blvd, North Richland Hills",
+      "street_address": "8376 Davis Blvd #165, North Richland Hills, TX 76182",
+      "website": "https://leakwranglers.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 47283",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Sat 7am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Leak Wranglers Plumbing is a family owned plumbing company in North Richland Hills that its website says has served the area since 2024. It lists clogged drain clearing, hydro jetting, sewer camera inspections, sewer line repair and replacement and old cast iron drain replacement, and names Fort Worth in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 47283 as current under Leak Wranglers Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "north-hills-plumbing-north-richland-hills",
+      "name": "North Hills Plumbing",
+      "area": "Rufe Snow Dr, North Richland Hills",
+      "street_address": "3819 Rufe Snow Dr Ste 105, North Richland Hills, TX 76180",
+      "website": "http://nhptexas.com/",
+      "services": [
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 15062",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>North Hills Plumbing is a family owned plumbing company on Rufe Snow Drive in North Richland Hills that its website says has served the Dallas and Fort Worth area since 1987. It lists sewer line clearing, sewer line inspection and sewer line relocation, and names Fort Worth among the cities it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 15062 as current under North Hills Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "north-texas-plumbing-solutions-fort-worth",
+      "name": "North Texas Plumbing Solutions",
+      "area": "Edwards Ranch Rd, southwest Fort Worth",
+      "street_address": "5049 Edwards Ranch Rd #04 118, Fort Worth, TX 76109",
+      "website": "https://ntpsplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45676",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>North Texas Plumbing Solutions is a Fort Worth plumbing company on Edwards Ranch Road that its website says was founded in 2015. It lists sewer camera inspections, sewer cleaning, sewer line repair, drain repair and drain cleaning, with 24/7 emergency plumbing for homes and businesses in Fort Worth and nearby. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45676 as current under North Texas Plumbing Solutions when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-plumbing-fort-worth",
+      "name": "Mr. Rooter Plumbing of Fort Worth",
+      "area": "Pennsylvania Ave, near downtown",
+      "street_address": "1200 Pennsylvania Ave, Fort Worth, TX 76104",
+      "website": "https://www.mrrooterdfw.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40874",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Fort Worth is the Mr. Rooter franchise with an office on Pennsylvania Avenue near downtown Fort Worth and others in Bedford and Arlington. Its website lists drain cleaning, hydro jetting, sewer repair, trenchless sewer repair and sewer camera inspections across Fort Worth and 19 nearby towns. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40874 as current under Kings Creek Inc, doing business as Mr Rooter Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "molberg-plumbing-fort-worth",
+      "name": "Molberg Plumbing",
+      "area": "N Cherry Ln, west Fort Worth",
+      "street_address": "404 N Cherry Ln, Fort Worth, TX 76108",
+      "website": "https://www.molbergplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42278",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Office Mon-Sat 8am-6pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Molberg Plumbing is a family owned plumbing company on North Cherry Lane in west Fort Worth that its website says has worked in Fort Worth since 2018, led by Jordan and Cory Molberg. It lists drain cleaning, hydro jetting, sewer camera inspection, sewer line cleaning and repair, pipe lining and trenchless sewer repair. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42278 as current under Molberg Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hard-times-plumbing-haltom-city",
+      "name": "Hard Times Plumbing",
+      "area": "Broadway Ave, Haltom City",
+      "street_address": "5126 Broadway Ave Ste J, Haltom City, TX 76117",
+      "website": "https://www.hardtimesplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 27587",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Hard Times Plumbing is a plumbing company on Broadway Avenue in Haltom City that its website says has served Fort Worth and nearby Tarrant County towns since 2016. It lists drain cleaning, hydro jetting for grease, roots and buildup, sewer line repair and replacement and full sewer replacement. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 27587 as current under Hard Times Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-fort-worth",
+      "name": "Roto-Rooter Plumbing & Water Cleanup Fort Worth",
+      "area": "Marsalis St, northeast Fort Worth",
+      "street_address": "4600 Marsalis St, Fort Worth, TX 76117",
+      "website": "https://www.rotorooter.com/ftworthtx/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43414",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup Fort Worth is the Roto-Rooter branch on Marsalis Street, serving Fort Worth and towns in 11 counties around it. Its website lists drain and sewer line cleaning, video camera sewer inspections, conventional and trenchless sewer line repair, sewer line replacement and high pressure water jetting. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43414 as current under Roto-Rooter Services Company when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "fort-worth-rescue-and-restore-plumbing-benbrook",
+      "name": "Fort Worth Rescue and Restore Plumbing",
+      "area": "Warden St, Benbrook",
+      "street_address": "1025 Warden St, Benbrook, TX 76126",
+      "website": "http://www.rescuefortworth.com/",
+      "services": [
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42690",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 7:30am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>Fort Worth Rescue and Restore Plumbing is a family owned plumbing company on Warden Street in Benbrook, on the southwest edge of Fort Worth, that says it has more than 18 years of experience. Its website lists drain cleaning and complete sewer line replacement, along with same-day and emergency service. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42690 as current under Fort Worth Rescue and Restore Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "big-blade-plumbing-and-rooter-burleson",
+      "name": "Big Blade Plumbing & Rooter",
+      "area": "S Burleson Blvd, Burleson",
+      "street_address": "2113 S Burleson Blvd, Burleson, TX 76028",
+      "website": "http://bigbladeplumbingandrooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40045",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Big Blade Plumbing & Rooter is a plumbing and rooter company on South Burleson Boulevard in Burleson that its website says has operated since 2007. It lists drain cleaning, hydro jetting, sewer line inspection, sewer line installation and sewer line repair, and names Fort Worth, Crowley, Everman and Forest Hill in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40045 as current under Big Blade Plumbing & Rooter Service Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "abc-plumbing-watauga",
+      "name": "ABC Plumbing",
+      "area": "Main St, Watauga",
+      "street_address": "5616 Main St, Watauga, TX 76148",
+      "website": "https://www.abcplumbingtx.com/",
+      "services": [
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 36793",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Office Mon-Thu 8am-4:30pm, Fri 8am-4pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>ABC Plumbing is a family owned plumbing company on Main Street in Watauga that its website says has served the area since 1991. It lists sewer camera inspections, sewer installation, hydrostatic testing, drain cleaning and hydro jetting, and names Fort Worth, Keller and North Richland Hills among the cities it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 36793 as current under AABC Plumbing Inc, doing business as ABC Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "matrix-plumbing-hurst",
+      "name": "Matrix Plumbing",
+      "area": "W Bedford Euless Rd, Hurst",
+      "street_address": "401 W Bedford Euless Rd Ste D, Hurst, TX 76053",
+      "website": "https://matrixplumbingdfw.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 39905",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Office Mon-Fri 8am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Matrix Plumbing is a locally owned plumbing company on West Bedford Euless Road in Hurst that describes itself as veteran owned and family operated. Its website lists drain cleaning, drain repair and installation and sewer line repair and installation with sewer video inspection, and names Fort Worth in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 39905 as current under B and L Cloud Services LLC, doing business as Matrix Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "nexdrain-plumbing-bedford",
+      "name": "NexDrain Plumbing",
+      "area": "Harwood Rd, Bedford",
+      "street_address": "313 Harwood Rd Ste 209, Bedford, TX 76021",
+      "website": "https://www.nexdrainplumbing.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 47512",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>NexDrain Plumbing is a plumbing and drain company in Bedford that lists drain cleaning, sewer repair and replacement, plumbing camera inspection and emergency service for sewer backups. It names Fort Worth, Hurst, Euless and North Richland Hills in its service area. Its street address comes from its map listing because its website shows none. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 47512 as current under NexDrain Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bow-tie-plumbing-mansfield",
+      "name": "Bow Tie Plumbing",
+      "area": "N Main St, Mansfield",
+      "street_address": "1285 N Main St Ste 306, Mansfield, TX 76063",
+      "website": "https://www.bowtieplumbing.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43917",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open every day, all day (company site)",
+      "phone": "",
+      "summary": "<p>Bow Tie Plumbing is a local, family owned plumbing company with offices in Mansfield, Burleson and Colleyville. Its website lists drain cleaning, drain and sewer jetting, drain and sewer line repair and replacement and tunneling to reach pipes under a foundation, and its service area page names Fort Worth among about 155 towns. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43917 as current under Bowens Solutions Inc, doing business as Bow Tie Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "uncles-plumbing-kennedale",
+      "name": "Uncle's Plumbing",
+      "area": "E Kennedale Pkwy, Kennedale",
+      "street_address": "1200 E Kennedale Pkwy Ste D, Kennedale, TX 76060",
+      "website": "https://www.unclesplumbing.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 46022",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Uncle's Plumbing is a locally owned plumbing company with its shop on East Kennedale Parkway in Kennedale, just southeast of Fort Worth. Its website lists drain cleaning, hydro jetting and sewer line repair, and names Fort Worth, Arlington, Mansfield and Forest Hill among the places it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 46022 as current under Uncle's Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "don-the-plumber-arlington",
+      "name": "Don the Plumber",
+      "area": "W Harris Rd, south Arlington",
+      "street_address": "901 W Harris Rd Ste 165, Arlington, TX 76001",
+      "website": "https://dontheplumber.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43401",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 7am-6pm, Sat 9am-2pm (map listing)",
+      "phone": "",
+      "summary": "<p>Don the Plumber is a family owned and operated plumbing company in south Arlington whose owner, Don, has served the area for 20 years, its website says. It lists drain cleaning, gas and sewer lines and camera inspection, and its contact page names Arlington, Mansfield, Fort Worth and Grand Prairie. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43401 as current under Don the Plumber LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

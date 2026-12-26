@@ -181,3 +181,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 171 | 2026-12-26 | 37 | Austin page live with 20 companies; 25 cities, 552 pages, 0 issues | Done | |
 | 172 | 2026-12-26 | 38 | Owner chose to top up Bakersfield | Closed | |
 | 173 | 2026-12-26 | 38 | Bakersfield: The Plumbing Doc, Hometown Plumbing Sewer & Drain and Titan Plumbing added (CSLB read 2026-12-26); 16 listings | Done | Hometown license runs to 12/31/2026 |
+| 174 | 2026-12-26 | 39 | Owner picked Fort Worth | Closed | |
+| 175 | 2026-12-26 | 39 | Fort Worth: 20 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-26); about 25 others left out | Done | Service Squad left out on a street-name difference |
+| 176 | 2026-12-26 | 39 | Fort Worth page live with 20 companies; 26 cities, 576 pages, 0 issues | Done | |
