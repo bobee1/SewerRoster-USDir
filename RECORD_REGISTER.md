@@ -175,3 +175,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 165 | 2026-12-26 | 35 | Fayetteville page hidden at 18; Proflow and Affordable Plumbing clean but no street address on site or map | Closed | Owner chose board addresses (row 166) |
 | 166 | 2026-12-26 | 36 | Owner chose board addresses for Proflow and Affordable Plumbing | Closed | |
 | 167 | 2026-12-26 | 36 | Fayetteville page live with 20 companies; 24 cities, 531 pages, 0 issues | Done | |
+| 168 | 2026-12-26 | 37 | Owner picked Austin TX as the next city | Closed | |
+| 169 | 2026-12-26 | 37 | Austin: 21 companies show a license number on their site; TSBPE RMP list read in the owner's Chrome; 20 pass | Done | Zoom Drain of Central Texas left out |
+| 170 | 2026-12-26 | 37 | Austin city copy: Austin Water Private Lateral Program, Development Services permits, Angi cost | Done | |
+| 171 | 2026-12-26 | 37 | Austin page live with 20 companies; 25 cities, 552 pages, 0 issues | Done | |

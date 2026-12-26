@@ -1,0 +1,598 @@
+{
+  "city_key": "tx/austin",
+  "listings": [
+    {
+      "slug": "magic-plumbing-atx",
+      "name": "Magic Plumbing ATX",
+      "area": "Oxford Ave, south Austin",
+      "street_address": "2122 Oxford Ave, Austin, TX 78704",
+      "website": "https://www.magicplumbingatx.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41561",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Magic Plumbing ATX is a residential and commercial plumbing company on Oxford Avenue in south Austin. Its website lists drain cleaning, sewer line repair, sewer inspections and hydro jetting, and names central, north, west, south and east Austin in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41561 as current under Magic Mechanical, LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "accurate-leak-and-line-austin",
+      "name": "Accurate Leak and Line (Austin)",
+      "area": "MoPac Expy, northwest Austin",
+      "street_address": "7000 MoPac Expy Suite 200, Austin, TX 78731",
+      "website": "https://www.accurateleak.com/austin/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38912",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Accurate Leak and Line is a leak detection and sewer line company with an Austin office on MoPac Expressway that says it has served Austin since 2002. Its Austin page lists sewer system replacement, minimally invasive sewer repair and trenchless repair of underground pipes. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38912 as current under Corporate Enterprises Inc, doing business as Accurate Leak and Line when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "1-tom-plumber-austin",
+      "name": "1-Tom-Plumber Austin",
+      "area": "Circle Dr, southwest Austin",
+      "street_address": "9417 Circle Dr Unit B, Austin, TX 78736",
+      "website": "https://www.1tomplumber.com/austin-tx/",
+      "services": [
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45653",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>1-Tom-Plumber Austin is a plumbing company on Circle Drive in southwest Austin that is open every hour of every day, its website says. It lists drain cleaning, hydro jetting, camera inspections and water and sewer line replacement, and serves Austin, Lakeway, Bee Cave and Cedar Park. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45653 as current under T3&CC LLC, doing business as 1-Tom-Plumber when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "juan-and-only-plumber-austin",
+      "name": "Juan & Only Plumber",
+      "area": "Ferguson Ln, northeast Austin",
+      "street_address": "1834 Ferguson Ln Unit 1000, Austin, TX 78754",
+      "website": "https://juanandonlyplumber.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45228",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm, night and weekend calls for a fee (company site)",
+      "phone": "",
+      "summary": "<p>Juan & Only Plumber is an Austin plumbing company on Ferguson Lane that its website says master plumber Juan Martinez started after working for large Austin companies. It lists sewer line work that starts with a camera inspection, and drain cleaning for slow sinks, tubs and kitchen lines. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45228 as current under Your Juan and Only Plumber when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "beyond-wow-plumbing-austin",
+      "name": "Beyond Wow Plumbing & Drains",
+      "area": "Greystone Dr, northwest Austin",
+      "street_address": "3432 Greystone Dr, Austin, TX 78731",
+      "website": "https://beyondwow.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 11671",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 7am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>Beyond Wow Plumbing & Drains is a family-owned Austin plumbing company that its website says has served Austin since 1980 and was known as S & D Plumbing. It lists drain cleaning, hydro jetting, sewer camera inspections, sewer line repair and replacement and trenchless sewer lines. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 11671 as current under S&D Plumbing LLC, doing business as Beyond Wow when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-austin",
+      "name": "Roto-Rooter Austin",
+      "area": "Ridgepoint Dr, northeast Austin",
+      "street_address": "2324 Ridgepoint Dr Ste A, Austin, TX 78754",
+      "website": "https://www.rotorooter.com/austin/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38038",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Austin is the Roto-Rooter branch on Ridgepoint Drive in northeast Austin, serving the Austin metro area across Travis, Hays, Williamson, Caldwell and Bastrop counties. Its website lists drain cleaning, sewer line work including trenchless sewer line repair, camera inspections and hydro jetting. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38038 as current under Roto Rooter Services Company when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "reliant-plumbing-austin",
+      "name": "Reliant Plumbing Austin",
+      "area": "Menchaca Rd, south Austin",
+      "street_address": "12111 Menchaca Rd, Austin, TX 78748",
+      "website": "https://reliantplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42389",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Reliant Plumbing is a locally owned Austin plumbing company that its website says Max Hicks founded in 2014, with its Austin office on Menchaca Road. It lists camera inspections, sewer and drain cleaning, sewer repair, sewer replacement and trenchless sewer line replacement. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42389 as current under Reliant Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-austin",
+      "name": "Zoom Drain of Austin",
+      "area": "Bryant Dr, Round Rock",
+      "street_address": "1700 Bryant Dr Ste 207, Round Rock, TX 78664",
+      "website": "https://www.zoomdrain.com/austin/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 36869",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Zoom Drain of Austin is a drain and sewer company in Round Rock that its website says Daniel Mays owns and runs under the Zoom Drain brand. It lists drain cleaning, hydro jetting, drain and sewer inspections, sewer cleaning and sewer repair and replacement, and names Austin in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 36869 as current under Mays Drain LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "economy-plumbing-austin",
+      "name": "Economy Plumbing Services",
+      "area": "Tillery St, east Austin",
+      "street_address": "701 Tillery St Ste 12, Austin, TX 78702",
+      "website": "https://www.plumbersthatcare.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41147",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 7:30am-5:30pm (company site)",
+      "phone": "",
+      "summary": "<p>Economy Plumbing Services is a Central Texas plumbing company with an Austin shop on Tillery Street that its website says has served the area since 2012 and is not a franchise. It lists drain cleaning, hydro jetting, sewer line repair and sewage pump service. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41147 as current under Economy Plumbing Services LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "o-and-m-plumbing-pflugerville",
+      "name": "O & M Plumbing Services",
+      "area": "Three Points Rd, Pflugerville",
+      "street_address": "1406 Three Points Rd Ste B8, Pflugerville, TX 78660",
+      "website": "https://oandmplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41688",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Sun 7am-9pm (map listing)",
+      "phone": "",
+      "summary": "<p>O & M Plumbing Services is a plumbing company in Pflugerville that its website says was established in 2011 and serves Austin. It lists sewer repair and drain service among its plumbing work for homes in Austin and the towns north of the city. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41688 as current under O & M Plumbing Services Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "radiant-plumbing-austin",
+      "name": "Radiant Plumbing, Air Conditioning & Electrical",
+      "area": "Reinli St, north central Austin",
+      "street_address": "901 Reinli St, Austin, TX 78751",
+      "website": "https://radiantplumbing.com/austin/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42438",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Radiant Plumbing, Air Conditioning & Electrical is an Austin plumbing, air and electrical company on Reinli Street that its website says has served Austin homes since 1999. It lists drain cleaning, hydro jetting, camera inspection, sewer line cleanout, sewer repair, sewer replacement and excavation. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42438 as current under Radiant Plumbing and Air Conditioning when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rooter-man-austin",
+      "name": "Rooter-Man of Austin",
+      "area": "Patrica St, north Austin",
+      "street_address": "15503 Patrica St, Austin, TX 78728",
+      "website": "https://rootermanofaustin.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40109",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-6pm, Sat 9am-2pm (map listing)",
+      "phone": "",
+      "summary": "<p>Rooter-Man of Austin is a family-owned and locally owned drain and sewer company on Patrica Street in north Austin that its website says has worked since 2012. It lists drain cleaning, hydro jetting, camera inspection, drain repair, trenchless sewer repair and tunneling. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40109 as current under Rooterman of Austin when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "garrison-plumbing-buda",
+      "name": "Garrison Plumbing",
+      "area": "Precision Dr, Buda",
+      "street_address": "100 Precision Dr #305, Buda, TX 78610",
+      "website": "https://garrisonplumber.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43035",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Garrison Plumbing is a family-owned plumbing company that its website says has served customers since 2012 and moved its home base to Buda in 2019. It lists drain cleaning, camera inspections and sewer line repair and replacement, and names South Austin in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43035 as current under Garrison Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "neighborhood-plumbing-drain-lakeway",
+      "name": "Neighborhood Plumbing and Drain",
+      "area": "Ranch Rd 620 S, Lakeway",
+      "street_address": "801 Ranch Rd 620 S #102, Lakeway, TX 78734",
+      "website": "https://www.neighborhoodplumbinganddrain.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 15759",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Neighborhood Plumbing and Drain is a local plumbing company in Lakeway that its website says has been in business since 2008. It lists drain cleaning and sewer camera inspection, and serves the Austin, Lakeway, Buda and Georgetown areas across Travis, Hays and Williamson counties. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 15759 as current under Talos Plumbing LLC, doing business as Neighborhood Plumbing and Drain when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "moore-and-more-plumbing-austin",
+      "name": "Moore & More Plumbing",
+      "area": "Bissel Ln, south Austin",
+      "street_address": "1816 Bissel Ln, Austin, TX 78745",
+      "website": "http://www.mooremoreplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 13180",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Sat 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Moore & More Plumbing is a family-owned plumbing company on Bissel Lane in south Austin that its website says has been trusted since 1986. It lists drain cleaning, sewer repair and replacement, video pipe inspection and tree root removal for Austin homes. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 13180 as current under Moore & More Plumbing Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "abc-home-commercial-plumbing-austin",
+      "name": "ABC Home & Commercial Services Plumbing",
+      "area": "US-290, east Austin",
+      "street_address": "9475 US-290, Austin, TX 78724",
+      "website": "https://www.abchomeandcommercial.com/austin/plumbing",
+      "services": [
+        "cleaning",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 32147",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 7am-6pm, Sat 8am-1pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>ABC Home & Commercial Services is a family-owned Austin home services company on US-290 that its website says is led by Bobby Jenkins. Its plumbing department lists drain cleaning, hydro jetting to restore sewer lines and emergency response for sewage backups across Austin and Central Texas. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 32147 as current under ABC Home & Commercial Services when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "lalo-plumbing-austin",
+      "name": "Lalo Residential & Commercial Plumbing",
+      "area": "Harold Ct, east Austin",
+      "street_address": "6330 Harold Ct, Austin, TX 78721",
+      "website": "https://laloplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44577",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Lalo Residential & Commercial Plumbing is an owner-operated Austin plumbing company on Harold Court run by Eduardo Arreola, its website says. It lists drain cleaning with camera inspection, sewer repair and repiping, and cast iron sewer inspections for homes built before 1980. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44577 as current under Lalo Residential & Commercial Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sosa-plumbing-hutto",
+      "name": "Sosa Plumbing Services",
+      "area": "W Front St, Hutto",
+      "street_address": "646 W Front St Ste 805, Hutto, TX 78634",
+      "website": "https://sosaservicestx.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44799",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 7:30am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>Sosa Plumbing Services is a plumbing company in Hutto that its website says Alex Sosa started in 2018. It lists drain cleaning, hydro jetting, sewer line repair and replacement, sewer camera inspection and sewer yard lines, and names Austin in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44799 as current under Sosa Services LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "whitestone-plumbing-cedar-park",
+      "name": "Whitestone Plumbing",
+      "area": "Dewberry Dr, Cedar Park",
+      "street_address": "702 Dewberry Dr, Cedar Park, TX 78613",
+      "website": "https://www.callwhitestone.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41630",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "24/7 response (company site)",
+      "phone": "",
+      "summary": "<p>Whitestone Plumbing is a locally owned plumbing company in Cedar Park that says it serves the whole Austin metro area. Its website lists drain cleaning among its plumbing services, along with a 24/7 emergency plumber line for Austin and Cedar Park homes. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41630 as current under Whitestone Plumbing Company LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "proven-plumbing-cedar-park",
+      "name": "Proven Plumbing & Air",
+      "area": "Brushy Creek Rd, Cedar Park",
+      "street_address": "300 Brushy Creek Rd Ste 402, Cedar Park, TX 78613",
+      "website": "https://www.callproven.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42374",
+        "status": "active",
+        "checked": "2026-12-26"
+      },
+      "hours": "Mon-Fri 7:15am-6pm, Sat-Sun 9am-2pm (company site)",
+      "phone": "",
+      "summary": "<p>Proven Plumbing & Air is a plumbing and air company in Cedar Park that its website says was established in 2017 by owner and master plumber Louis Natale. It lists drain clearing, tunneling and drain repair and pipe inspections, and serves Cedar Park, Leander, Oak Hill and north Austin. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42374 as current under Proven Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-26",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

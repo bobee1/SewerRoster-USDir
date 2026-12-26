@@ -1055,5 +1055,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/austin",
+    "state": "tx",
+    "slug": "austin",
+    "city": "Austin",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Austin. Most are inside the city, and a few are in Round Rock, Pflugerville, Cedar Park, Hutto, Lakeway or Buda and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Many Austin homes sit on slab foundations, so a break under the house can mean tunneling, which costs more than a yard line. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Austin Water runs the public wastewater system. Its <a href=\"https://www.austintexas.gov/department/private-lateral-program\" rel=\"noopener\">Private Lateral Program page</a> calls the pipe that connects your home to that system a private lateral, customer-owned wastewater piping. When an overflow or blockage happens on private property, Austin Water may look at the lateral, and if it finds defects the owner may have to repair it. Income-eligible owners of single-family homes and duplexes may get a free repair through the city's Private Lateral Grant Program. For sewage on the ground, a backup or an overflow, the page lists Austin Water's 24/7 line at 512-972-1000.</p>",
+    "permit_office": "<p>Inside city limits, plumbing permits go through Austin Development Services. Its <a href=\"https://austintexas.gov/development-services/apply-standalone-permit\" rel=\"noopener\">stand-alone permit page</a> says a registered trade contractor applies, or a registered homeowner acting as the contractor, and that most plumbing permits go through the Austin Build + Connect (AB+C) portal. The Private Lateral Program page lists Development Services for plumbing permits at 512-978-4000. Round Rock, Pflugerville, Cedar Park and the other nearby towns have their own permit offices. Ask your plumber to pull the permit, and check the license on the state's <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> first.</p>",
+    "faq": [
+      {
+        "q": "Who owns the sewer line at an Austin home?",
+        "a": "Austin Water calls the pipe from your home to its system a private lateral, customer-owned wastewater piping, and says owners may have to repair defects it finds (<a href=\"https://www.austintexas.gov/department/private-lateral-program\" rel=\"noopener\">Austin Water</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer overflow in Austin?",
+        "a": "Call Austin Water's 24/7 line at 512-972-1000 for sewage on the ground, a backup or an overflow (<a href=\"https://www.austintexas.gov/department/private-lateral-program\" rel=\"noopener\">Austin Water</a>)."
+      },
+      {
+        "q": "Can I get help paying for a private sewer line repair in Austin?",
+        "a": "Income-eligible owners of single-family homes and duplexes may get a free repair or replacement through the city's Private Lateral Grant Program (<a href=\"https://www.austintexas.gov/department/private-lateral-program\" rel=\"noopener\">Austin Water</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "Who issues plumbing permits in Austin?",
+        "a": "Austin Development Services, mostly through the Austin Build + Connect (AB+C) portal, and a registered trade contractor applies (<a href=\"https://austintexas.gov/development-services/apply-standalone-permit\" rel=\"noopener\">City of Austin</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 37 (2026-12-26): 20 listings; all on the TSBPE RMP list (CSV read 2026-12-26 in the owner's Chrome after the owner opened the page) with status Current under the company's own, legal or DBA name, and each site shows the number. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
