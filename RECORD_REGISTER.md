@@ -165,4 +165,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 155 | 2026-12-25 | 32 | Bakersfield city copy (Municipal Code 14.12.195 and 14.12.160, Development Services, Angi) in place; page not live until 20; Ron's, Top Grade, A3, Louie's need a board address | Closed | Owner picked board addresses + nearby towns (row 156) |
 | 156 | 2026-12-26 | 33 | Owner chose CSLB board addresses for Bakersfield and a search of nearby Kern County towns | Closed | |
 | 157 | 2026-12-26 | 33 | Bakersfield: Ron's Speedy Rooter, Top Grade, A3 and Louie's (Tehachapi) added at board addresses; 13 listings | Done | CSLB read 2026-12-25/26 |
-| 158 | 2026-12-26 | 33 | Nearby towns searched; no new company shows a license on its own site and serves Bakersfield; page stays hidden at 13 | Open | Owner to pick: move on, go live below 20, or change the CA rule |
+| 158 | 2026-12-26 | 33 | Nearby towns searched; no new company shows a license on its own site and serves Bakersfield; page stays hidden at 13 | Closed | Owner chose to go live with 13 (row 159) |
+| 159 | 2026-12-26 | 34 | Owner chose to take Bakersfield live with 13 and add more companies later | Closed | |
+| 160 | 2026-12-26 | 34 | Per-city `min_listings` added to the build; Bakersfield set to 13; home page no longer promises 20 per city; Roto-Rooter names shortened | Done | |
+| 161 | 2026-12-26 | 34 | Bakersfield page live with 13 companies; 23 cities, 510 pages, 0 issues | Done | Top up toward 20 later |

@@ -156,7 +156,8 @@ def split_address(addr, c):
     return addr, c["city"], STATES[c["state"]]["abbr"], ""
 
 def city_live(city, listings):
-    return len(listings) >= SITE["city_min_listings"] and bool(city.get("intro"))
+    # A city can set its own lower bar (owner's call, e.g. Bakersfield at 13 while more are checked).
+    return len(listings) >= city.get("min_listings", SITE["city_min_listings"]) and bool(city.get("intro"))
 
 
 def business_indexable(x):
@@ -489,7 +490,7 @@ class Site:
                  ("refresh", f"Every {SITE['recheck_days']} days", "Listings are checked again on a schedule, and companies that no longer pass are removed.")]
         steps_html = '<ol class="steps">' + "".join(
             f'<li class="rv"><span class="step-n">{k + 1}</span><span class="step-ic">{icon(i, 26)}</span><h3>{t}</h3><p>{d}</p></li>' for k, (i, t, d) in enumerate(steps)) + "</ol>"
-        return (sec(sec_head("Pick your city", f"Every city page lists at least {SITE['city_min_listings']} checked companies, with local costs, permits and who owns the sewer line.", "cities", "city")
+        return (sec(sec_head("Pick your city", "Each city page lists the companies we checked, with local costs, permits and who owns the sewer line.", "cities", "city")
                     + self.city_list())
                 + symptoms_sec()
                 + options_sec()
@@ -787,7 +788,7 @@ def main():
     print(f"Built {len(site.pages)} pages into {a.out}")
     print(f"Cities live: {len(site.live)} of {len(CITIES)}; listings loaded: {total}")
     for c, ls, live in site.city_data.values():
-        print(f"  {c['key']}: {len(ls)} listings, {'LIVE' if live else 'not live (needs ' + str(SITE['city_min_listings']) + '+ listings and intro)'}")
+        print(f"  {c['key']}: {len(ls)} listings, {'LIVE' if live else 'not live (needs ' + str(c.get('min_listings', SITE['city_min_listings'])) + '+ listings and intro)'}")
     for w in WARNINGS:
         print("WARNING:", w)
     return 0

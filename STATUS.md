@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-26 (Step 33 — Bakersfield 13 of 20, not live; 22 cities live)
+Last updated: 2026-12-26 (Step 34 — Bakersfield live with 13; 23 cities live)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,12 @@ Last updated: 2026-12-26 (Step 33 — Bakersfield 13 of 20, not live; 22 cities 
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 34: Bakersfield live with 13 (2026-12-26)
+- **Owner's choice:** take Bakersfield live with its 13 checked companies, and add more later. **Bakersfield is a city to top up** toward 20 when new companies pass.
+- **How:** a city in `src/cities.json` can now set its own `min_listings` (Bakersfield: 13); every other city still uses `city_min_listings` 20 from `src/site.json`. The home page line no longer promises 20 per city. The Bakersfield intro says more companies are being checked.
+- **Names:** the two Roto-Rooter listings are now "Roto-Rooter Bakersfield" and "Roto-Rooter East Bakersfield", so their page titles differ.
+- **Checks:** real build PASS 0 issues (510 pages, 416 indexable; 23 of 23 cities live); fixtures PASS; form handler PASS.
 
 ## Done — Step 33: Bakersfield board addresses and nearby towns (2026-12-26) — partial
 - **Owner's choice:** use the CSLB board address for companies with no street address on their site or map listing, and look in nearby Kern County towns.
@@ -330,6 +336,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 34 — owner's pick for Bakersfield (13 of 20):** (a) leave it hidden and move on to Fayetteville NC or Austin (Chrome); (b) let Bakersfield go live below 20; (c) count companies whose license we find on the CSLB by business name even though their own site does not show the number (a change to the CA rule). Salt Lake City stays on hold.
+**Step 35 — next city:** Fayetteville NC (same NC board) or Austin (Texas board list in the owner's Chrome). Salt Lake City stays on hold. **Top up later:** Bakersfield (13 of 20; recheck nearby Kern County towns and new Bakersfield companies).
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
 Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte, San Jose, Raleigh, Durham, Greensboro, Winston-Salem and Wilmington by 2027-03-25; Fresno by 2027-03-25 (all CSLB records read 2026-12-25); Bakersfield (hidden) by 2027-03-25 (all San Jose CSLB and Raleigh, Durham, Greensboro, Winston-Salem and Wilmington NC board records read 2026-12-25); in early January 2027, the licenses that run to 12/31/2026: Winn's Plumbing (Charlotte), Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing, Poseidon Plumbing (Raleigh and Durham), Harmon Plumbing, Drain Express and Drains Emporium (Durham), Mr. Rooter East Greensboro (Greensboro), Benjamin Franklin Plumbing of Wilmington, Great Day Plumbing and Air, Little City Plumbing, Milam Plumbing and Seaside Plumbing (Wilmington).
