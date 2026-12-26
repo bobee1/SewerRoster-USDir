@@ -162,4 +162,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 152 | 2026-12-25 | 31 | Fresno page live with 20 companies; 22 cities, 496 pages, 0 issues | Done | Live at /ca/fresno/; default photo |
 | 153 | 2026-12-25 | 32 | Bakersfield: 9 companies pass the CSLB check with a street address that fits (Roto-Rooter x2, Forward Bound, Cisneros Brothers, Superior Septic, Stan's, Tommy's, Liberty, America's Best) | Done | All read in the cloud browser on 2026-12-25 |
 | 154 | 2026-12-25 | 32 | Bakersfield left out: A-1 (pending discipline), Rescue Hero (complaint), Do It Right (disciplinary bond, complaint), All Pro and Gametime (license under another name) | Done | |
-| 155 | 2026-12-25 | 32 | Bakersfield city copy (Municipal Code 14.12.195 and 14.12.160, Development Services, Angi) in place; page not live until 20; Ron's, Top Grade, A3, Louie's need a board address | Open | Owner to pick board addresses + nearby towns, or move on |
+| 155 | 2026-12-25 | 32 | Bakersfield city copy (Municipal Code 14.12.195 and 14.12.160, Development Services, Angi) in place; page not live until 20; Ron's, Top Grade, A3, Louie's need a board address | Closed | Owner picked board addresses + nearby towns (row 156) |
+| 156 | 2026-12-26 | 33 | Owner chose CSLB board addresses for Bakersfield and a search of nearby Kern County towns | Closed | |
+| 157 | 2026-12-26 | 33 | Bakersfield: Ron's Speedy Rooter, Top Grade, A3 and Louie's (Tehachapi) added at board addresses; 13 listings | Done | CSLB read 2026-12-25/26 |
+| 158 | 2026-12-26 | 33 | Nearby towns searched; no new company shows a license on its own site and serves Bakersfield; page stays hidden at 13 | Open | Owner to pick: move on, go live below 20, or change the CA rule |

@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-25 (Step 32 — Bakersfield 9 of 20, not live; 22 cities live)
+Last updated: 2026-12-26 (Step 33 — Bakersfield 13 of 20, not live; 22 cities live)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,13 @@ Last updated: 2026-12-25 (Step 32 — Bakersfield 9 of 20, not live; 22 cities l
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 33: Bakersfield board addresses and nearby towns (2026-12-26) — partial
+- **Owner's choice:** use the CSLB board address for companies with no street address on their site or map listing, and look in nearby Kern County towns.
+- **Added (now 13 in `data/ca/bakersfield.json`):** Ron's Speedy Rooter & Plumbing Repair (914984, C-36, runs to 04/30/2028; 9530 Hageman Rd Ste B 200), Top Grade Plumbing (1123262, Top Grade Plumbing Inc; 7313 Sutters Mill St), A3 Plumbing (1153740, A3 Plumbing Inc; 5405 Wonder Ln), Louie's Plumbing, Tehachapi (840005, Louie's Plumbing of Kern County; 22331 Meadows Rd; its site names Bakersfield). All read live on the CSLB detail page: current and active, no complaint disclosure or discipline.
+- **Nearby towns searched (Shafter, Delano, Wasco, Arvin, Lamont, Taft, Tehachapi):** no new company passes. Preferred Plumbing and Drain (Tehachapi), Gundlach's Service, Affordable Rooter Service and Todd's Plumbing Service show no license number on their own site; John The Plumber, Tehachapi (site address redirects to an unrelated site); PIE Con Plumbing (commercial new construction only); TSR Trenchless / Bakersfield Trenchless (no license or address; referral site). Directory names with no website: Robo Plumbing, Mascorro, Pike, Russell, Icon, His and Hers, Knockout, Western, Rain & Shine, Harbor Plumbing, Arron's.
+- **City intro** now says that some addresses come from the state license record.
+- **Checks:** real build PASS 0 issues (496 pages, 406 indexable; Bakersfield still hidden); fixtures PASS; form handler PASS.
 
 ## Done — Step 32: Bakersfield CA listings and city copy (2026-12-25) — partial
 - **Why Bakersfield:** the owner picked it after Fresno (California CSLB check, works in the cloud browser).
@@ -323,6 +330,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 33 — owner's pick for Bakersfield:** (a) use CSLB board addresses for Ron's, Top Grade, A3 and Louie's (13 total) and widen to nearby Kern County towns (Delano, Shafter, Wasco, Arvin, Tehachapi) to reach 20; (b) leave Bakersfield hidden and move on: Fayetteville NC (same NC board) or Austin (Texas board list in the owner's Chrome). Salt Lake City stays on hold.
+**Step 34 — owner's pick for Bakersfield (13 of 20):** (a) leave it hidden and move on to Fayetteville NC or Austin (Chrome); (b) let Bakersfield go live below 20; (c) count companies whose license we find on the CSLB by business name even though their own site does not show the number (a change to the CA rule). Salt Lake City stays on hold.
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
 Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte, San Jose, Raleigh, Durham, Greensboro, Winston-Salem and Wilmington by 2027-03-25; Fresno by 2027-03-25 (all CSLB records read 2026-12-25); Bakersfield (hidden) by 2027-03-25 (all San Jose CSLB and Raleigh, Durham, Greensboro, Winston-Salem and Wilmington NC board records read 2026-12-25); in early January 2027, the licenses that run to 12/31/2026: Winn's Plumbing (Charlotte), Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing, Poseidon Plumbing (Raleigh and Durham), Harmon Plumbing, Drain Express and Drains Emporium (Durham), Mr. Rooter East Greensboro (Greensboro), Benjamin Franklin Plumbing of Wilmington, Great Day Plumbing and Air, Little City Plumbing, Milam Plumbing and Seaside Plumbing (Wilmington).
