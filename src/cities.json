@@ -1364,5 +1364,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/frisco",
+    "state": "tx",
+    "slug": "frisco",
+    "city": "Frisco",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Frisco. Four have offices in Frisco, and the rest are in Plano, Allen, McKinney, Little Elm, The Colony, Flower Mound and other nearby cities and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Most Frisco homes are newer and sit on slab foundations, so a break under the house can mean tunneling, which costs more than a yard line. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Frisco's <a href=\"https://www.friscotexas.gov/169/Sewers\" rel=\"noopener\">Sewers page</a> says to call Public Works at 972-292-5800 if sewage backs up in your home; a city worker checks whether the blockage is in a city line and, if it isn't, tells you to call a plumber. The Sewer Division keeps someone on call around the clock, reached through the same number after hours. Your home's cleanouts are near the front of the house, so keep them visible and easy to reach.</p>",
+    "permit_office": "<p>Plumbing contractors must register with Frisco Building Inspections before they work in the city, and permits are tracked in the city's eTRAKiT system, its <a href=\"https://www.friscotexas.gov/1521/Contractor-Registration-Information\" rel=\"noopener\">contractor registration page</a> says; customer service for permits and registrations is 972-292-5301. Little Elm, Prosper, The Colony and the other nearby towns have their own permit offices. Ask your plumber to pull the permit, and check the license on the state's <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> first.</p>",
+    "faq": [
+      {
+        "q": "Who do I call about a sewer backup in Frisco?",
+        "a": "Frisco Public Works at 972-292-5800, day or night; the Sewer Division has someone on call 24/7 (<a href=\"https://www.friscotexas.gov/169/Sewers\" rel=\"noopener\">City of Frisco</a>)."
+      },
+      {
+        "q": "Will the city tell me if the blockage is mine?",
+        "a": "Yes. A city worker checks whether the blockage is in a city line, and if it isn't, tells you to call a plumber (<a href=\"https://www.friscotexas.gov/169/Sewers\" rel=\"noopener\">City of Frisco</a>)."
+      },
+      {
+        "q": "Do these companies all have offices in Frisco?",
+        "a": "No. Four do, and the others are in nearby cities such as Plano, Allen and Little Elm. Each one names Frisco on its own website or has its office there."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "Does a plumber need to register with Frisco?",
+        "a": "Yes. Plumbing contractors must register with Frisco Building Inspections before doing work in the city (<a href=\"https://www.friscotexas.gov/1521/Contractor-Registration-Information\" rel=\"noopener\">City of Frisco</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 46 (2026-12-27): 20 listings; all on the TSBPE RMP list (CSV read 2026-12-27 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. Seven are new or a new office; thirteen were first checked for Dallas, Plano, Irving or Garland and rechecked 2026-12-27, and each names Frisco on its site. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

@@ -199,3 +199,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 189 | 2026-12-27 | 45 | Owner picked Garland TX | Closed | |
 | 190 | 2026-12-27 | 45 | Garland: 21 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 10 new and 11 rechecked from Dallas, Plano and Irving | Done | |
 | 191 | 2026-12-27 | 45 | Garland page live with 21 companies; 31 cities, 669 pages, 0 issues | Done | |
+| 192 | 2026-12-27 | 46 | Owner picked Frisco TX | Closed | |
+| 193 | 2026-12-27 | 46 | Frisco: 20 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 7 new and 13 rechecked from Dallas, Plano, Irving and Garland | Done | Legacy Plumbing's license is under Ace Hardware Home Services; left out |
+| 194 | 2026-12-27 | 46 | Frisco page live with 20 companies; 32 cities, 690 pages, 0 issues | Done | |

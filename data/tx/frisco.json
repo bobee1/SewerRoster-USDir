@@ -1,0 +1,597 @@
+{
+  "city_key": "tx/frisco",
+  "listings": [
+    {
+      "slug": "gps-plumbing-frisco",
+      "name": "GPS Plumbing",
+      "area": "Kentshire Ln, Frisco",
+      "street_address": "3064 Kentshire Ln, Frisco, TX 75034",
+      "website": "https://gps-plumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40372",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 8am-6pm, Sat 8am-12pm (company site)",
+      "phone": "",
+      "summary": "<p>GPS Plumbing is a family owned plumbing company on Kentshire Lane in Frisco led by a licensed master plumber. Its website lists mainline sewer repair and drain clearing and cleaning along with slab leak and water heater work, and names Frisco, Plano, Little Elm, Prosper and McKinney among the Denton and Collin County cities it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40372 as current under GPS Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "fpp-plumbing-frisco",
+      "name": "FPP Plumbing (Frisco)",
+      "area": "Westridge Blvd, Frisco",
+      "street_address": "12800 Westridge Blvd Suite 116, Frisco, TX 75035",
+      "website": "https://fppplumbing.com/plumber-frisco-tx/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44816",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "24/7 emergency service, office Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>FPP Plumbing is a licensed plumbing company with offices on Westridge Boulevard in Frisco and on Tennyson Parkway in Plano. Its Frisco page lists sewer line repair, sewer camera inspection and drain cleaning, and says it is open for emergency plumbing at night, on weekends and on holidays. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44816 as current under FPP Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "trident-plumbing-frisco",
+      "name": "Trident Plumbing",
+      "area": "King Rd, west Frisco",
+      "street_address": "15222 King Rd Suite 301, Frisco, TX 75034",
+      "website": "https://trident-plumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42675",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Trident Plumbing is a plumbing company on King Road in Frisco whose website names master plumber Daniel Zukowski. Its sewer and drain section lists clogged drain cleaning, sewer line repair and replacement, sewer camera inspection and sump and sewer pump installation, and it names Frisco, Plano, McKinney and Little Elm among the places it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42675 as current under Trident Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "berkeys-plumbing-frisco",
+      "name": "Berkeys Plumbing, A/C & Electrical (Frisco)",
+      "area": "Avon Ln, Frisco",
+      "street_address": "4645 Avon Ln Suite 260, Frisco, TX 75033",
+      "website": "https://www.berkeys.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 37968",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Berkeys Plumbing, A/C & Electrical is a home services company based in Southlake with a Frisco office on Avon Lane, its website says. Its drain and sewer services include sewer line repair and replacement, sewer line inspection, hydro jetting and drain cleaning, and it names Frisco in its service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 37968 as current under Berkeys Plumbing Air and Electric when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jennings-plumbing-services-frisco",
+      "name": "Jennings Plumbing Services",
+      "area": "W Dickson Ln, Little Elm",
+      "street_address": "114 W Dickson Ln Ste 500C, Little Elm, TX 75068",
+      "website": "https://www.jpstx.pro/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 20326",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 8am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Jennings Plumbing Services is a plumbing company on West Dickson Lane in Little Elm, west of Frisco, that its website says was founded in 2003. It lists sewer line inspection and repair, drain cleaning and hydro jetting, and names Frisco, Little Elm, The Colony, McKinney and Prosper among the cities it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 20326 as current under Jennings Services Inc, doing business as Jennings Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "augerpros-plumbing-and-drain-frisco",
+      "name": "Augerpros Plumbing and Drain",
+      "area": "W McDermott Dr, Allen",
+      "street_address": "206 W McDermott Dr #120, Allen, TX 75013",
+      "website": "https://augerpros.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 39680",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Sat 8am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>Augerpros Plumbing and Drain is a plumbing and drain company on West McDermott Drive in Allen, east of Frisco, whose website names master plumber James Tuck. Its sewer and drain services include clogged drains, hydro jetting and sewer video camera inspection, and it names Frisco among the North Dallas cities it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 39680 as current under Augerpros Plumbing and Drain LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "live-oak-plumbing-company-frisco",
+      "name": "Live Oak Plumbing Company",
+      "area": "Spinks Rd, Flower Mound",
+      "street_address": "2201 Spinks Rd Suite 312, Flower Mound, TX 75022",
+      "website": "http://liveoakplumbingcompany.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43701",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 7am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Live Oak Plumbing Company is a plumbing company in Flower Mound, west of Frisco, whose website names Don W. Deschenes III as its master plumber. It lists drain cleaning, sewer repair and trenchless sewer repair, and names Frisco and McKinney among the cities it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43701 as current under Live Oak Plumbing Company, Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ars-rescue-rooter-frisco",
+      "name": "ARS / Rescue Rooter (Dallas)",
+      "area": "Campus Circle Dr W, Irving",
+      "street_address": "6029 Campus Circle Dr W Ste 150, Irving, TX 75063",
+      "website": "https://www.ars.com/dallas",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40979",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open 7 days (company site)",
+      "phone": "",
+      "summary": "<p>ARS / Rescue Rooter is a national heating, cooling and plumbing company whose Dallas-area office is on Campus Circle Drive West in Irving. Its page lists sewer line repair, sewer line installation and main line cleaning, and names Dallas in its service area. Its Dallas-area office is in Irving. It also names Frisco among the communities it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40979 as current under ARS Rescue Rooter when we checked.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "carrollton-plumbing-service-frisco",
+      "name": "Carrollton Plumbing Service, Inc.",
+      "area": "Halsey Way, Carrollton",
+      "street_address": "1448 Halsey Way #100, Carrollton, TX 75007",
+      "website": "https://www.carrolltonplumbingservice.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 15249",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Carrollton Plumbing Service, Inc. is a locally owned plumbing company on Halsey Way in Carrollton, north of Irving, that its website says has served the area since 2007. It lists drain cleaning, sewer cleaning and repair, full sewer line replacement and sewer camera inspections, and names Irving among its nearby service areas. Its website also names Frisco. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 15249 as current under Carrollton Plumbing Service Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewell-plumbing-services-frisco",
+      "name": "Sewell Plumbing Services",
+      "area": "University Business Dr, McKinney",
+      "street_address": "1971 University Business Dr Ste 101, McKinney, TX 75071",
+      "website": "https://sewellplumbingtx.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45099",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Sewell Plumbing Services is a family and locally owned plumbing company in McKinney. Its website lists drain repair and installation, drain cleaning and jetting, and water, sewer and gas line diagnostics with pressure testing, and names Plano, Allen and Frisco among its areas. Its street address comes from its map listing. Its website also names Frisco in its service areas. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45099 as current under Sewell Plumbing Services when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "enco-plumbing-frisco",
+      "name": "ENCO Plumbing, Inc.",
+      "area": "Standridge Dr, The Colony",
+      "street_address": "3700 Standridge Dr, The Colony, TX 75056",
+      "website": "http://encoplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 35843",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>ENCO Plumbing, Inc. is a family owned and operated plumbing company in The Colony that its website says was established in 1994. It lists drain clearing, drain camera inspection, hydro jetting and sewer line repairs, and names Plano among the North Texas cities it serves. Its street address comes from its map listing. Its areas menu also has a Frisco page. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 35843 as current under ENCO Plumbing Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mother-plumbing-plano-frisco",
+      "name": "Mother Modern Plumbing, Sewer & Drain (Plano)",
+      "area": "Teakwood Ln, west Plano",
+      "street_address": "2115 Teakwood Ln #300, Plano, TX 75075",
+      "website": "https://www.callmother.com/locations/plano",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43457",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "24/7 phone line (company site)",
+      "phone": "",
+      "summary": "<p>Mother Modern Plumbing, Sewer & Drain has a Plano office on Teakwood Lane that its website says covers nearly all of Collin County. Its Plano page lists sewer line repair and replacement, drain cleaning and hydro jetting, and its team bios include cured-in-place pipe lining work. Its Plano page says that office also serves Frisco. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43457 as current under Plum Pros LLC, doing business as Mother Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "accurate-leak-and-line-plano-frisco",
+      "name": "Accurate Leak and Line (Plano)",
+      "area": "Dallas Pkwy, west Plano",
+      "street_address": "6860 Dallas Pkwy #200, Plano, TX 75024",
+      "website": "https://www.accurateleak.com/plano/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38912",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Accurate Leak and Line is a leak detection and sewer line company with a Plano office on the Dallas Parkway that says it has worked since 2002. Its Plano page lists complete sewer system replacement and minimally invasive sewer repair, and names Plano, Richardson, Allen and Murphy. Its Plano page also names Frisco among the communities it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38912 as current under Corporate Enterprises Inc, doing business as Accurate Leak and Line when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "benjamin-franklin-plumbing-plano-frisco",
+      "name": "Benjamin Franklin Plumbing (Plano)",
+      "area": "Jupiter Rd, east Plano",
+      "street_address": "1100 Jupiter Rd Ste 150A, Plano, TX 75074",
+      "website": "https://www.punctualplumberdallas.com/locations/plano/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 12561",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing is the Benjamin Franklin Plumbing franchise with a Plano office on Jupiter Road. Its Plano page lists drain cleaning, sewer line diagnosis and repair for clogs, tree roots and collapsed lines, and camera inspections, and it serves Plano, Allen, Richardson, Frisco and McKinney. Its Plano page also names Frisco. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 12561 as current under Benjamin Franklin Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dna-plumbing-heating-and-air-frisco",
+      "name": "DNA Plumbing Heating and Air",
+      "area": "Haggard St, east Plano",
+      "street_address": "542 Haggard St #512, Plano, TX 75074",
+      "website": "https://www.dnaplumbingservices.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42418",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>DNA Plumbing Heating and Air is a family owned plumbing and air company on Haggard Street in Plano with a second office in North Richland Hills. Its website lists sewer line inspection, repair and replacement, cured-in-place pipe lining, hydro jetting and drain cleaning, and names Plano, Allen, Richardson and McKinney. Its website also names Frisco in its service areas. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42418 as current under DNA Plumbing, Heating and Air LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "staggs-plumbing-frisco",
+      "name": "Staggs Plumbing",
+      "area": "F Ave, east Plano",
+      "street_address": "740 F Avenue #302, Plano, TX 75074",
+      "website": "https://www.staggsplumbing.co/service-area/plano-tx/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 17697",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Staggs Plumbing is a family owned plumbing company headquartered on F Avenue in Plano that its website says has served North Texas since 1990, with master plumber Randy Staggs. It lists drain cleaning, hydro jetting, sewer line cleaning, sewer line repair and replacement and cast iron pipe replacement. Its core service area also includes Frisco. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 17697 as current under Randy Staggs Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jims-plumbing-now-frisco",
+      "name": "Jim's Plumbing Now",
+      "area": "Marsh Ln, Carrollton",
+      "street_address": "2418 Marsh Ln #106, Carrollton, TX 75006",
+      "website": "https://www.jimsplumbingnow.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 36694",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Jim's Plumbing Now is a plumbing company on Marsh Lane in Carrollton, west of Plano, that names Plano in its service area. Its website lists sewer and gas line services, sewer repair, trenchless sewer line repair, plumbing dig-ups and camera inspections. Its website also has a Frisco page in its service areas. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 36694 as current under Plumbing Now LLC, doing business as Jim's Plumbing Now when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "blue-star-plumbing-frisco",
+      "name": "Blue Star Plumbing",
+      "area": "Wheelis Rd, Wylie",
+      "street_address": "1185 Wheelis Rd, Wylie, TX 75098",
+      "website": "https://www.bluestarplumbingllc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45579",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Same-day service (company site)",
+      "phone": "",
+      "summary": "<p>Blue Star Plumbing is a family owned plumbing company on Wheelis Road in Wylie, northeast of Garland. Its website lists trenchless sewer repair, sewer installation, sewer cleaning and sewer repair and replacement, plus drain repair, hydro jetting and drain cleaning, and names Garland among the eastern North Dallas cities it serves. Frisco is also among the cities it names. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45579 as current under Blue Star Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "koen-plumbing-frisco",
+      "name": "Koen Plumbing, Inc.",
+      "area": "N Bowser Rd, Richardson",
+      "street_address": "405 N Bowser Rd Ste 4B, Richardson, TX 75081",
+      "website": "https://www.koenplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45100",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 8am-5pm, Sat 8am-2pm (company site)",
+      "phone": "",
+      "summary": "<p>Koen Plumbing, Inc. is a family owned plumbing company on North Bowser Road in Richardson that its website says dates to 1946. It lists clearing slow or blocked drains and sewer lines and a separate sewer line repair service, and names Garland among more than twenty cities it serves. Frisco is also among the cities it names. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45100 as current under Koen Plumbing, Inc. when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "total-plumbing-service-frisco",
+      "name": "Total Plumbing Service",
+      "area": "Big A Rd, Rowlett",
+      "street_address": "3706 Big A Rd, Rowlett, TX 75089",
+      "website": "https://www.totalplumbing.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 39319",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Total Plumbing Service is a plumbing company on Big A Road in Rowlett, northeast of Dallas, that says it has worked in the area since 1996 and names Dallas in its service area. Its website lists sewer line repair and replacement, sewer camera inspection and hydro jetting, with service around the clock. Its website names Frisco among the places it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 39319 as current under Total Plumbing Service Inc when we checked.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
