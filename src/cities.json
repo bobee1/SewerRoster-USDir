@@ -1143,5 +1143,50 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/el-paso",
+    "state": "tx",
+    "slug": "el-paso",
+    "city": "El Paso",
+    "wave": 2,
+    "min_listings": 7,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves El Paso. Most El Paso plumbing sites we looked at show no license number, so this page lists fewer companies than our other city pages, and we add more as they pass. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Many El Paso homes sit on slab foundations, so a break under the house can mean tunneling, which costs more than a yard line. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>El Paso Water's <a href=\"https://www.epwater.org/residential/services-and-information/customer-rights-responsibilities\" rel=\"noopener\">customer rights and responsibilities page</a> says the customer is responsible for the sewer service line from the tap at the main into the property, and for keeping it in good, serviceable and safe condition. So if a camera check finds roots, a break or a sag in that line, the repair is usually the owner's to arrange. The page lists El Paso Water Customer Service at (915) 594-5500 and a link to report an emergency.</p>",
+    "permit_office": "<p>Inside city limits, permits go through the City of El Paso Planning & Inspections department. Its <a href=\"https://elpasotexas.gov/planning-and-inspections\" rel=\"noopener\">Planning & Inspections page</a> says a permit is required to construct, enlarge, alter or repair, points to the Citizen Access Portal for permit applications, and lists its One-Stop Shop at (915) 212-0104. Socorro, Horizon City and the other towns nearby have their own permit offices. Ask your plumber to pull the permit, and check the license on the state's <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> first.</p>",
+    "faq": [
+      {
+        "q": "Who owns the sewer line at an El Paso home?",
+        "a": "El Paso Water says the customer is responsible for the sewer service line from the tap at the main into the property (<a href=\"https://www.epwater.org/residential/services-and-information/customer-rights-responsibilities\" rel=\"noopener\">El Paso Water</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer problem with El Paso Water?",
+        "a": "El Paso Water lists Customer Service at (915) 594-5500 and a link to report an emergency on its site (<a href=\"https://www.epwater.org/residential/services-and-information/customer-rights-responsibilities\" rel=\"noopener\">El Paso Water</a>)."
+      },
+      {
+        "q": "Why are there fewer companies on this page?",
+        "a": "Most El Paso plumbing websites we checked show no license number, and we only list companies that show one that matches the state board. We add more as they pass."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "Who issues plumbing permits in El Paso?",
+        "a": "The City of El Paso Planning & Inspections department, through its Citizen Access Portal; its One-Stop Shop is at (915) 212-0104 (<a href=\"https://elpasotexas.gov/planning-and-inspections\" rel=\"noopener\">City of El Paso</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Steps 40-41 (2026-12-27): 7 listings, live under 20 by the owner's choice (2026-12-27). All on the TSBPE RMP list (CSV read 2026-12-27 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. Plumbers Drain Cleaning, Reliable and Richy Rooter use map-only addresses. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

@@ -185,4 +185,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 175 | 2026-12-26 | 39 | Fort Worth: 20 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-26); about 25 others left out | Done | Service Squad left out on a street-name difference |
 | 176 | 2026-12-26 | 39 | Fort Worth page live with 20 companies; 26 cities, 576 pages, 0 issues | Done | |
 | 177 | 2026-12-27 | 40 | Owner picked El Paso | Closed | |
-| 178 | 2026-12-27 | 40 | El Paso: only 7 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27); most sites show no license number | Open | Page not built; owner to choose |
+| 178 | 2026-12-27 | 40 | El Paso: only 7 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27); most sites show no license number | Closed | Owner chose to go live with 7 |
+| 179 | 2026-12-27 | 41 | El Paso page live with 7 companies (owner's choice, below the 20 rule); 27 cities, 584 pages, 0 issues | Done | Top up later |
