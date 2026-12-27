@@ -1408,5 +1408,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/mckinney",
+    "state": "tx",
+    "slug": "mckinney",
+    "city": "McKinney",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves McKinney. Four have offices in McKinney, and the rest are in Allen, Plano, Frisco, Richardson, Little Elm and other nearby cities and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Many McKinney homes sit on slab foundations, so a break under the house can mean tunneling. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>McKinney's Water and Wastewater line is 972-547-7360, and the city's <a href=\"https://www.mckinneytexas.org/1183/Defend-Your-Drains\" rel=\"noopener\">Defend Your Drains page</a> says it is answered 24 hours. The city's <a href=\"https://www.mckinneytexas.org/m/faq?cat=61\" rel=\"noopener\">utilities FAQ</a> says to call Public Works at that same number for help finding your sewer cleanout. The city pages we read don't say where the owner's sewer line ends and the city's part begins, so call before anyone digs near the street.</p>",
+    "permit_office": "<p>McKinney's <a href=\"https://www.mckinneytexas.org/257/Contractor-Registration\" rel=\"noopener\">contractor registration page</a> says licensed contractors must register with the city before a permit can be issued; plumbers register with a Texas Responsible Master Plumber license, with no fee, and accounts are set up in the city's Citizen Self Service portal. Building Inspections is at 469-617-4800. Allen, Frisco, Melissa and the other nearby towns have their own permit offices.</p>",
+    "faq": [
+      {
+        "q": "Who do I call about a sewer problem in McKinney?",
+        "a": "McKinney Water and Wastewater at 972-547-7360, which the city says is answered 24 hours (<a href=\"https://www.mckinneytexas.org/1183/Defend-Your-Drains\" rel=\"noopener\">City of McKinney</a>)."
+      },
+      {
+        "q": "How do I find my sewer cleanout in McKinney?",
+        "a": "The city says to call Public Works at 972-547-7360 for help locating it (<a href=\"https://www.mckinneytexas.org/m/faq?cat=61\" rel=\"noopener\">City of McKinney</a>)."
+      },
+      {
+        "q": "Do these companies all have offices in McKinney?",
+        "a": "No. Four do, and the others are in nearby cities such as Allen, Plano and Frisco. Each one names McKinney on its own website or has its office there."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "Does a plumber need to register with McKinney?",
+        "a": "Yes. Licensed contractors must register with the city before a permit can be issued (<a href=\"https://www.mckinneytexas.org/257/Contractor-Registration\" rel=\"noopener\">City of McKinney</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 47 (2026-12-27): 22 listings; all on the TSBPE RMP list (CSV read 2026-12-27 in the owner's Chrome after it reconnected), Current under the company's own, legal or DBA name, number on each site. Five new or a new office; seventeen first checked for Dallas, Plano, Irving, Garland or Frisco, rechecked 2026-12-27, and each names McKinney on its site. Genzel uses its site address. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

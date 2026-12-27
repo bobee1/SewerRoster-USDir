@@ -202,3 +202,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 192 | 2026-12-27 | 46 | Owner picked Frisco TX | Closed | |
 | 193 | 2026-12-27 | 46 | Frisco: 20 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 7 new and 13 rechecked from Dallas, Plano, Irving and Garland | Done | Legacy Plumbing's license is under Ace Hardware Home Services; left out |
 | 194 | 2026-12-27 | 46 | Frisco page live with 20 companies; 32 cities, 690 pages, 0 issues | Done | |
+| 195 | 2026-12-27 | 47 | Owner picked McKinney TX | Closed | |
+| 196 | 2026-12-27 | 47 | Owner's Chrome was unreachable at 16:44Z; owner reopened it at 17:16Z | Closed | |
+| 197 | 2026-12-27 | 47 | McKinney: 22 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 5 new and 17 rechecked from earlier cities | Done | |
+| 198 | 2026-12-27 | 47 | McKinney page live with 22 companies; 33 cities, 713 pages, 0 issues | Done | |
