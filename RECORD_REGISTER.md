@@ -196,3 +196,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 186 | 2026-12-27 | 44 | Owner picked Irving TX | Closed | |
 | 187 | 2026-12-27 | 44 | Irving: 20 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 4 new and 16 rechecked from Dallas, Arlington and Plano | Done | Tribeca Plumbing's site carries unrelated gambling text; left out |
 | 188 | 2026-12-27 | 44 | Irving page live with 20 companies; 30 cities, 647 pages, 0 issues | Done | |
+| 189 | 2026-12-27 | 45 | Owner picked Garland TX | Closed | |
+| 190 | 2026-12-27 | 45 | Garland: 21 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 10 new and 11 rechecked from Dallas, Plano and Irving | Done | |
+| 191 | 2026-12-27 | 45 | Garland page live with 21 companies; 31 cities, 669 pages, 0 issues | Done | |

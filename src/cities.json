@@ -1320,5 +1320,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/garland",
+    "state": "tx",
+    "slug": "garland",
+    "city": "Garland",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Garland. Six have offices in Garland, and the rest are in Rowlett, Richardson, Mesquite, Wylie, Dallas, Plano and other nearby cities and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. In Garland, the city's <a href=\"https://www.garlandtx.gov/3183/Sewer-Repairs\" rel=\"noopener\">sewer repairs page</a> adds a $150 permit for replacing any part of a sewer line, and many homes sit on slab foundations, so a break under the house can mean tunneling. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Garland's <a href=\"https://www.garlandtx.gov/faq.aspx?TID=64\" rel=\"noopener\">wastewater FAQ</a> says to find the cleanout outside the foundation, in the backyard on homes built before 1970 and usually in the front flower bed on newer ones. If the cleanout is dry, the stoppage is under the house; if it is holding water or overflowing, the stoppage is toward the city's sewer main. The city lists its main line at 972-205-2000, and its Water Department at 972-205-3210.</p>",
+    "permit_office": "<p>Garland requires a permit to replace any part of a sewer line, and its <a href=\"https://www.garlandtx.gov/3183/Sewer-Repairs\" rel=\"noopener\">sewer repairs page</a> says a state-licensed master plumber registered with the city must pull it, unless a qualified homeowner who lives in the home pulls a Homeowner's Affidavit; rental homes always need a registered master plumber. The line needs a water test with the joints exposed, there must be a two-way cleanout close to the house, and the Water Department makes the permanent connection after the inspector releases it. Building Inspection is at 800 Main Street, 972-205-2300 (<a href=\"https://www.garlandtx.gov/221/Building-Inspection\" rel=\"noopener\">City of Garland</a>).</p>",
+    "faq": [
+      {
+        "q": "Do I need a permit to replace a sewer line in Garland?",
+        "a": "Yes. Garland requires a $150 permit to replace any part of a sewer line, pulled by a state-licensed master plumber registered with the city or, in some cases, by a homeowner who lives in the home (<a href=\"https://www.garlandtx.gov/3183/Sewer-Repairs\" rel=\"noopener\">City of Garland</a>)."
+      },
+      {
+        "q": "How can I tell if a Garland sewer stoppage is mine or the city's?",
+        "a": "Check the cleanout outside the foundation. A dry cleanout points to a stoppage under the house; one holding water or overflowing points toward the city's main (<a href=\"https://www.garlandtx.gov/faq.aspx?TID=64\" rel=\"noopener\">City of Garland</a>)."
+      },
+      {
+        "q": "Do these companies all have offices in Garland?",
+        "a": "No. Six do, and the others are in nearby cities such as Rowlett, Richardson and Mesquite. Each one names Garland on its own website or has its office there."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "Who issues plumbing permits in Garland?",
+        "a": "Garland Building Inspection at 800 Main Street; its number is 972-205-2300 (<a href=\"https://www.garlandtx.gov/221/Building-Inspection\" rel=\"noopener\">City of Garland</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 45 (2026-12-27): 21 listings; all on the TSBPE RMP list (CSV read 2026-12-27 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. Ten are new or a new office; eleven were first checked for Dallas, Plano or Irving and rechecked 2026-12-27, and each names Garland on its site or has its office there. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
