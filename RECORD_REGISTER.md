@@ -187,3 +187,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 177 | 2026-12-27 | 40 | Owner picked El Paso | Closed | |
 | 178 | 2026-12-27 | 40 | El Paso: only 7 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27); most sites show no license number | Closed | Owner chose to go live with 7 |
 | 179 | 2026-12-27 | 41 | El Paso page live with 7 companies (owner's choice, below the 20 rule); 27 cities, 584 pages, 0 issues | Done | Top up later |
+| 180 | 2026-12-27 | 42 | Owner picked Arlington TX | Closed | |
+| 181 | 2026-12-27 | 42 | Arlington: 20 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 8 new and 12 rechecked from Fort Worth | Done | |
+| 182 | 2026-12-27 | 42 | Arlington page live with 20 companies; 28 cities, 605 pages, 0 issues | Done | |

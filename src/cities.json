@@ -1188,5 +1188,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/arlington",
+    "state": "tx",
+    "slug": "arlington",
+    "city": "Arlington",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Arlington. Several are based in Arlington, and others are in Grand Prairie, Mansfield, Kennedale, Fort Worth, Burleson, Hurst, Bedford or North Richland Hills and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Many Arlington homes sit on slab foundations, so a break under the house can mean tunneling, which costs more than a yard line. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The City of Arlington's <a href=\"https://www.arlingtontx.gov/city_hall/departments/water_utilities/common_issues/service_line_warranties\" rel=\"noopener\">service line warranties page</a> says the city's contractor repairs sewer lines in the public right-of-way, while repairs on private lines are the homeowner's responsibility. In practice that usually means the pipe from your house out to the city's part of the line is yours to fix. Arlington Water Utilities <a href=\"https://www.arlingtontx.gov/news/my_arlington_t_x/news_archive/2018_archived_news/march_2018/on_the_clock_with_water_utilities_sanitary_sewer\" rel=\"noopener\">asks customers</a> who suspect a sewer overflow to call 817-459-5900.</p>",
+    "permit_office": "<p>Inside city limits, permits go through Arlington Planning & Development Services. The city's <a href=\"https://arlingtontx.gov/city_hall/departments/code_compliance/multi_family_residential/rapid_reference_guide/permits\" rel=\"noopener\">permits guide</a> points to ArlingtonPermits.com and the office at City Hall, 101 W. Abram Street, and lists Planning & Development Services at 817-459-6502. Grand Prairie, Mansfield, Kennedale and the other nearby towns have their own permit offices. Ask your plumber to pull the permit, and check the license on the state's <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> first.</p>",
+    "faq": [
+      {
+        "q": "Who owns the sewer line at an Arlington home?",
+        "a": "The City of Arlington says its contractor repairs sewer lines in the public right-of-way, and repairs on private lines are the homeowner's responsibility (<a href=\"https://www.arlingtontx.gov/city_hall/departments/water_utilities/common_issues/service_line_warranties\" rel=\"noopener\">City of Arlington</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer overflow in Arlington?",
+        "a": "Arlington Water Utilities asks customers who suspect a sewer overflow to call 817-459-5900 (<a href=\"https://www.arlingtontx.gov/news/my_arlington_t_x/news_archive/2018_archived_news/march_2018/on_the_clock_with_water_utilities_sanitary_sewer\" rel=\"noopener\">City of Arlington</a>)."
+      },
+      {
+        "q": "Do these companies all have offices in Arlington?",
+        "a": "No. Several do, and others are in nearby towns such as Grand Prairie, Mansfield, Kennedale and Fort Worth. Each one names Arlington in its own service area."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "Who issues plumbing permits in Arlington?",
+        "a": "Arlington Planning & Development Services, through ArlingtonPermits.com or at City Hall, 101 W. Abram Street; its number is 817-459-6502 (<a href=\"https://arlingtontx.gov/city_hall/departments/code_compliance/multi_family_residential/rapid_reference_guide/permits\" rel=\"noopener\">City of Arlington</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 42 (2026-12-27): 20 listings; all on the TSBPE RMP list (CSV read 2026-12-27 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. 14 companies were first checked for Fort Worth on 2026-12-26 and rechecked 2026-12-27. AMP, NexDrain and Don the Plumber use map-only addresses; Uncle's uses its site address. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

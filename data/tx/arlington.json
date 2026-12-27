@@ -1,0 +1,606 @@
+{
+  "city_key": "tx/arlington",
+  "listings": [
+    {
+      "slug": "benjamin-franklin-plumbing-arlington",
+      "name": "Benjamin Franklin Plumbing Arlington",
+      "area": "US-287, south Arlington",
+      "street_address": "7501 US-287 Suite B-1, Arlington, TX 76001",
+      "website": "https://benjaminfranklinplumbingfortworth.com/areas/arlington/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 17631",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing Arlington is the Benjamin Franklin Plumbing franchise office on US-287 in south Arlington, with a second office in downtown Fort Worth. Its Arlington page lists drain cleaning, rooter service, hydro jetting, sewer line inspection, repair and replacement and trenchless sewer line replacement. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 17631 as current under McDaniel & Son Plumbing Inc, doing business as Benjamin Franklin Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mades-plumbing-arlington",
+      "name": "Made's Plumbing",
+      "area": "W Sublett Rd, south Arlington",
+      "street_address": "1040 W Sublett Rd Ste 140, Arlington, TX 76001",
+      "website": "https://madesplumbing.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42694",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 7am-7pm (company site)",
+      "phone": "",
+      "summary": "<p>Made's Plumbing is a locally owned Arlington plumbing company on West Sublett Road whose owner, master plumber Ben Garcia, comes from a family of plumbers, its website says. It lists drain cleaning, sewer line repair, sewer cleaning and commercial hydro jetting, and serves Arlington, Pantego, Kennedale and Grand Prairie. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42694 as current under Made's Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "j-rowe-plumbing-arlington",
+      "name": "J Rowe Plumbing",
+      "area": "W Pioneer Pkwy, west Arlington",
+      "street_address": "3600 W Pioneer Pkwy Ste 12, Arlington, TX 76013",
+      "website": "https://www.jrplmbg.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 37068",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Thu 8am-6pm, Fri 8am-5pm, Sat 8am-3pm (map listing)",
+      "phone": "",
+      "summary": "<p>J Rowe Plumbing is an Arlington plumbing company on West Pioneer Parkway that its website says was established in 1984. It lists drain cleaning and clog removal, hydro jetting for sewer blockages, sewer line repair, trenchless sewer replacement and smoke testing, with Arlington as its main service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 37068 as current under JRowe Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "accurate-leak-and-line-arlington",
+      "name": "Accurate Leak and Line (Arlington)",
+      "area": "E Lamar Blvd, north Arlington",
+      "street_address": "2000 E Lamar Blvd Ste 600, Arlington, TX 76006",
+      "website": "https://www.accurateleak.com/arlington/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38912",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Accurate Leak and Line is a leak detection and sewer line company with an Arlington office on East Lamar Boulevard that says it has worked since 2002. Its Arlington page lists sewer lines and sewer system replacement using minimally invasive repair methods, and names Arlington, Grand Prairie, Mansfield and Euless. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38912 as current under Corporate Enterprises Inc, doing business as Accurate Leak and Line when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "amp-arlington-mansfield-plumbing",
+      "name": "AMP | Arlington Mansfield Plumbing",
+      "area": "Cardinal Rd, Mansfield",
+      "street_address": "1280 Cardinal Rd, Mansfield, TX 76063",
+      "website": "https://amplumbingtx.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 47361",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>AMP, Arlington Mansfield Plumbing, is a family owned and operated plumbing company serving Arlington and Mansfield. Its website lists drain cleaning, sewer line repair and replacement and hydro jetting, and names Arlington, Pantego, Dalworthington Gardens and Kennedale. Its street address comes from its map listing because its website shows none. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 47361 as current under AMP, Arlington Mansfield Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dial-one-johnson-plumbing-grand-prairie",
+      "name": "Dial One Johnson Plumbing, Cooling & Heating",
+      "area": "W Main St, Grand Prairie",
+      "street_address": "209 W Main St #204A, Grand Prairie, TX 75050",
+      "website": "https://dial1plumbing.com/grand-prairie/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41416",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "24/7 emergency response (company site)",
+      "phone": "",
+      "summary": "<p>Dial One Johnson Plumbing, Cooling & Heating is a family owned plumbing company in Grand Prairie that its website says has served the area since 1965. It lists drain cleaning, sewer line repair and replacement and main sewer line video inspection, and names Arlington and Mansfield among the cities it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41416 as current under Dial One Johnson Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mansfield-plumbing-arlington",
+      "name": "Mansfield Plumbing, Electric, Heating & Air",
+      "area": "Turner Warnell Rd, south Arlington",
+      "street_address": "2701 Turner Warnell Rd, Arlington, TX 76001",
+      "website": "https://mansfieldtxplumbing.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 36261",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Available 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mansfield Plumbing, Electric, Heating & Air is a family owned home services company on Turner Warnell Road in south Arlington that its website says has served the area since 2002. Its plumbing side lists drain cleaning and jetting, hydrostatic tests and sewer leak locating, and it names Arlington and Mansfield. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 36261 as current under Mansfield Plumbing Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "baker-brothers-plumbing-arlington",
+      "name": "Baker Brothers Plumbing, Air & Electric (Arlington)",
+      "area": "E Commercial Blvd, south Arlington",
+      "street_address": "7315 E Commercial Blvd, Arlington, TX 76001",
+      "website": "https://bakerbrothersplumbing.com/arlington-tx/",
+      "services": [
+        "repair",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 36735",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Sun 7am-7pm (company site)",
+      "phone": "",
+      "summary": "<p>Baker Brothers Plumbing, Air & Electric is a North Texas home services company that its website says has served the area since 1945, with an Arlington office on East Commercial Boulevard. Its Arlington page lists drain cleaning, hydro jetting, sewer line repair, trenchless sewer line repair and sump pumps. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 36735 as current under Baker Brothers Plumbing, Air & Electric when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mother-plumbing-arlington",
+      "name": "Mother Modern Plumbing, Sewer & Drain",
+      "area": "Muirwood Trail, north Fort Worth",
+      "street_address": "8350 Muirwood Trail, Fort Worth, TX 76137",
+      "website": "https://www.callmother.com/locations/fort-worth",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43457",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Calls taken 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mother Modern Plumbing, Sewer & Drain is a plumbing company with its Fort Worth area office on Muirwood Trail that names Arlington among the communities it serves. It lists sewer line repair and replacement, HD sewer camera inspections, drain cleaning, hydro jetting and sewer cleanout installation. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43457 as current under Plum Pros LLC, doing business as Mother Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "schrader-plumbing-arlington",
+      "name": "Schrader Plumbing",
+      "area": "Davis Blvd, North Richland Hills",
+      "street_address": "5520 Davis Blvd, North Richland Hills, TX 76180",
+      "website": "https://schraderplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40209",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 7am-8pm, Sat 7am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Schrader Plumbing is a family owned and operated plumbing company based on Davis Boulevard in North Richland Hills that names Arlington among the places it serves. Its website lists sewer line repair and installation, sewer cleaning, drain cleaning and hydro jetting. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40209 as current under Schrader Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "leak-wranglers-plumbing-arlington",
+      "name": "Leak Wranglers Plumbing",
+      "area": "Davis Blvd, North Richland Hills",
+      "street_address": "8376 Davis Blvd #165, North Richland Hills, TX 76182",
+      "website": "https://leakwranglers.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 47283",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Sat 7am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Leak Wranglers Plumbing is a family owned plumbing company in North Richland Hills that its website says has served the area since 2024 and names Arlington in its service area. It lists clogged drain clearing, hydro jetting, sewer camera inspections, sewer line repair and replacement and cast iron drain replacement. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 47283 as current under Leak Wranglers Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "north-hills-plumbing-arlington",
+      "name": "North Hills Plumbing",
+      "area": "Rufe Snow Dr, North Richland Hills",
+      "street_address": "3819 Rufe Snow Dr Ste 105, North Richland Hills, TX 76180",
+      "website": "http://nhptexas.com/",
+      "services": [
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 15062",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>North Hills Plumbing is a family owned plumbing company on Rufe Snow Drive in North Richland Hills that its website says has served the Dallas and Fort Worth area since 1987. It lists sewer line clearing, sewer line inspection and sewer line relocation, and names Arlington among the cities it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 15062 as current under North Hills Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "molberg-plumbing-arlington",
+      "name": "Molberg Plumbing",
+      "area": "N Cherry Ln, west Fort Worth",
+      "street_address": "404 N Cherry Ln, Fort Worth, TX 76108",
+      "website": "https://www.molbergplumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42278",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Office Mon-Sat 8am-6pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Molberg Plumbing is a family owned plumbing company on North Cherry Lane in west Fort Worth, led by Jordan and Cory Molberg, that names Arlington in its service area. Its website lists drain cleaning, hydro jetting, sewer camera inspection, sewer line cleaning and repair, pipe lining and trenchless sewer repair. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42278 as current under Molberg Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "big-blade-plumbing-and-rooter-arlington",
+      "name": "Big Blade Plumbing & Rooter",
+      "area": "S Burleson Blvd, Burleson",
+      "street_address": "2113 S Burleson Blvd, Burleson, TX 76028",
+      "website": "http://bigbladeplumbingandrooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40045",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Big Blade Plumbing & Rooter is a plumbing and rooter company on South Burleson Boulevard in Burleson that its website says has operated since 2007 and names Arlington in its service area. It lists drain cleaning, hydro jetting, sewer line inspection, sewer line installation and sewer line repair. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40045 as current under Big Blade Plumbing & Rooter Service Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "matrix-plumbing-arlington",
+      "name": "Matrix Plumbing",
+      "area": "W Bedford Euless Rd, Hurst",
+      "street_address": "401 W Bedford Euless Rd Ste D, Hurst, TX 76053",
+      "website": "https://matrixplumbingdfw.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 39905",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Office Mon-Fri 8am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Matrix Plumbing is a locally owned, veteran owned plumbing company on West Bedford Euless Road in Hurst that names Arlington in its service area. Its website lists drain cleaning, drain repair and installation and sewer line repair and installation with sewer video inspection. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 39905 as current under B and L Cloud Services LLC, doing business as Matrix Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "nexdrain-plumbing-arlington",
+      "name": "NexDrain Plumbing",
+      "area": "Harwood Rd, Bedford",
+      "street_address": "313 Harwood Rd Ste 209, Bedford, TX 76021",
+      "website": "https://www.nexdrainplumbing.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 47512",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>NexDrain Plumbing is a plumbing and drain company in Bedford that names Arlington in its service area. It lists drain cleaning, sewer repair and replacement, plumbing camera inspection and emergency service for sewer backups. Its street address comes from its map listing because its website shows none. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 47512 as current under NexDrain Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bow-tie-plumbing-arlington",
+      "name": "Bow Tie Plumbing",
+      "area": "N Main St, Mansfield",
+      "street_address": "1285 N Main St Ste 306, Mansfield, TX 76063",
+      "website": "https://www.bowtieplumbing.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43917",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open every day, all day (company site)",
+      "phone": "",
+      "summary": "<p>Bow Tie Plumbing is a local, family owned plumbing company with offices in Mansfield, Burleson and Colleyville that names Arlington in its serving area. Its website lists drain cleaning, drain and sewer jetting, drain and sewer line repair and replacement and tunneling to reach pipes under a foundation. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43917 as current under Bowens Solutions Inc, doing business as Bow Tie Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "uncles-plumbing-arlington",
+      "name": "Uncle's Plumbing",
+      "area": "E Kennedale Pkwy, Kennedale",
+      "street_address": "1200 E Kennedale Pkwy Ste D, Kennedale, TX 76060",
+      "website": "https://www.unclesplumbing.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 46022",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Uncle's Plumbing is a locally owned plumbing company with its shop on East Kennedale Parkway in Kennedale, just west of Arlington. Its website lists drain cleaning, hydro jetting and sewer line repair, and names Arlington, Mansfield and Grand Prairie among the places it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 46022 as current under Uncle's Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "don-the-plumber-arlington-tx",
+      "name": "Don the Plumber",
+      "area": "W Harris Rd, south Arlington",
+      "street_address": "901 W Harris Rd Ste 165, Arlington, TX 76001",
+      "website": "https://dontheplumber.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43401",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "Mon-Fri 7am-6pm, Sat 9am-2pm (map listing)",
+      "phone": "",
+      "summary": "<p>Don the Plumber is a family owned and operated plumbing company in south Arlington whose owner, Don, has served the area for 20 years, its website says. It lists drain cleaning, gas and sewer lines and camera inspection, and its contact page names Arlington, Mansfield and Grand Prairie. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43401 as current under Don the Plumber LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-plumbing-arlington",
+      "name": "Mr. Rooter Plumbing of Fort Worth (Arlington)",
+      "area": "Pennsylvania Ave, near downtown Fort Worth",
+      "street_address": "1200 Pennsylvania Ave, Fort Worth, TX 76104",
+      "website": "https://www.mrrooterdfw.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40874",
+        "status": "active",
+        "checked": "2026-12-27"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Fort Worth is the Mr. Rooter franchise that also runs an Arlington office on North Fielder Road, its website says, and names Arlington among the towns it serves. It lists drain cleaning, hydro jetting, sewer repair, trenchless sewer repair and sewer camera inspections. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40874 as current under Kings Creek Inc, doing business as Mr Rooter Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-27",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
