@@ -1232,5 +1232,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/plano",
+    "state": "tx",
+    "slug": "plano",
+    "city": "Plano",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Plano. Several are based in Plano, and others are in Allen, McKinney, Richardson, Carrollton, The Colony, Rowlett, Irving or Dallas and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Many Plano homes sit on slab foundations, and older ones may still have cast iron under the house, so a break there can mean tunneling, which costs more than a yard line. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The City of Plano's <a href=\"https://www.plano.gov/2026-city-of-plano-convenience-guide\" rel=\"noopener\">2026 Convenience Guide</a> lists Public Works for a water main or sewer break at 972-769-4160 during business hours and 972-727-1623 after hours. The city pages we read don't say where the owner's sewer line ends and the city's part begins, so if a camera check shows the problem near the street, call Public Works before anyone digs.</p>",
+    "permit_office": "<p>Inside city limits, permits go through Plano Building Inspections. Its <a href=\"https://www.plano.gov/350/Building-Inspections-Permits\" rel=\"noopener\">permits page</a> lists the permit applications, a Permit Status tool (eTRAKiT) and contractor registration, and says to call Building Inspections at 972-941-7140 with questions. Allen, Richardson, Frisco and the other nearby towns have their own permit offices. Ask your plumber to pull the permit, and check the license on the state's <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> first.</p>",
+    "faq": [
+      {
+        "q": "Who do I call about a sewer break in Plano?",
+        "a": "Plano lists Public Works at 972-769-4160 during business hours and 972-727-1623 after hours for a water main or sewer break (<a href=\"https://www.plano.gov/2026-city-of-plano-convenience-guide\" rel=\"noopener\">City of Plano</a>)."
+      },
+      {
+        "q": "Who owns the sewer line at a Plano home?",
+        "a": "The city pages we read don't spell it out. Call Plano Public Works at 972-769-4160 before digging near the street (<a href=\"https://www.plano.gov/2026-city-of-plano-convenience-guide\" rel=\"noopener\">City of Plano</a>)."
+      },
+      {
+        "q": "Do these companies all have offices in Plano?",
+        "a": "No. Several do, and others are in nearby cities such as Allen, McKinney, Richardson and Rowlett. Each one names Plano in its own service area."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "Who issues plumbing permits in Plano?",
+        "a": "Plano Building Inspections; its number is 972-941-7140 (<a href=\"https://www.plano.gov/350/Building-Inspections-Permits\" rel=\"noopener\">City of Plano</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 43 (2026-12-27): 20 listings; all on the TSBPE RMP list (CSV read 2026-12-27 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. Nine were first checked for Dallas (2026-12-24) and rechecked 2026-12-27; each names Plano on its site. Sewell and ENCO use map-only addresses. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

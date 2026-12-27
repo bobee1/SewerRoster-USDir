@@ -190,3 +190,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 180 | 2026-12-27 | 42 | Owner picked Arlington TX | Closed | |
 | 181 | 2026-12-27 | 42 | Arlington: 20 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 8 new and 12 rechecked from Fort Worth | Done | |
 | 182 | 2026-12-27 | 42 | Arlington page live with 20 companies; 28 cities, 605 pages, 0 issues | Done | |
+| 183 | 2026-12-27 | 43 | Owner picked Plano TX | Closed | |
+| 184 | 2026-12-27 | 43 | Plano: 20 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 11 new and 9 rechecked from Dallas | Done | Evolution and At-Ease sites redirect to unrelated domains |
+| 185 | 2026-12-27 | 43 | Plano page live with 20 companies; 29 cities, 626 pages, 0 issues | Done | |
