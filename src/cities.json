@@ -1224,7 +1224,7 @@
       }
     ],
     "nearby": [],
-    "notes": "Step 42 (2026-12-27): 20 listings; all on the TSBPE RMP list (CSV read 2026-12-27 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. 14 companies were first checked for Fort Worth on 2026-12-26 and rechecked 2026-12-27. AMP, NexDrain and Don the Plumber use map-only addresses; Uncle's uses its site address. See STATUS.md.",
+    "notes": "Step 42 (2026-12-27): 20 listings; all on the TSBPE RMP list (CSV read 2026-12-27 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. 12 companies were first checked for Fort Worth on 2026-12-26 and rechecked 2026-12-27; Benjamin Franklin and Accurate list their Arlington offices. AMP, NexDrain and Don the Plumber use map-only addresses; Uncle's uses its site address. See STATUS.md.",
     "cost_bar": {
       "low": 1388,
       "high": 5323,
