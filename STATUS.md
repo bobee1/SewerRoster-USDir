@@ -4,7 +4,7 @@ Sewer-line-only directory of checked local companies. Brand **SewerRoster**, dom
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2026-12-26 (Step 39 — Fort Worth live with 20; 26 cities live)
+Last updated: 2026-12-27 (Step 40 — El Paso checked: only 7 pass, not built; 26 cities live)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,12 @@ Last updated: 2026-12-26 (Step 39 — Fort Worth live with 20; 26 cities live)
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Step 40: El Paso TX check (2026-12-27) — not built
+- **Owner's pick:** El Paso. TSBPE RMP list read as CSV in the owner's Chrome on 2026-12-27 (111 current RMPs in El Paso County towns).
+- **Pass (7):** Plumbers Drain Cleaning Inc (39339; map-only 13441 Ayla Rd), Reliable Plumbing (38685, RP of EPT Inc DBA Reliable Plumbing; map-only 5423 Dailey Ave; site shows only the TSBPE office address), El Paso Trenchless Solutions (43517; 11200 Montwood Dr), AME Plumbing & Drains (45154; 13011 Aberdare Dr), Richy Rooter (42702; map-only 13141 Mystic Path), Roto-Rooter El Paso (41196, D&K Plumbing Inc DBA Roto-Rooter; 6500 Boeing Dr Ste L260; same license also runs the Horizon City and Canutillo branches), Jeff's Westside Plumbing (18296; 4040 Doniphan Dr).
+- **Left out:** Sun City Plumbers (site shows 17435, its RMP is 37193), New Age Plumbing (site shows M-3847, its RMP is 38858), U.T. Trenchless (license held by U.T. Company LLC; U.T. Company's own site shows no number), Gibby's (no street address), J P Company (no sewer service listed), Liberty, Mr. Rooter El Paso, Choice, Honey Dew Done, El Paso Capitol, Horizon Plumbing, Union, Professional, Plumbing Experts, City Wide Morales, El Paso Rooter, Ace, Pronto, Plumbing Guys, Innovative Trades, Mechanical Technologies, CRUD (no license number on site). Rocky's Plumbing El Paso's site shows a California license and Bay Area service.
+- **Status:** no page built; waiting on the owner's choice. Notes kept in task notes.
 
 ## Done — Step 39: Fort Worth TX (2026-12-26)
 - **Owner's pick:** Fort Worth. **Live with 20** in `data/tx/fort-worth.json`; city copy in `src/cities.json` (Fort Worth Water sewer FAQ: lateral privately owned and maintained, city owns mains in rights of way and easements, 24-hour line 817-392-4477; Development Services permits through Accela Citizen Access, 817-392-2222; Angi national cost range).
@@ -374,6 +380,6 @@ Step-by-step list: `docs/LAUNCH_SETUP.md`.
 - Confirm call buyers for each launch city before its tracked number goes live.
 
 ## Next step (proposed)
-**Step 40 — next city:** the owner's pick, for example El Paso or Arlington TX (Texas board list in the owner's Chrome), or another NC or CA city. Salt Lake City stays on hold. **Top up later:** Bakersfield (16 of 20; recheck nearby Kern County towns and new Bakersfield companies).
+**Step 41 — next city:** the owner's pick, for example Arlington TX (several checked Fort Worth companies serve it), or El Paso later if more companies show license numbers (Texas board list in the owner's Chrome), or another NC or CA city. Salt Lake City stays on hold. **Top up later:** Bakersfield (16 of 20; recheck nearby Kern County towns and new Bakersfield companies).
 **Owner's launch steps still open:** buy sewerroster.com/.us, Resend keys for the forms, custom domain in Cloudflare (`docs/LAUNCH_SETUP.md`).
 Rechecks due (90 days): Indianapolis by 2027-03-22; Denver, Phoenix, Las Vegas, Chicago, Atlanta and Houston by 2027-03-23; San Diego licenses from 2027-01-10 (oldest CSLB record read 2026-10-12), listings by 2027-03-24; Dallas, Seattle, Portland, Sacramento and Los Angeles by 2027-03-24 (all Sacramento and Los Angeles CSLB records read 2026-12-24); San Antonio, Charlotte, San Jose, Raleigh, Durham, Greensboro, Winston-Salem and Wilmington by 2027-03-25; Fresno by 2027-03-25 (all CSLB records read 2026-12-25); Bakersfield by 2027-03-25; Fayetteville, Austin and Fort Worth by 2027-03-26 (all San Jose CSLB and Raleigh, Durham, Greensboro, Winston-Salem and Wilmington NC board records read 2026-12-25); in early January 2027, the licenses that run to 12/31/2026: Winn's Plumbing (Charlotte), Benjamin Franklin Plumbing of Raleigh, Unlimited Plumbing, Poseidon Plumbing (Raleigh and Durham), Harmon Plumbing, Drain Express and Drains Emporium (Durham), Mr. Rooter East Greensboro (Greensboro), Benjamin Franklin Plumbing of Wilmington, Great Day Plumbing and Air, Little City Plumbing, Milam Plumbing and Seaside Plumbing (Wilmington); Heavenly Throne Plumbing, Blanton's Air, Plumbing & Electric, Hedgpeth Plumbing and Pipe Boss Plumbing (Fayetteville); Hometown Plumbing Sewer & Drain (Bakersfield, CSLB).
