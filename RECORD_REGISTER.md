@@ -193,3 +193,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 183 | 2026-12-27 | 43 | Owner picked Plano TX | Closed | |
 | 184 | 2026-12-27 | 43 | Plano: 20 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 11 new and 9 rechecked from Dallas | Done | Evolution and At-Ease sites redirect to unrelated domains |
 | 185 | 2026-12-27 | 43 | Plano page live with 20 companies; 29 cities, 626 pages, 0 issues | Done | |
+| 186 | 2026-12-27 | 44 | Owner picked Irving TX | Closed | |
+| 187 | 2026-12-27 | 44 | Irving: 20 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 4 new and 16 rechecked from Dallas, Arlington and Plano | Done | Tribeca Plumbing's site carries unrelated gambling text; left out |
+| 188 | 2026-12-27 | 44 | Irving page live with 20 companies; 30 cities, 647 pages, 0 issues | Done | |

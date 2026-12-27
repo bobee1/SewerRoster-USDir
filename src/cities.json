@@ -1276,5 +1276,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/irving",
+    "state": "tx",
+    "slug": "irving",
+    "city": "Irving",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Irving. Five have offices in Irving, and the rest are in Carrollton, Farmers Branch, Grand Prairie, Arlington, Bedford, Dallas and other nearby cities and drive in. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Many Irving homes sit on slab foundations, so a break under the house can mean tunneling, which costs more than a yard line. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Irving's <a href=\"https://irvingtx.gov/wastewater-collection\" rel=\"noopener\">Wastewater Collection page</a> says the city looks after just over 670 miles of sewer mains and eleven lift stations, and its <a href=\"https://irvingtx.gov/water-and-wastewater-repairs\" rel=\"noopener\">Water and Wastewater Repairs Division</a> treats wastewater backups as emergencies. The city pages we read don't say where the owner's sewer line ends and the city's part begins, so if a camera check shows the problem near the street, call City Hall at 972-721-2600 or use the city's online report form before anyone digs.</p>",
+    "permit_office": "<p>Inside city limits, plumbing permits are applied for online through the city's My Government Online (MGO) permit portal, its <a href=\"https://irvingtx.gov/separate-permits\" rel=\"noopener\">separate permits page</a> says, and a sewer line on private property can need its own permit. Coppell, Grand Prairie, Farmers Branch and the other nearby cities have their own permit offices. Ask your plumber to pull the permit, and check the license on the state's <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> first.</p>",
+    "faq": [
+      {
+        "q": "Who do I call about a sewer backup in Irving?",
+        "a": "Irving's Water and Wastewater Repairs Division handles wastewater backups as emergencies; the city lists City Hall at 972-721-2600 and an online report form (<a href=\"https://irvingtx.gov/water-and-wastewater-repairs\" rel=\"noopener\">City of Irving</a>)."
+      },
+      {
+        "q": "Who owns the sewer line at an Irving home?",
+        "a": "The city pages we read don't spell it out. Call City Hall at 972-721-2600 before digging near the street (<a href=\"https://irvingtx.gov/wastewater-collection\" rel=\"noopener\">City of Irving</a>)."
+      },
+      {
+        "q": "Do these companies all have offices in Irving?",
+        "a": "No. Five do, and the others are in nearby cities such as Carrollton, Grand Prairie and Arlington. Each one names Irving on its own website or has its office in Irving."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "How are plumbing permits issued in Irving?",
+        "a": "Online, through the city's MGO permit portal (<a href=\"https://irvingtx.gov/separate-permits\" rel=\"noopener\">City of Irving</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 44 (2026-12-27): 20 listings; all on the TSBPE RMP list (CSV read 2026-12-27 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. Four are new; sixteen were first checked for Dallas, Arlington or Plano and rechecked 2026-12-27, and each names Irving on its site or has its office there. AAA Auger and NexDrain use map-only addresses. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
