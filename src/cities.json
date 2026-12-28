@@ -1452,5 +1452,50 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/corpus-christi",
+    "state": "tx",
+    "slug": "corpus-christi",
+    "city": "Corpus Christi",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "min_listings": 10,
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Corpus Christi. Eight have offices in Corpus Christi, and two are in Sinton and Aransas Pass. Many local plumbers here show no license number online, so this list is shorter than most; we add companies as they pass. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Many Corpus Christi homes sit on slab foundations, so a break under the house can mean tunneling, which costs more than a yard line. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Corpus Christi Water's <a href=\"https://www.corpuschristitx.gov/department-directory/corpus-christi-water/wastewater/\" rel=\"noopener\">Wastewater page</a> says its wastewater crews are available 24/7, including weekends and holidays, and asks residents to keep fats, oils and grease out of drains because they build up and restrict flow. The city pages we read don't say where the owner's sewer line ends and the city's part begins, so call the city's 3-1-1 line before anyone digs near the street.</p>",
+    "permit_office": "<p>The city's <a href=\"https://www.corpuschristitx.gov/media/5d1d0enr/homeowners-guide-to-permitting.pdf\" rel=\"noopener\">homeowner guide to permitting</a> says connecting to sewer lines and installing or replacing a drain need a plumbing permit, which you can get through a Texas licensed contractor or, for your own homestead, as a homeowner permit. Plumbing permits usually need rough-in, top-out and final inspections. To check whether a contractor is registered with the city, call 361-826-3240.</p>",
+    "faq": [
+      {
+        "q": "Who handles sewer problems in Corpus Christi?",
+        "a": "Corpus Christi Water's wastewater crews are available 24/7, including weekends and holidays (<a href=\"https://www.corpuschristitx.gov/department-directory/corpus-christi-water/wastewater/\" rel=\"noopener\">City of Corpus Christi</a>); call 3-1-1 to reach the city."
+      },
+      {
+        "q": "Do I need a permit for sewer work in Corpus Christi?",
+        "a": "Connecting to sewer lines and installing or replacing a drain need a plumbing permit, pulled by a Texas licensed contractor or a homeowner on their own homestead (<a href=\"https://www.corpuschristitx.gov/media/5d1d0enr/homeowners-guide-to-permitting.pdf\" rel=\"noopener\">City of Corpus Christi</a>)."
+      },
+      {
+        "q": "Why are there only 10 companies on this page?",
+        "a": "Many Corpus Christi plumbers show no license number on a website, and we only list companies whose number we can match to a current state license. We add more as they pass."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "How do I check a contractor's city registration?",
+        "a": "Call 361-826-3240, the number the city gives for checking contractor registration (<a href=\"https://www.corpuschristitx.gov/media/5d1d0enr/homeowners-guide-to-permitting.pdf\" rel=\"noopener\">City of Corpus Christi</a>)."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 48 (2026-12-28): live with 10 by the owner's choice (min_listings 10); all on the TSBPE RMP list (CSV read 2026-12-28 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. Day & Night and Smart Plumbing use map-only addresses. On the top-up list. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

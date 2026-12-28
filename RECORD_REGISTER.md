@@ -206,3 +206,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 196 | 2026-12-27 | 47 | Owner's Chrome was unreachable at 16:44Z; owner reopened it at 17:16Z | Closed | |
 | 197 | 2026-12-27 | 47 | McKinney: 22 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-27), 5 new and 17 rechecked from earlier cities | Done | |
 | 198 | 2026-12-27 | 47 | McKinney page live with 22 companies; 33 cities, 713 pages, 0 issues | Done | |
+| 199 | 2026-12-28 | 48 | Owner picked Corpus Christi TX | Closed | |
+| 200 | 2026-12-28 | 48 | Corpus Christi: only 10 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-28) | Done | Roto-Rooter's license is under Star Republic Plumbing LLC; left out |
+| 201 | 2026-12-28 | 48 | Owner chose to go live with 10 (min_listings 10); Corpus Christi added to the top-up list | Closed | |
+| 202 | 2026-12-28 | 48 | Corpus Christi page live with 10 companies; 34 cities, 724 pages, 0 issues | Done | |

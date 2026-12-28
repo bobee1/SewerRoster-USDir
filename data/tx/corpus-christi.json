@@ -1,0 +1,297 @@
+{
+  "city_key": "tx/corpus-christi",
+  "listings": [
+    {
+      "slug": "graf-plumbing-corpus-christi",
+      "name": "Graf Plumbing Inc.",
+      "area": "La Costa Dr, south Corpus Christi",
+      "street_address": "5961 La Costa Dr, Corpus Christi, TX 78414",
+      "website": "http://www.grafplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 12707",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Graf Plumbing Inc. is a veteran owned plumbing company on La Costa Drive in Corpus Christi that its website says has worked in the city for over thirty years, with master plumber Dan Graf. It lists sewer and drain service, video pipe inspection, hydro jetting and grease trap work for Corpus Christi and the surrounding area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 12707 as current under Graf Plumbing Inc. when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "day-and-night-plumbing-corpus-christi",
+      "name": "Day & Night Plumbing",
+      "area": "S Padre Island Dr, Flour Bluff",
+      "street_address": "10514 S Padre Island Dr Ste 17, Corpus Christi, TX 78418",
+      "website": "http://www.daynightplumbingllc.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41775",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "24/7 emergency response (company site)",
+      "phone": "",
+      "summary": "<p>Day & Night Plumbing is a plumbing company in the Flour Bluff area of Corpus Christi. Its website lists drain and sewer servicing and drain and sewer hydro cleaning with video inspection, offers emergency response around the clock, and names Corpus Christi, Calallen, Portland, North Padre Island and Port Aransas. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41775 as current under Day & Night Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "royal-plumbing-corpus-christi",
+      "name": "Royal Plumbing",
+      "area": "Westway Dr, northwest Corpus Christi",
+      "street_address": "4709 Westway Dr, Corpus Christi, TX 78408",
+      "website": "https://justcallroyal.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 15795",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Royal Plumbing is a residential plumbing company on Westway Drive in Corpus Christi. Its website lists drain cleaning and sewer line work, and names Corpus Christi, Portland, Rockport, Gregory, Alice, Sinton and Taft among the places it serves across the Coastal Bend. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 15795 as current under Teorin Inc, doing business as Royal Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "abc-home-and-commercial-plumbing-corpus-christi",
+      "name": "ABC Home & Commercial Services (Corpus Christi)",
+      "area": "Mc Bride Ln, Corpus Christi",
+      "street_address": "1022 Mc Bride Ln, Corpus Christi, TX 78407",
+      "website": "https://www.abchomeandcommercial.com/corpus-christi/plumbing",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 32147",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 7am-6pm, Sat 8am-5pm, 24/7 emergency repair (company site)",
+      "phone": "",
+      "summary": "<p>ABC Home & Commercial Services is a Texas home services company with a Corpus Christi plumbing department on Mc Bride Lane. Its Corpus Christi plumbing page lists drain cleaning for slow or clogged drains, hydro jetting and drain remediation that clears buildup in sewer lines, and emergency repair and leak detection around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 32147 as current under ABC Home & Commercial Services when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "aim-plumbing-services-corpus-christi",
+      "name": "Aim Plumbing Services",
+      "area": "E Sinton St, Sinton",
+      "street_address": "523 E Sinton St, Sinton, TX 78387",
+      "website": "https://aimplumbingservices.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43293",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Aim Plumbing Services is a plumbing company on East Sinton Street in Sinton, north of Corpus Christi, whose website is titled for plumbers in Corpus Christi and says it serves Nueces County. It lists sewer line repair, sewer line replacement, drain cleaning and septic tank installation, and names Portland, Robstown and Ingleside. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43293 as current under Aim Plumbing Services LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mathews-ccac-plumbing-corpus-christi",
+      "name": "Mathews CCAC Heating, Cooling, Plumbing & Electrical",
+      "area": "S Padre Island Dr, Corpus Christi",
+      "street_address": "4502 S Padre Island Dr, Corpus Christi, TX 78411",
+      "website": "https://www.ccacac.com/locations/corpus-christi-tx/",
+      "services": [
+        "repair",
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42263",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mathews CCAC Heating, Cooling, Plumbing & Electrical is a home services company with a Corpus Christi office on South Padre Island Drive. Its Corpus Christi page lists drain cleaning, sewer cleaning, sewer line and trenchless work and slab leak repair, and says emergencies are handled around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42263 as current under Mathews CCAC Heating & Cooling when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "custom-filtration-and-plumbing-corpus-christi",
+      "name": "Custom Filtration & Plumbing",
+      "area": "Leopard St, Calallen",
+      "street_address": "9233 Leopard St, Corpus Christi, TX 78409",
+      "website": "https://www.customfiltrationandplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 19286",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Same-day service available (company site)",
+      "phone": "",
+      "summary": "<p>Custom Filtration & Plumbing is a veteran owned, family run plumbing and water treatment company on Leopard Street in Corpus Christi that its website says has been rooted there since 1996. It lists sewer line replacement and repair, drain cleaning, repair and installation, hydro jetting and pipe cleaning, and names Calallen, Robstown, Portland and Port Aransas. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 19286 as current under Custom Filtration Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dwain-mccain-plumbing-corpus-christi",
+      "name": "Dwain McCain Plumbing, Inc.",
+      "area": "Leopard St, Calallen",
+      "street_address": "9725 Leopard St, Corpus Christi, TX 78410",
+      "website": "https://www.dwainmccainplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 14340",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Dwain McCain Plumbing, Inc. is a plumbing company on Leopard Street in Corpus Christi that its website says brings over 35 years of experience. It lists sewer line repair and replacement, sewer system backups, drain cleaning, clogged drains and hydro jetting, and names Corpus Christi, Rockport, Portland, Kingsville and Alice. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 14340 as current under Dwain McCain Plumbing, Inc. when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tietze-plumbing-corpus-christi",
+      "name": "Tietze Plumbing, Heating & Air (Aransas Pass)",
+      "area": "S Arch St, Aransas Pass",
+      "street_address": "561 S Arch St, Aransas Pass, TX 78336",
+      "website": "https://tietzeplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42545",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Tietze Plumbing, Heating & Air is a family owned plumbing and air company with offices in Boerne, San Antonio and on South Arch Street in Aransas Pass. Its website lists drain cleaning, sewer camera inspections, sewer line repair and replacement, sewer tunneling and under-slab repair, and names Corpus Christi in its Coastal Bend service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42545 as current under Tietze Plumbing, Heating and Air when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "smart-plumbing-corpus-christi",
+      "name": "Smart Plumbing, Inc.",
+      "area": "Nela Rd, south Corpus Christi",
+      "street_address": "7042 Nela Rd, Corpus Christi, TX 78414",
+      "website": "http://www.smartplumbinginc.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 11292",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Smart Plumbing, Inc. is a full service residential and commercial plumbing company in Corpus Christi whose website names Reed Glendenning as its master plumber. It lists drain cleaning and hydro jetting, sewer line inspection, troubleshooting and pipe repair or replacement for the Corpus Christi area. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 11292 as current under Smart Plumbing Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
