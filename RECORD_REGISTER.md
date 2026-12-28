@@ -210,3 +210,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 200 | 2026-12-28 | 48 | Corpus Christi: only 10 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-28) | Done | Roto-Rooter's license is under Star Republic Plumbing LLC; left out |
 | 201 | 2026-12-28 | 48 | Owner chose to go live with 10 (min_listings 10); Corpus Christi added to the top-up list | Closed | |
 | 202 | 2026-12-28 | 48 | Corpus Christi page live with 10 companies; 34 cities, 724 pages, 0 issues | Done | |
+| 203 | 2026-12-28 | 49 | Owner picked Denton TX | Closed | |
+| 204 | 2026-12-28 | 49 | Denton: 20 companies passed site, map and TSBPE RMP checks (CSV read in the owner's Chrome 2026-12-28); 13 new, 7 rechecked from earlier DFW cities | Done | Strittmatter's license is under Frymire Home Services; left out |
+| 205 | 2026-12-28 | 49 | Denton page live with 20 companies; 35 cities, 745 pages, 0 issues | Done | Recheck by 2027-03-28 |

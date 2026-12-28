@@ -1497,5 +1497,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/denton",
+    "state": "tx",
+    "slug": "denton",
+    "city": "Denton",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Denton. Seven have offices in Denton, and the rest are in nearby towns such as Justin, Little Elm, Flower Mound, Lake Dallas and Pilot Point. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway or the slab, and whether trenchless work fits. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The City of Denton's <a href=\"https://www.cityofdenton.com/FAQ.aspx?QID=344\" rel=\"noopener\">sewer line FAQ</a> says each home's toilets and drains connect to a sewer service line, or lateral, that joins the city's sewer main, and that everything from the house to the main is the homeowner's job. For a backup or sewer smell inside the home, the city says to call a plumber first. If the plumber finds the blockage is past the lateral, or the main itself backs up or overflows, call Utilities Dispatch at 940-349-7000.</p>",
+    "permit_office": "<p>Denton's <a href=\"https://lfpubweb.cityofdenton.com/publicweblink/4/edoc/42714/Contractor%20Registration%20Application.pdf\" rel=\"noopener\">contractor registration form</a> lists plumbers among the contractors that register with the city, for a $66 fee, and asks for a current Texas plumbing license and insurance, verified with the state board. Questions about contractor registration go to 940-349-8360. The city's <a href=\"https://www.cityofdenton.com/FAQ.aspx?QID=352\" rel=\"noopener\">utilities FAQ</a> sends people to Development Services at 940-349-8600 to find out which permits a water or wastewater hookup needs, so ask your plumber whether your sewer job needs a city permit.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line in Denton?",
+        "a": "The homeowner is responsible for everything from the house to the city's sewer main (<a href=\"https://www.cityofdenton.com/FAQ.aspx?QID=344\" rel=\"noopener\">City of Denton</a>). The city handles the main itself."
+      },
+      {
+        "q": "Who do I call for a sewer backup in Denton?",
+        "a": "For a backup or sewer smell in the home, call a plumber first. If the blockage is past your lateral, or the main backs up, call Utilities Dispatch at 940-349-7000 (<a href=\"https://www.cityofdenton.com/FAQ.aspx?QID=344\" rel=\"noopener\">City of Denton</a>)."
+      },
+      {
+        "q": "Do plumbers have to register with the City of Denton?",
+        "a": "Yes. The city's contractor registration form lists plumbers, with a $66 fee and a current Texas plumbing license verified with the state board (<a href=\"https://lfpubweb.cityofdenton.com/publicweblink/4/edoc/42714/Contractor%20Registration%20Application.pdf\" rel=\"noopener\">City of Denton</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      },
+      {
+        "q": "How much does sewer line replacement cost in Denton?",
+        "a": "Angi's national guide gives an average of about $3,319 and a usual range of $1,388 to $5,323 (<a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">Angi</a>). Get written quotes that say what is included."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 49 (2026-12-28): 20 companies, all on the TSBPE RMP list (CSV read 2026-12-28 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. D R Plumbing, Tortuga and Beck's use map-only addresses. 7 reused from Frisco, Arlington, Irving and Fort Worth with Denton named on their sites. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

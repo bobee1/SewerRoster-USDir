@@ -1,0 +1,604 @@
+{
+  "city_key": "tx/denton",
+  "listings": [
+    {
+      "slug": "bluefrog-plumbing-drain-north-dallas-denton",
+      "name": "bluefrog Plumbing and Drain of North Dallas",
+      "area": "Montecito Dr, south Denton",
+      "street_address": "8229 Montecito Dr, Denton, TX 76210",
+      "website": "https://www.bluefrogplumbingnorthdallas.com/",
+      "services": [
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 39066",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (map listing)",
+      "phone": "",
+      "summary": "<p>bluefrog Plumbing and Drain of North Dallas is a plumbing and drain company on Montecito Drive in Denton. Its website lists hydro jetting, sewer camera inspection, sewer line replacement and trenchless sewer repair, and says it takes calls around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 39066 as current under bluefrog of North Dallas when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "haltex-plumbing-denton",
+      "name": "Haltex Plumbing",
+      "area": "Colorado Blvd, east Denton",
+      "street_address": "2301 Colorado Blvd, Denton, TX 76205",
+      "website": "https://www.haltexplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45127",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Haltex Plumbing is a family owned plumbing company on Colorado Boulevard in Denton that its website says has served Denton County since 2021. It lists drain cleaning, trenchless sewer repair and replacement, sewer video inspection and hydro jetting. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45127 as current under Haltex Plumbing, LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-denton",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Denton)",
+      "area": "W Oak St, downtown Denton",
+      "street_address": "100 W Oak St Ste G106, Denton, TX 76201",
+      "website": "https://www.rotorooter.com/dentontx/",
+      "services": [
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43414",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup is the Denton branch of the national drain and plumbing company, with an office on West Oak Street near the downtown square. Its Denton page lists main sewer line cleaning, sewer camera inspection, hydro jetting and trenchless pipe lining, with service around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43414 as current under Roto-Rooter Services Company when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "brown-and-sons-plumbing-denton",
+      "name": "Brown and Son's Plumbing",
+      "area": "W Parkway St, Denton",
+      "street_address": "414 W Parkway St 1st Floor, Denton, TX 76201",
+      "website": "https://www.brownandsonsplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 37976",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Brown and Son's Plumbing is a family owned and veteran owned plumbing company on West Parkway Street in Denton. Its website lists drain cleaning, sewer line repair and sewer line location with camera inspection, and says it answers calls around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 37976 as current under Brown and Sons Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "knee-deep-plumbing-denton",
+      "name": "Knee Deep Plumbing",
+      "area": "Fort Worth Dr, Denton",
+      "street_address": "733 Fort Worth Dr Ste 103, Denton, TX 76201",
+      "website": "https://kneedeepplumbingtx.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 46069",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Same-day service available (company site)",
+      "phone": "",
+      "summary": "<p>Knee Deep Plumbing is a plumbing company on Fort Worth Drive in Denton whose website names James Michael Richie as its master plumber. It lists drain cleaning and sewer line services, offers same day service, and names Denton, Collin, Dallas, Tarrant, Cooke, Wise and Grayson counties. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 46069 as current under Knee Deep Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drip-plumbing-denton",
+      "name": "DRIP Plumbing",
+      "area": "Dallas Dr, Denton",
+      "street_address": "310 Dallas Dr, Denton, TX 76205",
+      "website": "https://dripplumbingntx.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44755",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 7am-5pm, Sat 8am-5pm, Sun 8am-12pm (company site)",
+      "phone": "",
+      "summary": "<p>DRIP Plumbing is a plumbing company on Dallas Drive in Denton. Its website lists sewer line services, emergency sewer line services and drain cleaning, and names Denton, Corinth, Lake Dallas, Argyle, Krum, Sanger, Aubrey and Pilot Point among the towns it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44755 as current under DRIP Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mother-plumbing-denton",
+      "name": "Mother Modern Plumbing, Sewer & Drain (Denton)",
+      "area": "N Interstate 35, north Denton",
+      "street_address": "4401 N Interstate 35 Unit 111, Denton, TX 76207",
+      "website": "https://www.callmother.com/locations/denton",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43457",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "24/7 phone and online booking (company site)",
+      "phone": "",
+      "summary": "<p>Mother Modern Plumbing, Sewer & Drain is a plumbing company with a Denton office on North Interstate 35 whose Denton page names Steven Smith as its master plumber. It lists drain cleaning with a camera inspection, sewer line repair and replacement, trenchless pipe lining, hydro jetting and sewer cleanout installation. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43457 as current under Plum Pros LLC, doing business as Mother Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jp-plumbing-services-justin",
+      "name": "JP Plumbing Services LLC",
+      "area": "Angus Dr, Justin",
+      "street_address": "8516 Angus Dr, Justin, TX 76247",
+      "website": "https://www.jpplumbingdfw.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 46702",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Sat open 24 hours, Sun 7am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>JP Plumbing Services LLC is a plumbing company on Angus Drive in Justin, southwest of Denton, whose website names Javier Garcia as its master plumber. It lists drain cleaning, hydro jetting, sewer camera inspection, trenchless sewer repair and sewer pipe repair and replacement, and says it can help Denton homes the same day. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 46702 as current under JP Plumbing Services LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "wise-choice-plumbing-and-rooter-little-elm",
+      "name": "Wise Choice Plumbing & Rooter",
+      "area": "Old State Hwy 24, Little Elm",
+      "street_address": "1767 Old State Hwy 24 Ste 210, Little Elm, TX 75068",
+      "website": "https://wisechoiceplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 46550",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Wise Choice Plumbing & Rooter is a plumbing company on Old State Highway 24 in Little Elm, east of Denton, whose website names Matthew Wise as its master plumber. It lists drain cleaning, hydro jetting, camera inspections and sewer line repair and replacement, and names Denton among its service areas. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 46550 as current under J&D Home Improvements LLC, doing business as Wise Choice Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "d-r-plumbing-flower-mound",
+      "name": "D R Plumbing",
+      "area": "Firewheel Dr, Flower Mound",
+      "street_address": "3535 Firewheel Dr, Flower Mound, TX 75028",
+      "website": "http://www.dr-plumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 41269",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 7am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>D R Plumbing is a plumbing company in Flower Mound, south of Denton, whose website names Joshua Miller as its master plumber. It lists sewer services, drain cleaning and stoppages and septic tank services, and names Denton, Flower Mound, Lewisville, Highland Village and Argyle. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 41269 as current under DR Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tortuga-plumbing-pilot-point",
+      "name": "Tortuga Plumbing LLC",
+      "area": "N Sierra Trail, Pilot Point",
+      "street_address": "424 N Sierra Trail, Pilot Point, TX 76258",
+      "website": "https://tortugaplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44814",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 7am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Tortuga Plumbing LLC is a family run plumbing company in Pilot Point, northeast of Denton, whose website names Justin Cook as its master plumber. It lists sewer repair and replacement, drain cleaning and hydro jetting, and names Denton among its service areas. Its website shows only a mailing box, so its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44814 as current under Tortuga Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "becks-plumbing-justin",
+      "name": "Beck's Plumbing",
+      "area": "FM 156, Justin",
+      "street_address": "16430 FM 156, Justin, TX 76247",
+      "website": "http://www.becksplumbingrepairs.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 15832",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Beck's Plumbing is a plumbing company in Justin, southwest of Denton, whose website names Randy Beck as its master plumber. It lists sewer repairs and replacements, sewer cleaning, drain cleaning and inspections, and names Denton, Rhome, Justin and Ponder. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 15832 as current under Beck's Plumbing Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "scout-plumbing-lake-dallas",
+      "name": "Scout Plumbing (Lake Dallas)",
+      "area": "Adolphus Ave, Lake Dallas",
+      "street_address": "108 Adolphus Ave, Lake Dallas, TX 75065",
+      "website": "https://scoutplumbing.com/locations/lake-dallas-tx/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38442",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 7am-7pm (company site)",
+      "phone": "",
+      "summary": "<p>Scout Plumbing is a veteran owned plumbing company with an office on Adolphus Avenue in Lake Dallas, southeast of Denton. Its Lake Dallas page lists drain cleaning, sewer line repair and sewer camera inspection, and names Denton among the towns it serves from that office. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38442 as current under Scout Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jennings-plumbing-services-denton",
+      "name": "Jennings Plumbing Services",
+      "area": "W Dickson Ln, Little Elm",
+      "street_address": "114 W Dickson Ln Ste 500C, Little Elm, TX 75068",
+      "website": "https://www.jpstx.pro/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 20326",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Jennings Plumbing Services is a plumbing company on West Dickson Lane in Little Elm, west of Frisco, that its website says was founded in 2003. It lists sewer line inspection and repair, drain cleaning and hydro jetting, and names Frisco, Little Elm, The Colony, McKinney and Prosper among the cities it serves. Its website also names Denton. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 20326 as current under Jennings Services Inc, doing business as Jennings Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "live-oak-plumbing-company-denton",
+      "name": "Live Oak Plumbing Company",
+      "area": "Spinks Rd, Flower Mound",
+      "street_address": "2201 Spinks Rd Suite 312, Flower Mound, TX 75022",
+      "website": "http://liveoakplumbingcompany.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43701",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 7am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Live Oak Plumbing Company is a plumbing company in Flower Mound, west of Frisco, whose website names Don W. Deschenes III as its master plumber. It lists drain cleaning, sewer repair and trenchless sewer repair, and names Frisco and McKinney among the cities it serves. Its website also names Denton. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43701 as current under Live Oak Plumbing Company, Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "trident-plumbing-denton",
+      "name": "Trident Plumbing",
+      "area": "King Rd, west Frisco",
+      "street_address": "15222 King Rd Suite 301, Frisco, TX 75034",
+      "website": "https://trident-plumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42675",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Trident Plumbing is a plumbing company on King Road in Frisco whose website names master plumber Daniel Zukowski. Its sewer and drain section lists clogged drain cleaning, sewer line repair and replacement, sewer camera inspection and sump and sewer pump installation, and it names Frisco, Plano, McKinney and Little Elm among the places it serves. Its website also names Denton as a service area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42675 as current under Trident Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "leak-wranglers-plumbing-denton",
+      "name": "Leak Wranglers Plumbing",
+      "area": "Davis Blvd, North Richland Hills",
+      "street_address": "8376 Davis Blvd #165, North Richland Hills, TX 76182",
+      "website": "https://leakwranglers.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 47283",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Sat 7am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Leak Wranglers Plumbing is a family owned plumbing company in North Richland Hills that its website says has served the area since 2024 and names Arlington in its service area. It lists clogged drain clearing, hydro jetting, sewer camera inspections, sewer line repair and replacement and cast iron drain replacement. Its website also names Denton. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 47283 as current under Leak Wranglers Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "carrollton-plumbing-service-denton",
+      "name": "Carrollton Plumbing Service, Inc.",
+      "area": "Halsey Way, Carrollton",
+      "street_address": "1448 Halsey Way #100, Carrollton, TX 75007",
+      "website": "https://www.carrolltonplumbingservice.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 15249",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Carrollton Plumbing Service, Inc. is a locally owned plumbing company on Halsey Way in Carrollton, north of Irving, that its website says has served the area since 2007. It lists drain cleaning, sewer cleaning and repair, full sewer line replacement and sewer camera inspections, and names Irving among its nearby service areas. Its website also names Frisco. It names Denton too. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 15249 as current under Carrollton Plumbing Service Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "big-brother-plumbing-services-denton",
+      "name": "Big Brother Plumbing Services",
+      "area": "E Airport Fwy, Irving",
+      "street_address": "415 E Airport Fwy #330, Irving, TX 75062",
+      "website": "https://bigbrotherplumbingtx.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45678",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Big Brother Plumbing Services is a plumbing company on East Airport Freeway in Irving that names Irving among the Dallas County cities it serves. Its website lists main line clog removal, sewer cleaning, hydro jetting and root removal, sewer line repair with camera inspections, full sewer line replacement and smoke testing for sewer gas leaks. Its website also lists Denton under its Denton County service areas. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45678 as current under Big Brother Plumbing Services LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "accurate-leak-and-line-denton",
+      "name": "Accurate Leak and Line (Fort Worth)",
+      "area": "River Run, near the Cultural District",
+      "street_address": "1751 River Run, Fort Worth, TX 76107",
+      "website": "https://www.accurateleak.com/fort-worth/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38912",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Accurate Leak and Line is a leak detection and sewer line company with a Fort Worth office on River Run that says it has worked since 2002. Its Fort Worth page lists complete sewer system replacement, minimally invasive sewer repair and trenchless repair of underground pipes, and names Fort Worth, Keller, Benbrook and Burleson. Its Fort Worth page also names Denton. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38912 as current under Corporate Enterprises Inc, doing business as Accurate Leak and Line when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
