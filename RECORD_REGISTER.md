@@ -217,3 +217,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 207 | 2026-12-28 | 50 | Lubbock: only 15 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-28; 66 other Lubbock-area RMPs reviewed) | Done | Donnie Holland's site shows Earl's license number; left out |
 | 208 | 2026-12-28 | 50 | Owner chose to go live with 15 (min_listings 15); Lubbock added to the top-up list | Closed | |
 | 209 | 2026-12-28 | 50 | Lubbock page live with 15 companies; 36 cities, 761 pages, 0 issues | Done | Recheck by 2027-03-28 |
+| 210 | 2026-12-28 | 51 | Owner picked Killeen TX | Closed | |
+| 211 | 2026-12-28 | 51 | Killeen: only 8 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-28; about 58 other area RMPs reviewed) | Done | Humble Roots' site number is expired under another name; left out |
+| 212 | 2026-12-28 | 51 | Owner chose to go live with 8 (min_listings 8); Killeen added to the top-up list | Closed | |
+| 213 | 2026-12-28 | 51 | Killeen page live with 8 companies; 37 cities, 770 pages, 0 issues | Done | Recheck by 2027-03-28 |

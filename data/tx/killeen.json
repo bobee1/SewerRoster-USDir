@@ -1,0 +1,241 @@
+{
+  "city_key": "tx/killeen",
+  "listings": [
+    {
+      "slug": "ferguson-and-sons-services-killeen",
+      "name": "Ferguson and Son's Services",
+      "area": "N W S Young Dr, Killeen",
+      "street_address": "810 N W S Young Dr Ste 107, Killeen, TX 76543",
+      "website": "http://fergusonandsons.services/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43238",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Ferguson and Son's Services is a residential plumbing company in Killeen whose website names Martin Ferguson as its master plumber. It lists sewer line services with camera inspection, spot repairs and full sewer line replacement, plus drain cleaning for clogs and backups, and names Killeen, Harker Heights, Copperas Cove, Belton and Temple. Its street address comes from its map listing. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43238 as current under M E Ferguson Inc, doing business as Ferguson and Son's when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-killeen",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Killeen)",
+      "area": "N Twin Creek Dr, Killeen",
+      "street_address": "908 N Twin Creek Dr Ste B, Killeen, TX 76543",
+      "website": "https://www.rotorooter.com/killeentx/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 36528",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup is the Killeen branch of the national drain and plumbing company, with an office on North Twin Creek Drive. Its Killeen page lists drain cleaning, sewer line service, camera inspections and hydro jetting, says it is open around the clock, and names Killeen, Harker Heights, Nolanville, Copperas Cove and Fort Cavazos. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 36528 as current under Jensen Plumbing Inc, doing business as Roto-Rooter when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "practical-plumbing-killeen",
+      "name": "Practical Plumbing",
+      "area": "E Elms Rd, south Killeen",
+      "street_address": "1002 E Elms Rd Ste 103, Killeen, TX 76542",
+      "website": "https://practicalplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 22374",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 9am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Practical Plumbing, formerly Blassingame Plumbing, is a plumbing company on East Elms Road in Killeen whose website names Shane Simpson as its master plumber. It lists sewer camera inspections, sewer line repair and replacement, main line hydro jetting and under-slab drain repair, and names Killeen, Harker Heights, Copperas Cove and Nolanville. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 22374 as current under Blassingame Plumbing LLC, doing business as Practical Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "max-power-rooter-and-plumbing-killeen",
+      "name": "Max Power Rooter and Plumbing LLC",
+      "area": "Siltstone Loop, south Killeen",
+      "street_address": "6306 Siltstone Loop, Killeen, TX 76542",
+      "website": "http://www.maxpower-rooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42706",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 9am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Max Power Rooter and Plumbing LLC is a veteran owned plumbing company in Killeen. Its website lists drain and sewer cleaning, repairs and full system replacements, and names Killeen, Harker Heights, Fort Cavazos, Nolanville, Belton and Temple. Its street address comes from its website, because its map listing hides it. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42706 as current under Max Power Rooter and Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "patriot-plumbing-service-copperas-cove",
+      "name": "Patriot Plumbing Service Inc.",
+      "area": "Veterans Ave, Copperas Cove",
+      "street_address": "202 Veterans Ave, Copperas Cove, TX 76522",
+      "website": "https://www.patriotplumbingsvc.com/plumbers-near-me-killeen-tx",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 45250",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24 hours Mon-Fri, Sat until 5pm (company site)",
+      "phone": "",
+      "summary": "<p>Patriot Plumbing Service Inc. is a family owned plumbing company on Veterans Avenue in Copperas Cove, west of Killeen, with a second office in Temple. Its Killeen page lists sewer line fixes and replacements, drain cleaning for whole-home stoppages and sewer camera inspections, with emergency service in Killeen. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 45250 as current under Patriot Plumbing Service Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dueys-plumbing-kempner",
+      "name": "Duey's Plumbing",
+      "area": "S FM 116, Kempner",
+      "street_address": "2826 S FM 116, Kempner, TX 76539",
+      "website": "http://dueysplumbing.net/",
+      "services": [
+        "replacement",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 18019",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Duey's Plumbing is a locally owned plumbing company on South FM 116 near Kempner, west of Killeen, whose website names Kevin Bradfute as its master plumber. It lists sewer line replacements, cast iron sewer repipes, sewer yard line replacements and sewer camera inspections, and names Killeen, Copperas Cove, Harker Heights, Nolanville and Kempner. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 18019 as current under Dueys Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hunt-plumbing-belton",
+      "name": "Hunt Plumbing",
+      "area": "Morgan's Point Rd, Belton",
+      "street_address": "1845 Morgan's Point Rd, Belton, TX 76513",
+      "website": "https://www.huntplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 43610",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Hunt Plumbing is a plumbing company on Morgan's Point Road in Belton, east of Killeen. Its website lists sewer line repair and replacement, drain cleaning and camera inspection, and names Killeen, Harker Heights, Belton, Temple and Salado among the places it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 43610 as current under Hunt Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bsr-plumbing-temple",
+      "name": "BSR Plumbing",
+      "area": "Lower Troy Rd, Temple",
+      "street_address": "6814 Lower Troy Rd, Temple, TX 76501",
+      "website": "https://www.bsrplumbing.net/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42634",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>BSR Plumbing is a locally owned plumbing and septic company on Lower Troy Road in Temple whose website names Jeff Blount as its master plumber. It lists drain cleaning, hydro jetting, sewer repair, sewer cleaning and sewage ejector pump work, and names Killeen, Harker Heights, Belton, Temple and Fort Hood. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42634 as current under Blounts Speedy Rooter, LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

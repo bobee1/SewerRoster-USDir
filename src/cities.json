@@ -1586,5 +1586,50 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/killeen",
+    "state": "tx",
+    "slug": "killeen",
+    "city": "Killeen",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "min_listings": 8,
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Killeen. Four have offices in Killeen, and the others are in Copperas Cove, Kempner, Belton and Temple. Many local plumbers here show no license number online, so this list is short; we add companies as they pass. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway or the slab, and whether trenchless work fits. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The City of Killeen's <a href=\"https://killeentexas.gov/538/Sewer-Lateral\" rel=\"noopener\">sewer lateral page</a> describes a repair program for residential sewer service line problems in the public right-of-way, such as leaks, lasting blockages, collapses and root intrusion. Problems on private property, generally the area between the house and the sidewalk, curb or street, are not covered. City staff decide where the problem is, and the program's administrator sends a plumber for work in the right-of-way. The page gives 1-833-785-4547 to start the process and 254-501-7600 for the city.</p>",
+    "permit_office": "<p>Killeen's <a href=\"https://killeentexas.gov/204/Building-Inspections\" rel=\"noopener\">Building Inspections page</a> says a permit is needed to install, alter, repair or replace any plumbing system, and that a contractor needs a city construction registration before doing permitted work in the city. That registration does not replace a state license. For general questions, Building Inspections lists 254-501-7762.</p>",
+    "faq": [
+      {
+        "q": "Who pays for a sewer line problem in Killeen?",
+        "a": "The city's sewer lateral program covers residential service line problems in the public right-of-way. Problems on private property, between the house and the curb or sidewalk, are not covered (<a href=\"https://killeentexas.gov/538/Sewer-Lateral\" rel=\"noopener\">City of Killeen</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer line problem in Killeen?",
+        "a": "The city's sewer lateral page gives 1-833-785-4547 to start the right-of-way repair process and 254-501-7600 for the city (<a href=\"https://killeentexas.gov/538/Sewer-Lateral\" rel=\"noopener\">City of Killeen</a>)."
+      },
+      {
+        "q": "Do I need a permit for sewer line repair in Killeen?",
+        "a": "Yes. Building Inspections requires a permit to repair or replace any plumbing system, and contractors need a city registration first (<a href=\"https://killeentexas.gov/204/Building-Inspections\" rel=\"noopener\">City of Killeen</a>)."
+      },
+      {
+        "q": "Why are there only 8 companies on this page?",
+        "a": "Many Killeen-area plumbers show no license number on a website, and we only list companies whose number we can match to a current state license. We add more as they pass."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 51 (2026-12-28): live with 8 by the owner's choice (min_listings 8); all on the TSBPE RMP list (CSV read 2026-12-28 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. Ferguson uses a map-only address; Max Power uses its site address. On the top-up list. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
