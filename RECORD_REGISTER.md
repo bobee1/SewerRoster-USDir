@@ -213,3 +213,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 203 | 2026-12-28 | 49 | Owner picked Denton TX | Closed | |
 | 204 | 2026-12-28 | 49 | Denton: 20 companies passed site, map and TSBPE RMP checks (CSV read in the owner's Chrome 2026-12-28); 13 new, 7 rechecked from earlier DFW cities | Done | Strittmatter's license is under Frymire Home Services; left out |
 | 205 | 2026-12-28 | 49 | Denton page live with 20 companies; 35 cities, 745 pages, 0 issues | Done | Recheck by 2027-03-28 |
+| 206 | 2026-12-28 | 50 | Owner picked Lubbock TX | Closed | |
+| 207 | 2026-12-28 | 50 | Lubbock: only 15 companies passed the TSBPE RMP check (CSV read in the owner's Chrome 2026-12-28; 66 other Lubbock-area RMPs reviewed) | Done | Donnie Holland's site shows Earl's license number; left out |
+| 208 | 2026-12-28 | 50 | Owner chose to go live with 15 (min_listings 15); Lubbock added to the top-up list | Closed | |
+| 209 | 2026-12-28 | 50 | Lubbock page live with 15 companies; 36 cities, 761 pages, 0 issues | Done | Recheck by 2027-03-28 |

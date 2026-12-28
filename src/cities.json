@@ -1541,5 +1541,50 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "tx/lubbock",
+    "state": "tx",
+    "slug": "lubbock",
+    "city": "Lubbock",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "min_listings": 15,
+    "intro": "<p>Every Texas plumbing company has to work under a Responsible Master Plumber, so every company below matched a current license on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a> and shows that license number on its own website. Each one lists sewer or drain work and serves Lubbock. Fourteen have offices in Lubbock, and one is in Levelland. Many local plumbers here show no license number online, so this list is shorter than most; we add companies as they pass. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway or the slab, and whether trenchless work fits. In Lubbock, a city charge can apply if the broken part is in the street right-of-way, so ask each company what its written quote includes.</p>",
+    "lateral_owner": "<p>Lubbock's city code, <a href=\"https://ecode360.com/38871188\" rel=\"noopener\">section 22.04.009 on sewer lateral maintenance</a>, makes the property owner responsible for cleaning, clearing obstructions and maintaining the lateral from the building to the city's sewer main. Only the city or its contractors may repair the wye or tap where the lateral joins the main, and the city replaces that fitting when it fails. If the lateral has collapsed in the right-of-way, a licensed plumber can ask the city to repair it, and the code sets a $1,000 charge to the owner, with payment plans of up to 12 months.</p>",
+    "permit_office": "<p>The City of Lubbock's <a href=\"https://ci.lubbock.tx.us/storage/images/pWiRb5heK5jTRJoykiEyDhkNr87PMEcxKug5ExeC.pdf\" rel=\"noopener\">building permit fee schedule</a> lists a $75 miscellaneous permit for installing, replacing or repairing sewer lines that need inspection, with $15 for each extra inspection. It also says plumbing contractors must register with the city each year, with the fee waived under state law. Ask your plumber to pull the permit and book the inspection before the trench is closed.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line in Lubbock?",
+        "a": "The property owner cleans and maintains the lateral from the building to the city main. The city repairs the wye or tap at the main (<a href=\"https://ecode360.com/38871188\" rel=\"noopener\">Lubbock city code 22.04.009</a>)."
+      },
+      {
+        "q": "What if my sewer line broke under the street?",
+        "a": "A licensed plumber can ask the city to repair a collapsed lateral in the right-of-way, and the code sets a $1,000 charge to the owner, payable over up to 12 months (<a href=\"https://ecode360.com/38871188\" rel=\"noopener\">Lubbock city code 22.04.009</a>)."
+      },
+      {
+        "q": "Do I need a permit for sewer line repair in Lubbock?",
+        "a": "Yes. The city's fee schedule lists a $75 permit for installing, replacing or repairing sewer lines that need inspection (<a href=\"https://ci.lubbock.tx.us/storage/images/pWiRb5heK5jTRJoykiEyDhkNr87PMEcxKug5ExeC.pdf\" rel=\"noopener\">City of Lubbock</a>)."
+      },
+      {
+        "q": "Why are there only 15 companies on this page?",
+        "a": "Many Lubbock plumbers show no license number on a website, and we only list companies whose number we can match to a current state license. We add more as they pass."
+      },
+      {
+        "q": "How do I check a plumber's license in Texas?",
+        "a": "Look up the license number on the Texas State Board of Plumbing Examiners <a href=\"https://tsbpe.texas.gov/free-licensee-list/\" rel=\"noopener\">Responsible Master Plumber list</a>, which shows each master plumber's company name and whether the license is current."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 50 (2026-12-28): live with 15 by the owner's choice (min_listings 15); all on the TSBPE RMP list (CSV read 2026-12-28 in the owner's Chrome), Current under the company's own, legal or DBA name, number on each site. Lowery: site says N FM 2528, map N Frankford Ave, same number and ZIP. Lubbock A-1 uses its site address. On the top-up list. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

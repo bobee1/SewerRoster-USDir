@@ -1,0 +1,436 @@
+{
+  "city_key": "tx/lubbock",
+  "listings": [
+    {
+      "slug": "westech-plumbing-lubbock",
+      "name": "WesTech Plumbing, LLC.",
+      "area": "Valencia Ave, southwest Lubbock",
+      "street_address": "8211 Valencia Ave, Lubbock, TX 79424",
+      "website": "https://www.westechplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42021",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>WesTech Plumbing, LLC. is a plumbing company on Valencia Avenue in Lubbock whose website names Jonathan Kyle Montemayor as its master plumber. It lists main line drain cleaning with cable machines and hydro jetting, sewer line repair and full replacement, and sewer camera inspections, and names Wolfforth, Levelland, Slaton, Shallowater and Idalou. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42021 as current under WesTech Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "joe-rushing-plumbing-lubbock",
+      "name": "Joe Rushing Plumbing, Heating & Air Conditioning",
+      "area": "1st St, north Lubbock",
+      "street_address": "2405 1st St, Lubbock, TX 79415",
+      "website": "https://www.joerushing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 12383",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Joe Rushing Plumbing, Heating & Air Conditioning is a plumbing and air company on 1st Street in Lubbock. Its website lists drain cleaning, sewer line repair and replacement and trenchless repair, says it is available around the clock, and names Lubbock and towns within about 45 miles, such as Wolfforth, Shallowater and Slaton. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 12383 as current under Joe Rushing Plumbing Company Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "black-plumbing-lubbock",
+      "name": "Black Plumbing Heating & Air (Lubbock)",
+      "area": "Avenue D, south Lubbock",
+      "street_address": "8215 Avenue D, Lubbock, TX 79404",
+      "website": "https://blackplumbing.com/lubbock/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 40900",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Black Plumbing Heating & Air is a plumbing and air company with a Lubbock office on Avenue D and other offices across West Texas. Its Lubbock page lists drain and sewer cleaning, a camera check when a blockage keeps coming back, and sewer line repair for Lubbock and the South Plains. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 40900 as current under Black Plumbing Services LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cotton-city-plumbing-lubbock",
+      "name": "Cotton City Plumbing",
+      "area": "67th St, south Lubbock",
+      "street_address": "4706 67th St Ste G, Lubbock, TX 79414",
+      "website": "https://cottoncityplumbing.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44446",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 7am-7pm, Sat 8am-12pm (company site)",
+      "phone": "",
+      "summary": "<p>Cotton City Plumbing is a locally owned and operated plumbing company on 67th Street in Lubbock. It lists drain cleaning for stubborn clogs and hydro jetting, and names Lubbock and nearby West Texas communities such as Abernathy. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44446 as current under Cotton City Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "flatland-plumbing-lubbock",
+      "name": "Flatland Plumbing LLC",
+      "area": "50th St, central Lubbock",
+      "street_address": "2321 50th St Ste I, Lubbock, TX 79412",
+      "website": "http://flatlandplumbing.com/",
+      "services": [
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42160",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-5pm, 24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Flatland Plumbing LLC is a plumbing company on 50th Street in Lubbock. Its website lists sewer line replacement and drain cleaning, offers emergency service around the clock, and names Lubbock, Idalou, Slaton, Wolfforth, Levelland, Brownfield and Plainview among the towns it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42160 as current under Flatland Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sinclair-plumbing-lubbock",
+      "name": "Sinclair Heating, Cooling, Plumbing, Inc.",
+      "area": "Upland Ave, west Lubbock",
+      "street_address": "6501 Upland Ave, Lubbock, TX 79407",
+      "website": "https://www.callsinclair.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 15788",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 7:30am-5:30pm, emergency calls after hours (company site)",
+      "phone": "",
+      "summary": "<p>Sinclair Heating, Cooling, Plumbing, Inc. is a heating, air and plumbing company on Upland Avenue in Lubbock. Its website lists drain cleaning, sewer cleaning, sewer repairs and hydro jetting, and names Lubbock and Wolfforth with the surrounding area. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 15788 as current under Sinclair Heating Cooling Plumbing, Inc. when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "outlaw-plumbing-lubbock",
+      "name": "Outlaw Plumbing LLC",
+      "area": "Homestead Ave, southwest Lubbock",
+      "street_address": "6313 Homestead Ave Ste B2, Lubbock, TX 79424",
+      "website": "http://outlawplumbingtx.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 44686",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Outlaw Plumbing LLC is a plumbing company on Homestead Avenue in Lubbock. Its website lists drain cleaning, drain clog removal, sewer line repair and sewer line inspection, and names Lubbock, Wolfforth, Shallowater, Slaton, Levelland, Idalou and Ransom Canyon among the towns it serves. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 44686 as current under Outlaw Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "comfort-masters-plumbing-lubbock",
+      "name": "Comfort Masters Plumbing Heating and Air Conditioning",
+      "area": "E 50th St, east Lubbock",
+      "street_address": "1318 E 50th St, Lubbock, TX 79404",
+      "website": "https://comfortmasters.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 18772",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Comfort Masters Plumbing Heating and Air Conditioning is a plumbing and air company with offices on East 50th Street in Lubbock and in Littlefield. Its website lists drain cleaning and sewer line repair and replacement, offers emergency service around the clock, and names Lubbock, Wolfforth, Shallowater, Slaton and Idalou. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 18772 as current under Comfort Masters Heating & Air Conditioning Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "leakys-plumbing-lubbock",
+      "name": "Leaky's Plumbing, Heating & A/C (Lubbock)",
+      "area": "49th St, southwest Lubbock",
+      "street_address": "5853 49th St, Lubbock, TX 79424",
+      "website": "https://leakys.com/hvac-and-plumbing-services-in-lubbock/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 37254",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Leaky's Plumbing, Heating & A/C is a plumbing and air company with a Lubbock office on 49th Street. Its Lubbock page lists drain cleaning for clogged sinks, toilets and main lines with camera inspection, plus drainage and leak repair, and says its phone is answered around the clock. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 37254 as current under Leaky's Water and Air, LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "earls-plumbing-lubbock",
+      "name": "Earl's Plumbing, Air & Electrical (Salem Park Dr)",
+      "area": "Salem Park Dr, southwest Lubbock",
+      "street_address": "7009 Salem Park Dr, Lubbock, TX 79424",
+      "website": "https://callearls.com/lubbock/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 6772",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-8pm, Sat 8am-4pm, Sun 11am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Earl's Plumbing, Air & Electrical is a plumbing, air and electrical company with three Lubbock offices, including this one on Salem Park Drive. Its Lubbock page lists drain cleaning, sewer cleaning, sewer repair, video camera inspection and sewer line break repair, and names Lubbock, Wolfforth and Shallowater. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 6772 as current under Earl's Plumbing Heating & Air Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "lowery-plumbing-lubbock",
+      "name": "Lowery Plumbing, Heating & Air Conditioning",
+      "area": "N Frankford Ave, northwest Lubbock",
+      "street_address": "4105 N Frankford Ave, Lubbock, TX 79416",
+      "website": "https://trustlowery.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 18674",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Lowery Plumbing, Heating & Air Conditioning is a plumbing and air company in northwest Lubbock. Its website lists sewer line service, drain cleaning and trenchless pipe repair and replacement for Lubbock and Lubbock County. Its website writes the street as North FM 2528, and its map listing gives North Frankford Avenue with the same number and ZIP code. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 18674 as current under Lowery Plumbing Heating & Air Conditioning when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "integra-plumbing-levelland",
+      "name": "Integra Plumbing, Heating & Air Conditioning",
+      "area": "Cactus Dr, Levelland",
+      "street_address": "107 Cactus Dr, Levelland, TX 79336",
+      "website": "https://www.callintegra.com/",
+      "services": [
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 42521",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Integra Plumbing, Heating & Air Conditioning is a plumbing and air company on Cactus Drive in Levelland, west of Lubbock. Its website lists trenchless sewer pipe lining, drain cleaning and repiping, says it is available around the clock, and names Levelland, Lubbock, Plainview and Brownfield. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 42521 as current under IOJ Companies LLC, doing business as Integra Plumbing Heating & Air Conditioning when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "lubbock-a-1-plumbing",
+      "name": "Lubbock A-1 Plumbing, LLC",
+      "area": "68th St, southwest Lubbock",
+      "street_address": "6515 68th St Ste 201, Lubbock, TX 79424",
+      "website": "https://lubbocka1plumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 9472",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Lubbock A-1 Plumbing, LLC is a plumbing company in Lubbock whose website names Andy Miller as its master plumber. It lists drain services and fast drain cleaning, and names Lubbock, Wolfforth and Levelland. Its street address comes from its website, because its map listing hides it. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 9472 as current under Lubbock A-1 Plumbing LLC when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "gibson-plumbing-lubbock",
+      "name": "Gibson Plumbing, Heating & Air Conditioning, Inc.",
+      "area": "US-87, south Lubbock",
+      "street_address": "11703 US-87, Lubbock, TX 79423",
+      "website": "https://gibsononline.com/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 482",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Gibson Plumbing, Heating & Air Conditioning, Inc. is a plumbing and air company on US-87 in south Lubbock. Its website lists sewer lines among the items it repairs, replaces or installs, offers emergency plumbing service around the clock, and names Lubbock and Slaton as its main areas. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 482 as current under Gibson Plumbing when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "duncan-heating-air-plumbing-lubbock",
+      "name": "Duncan Heating & Air Conditioning, Inc. & Plumbing",
+      "area": "Marsha Sharp Fwy, west Lubbock",
+      "street_address": "7437 Marsha Sharp Fwy W, Lubbock, TX 79407",
+      "website": "https://duncanhtg-ac.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "TX RMP 38975",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Duncan Heating & Air Conditioning, Inc. & Plumbing is a heating, air and plumbing company on Marsha Sharp Freeway in west Lubbock. Its website lists plumbing repair including clogged drains, offers emergency service around the clock, and names Lubbock, Wolfforth, Slaton, Abernathy and Levelland. The Texas State Board of Plumbing Examiners list of Responsible Master Plumbers showed license 38975 as current under Duncan Heating & Air Conditioning Inc when we checked, and the company shows that number on its own website.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Texas State Board of Plumbing Examiners Responsible Master Plumber list",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
