@@ -1631,5 +1631,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "az/tucson",
+    "state": "az",
+    "slug": "tucson",
+    "city": "Tucson",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>In Tucson, public sewers are run by Pima County's Regional Wastewater Reclamation Department, and the county's sewer code calls the line from a home to the public sewer a private house connection sewer. Every company below showed an active plumbing license in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>, lists sewer or drain work on its own website and serves Tucson. Eighteen have offices in Tucson and two are in Green Valley. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway or the slab, and whether trenchless lining fits. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Pima County's <a href=\"https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7899\" rel=\"noopener\">sewer code definitions</a> describe the house connection sewer as the private sewer connecting a residential building to the public sewer system, and the service lateral as the private sewer line between a building and its connection to that system. In plain terms, the pipe from your house to the county main is private, so a clog or break there is usually a job for your plumber. To report a sewer problem in the public system, such as an overflowing manhole or sewer odors, the county's <a href=\"https://sewerservicerequest.pima.gov/help\" rel=\"noopener\">sewer service request page</a> lists 520-724-3400, answered 24 hours a day, and an online request form.</p>",
+    "permit_office": "<p>The City of Tucson's <a href=\"https://www.tucsonaz.gov/Departments/Planning-Development-Services/Permits/Tucson-Permit-Exemptions\" rel=\"noopener\">permit exemptions page</a> says clearing a clog or fixing a leak in reachable parts of the system needs no permit, but replacing or rerouting pipes does, and connecting to the sewer or adding wastewater flow needs a permit too. It adds that permits may be needed from both the City of Tucson and Pima County. Ask your contractor to pull the permits, and check its license class in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">ROC contractor search</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who owns the sewer line at a Tucson home?",
+        "a": "Pima County's sewer code calls the house connection sewer and service lateral private lines, running from the building to the public sewer (<a href=\"https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7899\" rel=\"noopener\">Pima County code</a>). Repairs on that private line are usually the owner's to arrange."
+      },
+      {
+        "q": "Who do I call about a sewer problem in Tucson?",
+        "a": "For problems in the public sewer, such as an overflowing manhole, Pima County Regional Wastewater Reclamation lists 520-724-3400, answered 24/7, plus an online request form (<a href=\"https://sewerservicerequest.pima.gov/help\" rel=\"noopener\">Pima County</a>). For a backup inside your own line, call a plumber."
+      },
+      {
+        "q": "Do I need a permit for sewer line repair in Tucson?",
+        "a": "Clearing a clog does not need one, but replacing or rerouting pipes does, and permits may be needed from both the City of Tucson and Pima County (<a href=\"https://www.tucsonaz.gov/Departments/Planning-Development-Services/Permits/Tucson-Permit-Exemptions\" rel=\"noopener\">City of Tucson</a>)."
+      },
+      {
+        "q": "Are any of these companies outside Tucson?",
+        "a": "Yes. Sahuarita Plumbing and Saguaro Valley Plumbing have offices in Green Valley, south of Tucson, and both name Tucson as a place they serve. The other eighteen have Tucson offices."
+      },
+      {
+        "q": "How do I check a plumber's license in Arizona?",
+        "a": "Search the company name or ROC number in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>. A sewer job usually falls under a plumbing class such as CR-37, R-37R or CR-77, and the status should read Active."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 52 (2026-12-28): 20 listings, all Active in the Arizona ROC search (cloud browser, 2026-12-28) under the company's own, legal or DBA name with a plumbing class (CR-37, R-37R or CR-77). TAZ uses a map-only address (license ZIP matches the map). Recheck by 2027-03-28. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

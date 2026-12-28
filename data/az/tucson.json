@@ -1,0 +1,609 @@
+{
+  "city_key": "az/tucson",
+  "listings": [
+    {
+      "slug": "drainmasters-tucson",
+      "name": "DrainMasters Plumbing & Drain Service",
+      "area": "N Geronimo Ave, central Tucson",
+      "street_address": "3209 N Geronimo Ave, Tucson, AZ 85705",
+      "website": "http://drainmasterstucson.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 330595",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>DrainMasters Plumbing & Drain Service is a Tucson drain and plumbing company on North Geronimo Avenue, near the Stone Avenue corridor north of downtown. Its website lists sewer and drain cleaning along with sewer and plumbing repairs for Tucson homes, and its map listing shows it open around the clock. Arizona's contractor records showed Plumbing 101 LLC, doing business as Drainmasters with an active CR-37 plumbing license, ROC 330595, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dunn-plumbing-and-drain-service-tucson",
+      "name": "Dunn Plumbing and Drain Service LLC",
+      "area": "E 18th St, central Tucson",
+      "street_address": "1650 E 18th St Ste Q, Tucson, AZ 85719",
+      "website": "http://dunnplumbingservice.com/",
+      "services": [
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 295393",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Dunn Plumbing and Drain Service LLC is a family owned plumbing company on East 18th Street in central Tucson. Its website lists drain cleaning, hydro jetting and trenchless pipe replacement among its services for Tucson homes and businesses, and it offers emergency calls at any hour of the day. Arizona's contractor records showed Dunn Plumbing and Drain Service LLC with an active CR-37 plumbing license, ROC 295393, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumber-of-tucson",
+      "name": "Plumber of Tucson",
+      "area": "W Ruthrauff Rd, northwest Tucson",
+      "street_address": "2420 W Ruthrauff Rd #100, Tucson, AZ 85705",
+      "website": "https://plumberoftucson.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 296073",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Plumber of Tucson works from West Ruthrauff Road on the northwest side of Tucson. Its website lists drain cleaning, hydro jetting, trenchless sewer repair, pipe lining, sewer repair and replacement and cleanout work, and it takes emergency calls around the clock. Arizona's contractor records showed Plumber of Arizona PLLC, doing business as Plumber of Tucson with an active CR-37 plumbing license, ROC 296073, when we checked; that record gives a Maricopa, Arizona mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "acclaimed-drain-and-plumbing-solutions-tucson",
+      "name": "Acclaimed Drain And Plumbing Solutions, LLC",
+      "area": "N 10th Ave, central Tucson",
+      "street_address": "2001 N 10th Ave, Tucson, AZ 85705",
+      "website": "https://www.acclaimed-drain.com/",
+      "services": [
+        "repair",
+        "lining",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 343893",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Acclaimed Drain And Plumbing Solutions, LLC is a family owned drain and plumbing company on North 10th Avenue in central Tucson. Its website lists drain and sewer repairs, pipe liners and main line hydro jetting, and it offers emergency service around the clock for homes and businesses. Arizona's contractor records showed Acclaimed Drain And Plumbing Solutions LLC with an active CR-37 plumbing license, ROC 343893, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hydro-rooter-and-plumbing-tucson",
+      "name": "Hydro Rooter & Plumbing",
+      "area": "E 21st St, east Tucson",
+      "street_address": "7057 E 21st St, Tucson, AZ 85710",
+      "website": "https://www.hydrorooterandplumbing.com/",
+      "services": [
+        "repair",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 342776",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Hydro Rooter & Plumbing is a drain and sewer company on East 21st Street on Tucson's east side. Its website lists drain cleaning, hydro jetting, sewer repair, sewer camera inspection and cured in place pipe lining, and it takes emergency calls 24 hours a day, every day of the week. Arizona's contractor records showed Hydro Rooter & Plumbing LLC with an active CR-37 plumbing license, ROC 342776, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cals-plumbing-tucson",
+      "name": "Cal's Plumbing Inc.",
+      "area": "S Irving Ave, south Tucson",
+      "street_address": "4749 S Irving Ave, Tucson, AZ 85714",
+      "website": "https://calsplumbing.com/",
+      "services": [
+        "repair",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 146651",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Sat 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Cal's Plumbing Inc. is a long running Tucson plumbing company on South Irving Avenue, south of the airport road corridor. Its website lists sewer camera inspection, drain cleaning, sewer repair, pipe lining and hydro jetting. The company also holds a C-37 commercial plumbing license, ROC 146650. Arizona's contractor records showed Cal's Plumbing Inc with an active R-37R residential plumbing license, ROC 146651, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ram-plumbing-tucson",
+      "name": "Ram Plumbing, Inc.",
+      "area": "N Coyote Dr, west Tucson",
+      "street_address": "2500 N Coyote Dr Ste 112, Tucson, AZ 85745",
+      "website": "https://ramplumbingaz.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 157475",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Office Mon-Fri 7:30am-4:30pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Ram Plumbing, Inc. is a Tucson plumbing company on North Coyote Drive, west of Interstate 10. Its website lists drain cleaning, hydro jetting, trenchless repair, sewer line repair and video inspection, with office hours on weekdays and emergency calls taken around the clock. Arizona's contractor records showed Ram Plumbing Inc with an active CR-37 plumbing license, ROC 157475, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "nuflow-tucson",
+      "name": "Nu Flow Tucson",
+      "area": "N Oracle Rd, central Tucson",
+      "street_address": "3650 N Oracle Rd, Tucson, AZ 85705",
+      "website": "http://www.nuflowtucson.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 327547",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Nu Flow Tucson is a trenchless sewer company on North Oracle Road in central Tucson, part of the Nu Flow pipe lining network. Its website lists trenchless sewer repair, epoxy pipe lining, camera inspection and hydro jetting as ways to fix sewer and drain lines without digging up the yard. Arizona's contractor records showed Nu Flow Services of Tucson LLC with an active CR-37 plumbing license, ROC 327547, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-tucson",
+      "name": "Roto-Rooter Plumbing & Drain Services (Tucson)",
+      "area": "N Anita Ave, central Tucson",
+      "street_address": "1120 N Anita Ave, Tucson, AZ 85705",
+      "website": "https://www.rotorooter.com/tucson/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 344461",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Drain Services runs its Tucson branch from North Anita Avenue, west of downtown. Its Tucson pages list drain cleaning, sewer line repair and excavation, camera inspection and hydro jetting, with service around the clock. The same company also holds a CR-80 license, ROC 348733. Arizona's contractor records showed BDR Solutions West LLC, doing business as Roto-Rooter with an active CR-37 plumbing license, ROC 344461, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "imperial-plumbing-tucson",
+      "name": "Imperial Plumbing",
+      "area": "E Pennsylvania St, south Tucson",
+      "street_address": "1150 E Pennsylvania St, Tucson, AZ 85714",
+      "website": "https://www.imperialplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 341779",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Imperial Plumbing is a residential plumbing company on East Pennsylvania Street in south Tucson. Its website lists sewer line work, clogged drain clearing and drain cleaning for Tucson homes, and its map listing shows it open around the clock for repair calls. Arizona's contractor records showed Imperial Home Services LLC, doing business as Imperial Plumbing with an active R-37R residential plumbing license, ROC 341779, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "goettl-tucson",
+      "name": "Goettl Air Conditioning and Plumbing (Tucson)",
+      "area": "S Overland Dr, south Tucson",
+      "street_address": "4771 S Overland Dr, Tucson, AZ 85714",
+      "website": "https://www.goettl.com/location/tucson-arizona/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 282082",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Calls taken 24 hours; office Mon-Sun 7am-8pm (map listing)",
+      "phone": "",
+      "summary": "<p>Goettl Air Conditioning and Plumbing runs its Tucson branch from South Overland Drive near the airport. Its Tucson sewer and drain pages list drain clearing, sewer line repair, trenchless sewer repair and camera inspection, alongside the heating and cooling work the company is known for. Arizona's contractor records showed Phoenix Peach LLC, doing business as Goettl Air Conditioning & Plumbing with an active CR-77 plumbing license, ROC 282082, when we checked; that record gives a Phoenix mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbing-360-tucson",
+      "name": "Plumbing 360 LLC",
+      "area": "E Golf Links Rd, east Tucson",
+      "street_address": "7014 E Golf Links Rd #11, Tucson, AZ 85730",
+      "website": "https://plumbingtucson.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 268832",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Fri 8am-6pm, 24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Plumbing 360 LLC is a residential and commercial plumber on East Golf Links Road on Tucson's east side. Its website lists sewer services including sewer line repair and replacement, sewer camera inspection, hydro jetting and drain cleaning, with weekday office hours and emergency calls at any hour. Arizona's contractor records showed Plumbing 360 LLC with an active CR-37 plumbing license, ROC 268832, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sidewinder-plumbing-tucson",
+      "name": "Sidewinder Plumbing",
+      "area": "E Benson Hwy, south Tucson",
+      "street_address": "4454 E Benson Hwy, Tucson, AZ 85706",
+      "website": "http://sidewinderplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 340069",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Sidewinder Plumbing is a women owned plumbing company on East Benson Highway on the south side of Tucson. Its website lists drain cleaning and sewer services along with general plumbing repairs, and it takes calls around the clock, every day of the week, for homes across the Tucson area. Arizona's contractor records showed Sidewinder Plumbing LLC with an active CR-37 plumbing license, ROC 340069, when we checked; that record gives a Vail, Arizona mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rooter-hero-tucson",
+      "name": "Rooter Hero Plumbing (Tucson)",
+      "area": "E Speedway Blvd, central Tucson",
+      "street_address": "3959 E Speedway Blvd Ste 311, Tucson, AZ 85712",
+      "website": "https://www.rooterhero.com/tucson",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 275291",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Rooter Hero Plumbing runs its Tucson office from East Speedway Boulevard as part of a regional plumbing and air company. Its Tucson pages list drain cleaning, sewer repair, trenchless sewer repair and video camera inspection, and it offers service around the clock, including nights and weekends. Arizona's contractor records showed Rooter Hero Phoenix Inc., doing business as Rooter Hero Plumbing & Air, with an active CR-37 plumbing license, ROC 275291, when we checked; that record gives a California mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sahuarita-plumbing-green-valley",
+      "name": "Sahuarita Plumbing LLC",
+      "area": "E Calle Minerva, Green Valley",
+      "street_address": "345 E Calle Minerva, Green Valley, AZ 85614",
+      "website": "http://www.sahuaritaplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 221166",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Mon-Thu 6am-6pm, Fri 6am-5pm, Sat 7am-3pm (map listing)",
+      "phone": "",
+      "summary": "<p>Sahuarita Plumbing LLC is a residential plumbing company on East Calle Minerva in Green Valley, south of Tucson, with a second address in Sahuarita. Its website lists sewer line repairs, sewer camera inspections, drain cleaning and hydro jetting, and names Tucson among the places it serves. Arizona's contractor records showed Sahuarita Plumbing LLC with an active R-37R residential plumbing license, ROC 221166, when we checked; that record gives a Green Valley mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "saguaro-valley-plumbing-green-valley",
+      "name": "Saguaro Valley Plumbing LLC",
+      "area": "W Calle De Las Tiendas, Green Valley",
+      "street_address": "75 W Calle De Las Tiendas Ste 115B, Green Valley, AZ 85614",
+      "website": "https://www.saguarovalleyplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 360291",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Saguaro Valley Plumbing LLC is a plumbing company on West Calle De Las Tiendas in Green Valley, south of Tucson. Its website lists drain cleaning, sewer camera inspections, hydro jetting and sewer line repair and replacement, and says it serves Green Valley, Sahuarita and Tucson with emergency calls around the clock. Arizona's contractor records showed Saguaro Valley Plumbing LLC with an active CR-37 plumbing license, ROC 360291, when we checked; that record gives a Sahuarita mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rite-way-heating-cooling-and-plumbing-tucson",
+      "name": "Rite Way Heating, Cooling & Plumbing",
+      "area": "S Alvernon Way, south Tucson",
+      "street_address": "4551 S Alvernon Way, Tucson, AZ 85714",
+      "website": "https://ritewayac.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 257132",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "24/7 service (company site)",
+      "phone": "",
+      "summary": "<p>Rite Way Heating, Cooling & Plumbing is a heating, cooling and plumbing company on South Alvernon Way in south Tucson, with a second office in Sierra Vista. Its sewer and drain page lists sewer line repair, sewer camera inspection, hydro jetting and trenchless sewer repair, with service available around the clock. Arizona's contractor records showed Rite Way Heating, Cooling and Plumbing, LP with an active CR-77 plumbing license, ROC 257132, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "intelligent-design-tucson",
+      "name": "Intelligent Design Air Conditioning, Plumbing, Solar & Electric",
+      "area": "E Fort Lowell Rd, central Tucson",
+      "street_address": "1145 E Fort Lowell Rd, Tucson, AZ 85719",
+      "website": "https://www.idesignac.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 296386",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Intelligent Design Air Conditioning, Plumbing, Solar & Electric is a Tucson home services company on East Fort Lowell Road. Its Tucson drain and sewer page lists drain cleaning, sewer line repair including trenchless pipe lining and pipe bursting, sewer camera inspection and hydro jetting for tree roots. Arizona's contractor records showed Intelligent Design Air Conditioning And Heating Inc with an active CR-37 plumbing license, ROC 296386, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "taz-plumbing-tucson",
+      "name": "TAZ Plumbing",
+      "area": "N Stone Ave, central Tucson",
+      "street_address": "3127 N Stone Ave Ste 101, Tucson, AZ 85705",
+      "website": "https://www.tazplumbing.com/",
+      "services": [
+        "trenchless",
+        "lining",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 332971",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>TAZ Plumbing is a full service plumbing company on North Stone Avenue in central Tucson. Its website lists sewer drain clearing and Perma-Liner trenchless pipe repair for Tucson homes. Its street address comes from its map listing, because its website does not show one, and the license record gives the same ZIP code. Arizona's contractor records showed TAZ Plumbing LLC with an active CR-37 plumbing license, ROC 332971, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "silverado-rooter-and-plumbing-tucson",
+      "name": "Silverado Rooter & Plumbing",
+      "area": "N Stone Ave, central Tucson",
+      "street_address": "3670 N Stone Ave, Tucson, AZ 85705",
+      "website": "https://www.silveradoplumbing.com/",
+      "services": [
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 201381",
+        "status": "active",
+        "checked": "2026-12-28"
+      },
+      "hours": "Open 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Silverado Rooter & Plumbing is a plumbing company on North Stone Avenue in central Tucson, with a second office in Green Valley. Its website lists drain cleaning, hydro jetting, camera inspections and trenchless pipe lining, and it offers plumbing service 24 hours a day. Arizona's contractor records showed Silverado Rooter and Plumbing Inc with an active CR-37 plumbing license, ROC 201381, when we checked; that record gives a Tucson mailing address.</p>",
+      "last_checked": "2026-12-28",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
