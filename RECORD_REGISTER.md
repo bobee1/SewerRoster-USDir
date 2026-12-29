@@ -244,3 +244,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 234 | 2026-12-29 | 58 | Owner picked Colorado Springs CO | Closed | |
 | 235 | 2026-12-29 | 58 | Colorado Springs: only 16 of ~50 passed; owner said "Go live with 16" | Closed | Joins top-up list |
 | 236 | 2026-12-29 | 58 | Colorado Springs page live with 16 companies; 44 cities, 923 pages, 0 issues | Done | Recheck by 2027-03-29 |
+| 237 | 2026-12-29 | 59 | Owner picked Glendale AZ | Closed | |
+| 238 | 2026-12-29 | 59 | Glendale: 23 companies passed, Roto-Rooter with a Glendale office | Done | City page doesn't give the sewer split; page says so |
+| 239 | 2026-12-29 | 59 | Glendale page live with 23 companies; 45 cities, 947 pages, 0 issues | Done | Recheck by 2027-03-29 |

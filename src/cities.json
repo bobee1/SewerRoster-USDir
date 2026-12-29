@@ -1940,5 +1940,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "az/glendale",
+    "state": "az",
+    "slug": "glendale",
+    "city": "Glendale",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Glendale's Water Services department keeps up more than 1,700 miles of pipe and about 61,000 sewer accounts, according to the city's <a href=\"https://www.glendaleaz.gov/Live/City-Services/Water-Services/About-Us\" rel=\"noopener\">Water Services page</a>. Every company below showed an active license in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>, lists sewer or drain work on its own website and serves Glendale. Roto-Rooter has a Glendale office; the others drive in from Phoenix, Peoria, Tempe, Mesa, Chandler, Gilbert and Scottsdale. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway or the slab, and whether trenchless lining fits. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Glendale's <a href=\"https://www.glendaleaz.gov/Live/City-Services/Water-Services/About-Us\" rel=\"noopener\">Water Services page</a> does not say where the city's part of the sewer ends and the owner's begins, so we don't state a split here. Nearby, <a href=\"/az/mesa/\">Mesa</a> and <a href=\"/az/scottsdale/\">Scottsdale</a> make the owner responsible for the line from the house to the main, so ask Glendale before you pay for work near the street. For water service emergencies, the city lists (623) 930-4100, and for water, sewer and trash bills, 623-930-3190.</p>",
+    "permit_office": "<p>Glendale's <a href=\"https://www.glendaleaz.gov/Work/Building-Safety-Codes-Services/Building-Permits/Q-A\" rel=\"noopener\">building permit questions and answers</a> say that replacing the pipes that drain your sinks and toilets needs a permit, because proper materials and installation matter for the drain and waste system. Ask your contractor to pull any permit your sewer job needs, and check its license class in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">ROC contractor search</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who do I call about a water or sewer emergency in Glendale?",
+        "a": "For water service emergencies, the city lists (623) 930-4100 (<a href=\"https://www.glendaleaz.gov/Live/City-Services/Water-Services/About-Us\" rel=\"noopener\">City of Glendale</a>). For a blockage inside your own pipes, call a plumber."
+      },
+      {
+        "q": "Who is responsible for the sewer line at a Glendale home?",
+        "a": "The city's Water Services page doesn't spell out the split (<a href=\"https://www.glendaleaz.gov/Live/City-Services/Water-Services/About-Us\" rel=\"noopener\">City of Glendale</a>). Nearby Mesa and Scottsdale make the owner responsible for the line from the house to the main, so ask Glendale about any section near the street."
+      },
+      {
+        "q": "Do I need a permit to replace drain pipes in Glendale?",
+        "a": "Yes. The city's building permit questions and answers say replacing the pipes that drain sinks and toilets needs a permit (<a href=\"https://www.glendaleaz.gov/Work/Building-Safety-Codes-Services/Building-Permits/Q-A\" rel=\"noopener\">City of Glendale</a>)."
+      },
+      {
+        "q": "Are any of these companies based in Glendale?",
+        "a": "Roto-Rooter has a Glendale office on West Frier Drive. The others are based in Phoenix, Peoria, Tempe, Mesa, Chandler, Gilbert and Scottsdale, and each names Glendale as a city it serves."
+      },
+      {
+        "q": "How do I check a plumber's license in Arizona?",
+        "a": "Search the company name or ROC number in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>. A sewer job usually falls under a plumbing class such as CR-37, R-37R or CR-77, or the A-12 sewers class, and the status should read Active."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 59 (2026-12-29): 23 listings, all Active in the Arizona ROC search (cloud browser, 2026-12-29); each names Glendale on its site or has a Glendale office. Recheck by 2027-03-29. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
