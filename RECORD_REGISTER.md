@@ -230,3 +230,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 220 | 2026-12-29 | 54 | Owner picked Chandler AZ | Closed | |
 | 221 | 2026-12-29 | 54 | Chandler: 21 companies passed the Arizona ROC check (cloud browser 2026-12-29; 18 first checked for Mesa or Phoenix) | Done | ABC, EZ Flow, American Plumbing & Rooter and Peerless left out |
 | 222 | 2026-12-29 | 54 | Chandler page live with 21 companies; 40 cities, 834 pages, 0 issues | Done | Recheck by 2027-03-29 |
+| 223 | 2026-12-29 | 55 | Owner picked Gilbert AZ | Closed | |
+| 224 | 2026-12-29 | 55 | Gilbert: 21 companies passed the Arizona ROC check (cloud browser 2026-12-29; 20 first checked for Mesa, Chandler or Phoenix) | Done | Town pages don't say where the owner's sewer line ends; page says so |
+| 225 | 2026-12-29 | 55 | Gilbert page live with 21 companies; 41 cities, 856 pages, 0 issues | Done | Recheck by 2027-03-29 |

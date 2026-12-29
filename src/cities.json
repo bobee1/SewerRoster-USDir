@@ -1763,5 +1763,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "az/gilbert",
+    "state": "az",
+    "slug": "gilbert",
+    "city": "Gilbert",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Gilbert's Wastewater Division answers calls about sewer blockages and overflows in the town system, according to its <a href=\"https://www.gilbertaz.gov/departments/public-works/wastewater\" rel=\"noopener\">wastewater page</a>. Every company below showed an active license in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>, lists sewer or drain work on its own website and serves Gilbert. Three have offices in Gilbert, and the others drive in from Mesa, Chandler, Tempe and Phoenix. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway or the slab, and whether trenchless lining fits. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The Town of Gilbert's <a href=\"https://www.gilbertaz.gov/departments/public-works/wastewater\" rel=\"noopener\">wastewater page</a> says the Wastewater Division responds to emergency calls such as sewer blockages and overflows. To report one, call Public Works customer service at 480-503-6400, Monday through Thursday from 7am to 6pm, or the non-emergency police line at 480-503-6500 on Fridays and after hours. The town's public pages we read do not spell out where the owner's part of the sewer line ends; its 2024 <a href=\"https://gilbertaz.gov/home/showpublisheddocument/34919/638592534153800000\" rel=\"noopener\">Public Works and Engineering Standards</a> have a section on sewer service line responsibilities. A blockage inside your own pipe is usually a job for a plumber, so ask Public Works first if the problem may be under the street.</p>",
+    "permit_office": "<p>Gilbert's <a href=\"https://www.gilbertaz.gov/departments/development-services/plan-review-inspection/permits-applications\" rel=\"noopener\">permits and applications page</a> points permit questions to a Development Services representative at 480-503-6700 or onestopshop@gilbertaz.gov. Ask your contractor whether your sewer job needs a permit and to pull it, and check its license class in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">ROC contractor search</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who do I call about a sewer blockage in Gilbert?",
+        "a": "For problems in the town system, call Public Works at 480-503-6400 Monday through Thursday, 7am to 6pm, or 480-503-6500 on Fridays and after hours (<a href=\"https://www.gilbertaz.gov/departments/public-works/wastewater\" rel=\"noopener\">Town of Gilbert</a>). For a blockage inside your own line, call a plumber."
+      },
+      {
+        "q": "Who is responsible for the sewer line at a Gilbert home?",
+        "a": "The town's public web pages don't spell it out. Its 2024 <a href=\"https://gilbertaz.gov/home/showpublisheddocument/34919/638592534153800000\" rel=\"noopener\">Public Works and Engineering Standards</a> include a section on sewer service line responsibilities, and Public Works can tell you who handles a given section."
+      },
+      {
+        "q": "Do I need a permit for sewer line work in Gilbert?",
+        "a": "Ask Development Services at 480-503-6700 or onestopshop@gilbertaz.gov before work starts (<a href=\"https://www.gilbertaz.gov/departments/development-services/plan-review-inspection/permits-applications\" rel=\"noopener\">Town of Gilbert</a>)."
+      },
+      {
+        "q": "Are any of these companies outside Gilbert?",
+        "a": "Yes. Three have Gilbert offices. The others are based in Mesa, Chandler, Tempe and Phoenix, and each names Gilbert as a city it serves."
+      },
+      {
+        "q": "How do I check a plumber's license in Arizona?",
+        "a": "Search the company name or ROC number in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>. A sewer job usually falls under a plumbing class such as CR-37, R-37R or CR-77, or the A-12 sewers and drains class, and the status should read Active."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 55 (2026-12-29): 21 listings, all Active in the Arizona ROC search (cloud browser, 2026-12-29). 20 first checked for Mesa, Chandler or Phoenix, each names Gilbert on its site or has a Gilbert office; Second Opinion is new. Recheck by 2027-03-29. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
