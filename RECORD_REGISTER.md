@@ -224,3 +224,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 214 | 2026-12-28 | 52 | Owner picked Tucson AZ | Closed | |
 | 215 | 2026-12-28 | 52 | Tucson: 20 companies passed the Arizona ROC check (cloud browser 2026-12-28; Active plumbing class under own, legal or DBA name) | Done | Parker & Sons, Pioneer, Tucson Plumbing and Drain, Jobe & Sons and others left out |
 | 216 | 2026-12-28 | 52 | Tucson page live with 20 companies; 38 cities, 791 pages, 0 issues | Done | Recheck by 2027-03-28 |
+| 217 | 2026-12-29 | 53 | Owner picked Mesa AZ | Closed | |
+| 218 | 2026-12-29 | 53 | Mesa: 20 companies passed the Arizona ROC check (cloud browser 2026-12-29; 9 first checked for Phoenix) | Done | Master Rooter, American Plumbing & Rooter and others left out |
+| 219 | 2026-12-29 | 53 | Mesa page live with 20 companies; 39 cities, 812 pages, 0 issues | Done | Recheck by 2027-03-29 |

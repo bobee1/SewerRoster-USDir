@@ -1675,5 +1675,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "az/mesa",
+    "state": "az",
+    "slug": "mesa",
+    "city": "Mesa",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>In Mesa, the sewer lateral from your house to the city main is yours to maintain and clean, and the city looks after the main line, according to the city's <a href=\"https://mesaaz.gov/residents/water/wastewater-collection-services\" rel=\"noopener\">wastewater collection page</a>. Every company below showed an active license in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>, lists sewer or drain work on its own website and serves Mesa. Ten have offices in Mesa, and the others drive in from Chandler, Gilbert, Tempe and Phoenix. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway or the slab, and whether trenchless lining fits. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The City of Mesa's <a href=\"https://mesaaz.gov/residents/water/wastewater-collection-services\" rel=\"noopener\">wastewater collection page</a> says the responsibility to maintain and clean the lateral line belongs to the property owner, and the city is responsible for the main line. For a suspected blockage, the city suggests a licensed plumber first; if the plumber finds the problem in the main line, call Wastewater Collection, which charges a fee for that visit and asks for a signed waiver. To report sewer gas odors at any time, the page lists 480-644-2262. The city's <a href=\"https://mesaaz.gov/residents/my-utility-account/service-line-warranty-program\" rel=\"noopener\">service line warranty page</a> adds that repairs on the homeowner's side of the line are the homeowner's to pay for, and it describes an optional warranty plan from a private company that can cover the sewer line.</p>",
+    "permit_office": "<p>Mesa's <a href=\"https://www.mesaaz.gov/Business-Development/Development-Services/Building-Permit-Plan-Review/Residential-Construction/Residential-Construction-FAQ\" rel=\"noopener\">residential construction FAQ</a> sends plumbing and sewer permit questions to Permit Services at 480-644-4273, and says that when an emergency repair needs a permit, the application should go in by the next business day. Ask your contractor whether your sewer job needs a permit and to pull it, and check its license class in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">ROC contractor search</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Mesa home?",
+        "a": "The property owner maintains and cleans the lateral line, and the city is responsible for the main line (<a href=\"https://mesaaz.gov/residents/water/wastewater-collection-services\" rel=\"noopener\">City of Mesa</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer problem in Mesa?",
+        "a": "Call a licensed plumber first. If the plumber finds the problem in the city main, call Wastewater Collection. For sewer gas odors, the city lists 480-644-2262 at any time (<a href=\"https://mesaaz.gov/residents/water/wastewater-collection-services\" rel=\"noopener\">City of Mesa</a>)."
+      },
+      {
+        "q": "Does Mesa offer a sewer line warranty?",
+        "a": "The city lists an optional warranty plan from a private company, with sewer line, water line or both options. It is not required (<a href=\"https://mesaaz.gov/residents/my-utility-account/service-line-warranty-program\" rel=\"noopener\">City of Mesa</a>)."
+      },
+      {
+        "q": "Do I need a permit for sewer line repair in Mesa?",
+        "a": "Ask Permit Services at 480-644-4273. The city says that when an emergency repair needs a permit, you should apply by the next business day (<a href=\"https://www.mesaaz.gov/Business-Development/Development-Services/Building-Permit-Plan-Review/Residential-Construction/Residential-Construction-FAQ\" rel=\"noopener\">City of Mesa</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Arizona?",
+        "a": "Search the company name or ROC number in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>. A sewer job usually falls under a plumbing class such as CR-37, R-37R or CR-77, or the A-12 sewers and drains class, and the status should read Active."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 53 (2026-12-29): 20 listings, all Active in the Arizona ROC search (cloud browser, 2026-12-29) under the company's own, legal or DBA name. Nine first checked for Phoenix (rechecked; each names Mesa or has a Mesa office). Recheck by 2027-03-29. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
