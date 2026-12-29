@@ -1851,5 +1851,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "az/scottsdale",
+    "state": "az",
+    "slug": "scottsdale",
+    "city": "Scottsdale",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>In Scottsdale the city looks after the sewer main, and you look after the sewer lateral from the main to your house, according to the city's <a href=\"https://www.scottsdaleaz.gov/water/water-service/maintenance-prevention-troubleshooting\" rel=\"noopener\">water service maintenance page</a>. Every company below showed an active license in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>, lists sewer or drain work on its own website and serves Scottsdale. Two have offices in Scottsdale; the others drive in from Phoenix, Tempe, Mesa, Chandler and Gilbert. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway, a pool deck or the slab, and whether trenchless lining fits. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>Scottsdale's <a href=\"https://www.scottsdaleaz.gov/water/water-service/maintenance-prevention-troubleshooting\" rel=\"noopener\">water service maintenance page</a> says the city is responsible for the sewer main line and the customer is responsible for maintenance and repair of the sewer lateral, which it defines as all the piping from the main to the house, including the tap. If you have a backup, the city says Scottsdale Water can send a crew to help find where it starts; call customer service at 480-312-5650. If the problem is in the main, the city makes the repair.</p>",
+    "permit_office": "<p>Scottsdale's <a href=\"https://scottsdaleaz.gov/planning-development/home-improvement\" rel=\"noopener\">home improvement permits page</a> lists sewer line repair among the jobs that need a Minimum Plumbing Permit, which needs no plan review. For questions, the city's One Stop Shop is at 480-312-2500. Ask your contractor to pull the permit, and check its license class in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">ROC contractor search</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who pays to fix the sewer line at a Scottsdale home?",
+        "a": "The property owner. Scottsdale says the customer is responsible for maintenance and repair of the sewer lateral, from the main to the house, while the city handles the main line (<a href=\"https://www.scottsdaleaz.gov/water/water-service/maintenance-prevention-troubleshooting\" rel=\"noopener\">City of Scottsdale</a>)."
+      },
+      {
+        "q": "What should I do about a sewer backup in Scottsdale?",
+        "a": "Call Scottsdale Water customer service at 480-312-5650. The city says it can send a crew to help find where the backup starts (<a href=\"https://www.scottsdaleaz.gov/water/water-service/maintenance-prevention-troubleshooting\" rel=\"noopener\">City of Scottsdale</a>)."
+      },
+      {
+        "q": "Do I need a permit for sewer line repair in Scottsdale?",
+        "a": "Yes. The city lists sewer line repair as a Minimum Plumbing Permit job, with no plan review. The One Stop Shop is at 480-312-2500 (<a href=\"https://scottsdaleaz.gov/planning-development/home-improvement\" rel=\"noopener\">City of Scottsdale</a>)."
+      },
+      {
+        "q": "Are any of these companies based in Scottsdale?",
+        "a": "Two are: Zest Plumbing & Drain on North 91st Street and Roto-Rooter's Scottsdale branch on East Evans Road. The others are based in Phoenix, Tempe, Mesa, Chandler and Gilbert, and each names Scottsdale as a city it serves."
+      },
+      {
+        "q": "How do I check a plumber's license in Arizona?",
+        "a": "Search the company name or ROC number in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>. A sewer job usually falls under a plumbing class such as CR-37, R-37R or CR-77, or the A-12 sewers class, and the status should read Active."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 57 (2026-12-29): 28 listings, all Active in the Arizona ROC search (cloud browser, 2026-12-29); each names Scottsdale on its site or has a Scottsdale office. Recheck by 2027-03-29. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

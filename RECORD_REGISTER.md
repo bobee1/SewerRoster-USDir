@@ -237,3 +237,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 227 | 2026-12-29 | 56 | Tempe: 21 companies passed (all first checked for Mesa, Chandler or Phoenix; Robins rechecked in ROC 2026-12-29) | Done | City page doesn't say where the owner's sewer line ends; page says so |
 | 228 | 2026-12-29 | 56 | ASAP Plumbing's R-62 license 327189 shows Suspended; left out of Tempe and taken off Phoenix (now 21) | Done | Same rule as Pioneer in Tucson |
 | 229 | 2026-12-29 | 56 | Tempe page live with 21 companies; 42 cities, 877 pages, 0 issues | Done | Recheck by 2027-03-29 |
+| 230 | 2026-12-29 | 57 | Owner picked Scottsdale AZ | Closed | |
+| 231 | 2026-12-29 | 57 | Scottsdale: 28 companies passed, 2 with Scottsdale offices (Zest, Roto-Rooter Scottsdale) | Done | 7 Phoenix-page licenses rechecked in ROC |
+| 232 | 2026-12-29 | 57 | Fast Layne Plumbing's CR-39 license 355998 shows Suspended; left out of Scottsdale | Open | Still on Phoenix page; owner to decide |
+| 233 | 2026-12-29 | 57 | Scottsdale page live with 28 companies; 43 cities, 906 pages, 0 issues | Done | Recheck by 2027-03-29 |
