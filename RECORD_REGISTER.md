@@ -227,3 +227,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 217 | 2026-12-29 | 53 | Owner picked Mesa AZ | Closed | |
 | 218 | 2026-12-29 | 53 | Mesa: 20 companies passed the Arizona ROC check (cloud browser 2026-12-29; 9 first checked for Phoenix) | Done | Master Rooter, American Plumbing & Rooter and others left out |
 | 219 | 2026-12-29 | 53 | Mesa page live with 20 companies; 39 cities, 812 pages, 0 issues | Done | Recheck by 2027-03-29 |
+| 220 | 2026-12-29 | 54 | Owner picked Chandler AZ | Closed | |
+| 221 | 2026-12-29 | 54 | Chandler: 21 companies passed the Arizona ROC check (cloud browser 2026-12-29; 18 first checked for Mesa or Phoenix) | Done | ABC, EZ Flow, American Plumbing & Rooter and Peerless left out |
+| 222 | 2026-12-29 | 54 | Chandler page live with 21 companies; 40 cities, 834 pages, 0 issues | Done | Recheck by 2027-03-29 |

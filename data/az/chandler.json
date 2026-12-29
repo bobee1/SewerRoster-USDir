@@ -1,0 +1,660 @@
+{
+  "city_key": "az/chandler",
+  "listings": [
+    {
+      "slug": "desert-pioneer-plumbing-chandler",
+      "name": "Desert Pioneer Plumbing",
+      "area": "W Laredo St, west Chandler",
+      "street_address": "6430 W Laredo St, Chandler, AZ 85226",
+      "website": "https://desertpioneerplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 362005",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Desert Pioneer Plumbing is a plumbing company based in Chandler. Its website lists sewer line repair, sewer and drain cleaning and drain cleaning, and says it works seven days a week with emergency service. Its street address comes from its map listing, because its website does not show one, and the license record gives the same ZIP code. Arizona's contractor records showed Desert Pioneer Contracting, LLC, doing business as Desert Pioneer Plumbing, with an active CR-37 plumbing license, ROC 362005, when we checked; that record gives a Chandler mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rooter-ready-plumbing-solutions-chandler",
+      "name": "Rooter Ready and Plumbing Solutions",
+      "area": "S 56th St, west Chandler",
+      "street_address": "600 S 56th St #13, Chandler, AZ 85226",
+      "website": "http://www.readyrooterphx.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 348716",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Mon-Fri 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Rooter Ready and Plumbing Solutions is a plumbing company in west Chandler that names Chandler first among the cities it serves. Its website lists sewer line repairs and replacement, video camera inspections, drain cleaning and root removal. Its street address comes from its map listing, because its website does not show one, and the license record gives the same ZIP code. Arizona's contractor records showed Rooter Ready Plumbing Solutions LLC with an active CR-37 plumbing license, ROC 348716, when we checked; that record gives a Chandler mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-chandler",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Chandler)",
+      "area": "N Dobson Rd, north Chandler",
+      "street_address": "333 N Dobson Rd Ste 5-139, Chandler, AZ 85224",
+      "website": "https://www.rotorooter.com/chandleraz/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 326496",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup runs a Chandler branch from North Dobson Road. Its Chandler page lists sewer and drain cleaning, sewer line inspection, hydro jetting, excavation and replacement of part or all of a sewer line and trenchless repair, with service around the clock. The same company also holds a CR-37 plumbing license, ROC 326497. Arizona's contractor records showed RRSC of Arizona Inc. with an active A-12 sewers, drains and pipe laying license, ROC 326496, when we checked; that record gives a Tempe mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-phoenix-east-valley-chandler",
+      "name": "Zoom Drain Phoenix East Valley",
+      "area": "W Boxelder Pl, Chandler",
+      "street_address": "162 W Boxelder Pl Ste 4, Chandler, AZ 85225",
+      "website": "https://www.zoomdrain.com/phoenix-east-valley",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 361237",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Zoom Drain Phoenix East Valley is a drain and sewer company on West Boxelder Place in Chandler, part of the Zoom Drain network. Its website lists drain cleaning, hydro jetting, drain and sewer inspection, sewer repair and replacement and trenchless sewer work. Its Chandler office is the only address its website shows. Arizona's contractor records showed SEV Home Services Inc., doing business as Zoom Drain Phoenix East Valley, with an active CR-37 plumbing license, ROC 361237, when we checked; that record gives a Queen Creek mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "yellowstone-plumbing-and-drains-chandler",
+      "name": "Yellowstone Plumbing & Drains",
+      "area": "S Gilbert Rd, Chandler",
+      "street_address": "2700 S Gilbert Rd Ste 5, Chandler, AZ 85286",
+      "website": "https://yellowstoneplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 356064",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Mon-Fri 8am-6pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Yellowstone Plumbing & Drains has a branch on South Gilbert Road in Chandler and a headquarters in Tempe. Its website lists sewer repair and replacement with a camera inspection first and trenchless options, drain cleaning and hydro jetting, and names Chandler among the cities that get its fastest response. It also takes emergency calls at any hour. Arizona's contractor records showed Yellowstone Plumbing & Drains LLC with an active CR-37 plumbing license, ROC 356064, when we checked; that record gives a Chandler mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rodeo-plumbing-and-drain-chandler",
+      "name": "Rodeo Plumbing and Drain",
+      "area": "N Arizona Ave, Chandler",
+      "street_address": "2775 N Arizona Ave Ste 8, Chandler, AZ 85225",
+      "website": "https://rodeo-plumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 361519",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Rodeo Plumbing and Drain is a residential and commercial plumbing company on North Arizona Avenue in Chandler. Its website lists sewer line repair and replacement and drain cleaning, and says its crews use video inspection cameras and hydro jetting machines. Its Chandler office is the only address its website shows. Arizona's contractor records showed Rodeo Plumbing and Drain LLC with an active CR-37 plumbing license, ROC 361519, when we checked; that record gives a Chandler mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "premier-plumbing-and-rooter-chandler",
+      "name": "Premier Plumbing And Rooter",
+      "area": "N Val Vista Dr, Gilbert",
+      "street_address": "929 N Val Vista Dr #114, Gilbert, AZ 85234",
+      "website": "https://premierplumbingandrooteraz.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 338975",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Premier Plumbing And Rooter is a residential and commercial plumber on North Val Vista Drive in Gilbert, near the Mesa line. Its website lists sewer line repair and replacement, trenchless sewer repair and drain cleaning, and offers service 24 hours a day. Its website names Chandler among the cities it serves. Arizona's contractor records showed Premier Plumbing and Rooter LLC with an active CR-37 plumbing license, ROC 338975, when we checked; that record gives a Mesa mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ox-plumbing-services-chandler",
+      "name": "OX Plumbing Services LLC",
+      "area": "S 80th St, east Mesa",
+      "street_address": "1734 S 80th St, Mesa, AZ 85209",
+      "website": "https://oxplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 347174",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Emergency calls 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>OX Plumbing Services LLC is a Mesa plumbing company on South 80th Street in east Mesa, with a second address on South Country Club Drive. Its website lists sewer line repair, drain cleaning, hydro jetting, including grease trap lines for businesses, and camera inspections, with emergency calls taken around the clock. Its website names Chandler among the cities it serves. Arizona's contractor records showed OX Plumbing Services LLC with an active CR-37 plumbing license, ROC 347174, when we checked; that record gives a Mesa mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "desert-drain-plumbing-chandler",
+      "name": "Desert Drain Plumbing",
+      "area": "E Rembrandt Ave, southeast Mesa",
+      "street_address": "6859 E Rembrandt Ave Ste 128-U5, Mesa, AZ 85212",
+      "website": "https://desertdrain.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 322291",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Mon-Sun 6am-6pm, 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Desert Drain Plumbing is a veteran owned plumbing company on East Rembrandt Avenue in southeast Mesa. Its website lists drain cleaning, sewer line repair and replacement, trenchless sewer repair and hydro jetting, with daily hours and emergency service at any hour. Its website lists Chandler among its service areas. Arizona's contractor records showed Desert Drain Plumbing LLC with an active CR-37 plumbing license, ROC 322291, when we checked; that record gives a Queen Creek mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "los-plumbers-rooter-and-plumbing-chandler",
+      "name": "Los Plumbers Rooter and Plumbing",
+      "area": "S Stapley Dr, south Mesa",
+      "street_address": "1910 S Stapley Dr #221, Mesa, AZ 85204",
+      "website": "https://www.losplumbersaz.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 356323",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 for emergencies (company site)",
+      "phone": "",
+      "summary": "<p>Los Plumbers Rooter and Plumbing is a family owned plumbing company on South Stapley Drive in Mesa. Its website lists drain cleaning and rooter service, hydro jetting, sewer line repair, sewer lining, trenchless pipe lining and cast iron pipe replacement, and it takes emergency calls around the clock. Its website lists Chandler among its East Valley service areas. Arizona's contractor records showed Los Plumbers Rooter and Plumbing LLC with an active CR-37 plumbing license, ROC 356323, when we checked; that record gives a Mesa mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "kendall-plumbing-and-rooter-chandler",
+      "name": "Kendall Plumbing & Rooter",
+      "area": "N Centennial Way, central Mesa",
+      "street_address": "123 N Centennial Way Ste 146, Mesa, AZ 85201",
+      "website": "http://www.kendallplumbingandrooter.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 198778",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Kendall Plumbing & Rooter is a Mesa plumbing company on North Centennial Way near downtown Mesa. Its website lists rooter service, drain cleaning, hydro jetting for kitchen and main lines, camera inspections with line locating and sewage ejector pump work, with emergency calls at any hour. Its website names Chandler among the East Valley cities it serves. Arizona's contractor records showed Kendall Plumbing and Rooter Inc with an active R-37R residential plumbing license, ROC 198778, when we checked; that record gives a Mesa mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pipeliners-chandler",
+      "name": "Pipeliners",
+      "area": "E Palm St, northeast Mesa",
+      "street_address": "3960 E Palm St Bldg 3, Mesa, AZ 85215",
+      "website": "http://pipelinersusa.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 362960",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Pipeliners is a trenchless pipe repair company based on East Palm Street in Mesa. Its website says it repairs sewer, drain and water lines, and lists trenchless drain pipe lining and hydro jetting. It also takes estimates from a homeowner's own sewer video, sent by email. Its website lists Chandler among its East Valley service areas. Arizona's contractor records showed Pipeliners, LLC with an active CR-37 plumbing license, ROC 362960, when we checked; that record gives a Mesa mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "flo-pro-plumbing-and-drain-chandler",
+      "name": "Flo Pro Plumbing & Drain",
+      "area": "S Stapley Dr, south Mesa",
+      "street_address": "1910 S Stapley Dr, Mesa, AZ 85204",
+      "website": "https://www.floproplumbingaz.com/mesa-plumbing-services/mesa/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 349418",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "On standby 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Flo Pro Plumbing & Drain is a plumbing company on South Stapley Drive in Mesa. Its Mesa page lists drain cleaning and repairs and sewer line repairs under its drains and sewers services, and says the team is on standby around the clock, weekends and holidays included, for sewer backups and other emergencies. Its website lists Chandler among its service areas. Arizona's contractor records showed Flo Pro Plumbing LLC with an active CR-37 plumbing license, ROC 349418, when we checked; that record gives a Mesa mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "george-brazil-plumbing-chandler",
+      "name": "George Brazil Plumbing & Electrical",
+      "area": "S 38th St, south Phoenix",
+      "street_address": "3830 S 38th St, Phoenix, AZ 85040",
+      "website": "https://georgebrazilplumbingelectrical.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 262385",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>George Brazil Plumbing & Electrical is a Phoenix plumbing and electrical company on South 38th Street. Its website lists sewer line repair and replacement, trenchless sewer work, sewer camera inspection, hydro jetting and drain cleaning, and says service is available 24/7. Its website names Chandler among the cities it serves. Arizona's contractor records showed AJAC, Inc., doing business as George Brazil Plumbing, with an active CR-77 plumbing license, ROC 262385, at a Phoenix 85040 address when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-plumbing-chandler",
+      "name": "Mr. Rooter Plumbing of Phoenix",
+      "area": "S Country Club Dr, Mesa (east Valley)",
+      "street_address": "133 S Country Club Dr, Mesa, AZ 85210",
+      "website": "https://www.mrrooter.com/phoenix/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 364619",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Phoenix is an independently owned franchise based on South Country Club Drive in Mesa. Its Phoenix page lists sewer line repair and replacement, trenchless repair, pipe lining, camera inspection, hydro jetting and drain cleaning, with service 24/7. Its website names Chandler in its list of areas served. Arizona's contractor records showed Sano Services LLC, doing business as Mr. Rooter Plumbing of Phoenix, with an active CR-37 plumbing license, ROC 364619, at a Mesa 85210 address when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "gold-star-plumbing-drain-chandler",
+      "name": "Gold Star Plumbing & Drain",
+      "area": "S Potter Dr, Tempe (east of Phoenix)",
+      "street_address": "3010 S Potter Dr, Tempe, AZ 85282",
+      "website": "https://goldstarplumbingaz.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 327327",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Gold Star Plumbing & Drain is based on South Potter Drive in Tempe and serves Phoenix. Its website lists sewer line repair, installation and replacement, trenchless sewer repair, camera inspection, hydro jetting and drain cleaning, and it offers 24/7 service. Its website lists Chandler in its service areas, and the company also lists a Gilbert office. Arizona's contractor records showed Gold Star Home Services, LLC, doing business as Gold Star Plumbing & Drain, with an active CR-37 plumbing license, ROC 327327, when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zippity-split-plumbing-chandler",
+      "name": "Zippity Split Plumbing",
+      "area": "W 12th St, Tempe (east of Phoenix)",
+      "street_address": "2425 W 12th St #4, Tempe, AZ 85281",
+      "website": "https://zippitysplitplumbing.com/tempe-az/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 324954",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Mon-Sat 8am-10pm (company site)",
+      "phone": "",
+      "summary": "<p>Zippity Split is a plumbing company based on West 12th Street in Tempe, and it also lists an office on East Greenway Road in Phoenix. Its website lists sewer repair, trenchless repair with pipe lining and pipe bursting, camera inspection, hydro jetting and drain cleaning. Its website says it serves the East Valley cities, including Chandler. Arizona's contractor records showed Zippity Split LLC with an active CR-37 plumbing license, ROC 324954, at a Tempe 85281 address when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "nuflow-phoenix-chandler",
+      "name": "Nu Flow Phoenix",
+      "area": "E Corona Ave, south Phoenix",
+      "street_address": "3328 E Corona Ave, Phoenix, AZ 85040",
+      "website": "https://nuflowphoenix.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "ROC 297234",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Nu Flow Phoenix is a trenchless sewer company with a south Phoenix address on East Corona Avenue. Its website lists sewer repair, trenchless pipe lining under the NuLine name, pipe bursting, camera inspection, hydro jetting and drain cleaning. Its website lists Chandler among the areas it serves. Arizona's contractor records showed Nu Flow Services of Phoenix LLC with an active CR-37 plumbing license, ROC 297234, when we checked; that record gives a Gilbert mailing address.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "reliant-plumbing-rooter-chandler",
+      "name": "Reliant Plumbing & Rooter",
+      "area": "N 36th St, east Phoenix",
+      "street_address": "2820 N 36th St, Phoenix, AZ 85008",
+      "website": "https://reliantplumbingandrooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 353346",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Reliant Plumbing & Rooter works from North 36th Street in east Phoenix. Its website lists sewer line replacement, pipe bursting, pipe lining, sewer camera inspection, hydro jetting and drain cleaning, plus commercial sewer repair, and says it is available 24/7. Its site shows no license number, but Its website lists Chandler among its service areas. Arizona's contractor records showed Reliant Plumbing and Rooter LLC with an active CR-37 plumbing license, ROC 353346, at a Phoenix 85008 address when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mesa-plumbing-chandler",
+      "name": "Mesa Plumbing",
+      "area": "E Broadway Rd, Mesa (east Valley)",
+      "street_address": "441 E Broadway Rd, Mesa, AZ 85204",
+      "website": "https://mesaplumbingcompany.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 203402",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Mesa Plumbing is a long-running plumbing company on East Broadway Road in Mesa that serves the Phoenix area. Its website names sewer line repair and replacement, trenchless sewer repair and replacement, hydro jetting and drain cleaning, and says emergency service runs 24/7. Its website lists Chandler among the cities it serves. Arizona's contractor records showed Industrial Suites LLC, doing business as Mesa Plumbing, with an active CR-37 plumbing license, ROC 203402, when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "patriotic-plumbing-rooter-chandler",
+      "name": "Patriotic Plumbing & Rooter",
+      "area": "W Broadway Rd, Mesa (east Valley)",
+      "street_address": "1826 W Broadway Rd #43, Mesa, AZ 85202",
+      "website": "https://patrioticplumbingandrooter.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "ROC 339467",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Patriotic Plumbing & Rooter lists a main office on West Cheryl Drive in Phoenix plus offices in Mesa, Peoria and Surprise. Its website names sewer line repair and replacement, trenchless repair with epoxy, CIPP and UV lining, pipe bursting, camera inspection, hydro jetting and drain cleaning, with service 24/7. Its website lists Chandler among the cities it serves. Arizona's contractor records showed Patriotic Plumbing and Rooter LLC with an active CR-37 plumbing license, ROC 339467, when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Arizona ROC contractor search",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
