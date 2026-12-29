@@ -1807,5 +1807,49 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "az/tempe",
+    "state": "az",
+    "slug": "tempe",
+    "city": "Tempe",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>Tempe's Water Utilities Division looks after about 500 miles of sewer pipe and repairs sewer mains and services, according to the city's <a href=\"https://tempe.gov/home/showpublisheddocument/46678/636142972711170000\" rel=\"noopener\">wastewater collection page</a>. Every company below showed an active license in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>, lists sewer or drain work on its own website and serves Tempe. Two are based in Tempe and a third has its headquarters there; the others drive in from Mesa, Chandler, Gilbert and Phoenix. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway or the slab, and whether trenchless lining fits. Ask each company what its written quote includes, such as the permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The City of Tempe's <a href=\"https://tempe.gov/home/showpublisheddocument/46678/636142972711170000\" rel=\"noopener\">wastewater collection page</a> says the Water Utilities Division maintains and repairs about 500 miles of sewer pipe, 10,600 manholes and cleanouts, and repairs and installs sewer mains and services. For problems or questions about your sanitary sewer service, it lists 480-350-2837, and 480-350-8361 for sewer bills. That page does not say where the owner's part of the line ends, so call the city first if a backup may be in the street; a blockage inside your own pipes is usually a job for a plumber.</p>",
+    "permit_office": "<p>Tempe's <a href=\"https://tempe.gov/government/community-development/building-safety/single-family-residential\" rel=\"noopener\">single-family residential permits page</a> asks homeowners to call 480-350-4311 and ask for the Permit Center Team, or email permitcenter@tempe.gov, to find out whether a project needs a permit. Ask your contractor to pull any permit your sewer job needs, and check its license class in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">ROC contractor search</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who do I call about a sewer problem in Tempe?",
+        "a": "For problems or questions about your sanitary sewer service, the city lists 480-350-2837 (<a href=\"https://tempe.gov/home/showpublisheddocument/46678/636142972711170000\" rel=\"noopener\">City of Tempe</a>). For a blockage inside your own pipes, call a plumber."
+      },
+      {
+        "q": "Who is responsible for the sewer line at a Tempe home?",
+        "a": "The city's wastewater page says Water Utilities repairs sewer mains and services but does not say where the owner's part ends (<a href=\"https://tempe.gov/home/showpublisheddocument/46678/636142972711170000\" rel=\"noopener\">City of Tempe</a>). Call 480-350-2837 to ask about a given section."
+      },
+      {
+        "q": "Do I need a permit for sewer line work in Tempe?",
+        "a": "Call 480-350-4311 and ask for the Permit Center Team, or email permitcenter@tempe.gov (<a href=\"https://tempe.gov/government/community-development/building-safety/single-family-residential\" rel=\"noopener\">City of Tempe</a>)."
+      },
+      {
+        "q": "Are any of these companies outside Tempe?",
+        "a": "Yes. Two are based in Tempe and one has its headquarters there. The others are based in Mesa, Chandler, Gilbert and Phoenix, and each names Tempe as a city it serves."
+      },
+      {
+        "q": "How do I check a plumber's license in Arizona?",
+        "a": "Search the company name or ROC number in the <a href=\"https://azroc.my.site.com/AZRoc/s/contractor-search\" rel=\"noopener\">Arizona Registrar of Contractors search</a>. A sewer job usually falls under a plumbing class such as CR-37, R-37R or CR-77, and the status should read Active."
+      }
+    ],
+    "nearby": [],
+    "notes": "Step 56 (2026-12-29): 21 listings, all Active in the Arizona ROC search (cloud browser, 2026-12-29), all first checked for Mesa, Chandler or Phoenix; each names Tempe on its site or has a Tempe office. Recheck by 2027-03-29. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

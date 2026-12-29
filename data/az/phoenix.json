@@ -632,39 +632,6 @@
       ]
     },
     {
-      "slug": "asap-plumbing",
-      "name": "ASAP Plumbing",
-      "area": "N 16th St, north central Phoenix",
-      "street_address": "7301 N 16th St #154, Phoenix, AZ 85020",
-      "website": "https://asapplumbingaz.com/",
-      "services": [
-        "repair",
-        "replacement",
-        "trenchless",
-        "lining",
-        "camera",
-        "jetting",
-        "cleaning"
-      ],
-      "specialist": false,
-      "emergency_24_7": true,
-      "featured": false,
-      "license": {
-        "number": "ROC 295527",
-        "status": "active",
-        "checked": "2026-12-23"
-      },
-      "hours": "Open 24/7 (company site)",
-      "phone": "",
-      "summary": "<p>ASAP Plumbing has a Phoenix office on North 16th Street and a second office in Tempe. Its website lists sewer line repair and replacement, trenchless repair with cured-in-place lining, camera inspection, hydro jetting and drain cleaning, and says it offers 24/7 service. Arizona's contractor records showed ASAP Home Services, LLC, doing business as ASAP Plumbing, with an active CR-37 plumbing license, ROC 295527, when we checked; that record gives a Tempe address.</p>",
-      "last_checked": "2026-12-23",
-      "sources": [
-        "Arizona ROC contractor search",
-        "company website",
-        "map listing"
-      ]
-    },
-    {
       "slug": "zest-plumbing-drain",
       "name": "Zest Plumbing & Drain",
       "area": "N 91st St, Scottsdale (northeast of Phoenix)",

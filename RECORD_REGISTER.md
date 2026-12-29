@@ -233,3 +233,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 223 | 2026-12-29 | 55 | Owner picked Gilbert AZ | Closed | |
 | 224 | 2026-12-29 | 55 | Gilbert: 21 companies passed the Arizona ROC check (cloud browser 2026-12-29; 20 first checked for Mesa, Chandler or Phoenix) | Done | Town pages don't say where the owner's sewer line ends; page says so |
 | 225 | 2026-12-29 | 55 | Gilbert page live with 21 companies; 41 cities, 856 pages, 0 issues | Done | Recheck by 2027-03-29 |
+| 226 | 2026-12-29 | 56 | Owner picked Tempe AZ | Closed | |
+| 227 | 2026-12-29 | 56 | Tempe: 21 companies passed (all first checked for Mesa, Chandler or Phoenix; Robins rechecked in ROC 2026-12-29) | Done | City page doesn't say where the owner's sewer line ends; page says so |
+| 228 | 2026-12-29 | 56 | ASAP Plumbing's R-62 license 327189 shows Suspended; left out of Tempe and taken off Phoenix (now 21) | Done | Same rule as Pioneer in Tucson |
+| 229 | 2026-12-29 | 56 | Tempe page live with 21 companies; 42 cities, 877 pages, 0 issues | Done | Recheck by 2027-03-29 |
