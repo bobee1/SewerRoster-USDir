@@ -1,0 +1,497 @@
+{
+  "city_key": "co/colorado-springs",
+  "listings": [
+    {
+      "slug": "leos-sewer-drain-colorado-springs",
+      "name": "Leo's Sewer & Drain",
+      "area": "Delaware Dr, east-central Colorado Springs",
+      "street_address": "315 Delaware Dr, Colorado Springs, CO 80909",
+      "website": "https://www.leosdrains.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0003369",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "24-hour emergency drain cleaning (company site)",
+      "phone": "",
+      "summary": "<p>Leo's Sewer & Drain is a sewer and drain company on Delaware Drive in Colorado Springs that says it serves the city and the surrounding area. Its website lists sewer and drain repair, drain camera and sewer scope inspections, hydro jetting, main sewer line cleaning and excavation, and it offers 24-hour emergency drain cleaning. The license number on its site, PC.0003369, matched an active state record for Leo's Sewer and Drain, Inc. when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bills-plumbing-drain-service-colorado-springs",
+      "name": "Bill's Plumbing & Drain Service",
+      "area": "Baldridge View, east Colorado Springs",
+      "street_address": "135 Baldridge View, Colorado Springs, CO 80916",
+      "website": "http://www.billsplumbinganddrainservice.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0001146",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Mon-Fri 8am-5pm; 24-hour emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Bill's Plumbing & Drain Service is a residential and small commercial plumber in east Colorado Springs; its website shows no street address, so the address here is from its map listing. The site lists sewer line repair, replacement and excavation, sewer scopes, hydro jetting and drain cleaning, with emergency service on nights, weekends and holidays. Colorado's license data showed Bills Plumbing & Drain with an active plumbing contractor license, PC.0001146, at the same 80916 ZIP when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dans-drains-and-digs-colorado-springs",
+      "name": "Dan's Drains and Digs",
+      "area": "S Chestnut St, west Colorado Springs",
+      "street_address": "216 S Chestnut St, Colorado Springs, CO 80905",
+      "website": "https://www.dansdrainsanddigs.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC.0005779",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Mon-Fri 8am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Dan's Drains and Digs is a family-owned sewer and drain company in Colorado Springs; its site shows no street address, so the address here comes from its map listing. Its website lists sewer repair, main sewer line replacement, trenchless pipe lining and pipe bursting, video inspection, sewer and drain cleaning and excavation, and it names Briargate, Falcon, Fountain and Monument too. Colorado's license data showed an active plumbing contractor license, PC.0005779, at the same 80905 ZIP when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "high-country-sewer-septic-colorado-springs",
+      "name": "High Country Sewer & Septic",
+      "area": "Main St, Security-Widefield (south)",
+      "street_address": "1895 Main St, Colorado Springs, CO 80911",
+      "website": "https://www.highcountryhydro.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0005468",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>High Country Sewer & Septic is a septic and sewer company on Main Street in the south end of Colorado Springs; its site gives only the city, so the street address is from its map listing. Alongside septic work, its website lists sewer line repair and replacement, trenchless lining and bursting, camera inspections and excavation, and says it takes emergency calls around the clock. Colorado's license data showed High Country Sewer & Septic LLC with an active plumbing contractor license, PC.0005468, when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hermans-plumbing-drains-colorado-springs",
+      "name": "Herman's Plumbing & Drains",
+      "area": "Main St, Security-Widefield (south)",
+      "street_address": "1895 Main St Ste 2, Colorado Springs, CO 80911",
+      "website": "https://www.hermansplumbers.com/",
+      "services": [
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC.0005515",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Mon-Fri 7:30am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Herman's Plumbing & Drains works from Main Street in the south end of Colorado Springs and says it serves El Paso, Teller, Douglas, Pueblo, Elbert and Fremont counties. Its website lists sewer line replacement, trenchless pipe bursting and sewer liners, sewer camera inspection, hydro jetting, drain cleaning and excavation. Colorado's license data showed Hermans Plumbing & Drains with an active plumbing contractor license, PC.0005515, at the same 80911 ZIP when we checked. Ask whether it takes smaller spot repairs.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-plumbing-colorado-springs",
+      "name": "Mr. Rooter Plumbing of Colorado Springs",
+      "area": "Dustry Dr, south-central Colorado Springs",
+      "street_address": "1508 Dustry Dr, Colorado Springs, CO 80905",
+      "website": "https://www.mrrooter.com/colorado-springs/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0004713",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "24/7 scheduling (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Colorado Springs is the local office of a national franchise; its page shows no street address in the text, so the address here is from its map listing. The page lists sewer repair, trenchless sewer line repair with pipe lining, sewer camera inspection, jetting and drain cleaning, and it also names Pueblo, Monument, Fountain and Woodland Park. Colorado's license data showed Mr. Rooter Plumbing of Colorado Springs with an active plumbing contractor license, PC.0004713, at the same 80905 ZIP when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-colorado-springs",
+      "name": "Zoom Drain of Colorado Springs",
+      "area": "S 25th St, Old Colorado City (west)",
+      "street_address": "308 S 25th St, Colorado Springs, CO 80904",
+      "website": "https://www.zoomdrain.com/colorado-springs/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC.0005837",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Emergency drain and sewer service (company site)",
+      "phone": "",
+      "summary": "<p>Zoom Drain of Colorado Springs is the local office of a drain and sewer franchise, on South 25th Street on the city's west side. Its page lists drain and sewer cleaning, sewer line repair and replacement, video camera inspections and hydro jetting, and offers emergency drain and sewer service. The plumbing contractor license printed on its page, PC.0005837, matched an active state record for Zoom Drain Colorado Springs at the same 80904 ZIP when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "lando-excavation-colorado-springs",
+      "name": "Lando Excavation",
+      "area": "Palmer Park Blvd, east-central Colorado Springs",
+      "street_address": "2606 Palmer Park Blvd, Colorado Springs, CO 80909",
+      "website": "http://www.landoexcavation.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0005828",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Lando Excavation is an excavating contractor in Colorado Springs; its website shows no street address, so the address here is from its map listing. The site lists excavation and hydro excavation, sewer main installation, sewer camera inspection and drain and main line cleaning, mentions collapsed sewer lines, and says it offers 24/7 emergency service. Colorado's license data showed Lando Excavation LLC with an active plumbing contractor license, PC.0005828, at the same 80909 ZIP when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "joe-frei-excavating-colorado-springs",
+      "name": "Joe Frei Excavating",
+      "area": "Main St, Security-Widefield (south)",
+      "street_address": "1919 Main St, Colorado Springs, CO 80911",
+      "website": "https://joefreiexcavating.com/",
+      "services": [
+        "replacement",
+        "trenchless",
+        "camera"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC.0004401",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Joe Frei Excavating is an excavating contractor on Main Street in the south end of Colorado Springs that says it serves the Front Range. Its website centers on trenchless sewer replacement, along with sewer and water service line replacement, video inspection and excavation. Colorado's license data showed Frei & Frei, Inc., doing business as Joe Frei Excavating, with an active plumbing contractor license, PC.0004401, at the same 80911 ZIP when we checked. Ask what it offers for small spot repairs.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "colorado-springs-drain-plumbing-services",
+      "name": "Colorado Springs Drain & Plumbing Services",
+      "area": "N Academy Blvd, north Colorado Springs",
+      "street_address": "6547 N Academy Blvd #414, Colorado Springs, CO 80918",
+      "website": "http://coloradospringsdrainandplumbing.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0001154",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "24/7, subject to availability (company site)",
+      "phone": "",
+      "summary": "<p>Colorado Springs Drain & Plumbing Services is a plumbing company in north Colorado Springs; its website shows no street address, so the address here is from its map listing. The site lists drain cleaning and sewer camera inspection along with general plumbing, and says it takes calls 24/7 when a crew is free. Colorado's license data showed an active plumbing contractor license, PC.0001154, at the same 80918 ZIP when we checked. Ask who handles the repair if the camera finds a broken line.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "elite-rooter-colorado-springs",
+      "name": "Elite Rooter Plumbers (Colorado Springs)",
+      "area": "N Union Blvd, central Colorado Springs",
+      "street_address": "511 N Union Blvd, Colorado Springs, CO 80909",
+      "website": "https://www.eliterooter.com/location/colorado-springs/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0004173",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Phones 24/7; on site Mon-Fri 6am-6pm, Sat 7am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Elite Rooter Plumbers runs a Colorado Springs location on North Union Boulevard. Its page lists sewer line repair, camera inspection, hydro jetting and drain cleaning, with phones answered around the clock. The license printed on its page, PC.0004173, matched an active state record for Elite Rooter when we checked; that record gives a Windsor, Colorado mailing address, north of Denver, rather than a Colorado Springs one.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "incline-plumbing-drain-colorado-springs",
+      "name": "Incline Plumbing & Drain",
+      "area": "Hagerman St, west Colorado Springs",
+      "street_address": "2115 Hagerman St, Colorado Springs, CO 80904",
+      "website": "https://www.inclineplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC.0005761",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Mon-Fri 7am-5pm; no after-hours service (company site)",
+      "phone": "",
+      "summary": "<p>Incline Plumbing & Drain is a residential plumber on Hagerman Street on the west side of Colorado Springs, with service pages for the city and nearby towns. Its website lists camera-led sewer line repair and replacement, camera inspections and drain cleaning, and says plainly that it has no after-hours or emergency service. The license printed on its site, PC.0005761, matched an active state record for Incline Plumbing & Drain LLC at the same 80904 ZIP when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "olson-plumbing-heating-colorado-springs",
+      "name": "Olson Plumbing & Heating Co",
+      "area": "Centennial Blvd, northwest Colorado Springs",
+      "street_address": "2500 Centennial Blvd, Colorado Springs, CO 80907",
+      "website": "https://olsonph.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0001121",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "24/7 emergency dispatch (company site)",
+      "phone": "",
+      "summary": "<p>Olson Plumbing & Heating is a plumbing and heating company on Centennial Boulevard in northwest Colorado Springs. Its sewer page lists sewer repair and replacement, trenchless work with complete or sectional lining, camera inspection and drain cleaning, and it says emergency dispatch runs 24/7 all year. The license number on its site, PC 1121, matched an active state record for Olson Plumbing & Heating Company when we checked; that record gives a Colorado Springs 80901 mailing ZIP.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "b-and-l-plumbing-heating-colorado-springs",
+      "name": "B & L Plumbing and Heating",
+      "area": "Lake Shore Ct, east Colorado Springs",
+      "street_address": "6160 Lake Shore Ct, Colorado Springs, CO 80915",
+      "website": "https://www.bandlplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0000629",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>B & L Plumbing and Heating is a plumbing and HVAC company on Lake Shore Court in east Colorado Springs. Its website lists sewer line repair, main sewer line replacement, hydro jetting and drain cleaning, and says it offers 24-hour emergency service with no after-hours fees. The plumbing license number on its site, 0000629, matched an active state record for B&L Plumbing Inc. when we checked; that record gives a Colorado Springs 80939 mailing ZIP.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "affordable-plumbing-heat-electrical-colorado-springs",
+      "name": "Affordable Plumbing, Heat, and Electrical",
+      "area": "Market St, west Colorado Springs",
+      "street_address": "1304 Market St, Colorado Springs, CO 80904",
+      "website": "https://www.affordableplumbingandheat.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0001483",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Affordable Plumbing, Heat, and Electrical is a plumbing, heating and electrical company on Market Street in Colorado Springs. Its sewer pages list sewer repair and replacement, trenchless pipe relining and pipe bursting, camera inspection, hydro jetting, drain cleaning and excavation, and it says it is open 24 hours a day. The license printed on its site, PC.0001483, matched an active state record held as Affordable Services Corp at the same 80904 ZIP when we checked.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ellis-wyatt-plumbing-colorado-springs",
+      "name": "Ellis Wyatt Plumbing, HVAC and Electrical",
+      "area": "E Fillmore St, north-central Colorado Springs",
+      "street_address": "425 E Fillmore St, Colorado Springs, CO 80907",
+      "website": "https://www.elliswyattmep.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0005645",
+        "status": "active",
+        "checked": "2026-12-29"
+      },
+      "hours": "Mon-Fri 7am-6pm; 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Ellis Wyatt Plumbing, HVAC and Electrical is a home services company on East Fillmore Street in Colorado Springs. Its drain cleaning page lists drain cleaning, camera inspection and hydro jetting, and notes that a damaged line may need replacing; it also offers 24/7 emergency service. Colorado's license data showed Ellis Wyatt Plumbing HVAC and Electrical, LLC with an active plumbing contractor license, PC.0005645, at the same 80907 ZIP when we checked. Ask whether it does sewer line replacement itself.</p>",
+      "last_checked": "2026-12-29",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

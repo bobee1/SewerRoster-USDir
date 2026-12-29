@@ -1895,5 +1895,50 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "co/colorado-springs",
+    "state": "co",
+    "slug": "colorado-springs",
+    "city": "Colorado Springs",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>In Colorado Springs, the private sewer service line from your house to the main, tap included, is yours to keep up and repair, according to <a href=\"https://www.csu.org/safety/service-line-responsibility\" rel=\"noopener\">Colorado Springs Utilities</a>. Every company below showed an active plumbing contractor license in <a href=\"https://data.colorado.gov/Regulations/Professional-and-Occupational-Licenses-in-Colorado/7s5z-vewr\" rel=\"noopener\">Colorado’s state license data</a>, lists sewer or drain work on its own website and is based in Colorado Springs. This page lists 16 companies for now; we will add more as they pass our checks. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway or mature trees, and whether trenchless lining fits. Ask each company what its written quote includes, such as the Utilities permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p><a href=\"https://www.csu.org/safety/service-line-responsibility\" rel=\"noopener\">Colorado Springs Utilities</a> says the property owner is responsible for the wastewater tap and the private line, and if the trouble is in your service line, the repair is yours to arrange. Its <a href=\"https://www.csu.org/Pages/WastewaterBackup.aspx\" rel=\"noopener\">wastewater backup policy</a> calls this the four-inch line between the Utilities main and your home, suggests having it cleaned every two years, or more often in older areas with big trees, and says damage from a blockage in your line is yours. For a backup into your home, a broken private line or a sewage smell, Utilities asks you to call (719) 448-4800 right away.</p>",
+    "permit_office": "<p>City Code <a href=\"https://codelibrary.amlegal.com/codes/coloradospringsco/latest/coloradosprings_co/0-0-0-20573\" rel=\"noopener\">section 12.5.410</a> makes the owner responsible for maintaining the service line and says a permit must be obtained from Utilities before the line is repaired or altered, with the fee covering inspection. If the work opens the street or sidewalk, the owner has to restore them to City standards. Ask your contractor to pull the permit, and check its license in <a href=\"https://data.colorado.gov/Regulations/Professional-and-Occupational-Licenses-in-Colorado/7s5z-vewr\" rel=\"noopener\">Colorado’s license data</a> before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who pays to fix the sewer line at a Colorado Springs home?",
+        "a": "The property owner. Colorado Springs Utilities says the tap and the private wastewater line are the owner's responsibility (<a href=\"https://www.csu.org/safety/service-line-responsibility\" rel=\"noopener\">Colorado Springs Utilities</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer backup in Colorado Springs?",
+        "a": "Colorado Springs Utilities asks you to call (719) 448-4800 right away for a backup, a broken private line or a sewage smell (<a href=\"https://www.csu.org/safety/service-line-responsibility\" rel=\"noopener\">Colorado Springs Utilities</a>)."
+      },
+      {
+        "q": "Do I need a permit to repair my sewer line in Colorado Springs?",
+        "a": "Yes. City Code section 12.5.410 says a permit must come from Utilities before the service line is repaired or altered (<a href=\"https://codelibrary.amlegal.com/codes/coloradospringsco/latest/coloradosprings_co/0-0-0-20573\" rel=\"noopener\">City Code</a>)."
+      },
+      {
+        "q": "How often should I have my sewer line cleaned?",
+        "a": "Utilities suggests every two years, or more often in older neighborhoods with large trees (<a href=\"https://www.csu.org/Pages/WastewaterBackup.aspx\" rel=\"noopener\">Colorado Springs Utilities</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Colorado?",
+        "a": "Look up the company in <a href=\"https://data.colorado.gov/Regulations/Professional-and-Occupational-Licenses-in-Colorado/7s5z-vewr\" rel=\"noopener\">Colorado’s state license data</a> or on the state licensing site. A plumbing contractor license starts with PC, and the status should read Active."
+      }
+    ],
+    "min_listings": 16,
+    "nearby": [],
+    "notes": "Step 58 (2026-12-29): 16 listings (AJ approved going live short; on top-up list), all Active plumbing contractor (PC) records in Colorado's license data (data.colorado.gov 7s5z-vewr), all based in Colorado Springs. Recheck by 2027-03-29. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

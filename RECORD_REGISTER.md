@@ -241,3 +241,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 231 | 2026-12-29 | 57 | Scottsdale: 28 companies passed, 2 with Scottsdale offices (Zest, Roto-Rooter Scottsdale) | Done | 7 Phoenix-page licenses rechecked in ROC |
 | 232 | 2026-12-29 | 57 | Fast Layne Plumbing's CR-39 license 355998 shows Suspended; left out of Scottsdale | Open | Still on Phoenix page; owner to decide |
 | 233 | 2026-12-29 | 57 | Scottsdale page live with 28 companies; 43 cities, 906 pages, 0 issues | Done | Recheck by 2027-03-29 |
+| 234 | 2026-12-29 | 58 | Owner picked Colorado Springs CO | Closed | |
+| 235 | 2026-12-29 | 58 | Colorado Springs: only 16 of ~50 passed; owner said "Go live with 16" | Closed | Joins top-up list |
+| 236 | 2026-12-29 | 58 | Colorado Springs page live with 16 companies; 44 cities, 923 pages, 0 issues | Done | Recheck by 2027-03-29 |
