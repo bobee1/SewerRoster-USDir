@@ -2167,5 +2167,50 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "co/aurora",
+    "state": "co",
+    "slug": "aurora",
+    "city": "Aurora",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>In Aurora, the sanitary sewer service line from your home to the city main is yours to maintain and repair, according to <a href=\"https://www.auroragov.org/residents/water/wastewater\" rel=\"noopener\">Aurora Water</a>. Every company below showed an active plumbing contractor license and no board cases in <a href=\"https://data.colorado.gov/Regulations/Professional-and-Occupational-Licenses-in-Colorado/7s5z-vewr\" rel=\"noopener\">Colorado’s state license data</a>, lists sewer or drain work on its own website and serves Aurora. We matched each street address with the company's map listing. This page lists 15 companies for now; we will add more as they pass our checks. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a driveway, sidewalk or street, and whether trenchless lining fits. Ask each company what its written quote includes, such as the permit, the camera check, any street or sidewalk repair and putting the yard back.</p>",
+    "lateral_owner": "<p><a href=\"https://www.auroragov.org/residents/water/wastewater\" rel=\"noopener\">Aurora Water</a> says it is the property owner's responsibility to maintain and repair the wastewater (sanitary sewer) service line, while the city handles its main lines and manholes. If a backup comes from a problem in your line, the fix is yours, and Aurora Water suggests calling a plumber and your insurance company. Its <a href=\"https://www.auroragov.org/ServiceLines\" rel=\"noopener\">service line page</a> adds that owners also cover street or sidewalk repairs needed after the work. To report a blockage or backup, call Aurora Water at 303-326-8645.</p>",
+    "permit_office": "<p>Plumbing contractors in Colorado are licensed by the state, and the license number starts with PC. Before work starts, look the company up in <a href=\"https://data.colorado.gov/Regulations/Professional-and-Occupational-Licenses-in-Colorado/7s5z-vewr\" rel=\"noopener\">Colorado’s license data</a>, check that the status reads Active, and ask your contractor to pull any city permit and book the inspection. If the work opens a street or sidewalk, that repair is part of the owner's cost (<a href=\"https://www.auroragov.org/ServiceLines\" rel=\"noopener\">Aurora service lines</a>).</p>",
+    "faq": [
+      {
+        "q": "Who pays to fix the sewer line at an Aurora home?",
+        "a": "The property owner. Aurora Water says maintaining and repairing the sanitary sewer service line is the owner's responsibility (<a href=\"https://www.auroragov.org/residents/water/wastewater\" rel=\"noopener\">Aurora Water</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer backup in Aurora?",
+        "a": "Report a blockage or backup to Aurora Water at 303-326-8645. If the problem is in your own line, Aurora Water suggests calling a plumber and your insurance company (<a href=\"https://www.auroragov.org/residents/water/wastewater\" rel=\"noopener\">Aurora Water</a>)."
+      },
+      {
+        "q": "Who pays for the sidewalk or street after a sewer repair in Aurora?",
+        "a": "The homeowner. Aurora's <a href=\"https://www.auroragov.org/ServiceLines\" rel=\"noopener\">service line page</a> says owners cover street or sidewalk repairs needed after the work is done."
+      },
+      {
+        "q": "Does the city maintain any part of my sewer line?",
+        "a": "Aurora Water maintains its own main lines and manholes; the service line from your home to the main is yours (<a href=\"https://www.auroragov.org/residents/water/wastewater\" rel=\"noopener\">Aurora Water</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Colorado?",
+        "a": "Look up the company in <a href=\"https://data.colorado.gov/Regulations/Professional-and-Occupational-Licenses-in-Colorado/7s5z-vewr\" rel=\"noopener\">Colorado’s state license data</a> or on the state licensing site. A plumbing contractor license starts with PC, and the status should read Active."
+      }
+    ],
+    "min_listings": 15,
+    "nearby": [],
+    "notes": "Step 64 (2026-12-30): 15 listings (AJ: go live with 15; top-up list), all Active PC records with no board cases in data.colorado.gov 7s5z-vewr. Recheck by 2027-03-30. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

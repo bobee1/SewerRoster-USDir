@@ -1,0 +1,478 @@
+{
+  "city_key": "co/aurora",
+  "listings": [
+    {
+      "slug": "pipe-it-up-plumbing-aurora",
+      "name": "Pipe It Up Plumbing",
+      "area": "E Hampden Ave, southeast Aurora",
+      "street_address": "18121 E Hampden Ave, Aurora, CO 80013",
+      "website": "https://pipeitup.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0003758",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Pipe It Up is a residential and commercial plumber based on East Hampden Avenue in southeast Aurora. Its website lists sewer line repair and replacement, trenchless repair, pipe lining, pipe bursting, sewer camera inspection, hydro jetting and drain cleaning, and says it offers 24-hour emergency service across Aurora and the Denver metro. Colorado's license data showed Pipe it up with an active plumbing contractor license, PC.0003758, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "superior-mile-high-plumbing-aurora",
+      "name": "Superior Mile High Plumbing",
+      "area": "E Nassau Dr, southeast Aurora",
+      "street_address": "19169 E Nassau Dr, Aurora, CO 80013",
+      "website": "https://superiormilehighplumbing.com/sewer-repair/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0004234",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Superior Mile High Plumbing is a plumbing company in southeast Aurora that serves Aurora and the wider Denver metro area. Its website names sewer line repair and replacement, sewer jetting, sewer video camera inspection and drain cleaning, says trenchless tools are used where they fit, and prints its state license number. Colorado's license data showed Superior Mile High Plumbing with an active plumbing contractor license, PC.0004234, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ars-rescue-rooter-aurora",
+      "name": "ARS / Rescue Rooter (Colorado)",
+      "area": "E Centretech Cir, north Aurora",
+      "street_address": "15750 E Centretech Cir, Aurora, CO 80011",
+      "website": "https://ars.com/colorado/drain-service-repair",
+      "services": [
+        "cleaning",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC.0001432",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Service 7 days a week (company site)",
+      "phone": "",
+      "summary": "<p>ARS / Rescue Rooter is the Colorado branch of a national plumbing and HVAC company, with its office on East Centretech Circle in north Aurora, and its site names the owner as American Residential Services LLC. Its Colorado drain pages list drain and sewer cleaning, hydro jetting and sewer line service, with financing and a service guarantee. Colorado's license data showed American Residential Services LLC with an active plumbing contractor license, PC.0001432, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewer-experts-aurora",
+      "name": "Sewer Experts",
+      "area": "E 49th Ave, Commerce City",
+      "street_address": "6510 E 49th Ave Ste A, Commerce City, CO 80022",
+      "website": "https://sewerex.com/location/aurora/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0004218",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Office Mon-Fri 8am-5pm; emergency service 24 hours (company site)",
+      "phone": "",
+      "summary": "<p>Sewer Experts is a sewer-focused company based in Commerce City, north of Denver, and its website has an Aurora location page and names Aurora in its service area. It lists sewer line repair and replacement, trenchless repair with pipe lining and pipe bursting, sewer camera inspections and drain cleaning, with 24-hour emergency service. Colorado's license data showed Denver Sewer Experts, LLC with an active plumbing contractor license, PC.0004218, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "simply-sewers-aurora",
+      "name": "Simply Sewers",
+      "area": "S Wadsworth Blvd, Littleton",
+      "street_address": "8156 S Wadsworth Blvd Unit E-475, Littleton, CO 80128",
+      "website": "https://www.simplysewersdenver.com/aurora-plumber-and-drain-cleaning-company/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0004050",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Office Mon-Fri 8am-8pm; emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Simply Sewers is a sewer and drain company based in Littleton that serves metro Denver and has an Aurora service page. Its website lists sewer line repair and replacement, trenchless repair including pipe lining, sewer scopes and hydro jet drain cleaning, and it offers after-hours emergency service every day. Colorado's license data showed Simply Sewers LLC with an active plumbing contractor license, PC.0004050, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-denver-south-aurora",
+      "name": "Zoom Drain of Denver South",
+      "area": "Cherry Creek S Dr, southeast Denver",
+      "street_address": "7808 Cherry Creek S Dr Unit 115, Denver, CO 80231",
+      "website": "https://www.zoomdrain.com/denver-south/about-us/areas-we-serve/aurora/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC.0004957",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Not listed on the company site",
+      "phone": "",
+      "summary": "<p>Zoom Drain of Denver South is a drain and sewer company with an office on Cherry Creek South Drive in southeast Denver, close to Aurora, and it has an Aurora service-area page. Its pages list sewer repair and replacement, trenchless work, drain and sewer video inspection, hydro jetting and drain cleaning. Colorado's license data showed Baleps LLC, doing business as Zoom Drain, with an active plumbing contractor license, PC.0004957, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "brothers-plumbing-aurora",
+      "name": "Brothers Plumbing, Heating & Electric",
+      "area": "Broadway, north Denver",
+      "street_address": "6201 Broadway, Denver, CO 80216",
+      "website": "https://www.brothersplumbing.com/aurora-drain-cleaning/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC.0000650",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 6am-8pm, Sat-Sun 7am-8pm (company site)",
+      "phone": "",
+      "summary": "<p>Brothers is a plumbing, heating and electrical company based on Broadway in north Denver, with an Aurora drain cleaning page. Its website lists sewer repair and trenchless sewer repair, along with drain cleaning that includes cabling, jetting, excavation and video camera inspection. Colorado's license data showed Brothers Plumbing & Heating, Inc. with an active plumbing contractor license, PC.0000650, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "garvins-plumbing-sewer-aurora",
+      "name": "Garvin's Plumbing and Sewer",
+      "area": "S Shoshone St, Englewood",
+      "street_address": "2900 S Shoshone St, Englewood, CO 80110",
+      "website": "https://www.garvinssewerservice.com/service-areas/aurora-co/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC.0003967",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-8pm, Sat-Sun 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Garvin's is a plumbing and sewer company with offices in Englewood and Broomfield, and Aurora is on its list of service areas. Its pages list sewer line repair, trenchless repair, camera inspections, hydrojetting, sewer line cleaning and drain cleaning, and the license number on its site matches the state record. Colorado's license data showed Garvin's Sewer Service Inc. with an active plumbing contractor license, PC.0003967, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bluefrog-plumbing-drain-aurora",
+      "name": "bluefrog Plumbing + Drain of Denver",
+      "area": "S Alton Way, Centennial",
+      "street_address": "7310 S Alton Way Unit 6-i, Centennial, CO 80112",
+      "website": "https://bluefrogplumbing.com/denver/aurora",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0004517",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>bluefrog Plumbing + Drain of Denver is a locally owned branch of the bluefrog franchise with an office on South Alton Way in Centennial, and it has an Aurora service page. It lists sewer line repair, sewer line replacement and drain cleaning, and says it is available 24/7. Colorado's license data showed Cityview Plumbing LLC, doing business as bluefrog Plumbing + Drain, with an active plumbing contractor license, PC.0004517, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "afford-a-rooter-aurora",
+      "name": "Afford-A-Rooter Plumbing",
+      "area": "N Dover St, Westminster",
+      "street_address": "10860 N Dover St Ste 2300, Westminster, CO 80021",
+      "website": "https://www.affordarooterplumbing.com/locations/aurora-co",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0002110",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Afford-A-Rooter is a plumbing contractor based in Westminster that serves the Denver metro area and has an Aurora location page. Its website lists sewer line repair and replacement, trenchless sewer repair and lining, sewer camera inspection, hydro jetting and drain cleaning, and says emergency plumbers are available around the clock. Colorado's license data showed Afford-A-Rooter with an active plumbing contractor license, PC.0002110, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewer-lines-only-aurora",
+      "name": "Sewer Lines Only",
+      "area": "Depew Ct, Lakewood",
+      "street_address": "1120 Depew Ct, Lakewood, CO 80214",
+      "website": "https://sewerlinesonly.com/aurora/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PC.0004762",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "See company site",
+      "phone": "",
+      "summary": "<p>Sewer Lines Only is a sewer specialist with an office on Depew Court in Lakewood, and its website has an Aurora service page. It lists sewer line repair and replacement, trenchless repair, pipe bursting, sewer line cleaning and video inspection, and works only on sewer lines. Colorado's license data showed SLOCO LLC, doing business as Sewer Lines Only, with an active plumbing contractor license, PC.0004762, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drain-terrier-aurora",
+      "name": "Drain Terrier",
+      "area": "S Allison St, Littleton",
+      "street_address": "6515 S Allison St, Littleton, CO 80123",
+      "website": "https://drainterrier.com/plumber-aurora-co/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0004277",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Emergency service 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Drain Terrier is a family-run plumbing and drain company with offices in Littleton and Wheat Ridge, and its website has an Aurora service page. It lists sewer line repair, main sewer line replacement, video camera inspection, hydro jetting and drain cleaning, and says it offers 24/7 emergency service for backups. Colorado's license data showed Drain Terrier LLC with an active plumbing contractor license, PC.0004277, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hyper-flow-service-aurora",
+      "name": "Hyper Flow Service",
+      "area": "S Cherokee St, south Denver",
+      "street_address": "1130 S Cherokee St, Denver, CO 80223",
+      "website": "https://www.hyperflowservice.com/sewer-repair-aurora-co/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0004487",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Sun 7am-10pm (company site)",
+      "phone": "",
+      "summary": "<p>Hyper Flow Service is a sewer and drain company on South Cherokee Street in Denver that says it has served the metro area since 2016, and it has an Aurora sewer repair page. Its website lists sewer repair and replacement, trenchless work, pipe lining, pipe bursting, camera inspection, hydro jetting and drain cleaning, including excavation for sagging lines. Colorado's license data showed Hyper Flow Service Company with an active plumbing contractor license, PC.0004487, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mile-high-drain-aurora",
+      "name": "Mile High Drain",
+      "area": "W Union Ave, Englewood",
+      "street_address": "1835 W Union Ave Units 10 & 11, Englewood, CO 80110",
+      "website": "https://www.milehighdrain.com/aurora",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0003539",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Mile High Drain is a drain line company that serves homes and businesses and has an Aurora service page; its website shows no street address, so the West Union Avenue address in Englewood here is from its map listing. Its site lists drain and sewer cleaning, camera inspection and hydro jetting, with a 24-hour emergency line. Colorado's license data showed Mile High Drain Cleaning Inc with an active plumbing contractor license, PC.0003539, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "heart-plumbing-aurora",
+      "name": "Heart Heating, Cooling, Plumbing & Electric",
+      "area": "Bryant St, west Denver",
+      "street_address": "646 Bryant St, Denver, CO 80204",
+      "website": "https://servicebyheart.com/service-area/aurora-co/",
+      "services": [
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PC.0004176",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Sun 7am-6pm; emergency calls answered (company site)",
+      "phone": "",
+      "summary": "<p>Heart Heating, Cooling, Plumbing & Electric is a home services company on Bryant Street in Denver, and its site footer names the legal business as Heart HCPE Group LLC and has an Aurora service-area page. Its sewer pages list traditional and trenchless sewer line replacement, pipe lining, camera inspection and drain cleaning. Colorado's license data showed Heart HCPE Group, LLC with an active plumbing contractor license, PC.0004176, and no board cases when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Colorado DORA plumbing license data",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
