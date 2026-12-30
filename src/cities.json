@@ -2121,5 +2121,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "oh/cleveland",
+    "state": "oh",
+    "slug": "cleveland",
+    "city": "Cleveland",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "Ohio Construction Industry Licensing Board",
+    "intro": "<p>In Cleveland, the sewer lateral from your house to the curb is yours to look after, as the city's <a href=\"https://www.clevelandwpc.com/customer-service\" rel=\"noopener\">Water Pollution Control customer service page</a> says. Every company below showed an active plumbing contractor license under its own business name in the <a href=\"https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx\" rel=\"noopener\">Ohio Construction Industry Licensing Board license records</a>, lists sewer or drain work on its own website and serves Cleveland. We matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Older clay and cast iron laterals and mature street trees in Cleveland's neighborhoods can push a job past that range. Ask each company what its written quote includes, such as the permit, the camera check, any work at the curb and putting the yard back.</p>",
+    "lateral_owner": "<p>Cleveland's Division of Water Pollution Control says property owners are responsible for sewer connections on their property, including the sewer lateral that runs from the property to the curb, along with plumbing, cleanouts, downspouts and test tee connections (<a href=\"https://www.clevelandwpc.com/customer-service\" rel=\"noopener\">Water Pollution Control</a>). To report a sewer problem, its customer service line, 216-664-2513, is answered 24 hours a day. Many suburbs, such as Lakewood and Parma, run their own sewer rules, so check with your own city.</p>",
+    "permit_office": "<p>The City of Cleveland's <a href=\"https://clevelandohio.gov/city-hall/departments/building-housing/divisions/permits/plumbing-permits\" rel=\"noopener\">plumbing permits page</a> says plumbing contractors must be licensed and insured with the State and registered with the City, with a master plumber or sewer builder bond. A plumbing permit is required for power-assisted sewer cleaning, and plumbing or sewer work may also need a separate Division of Water permit. Ask your contractor to pull the permits and book the inspection.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer lateral at a Cleveland home?",
+        "a": "The property owner. Cleveland Water Pollution Control says owners are responsible for sewer connections on their property, including the lateral from the property to the curb (<a href=\"https://www.clevelandwpc.com/customer-service\" rel=\"noopener\">Water Pollution Control</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer problem in Cleveland?",
+        "a": "Cleveland Water Pollution Control customer service, 216-664-2513, which it says is answered 24 hours a day, 7 days a week (<a href=\"https://www.clevelandwpc.com/customer-service\" rel=\"noopener\">Water Pollution Control</a>)."
+      },
+      {
+        "q": "Does a plumber need to register with the City of Cleveland?",
+        "a": "Yes. The city says plumbing contractors must be licensed and insured with the State and registered with the City (<a href=\"https://clevelandohio.gov/city-hall/departments/building-housing/divisions/permits/plumbing-permits\" rel=\"noopener\">Cleveland plumbing permits</a>)."
+      },
+      {
+        "q": "Is a permit needed for sewer cleaning in Cleveland?",
+        "a": "Yes. The city's <a href=\"https://clevelandohio.gov/city-hall/departments/building-housing/divisions/permits/plumbing-permits\" rel=\"noopener\">plumbing permits page</a> lists power-assisted sewer cleaning among the work that needs a plumbing permit."
+      },
+      {
+        "q": "How do I check a plumber's license in Ohio?",
+        "a": "Search the license number or the licensee's name in the <a href=\"https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx\" rel=\"noopener\">Ohio Construction Industry Licensing Board lookup</a>, and check that the company it shows matches the business you are hiring."
+      }
+    ],
+    "min_listings": 18,
+    "nearby": [],
+    "notes": "Step 63 (2026-12-30): 18 listings (owner: go live with 18; top-up list), each with an active OCILB PL license under its own business name. W.F. Hann and WyattWorks licenses in renewal (exp Feb 2027). Recheck by 2027-03-30. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

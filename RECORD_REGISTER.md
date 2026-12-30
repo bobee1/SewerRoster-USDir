@@ -256,3 +256,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 246 | 2026-12-30 | 62 | Owner picked Cincinnati OH | Closed | |
 | 247 | 2026-12-30 | 62 | Cincinnati: 20 passed, all by active OCILB plumbing license under their own names; 7 left out for licenses under other names | Closed | |
 | 248 | 2026-12-30 | 62 | Cincinnati OH page live with 20 companies; 48 cities, 1009 pages, 0 issues | Done | Recheck by 2027-03-30 |
+| 249 | 2026-12-30 | 63 | Owner picked Cleveland OH | Closed | |
+| 250 | 2026-12-30 | 63 | Cleveland: 18 passed (~60 checked), all by active OCILB plumbing license under their own names; owner said go live with 18 | Closed | Top-up list |
+| 251 | 2026-12-30 | 63 | Cleveland OH page live with 18 companies; 49 cities, 1028 pages, 0 issues | Done | Recheck by 2027-03-30; W.F. Hann and WyattWorks renewals by Feb 2027 |
