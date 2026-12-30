@@ -1,0 +1,633 @@
+{
+  "city_key": "oh/columbus",
+  "listings": [
+    {
+      "slug": "trusty-sewer-drain-columbus",
+      "name": "Trusty Sewer & Drain",
+      "area": "W 3rd Ave, Fifth by Northwest",
+      "street_address": "1165 W 3rd Ave Ste D, Columbus, OH 43212",
+      "website": "https://www.calltrusty.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "S00102",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-6pm (map listing); 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Trusty Sewer & Drain is a sewer and drain company on West 3rd Avenue in Columbus, run as a division of Trusty Plumbing LLC, and its site says it focuses on sewers and drains rather than general plumbing. It lists sewer line repair, no-dig trenchless work, cured-in-place pipe lining, camera inspection, hydro jetting and drain cleaning, with 24/7 emergency service. The City of Columbus Building and Zoning Services contractor records showed Trusty Plumbing LLC with an active sewer contractor registration, S00102, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drainmaster-columbus",
+      "name": "DrainMaster",
+      "area": "Trabue Rd, west Columbus",
+      "street_address": "4696 Trabue Rd, Columbus, OH 43228",
+      "website": "https://www.drainmasterohio.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "SW00211",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>DrainMaster is a family-owned, independent plumbing and drain company on Trabue Road in west Columbus that says it has served the area since 1999. Its website lists sewer line repair and replacement, trenchless work, camera inspection, hydro jetting, drain cleaning, cast iron descaling and cleanout installation, with its own excavation crew. The City of Columbus Building and Zoning Services contractor records showed DrainMaster Inc with an active sewer and water contractor registration, SW00211, and a plumbing contractor registration when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewer-pro-columbus",
+      "name": "Sewer Pro",
+      "area": "Britains Ln, north Columbus",
+      "street_address": "2080 Britains Ln, Columbus, OH 43224",
+      "website": "https://www.sewerprodrains.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "SW00384",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 9am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Sewer Pro is a trenchless sewer repair company on Britains Lane in north Columbus that works on homes, businesses and municipal lines. Its website lists sewer line repair, trenchless replacement, cured-in-place epoxy lining, pipe bursting, camera inspection, hydro jetting, descaling and drain cleaning. Sewer Pro calls itself a division of Underground Connections LLC and prints the city number SW00384; the City of Columbus Building and Zoning Services contractor records showed Underground Connections LLC with that sewer and water contractor registration active when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbing-and-drain-professionals-columbus",
+      "name": "Plumbing & Drain Professionals",
+      "area": "Morrison Rd, east Columbus",
+      "street_address": "372 Morrison Rd Ste D, Columbus, OH 43213",
+      "website": "https://www.plumbinganddrainpro.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "SW00308",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Plumbing & Drain Professionals is a plumbing and drain company on Morrison Road on the east side of Columbus that says it has served the city since 2015, with much of its work for businesses as well as homes. Its website lists sewer line repair and replacement, trenchless work, camera inspection, hydro jetting and main line cleaning, using its own excavation and hydro excavation crews. The City of Columbus Building and Zoning Services contractor records showed Plumbing & Drain Professionals LLC with an active sewer and water contractor registration, SW00308, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "parson-plumbing-and-drains-columbus",
+      "name": "Parson Plumbing and Drains",
+      "area": "Johnstown Rd, northeast Columbus",
+      "street_address": "2889 Johnstown Rd Ste C, Columbus, OH 43219",
+      "website": "https://www.parson-plumbing.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "SW00722",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Parson Plumbing and Drains is a locally owned plumber on Johnstown Road in northeast Columbus that lists Dublin, Gahanna, Grove City and Hilliard among the places it serves. Its website covers sewer line repair by trenchless or open-trench methods, camera inspection, hydro jetting, root removal and drain cleaning. The City of Columbus Building and Zoning Services contractor records showed Parson Plumbing & Drains with an active sewer and water contractor registration, SW00722, and a plumbing contractor registration when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-columbus-oh",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Columbus, OH)",
+      "area": "Bridgeway Ave, northeast Columbus",
+      "street_address": "4480 Bridgeway Ave Ste B, Columbus, OH 43219",
+      "website": "https://www.rotorooter.com/columbus/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "P01304",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24/7, including holidays (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup runs its Columbus branch from Bridgeway Avenue in the northeast of the city and says it is open 24/7, holidays included. Its Columbus pages list sewer line repair and replacement, excavation, trenchless work, epoxy relining, pipe bursting, camera inspection, hydro jetting, cleanout repair and drain cleaning. The City of Columbus Building and Zoning Services contractor records showed Roto Rooter Services with an active plumbing contractor registration, P01304, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-columbus",
+      "name": "Zoom Drain Columbus",
+      "area": "Village Pointe Dr, Powell",
+      "street_address": "98 Village Pointe Dr, Powell, OH 43065",
+      "website": "https://www.zoomdrain.com/columbus/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "P01369",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Zoom Drain Columbus is an independently owned office of a drain and sewer franchise, based on Village Pointe Drive in Powell, and its site says it works only on drains and sewers. It lists sewer repair and replacement, trenchless work, camera inspection, hydro jetting and drain cleaning, and says it helps with city sewer permits and inspections. The City of Columbus Building and Zoning Services contractor records showed Zoom Drain Columbus with an active plumbing contractor registration, P01369, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mayfield-plumbing-and-excavation-columbus",
+      "name": "Mayfield Plumbing And Excavation",
+      "area": "Emig Rd, south Columbus",
+      "street_address": "1340 Emig Rd, Columbus, OH 43223",
+      "website": "https://www.mayfieldplumbing614.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "SW00573",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Mayfield Plumbing And Excavation is an owner-run plumbing and excavation company; its website shows no street address, so the Emig Road address here is from its map listing. Its site centres on sewer and water lines, listing sewer line repair and replacement, camera inspection, cleanout installation, sewer and water main taps, storm drains and septic tank abandonment. The City of Columbus Building and Zoning Services contractor records showed Mayfield Plumbing and Excavation LLC with an active sewer and water contractor registration, SW00573, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "gunther-plumbing-columbus",
+      "name": "Gunther Plumbing",
+      "area": "Scioto Darby Executive Ct, Hilliard",
+      "street_address": "3080 Scioto Darby Executive Ct, Hilliard, OH 43026",
+      "website": "http://www.guntherplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "P00618",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 7:30am-7pm; Sat-Sun 8am-7pm (map listing)",
+      "phone": "",
+      "summary": "<p>Gunther Plumbing is a family-owned residential plumber that says it has served central Ohio for more than 20 years; its website gives no street address, so the Hilliard address here is from its map listing. The site lists sewer line repair, camera inspection, hydro jetting and drain cleaning, and it names Columbus, Hilliard, Dublin, Worthington and Westerville. The City of Columbus Building and Zoning Services contractor records showed Gunther Plumbing with an active plumbing contractor registration, P00618, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "buckeye-plumbing-and-drains-columbus",
+      "name": "Buckeye Plumbing & Drains",
+      "area": "Creamer Rd, Orient",
+      "street_address": "10385 Creamer Rd, Orient, OH 43146",
+      "website": "https://bkyplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "P00048",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Buckeye Plumbing & Drains is a locally owned plumbing, drain and septic company on Creamer Road in Orient, southwest of Columbus, and its site names Columbus, Bexley, Canal Winchester, Dublin and Gahanna. It lists sewer line repair and replacement, rooter drain cleaning, city sewer connections and downspout drains, along with septic installation and pumping. The City of Columbus Building and Zoning Services contractor records showed Buckeye Plumbing & Drains LLC with an active plumbing contractor registration, P00048, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "the-waterworks-columbus",
+      "name": "The Waterworks",
+      "area": "Schrock Rd, north Columbus",
+      "street_address": "550 Schrock Rd, Columbus, OH 43229",
+      "website": "https://thewaterworks.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "SW00612",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, every day (company site)",
+      "phone": "",
+      "summary": "<p>The Waterworks is a locally owned plumbing, drain, heating and cooling company on Schrock Road in north Columbus that says it is open 24 hours every day. Its sewer pages list sewer line repair and replacement, trenchless work, pipe lining, pipe bursting, camera inspection, hydro jetting and drain cleaning, plus catch basins and ejector pumps. The City of Columbus Building and Zoning Services contractor records showed Waterworks LLC with an active sewer and water contractor registration, SW00612, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cpr-drain-cleaning-columbus",
+      "name": "CPR Drain Cleaning",
+      "area": "Eakin Rd, west Columbus",
+      "street_address": "2168 Eakin Rd, Columbus, OH 43223",
+      "website": "https://www.cprdraincleaningoh.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "P00800",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Sun 8am-5pm; after-hours emergency calls (company site)",
+      "phone": "",
+      "summary": "<p>CPR Drain Cleaning is a drain and sewer company on Eakin Road on the west side of Columbus that says drain cleaning is its specialty and that it has been in business for more than 16 years. Its website lists sewer repair, camera inspection with video locating, hydro jetting, drain and sewer cleaning, sewer and septic installation and grease trap pumping. The City of Columbus Building and Zoning Services contractor records showed CPR Drain Cleaning Inc with an active plumbing contractor registration, P00800, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "eco-plumbers-columbus",
+      "name": "Eco Plumbers",
+      "area": "Northwest Pkwy, Hilliard",
+      "street_address": "4691 Northwest Pkwy, Hilliard, OH 43026",
+      "website": "https://www.geteco.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "SW00135",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Eco Plumbers is a plumbing, electrical and HVAC company based on Northwest Parkway in Hilliard that serves Columbus and towns such as Bexley, Dublin, Gahanna and Grove City, along with other Ohio cities. Its website lists sewer line repair, trenchless work, sewer line installation, camera inspection, hydro jetting and drain cleaning, with same-day service. The City of Columbus Building and Zoning Services contractor records showed Eco Plumbers with an active sewer and water contractor registration, SW00135, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "burlees-excavation-and-drains-columbus",
+      "name": "Burlee's Excavation & Drains",
+      "area": "Walnut St, Sunbury",
+      "street_address": "21 Walnut St, Sunbury, OH 43074",
+      "website": "https://burlees.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "SW00672",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Burlee's Excavation & Drains is a family-owned residential excavation company on Walnut Street in Sunbury that says it serves homeowners across Greater Columbus. Its website leads with water and sewer line repair and also lists sewer line replacement, camera inspection, hydro jetting, drain cleaning, yard drainage and septic installation, and it says it handles the needed permits. The City of Columbus Building and Zoning Services contractor records showed Burlees Excavation and Drains LLC with an active sewer and water contractor registration, SW00672, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "safe-electric-and-plumbing-columbus",
+      "name": "Safe Electric & Plumbing",
+      "area": "Morse Rd, northeast Columbus",
+      "street_address": "3208 Morse Rd, Columbus, OH 43231",
+      "website": "https://callsafe.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "P01261",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Sun 12am-11:30pm (company site)",
+      "phone": "",
+      "summary": "<p>Safe Electric & Plumbing is a family-owned electrical and plumbing company on Morse Road in northeast Columbus that says it has worked in the area since 1994. Its sewer pages list section or full sewer line replacement, sewer repair, trenchless work, cured-in-place lining, camera inspection from the cleanout, hydro jetting and drain cleaning, and say it pulls the Columbus sewer repair permit. The City of Columbus Building and Zoning Services contractor records showed Safe Electric LLC with an active plumbing contractor registration, P01261, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "calhoun-plumbing-columbus",
+      "name": "Calhoun Plumbing",
+      "area": "Frebis Ave, south Columbus",
+      "street_address": "959 Frebis Ave, Columbus, OH 43206",
+      "website": "https://www.calhounplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "SW00261",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Calhoun Plumbing is a full-service plumber on Frebis Avenue on the south side of Columbus that says it has served the city since the early 1990s. Its website lists sewer line repair and replacement, excavation, camera inspection, sewer jetting, main line cleaning and tree root removal, and it names Bexley, Dublin, Gahanna and Grove City. The City of Columbus Building and Zoning Services contractor records showed Calhoun Plumbing Inc with an active sewer and water contractor registration, SW00261, and a plumbing contractor registration when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "muetzel-plumbing-heating-cooling-columbus",
+      "name": "Muetzel Plumbing, Heating & Cooling",
+      "area": "Kenny Rd, Fifth by Northwest",
+      "street_address": "1661 Kenny Rd, Columbus, OH 43212",
+      "website": "https://muetzel.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "SW00095",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Office Mon-Fri 7am-4pm; 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Muetzel Plumbing, Heating & Cooling is a family-owned company on Kenny Road in Columbus that says it was founded in 1967. Its drain service pages list drain cleaning, drain camera inspection, high-pressure water jetting and full sewer cleanouts, and it offers 24/7 emergency service outside office hours. The City of Columbus Building and Zoning Services contractor records showed Muetzel Plumbing & Heating Co with an active sewer and water contractor registration, SW00095, when we checked. Ask whether it handles full sewer line replacement.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "fire-and-ice-columbus",
+      "name": "Fire & Ice Heating, Cooling, Plumbing & Electrical",
+      "area": "Freeway Dr N, north Columbus",
+      "street_address": "848 Freeway Dr N, Columbus, OH 43229",
+      "website": "https://indoortemp.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "P01298",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Fire & Ice is a heating, cooling, plumbing and electrical company on Freeway Drive North in Columbus that says it has served the area for nearly 20 years. Its sewer pages list sewer line repair and replacement from the house to the street connection, trenchless work, pipe lining, pipe bursting, camera inspection, hydro jetting, rooter service and cleanout installation. The City of Columbus Building and Zoning Services contractor records showed Fire & Ice Heating Cooling Plumbing & Electrical LLC with an active plumbing contractor registration, P01298, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "1-800-plumber-air-columbus",
+      "name": "1-800-Plumber +Air of Columbus",
+      "area": "Central College Rd, New Albany",
+      "street_address": "6678 Central College Rd, New Albany, OH 43054",
+      "website": "https://1800plumber.com/columbus-oh/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "P01244",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>1-800-Plumber +Air of Columbus is the local office of a national plumbing and HVAC franchise, based on Central College Road in New Albany, and its Columbus pages name Blacklick, New Albany and Westerville too. Its sewer pages list sewer line repair and replacement, sewer cleaning and inspection, and drain cleaning, with 24/7 service. The City of Columbus Building and Zoning Services contractor records showed 1-800-Plumber + Air of Columbus with an active plumbing contractor registration, P01244, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "City of Columbus Building and Zoning Services contractor records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "transit-and-flow-columbus",
+      "name": "Transit & Flow",
+      "area": "N High St, Short North",
+      "street_address": "875 N High St Ste 414, Columbus, OH 43215",
+      "website": "https://transitflowplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.23667",
+        "status": "active",
+        "checked": "2026-12-30",
+        "board": "Ohio Construction Industry Licensing Board"
+      },
+      "hours": "Open 24 hours; office 7am-7pm (company site)",
+      "phone": "",
+      "summary": "<p>Transit & Flow is a plumbing and HVAC company with an office on North High Street in Columbus that says it serves about a 45-minute radius, including Dublin, Westerville, Hilliard and Grove City. Its website lists sewer repair, camera inspection, hydro jetting, tree root removal and drain cleaning, with 24/7 service. Transit & Flow prints Ohio plumbing license PL.23667 on its site; Ohio Construction Industry Licensing Board records showed that license active under Uter Plumbing LLC, a different business name, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

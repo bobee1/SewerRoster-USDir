@@ -250,3 +250,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 240 | 2026-12-29 | 60 | Owner picked Kansas City MO | Closed | |
 | 241 | 2026-12-29 | 60 | Kansas City: city licenses plumbing contractors; 17 of ~45 passed in CompassKC | Closed | Owner said "Go live with 17" on 2026-12-30; joins top-up list |
 | 242 | 2026-12-30 | 60 | Kansas City MO page live with 17 companies; 46 cities, 966 pages, 0 issues | Done | Recheck by 2027-03-30 |
+| 243 | 2026-12-30 | 61 | Owner picked Columbus OH | Closed | |
+| 244 | 2026-12-30 | 61 | Columbus: 20 passed, 19 in City of Columbus BZS contractor records, 1 by OCILB license (Transit & Flow, under Uter Plumbing LLC, noted) | Closed | |
+| 245 | 2026-12-30 | 61 | Columbus OH page live with 20 companies; 47 cities, 988 pages, 0 issues | Done | Recheck by 2027-03-30 |

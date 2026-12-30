@@ -2029,5 +2029,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "oh/columbus",
+    "state": "oh",
+    "slug": "columbus",
+    "city": "Columbus",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "City of Columbus Building and Zoning Services",
+    "intro": "<p>In Columbus, the sewer lateral from your house to the city main is yours to look after, as the city's <a href=\"https://columbus.gov/files/sharedassets/city/v/1/utilities/sustainability/blueprint/lateral-lining_brochure_fnl_ajg.pdf\" rel=\"noopener\">lateral lining brochure</a> explains. Every company below showed an active registration in the <a href=\"https://ca.columbus.gov/ca/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=Licenses\" rel=\"noopener\">City of Columbus contractor records</a> kept by Building and Zoning Services, or an active Ohio plumbing license where noted, lists sewer or drain work on its own website and serves Columbus. We matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the lateral is, whether it runs under a driveway, sidewalk or old trees, and whether trenchless lining fits. Ask each company what its written quote includes, such as the permit, the camera check, the city inspection and putting the yard back.</p>",
+    "lateral_owner": "<p>The city's <a href=\"https://columbus.gov/files/sharedassets/city/v/1/utilities/sustainability/blueprint/lateral-lining_brochure_fnl_ajg.pdf\" rel=\"noopener\">lateral lining brochure</a> says homeowners are responsible for maintaining their lateral pipes, the line that carries waste from the house to the public sewer. In Blueprint Columbus project areas the city has offered to line private laterals as part of that program. If your sewer backs up, the city's <a href=\"https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power/Columbus-Water-Power-FAQs/Sewer-FAQS\" rel=\"noopener\">sewer FAQ</a> asks you to call 311 or 614-645-3111, open 24 hours, so a city crew can check the public sewer before you call a plumber.</p>",
+    "permit_office": "<p>Columbus requires sewer and water contractors to hold a license from <a href=\"https://columbus.gov/bzs/contractor-licensing-and-registration/Sewer-Water-Contractor/\" rel=\"noopener\">Building and Zoning Services</a>, and state-licensed plumbing contractors also <a href=\"https://www.columbus.gov/files/sharedassets/city/v/6/building-and-zoning/document-library/ohio-construction-industry-licensing-board-2026.pdf\" rel=\"noopener\">register with the city</a> before they work there. Ask your contractor to pull the permit and book the city inspection. The Sewer Permit Desk at 910 Dublin Road, 614-645-7490, can provide maps of a home's sewer line (<a href=\"https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power/Columbus-Water-Power-FAQs/Sewer-FAQS\" rel=\"noopener\">sewer FAQ</a>).</p>",
+    "faq": [
+      {
+        "q": "Who pays to fix the sewer line at a Columbus home?",
+        "a": "The homeowner. The city's <a href=\"https://columbus.gov/files/sharedassets/city/v/1/utilities/sustainability/blueprint/lateral-lining_brochure_fnl_ajg.pdf\" rel=\"noopener\">lateral lining brochure</a> says homeowners are responsible for maintaining their lateral pipes."
+      },
+      {
+        "q": "What should I do first if my sewer backs up in Columbus?",
+        "a": "Call 311 or 614-645-3111, which is answered 24 hours, so a city crew can check the public sewer before you hire a plumber (<a href=\"https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power/Columbus-Water-Power-FAQs/Sewer-FAQS\" rel=\"noopener\">Columbus sewer FAQ</a>)."
+      },
+      {
+        "q": "Does a sewer contractor need a city license in Columbus?",
+        "a": "Yes. Columbus licenses sewer and water contractors through <a href=\"https://columbus.gov/bzs/contractor-licensing-and-registration/Sewer-Water-Contractor/\" rel=\"noopener\">Building and Zoning Services</a>, and Ohio-licensed plumbing contractors register with the city as well."
+      },
+      {
+        "q": "Where can I get a map of my home's sewer line?",
+        "a": "The Sewer Permit Desk at 910 Dublin Road, 614-645-7490, can provide home sewer line maps (<a href=\"https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power/Columbus-Water-Power-FAQs/Sewer-FAQS\" rel=\"noopener\">Columbus sewer FAQ</a>)."
+      },
+      {
+        "q": "How do I check a contractor's license in Columbus?",
+        "a": "Search the business name in the <a href=\"https://ca.columbus.gov/ca/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=Licenses\" rel=\"noopener\">City of Columbus contractor search</a>, and check a state plumbing license number in the <a href=\"https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx\" rel=\"noopener\">Ohio license lookup</a>."
+      }
+    ],
+    "min_listings": 20,
+    "nearby": [],
+    "notes": "Step 61 (2026-12-30): 20 listings; 19 matched in City of Columbus BZS contractor records, Transit & Flow by OCILB PL.23667 (Uter Plumbing LLC, noted). Recheck by 2027-03-30. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

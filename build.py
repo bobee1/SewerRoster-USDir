@@ -599,7 +599,7 @@ class Site:
             hero = head(f'<h1>Sewer Line Repair in {esc(label)}: {n} Checked Companies ({year})</h1>',
                         lead=f'<p class="lead">Licensed sewer pros who serve {esc(c["city"])}, checked by hand. Compare services, license status and 24/7 options.</p>',
                         crumbs="{{crumbs}}", extra=ctas + stats + self.call_box(c), cls="hero-city", bg=bg_img(ph, eager=True), bg_credit=credit(ph))
-            checks = [("badge", f'License matched with the {esc(s["license_board"])}'),
+            checks = [("badge", f'License matched with the {esc(c.get("license_board") or s["license_board"])}'),
                       ("globe", "Sewer work named on the company's own website"),
                       ("pin", f'{esc(c["city"])} named in its own service area'),
                       ("refresh", f'Checked again every {SITE["recheck_days"]} days')]
@@ -675,7 +675,7 @@ class Site:
         lic = x.get("license") or {}
         rows = [("pin", "Area", esc(x["area"]))]
         if lic.get("number"):
-            rows.append(("shield", "License", f'{esc(lic["number"])} ({esc(lic.get("status", "status not checked"))}, {esc(s["license_board"])})'))
+            rows.append(("shield", "License", f'{esc(lic["number"])} ({esc(lic.get("status", "status not checked"))}, {esc(lic.get("board") or c.get("license_board") or s["license_board"])})'))
         if x.get("hours"):
             rows.append(("clock", "Hours", esc(x["hours"])))
         rows.append(("clock", "24/7 service", "Yes, according to the company" if x.get("emergency_24_7") else "Not stated by the company"))
