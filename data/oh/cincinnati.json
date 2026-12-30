@@ -1,0 +1,600 @@
+{
+  "city_key": "oh/cincinnati",
+  "listings": [
+    {
+      "slug": "zins-plumbing-cincinnati",
+      "name": "Zins Plumbing",
+      "area": "Spring Grove Ave, Northside",
+      "street_address": "3827 Spring Grove Ave, Cincinnati, OH 45223",
+      "website": "https://www.zinsplumbing.com/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.13975",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 7am-4:30pm; Sat 7:30am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Zins Plumbing is a family-run plumbing company on Spring Grove Avenue in Northside that says it has worked in Cincinnati since 1976. Its excavation plumbing page covers sewer line repair and replacement, digging down to the broken section of a home's building sewer, and the company also handles everyday plumbing and offers financing through a local credit union. Ohio Construction Industry Licensing Board records showed Zins Plumbing LLC with an active plumbing contractor license, PL.13975, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "schneller-knochelmann-cincinnati",
+      "name": "Schneller Knochelmann Plumbing, Heating & Air",
+      "area": "Ohio Pike, Union Township",
+      "street_address": "1079 Ohio Pike, Cincinnati, OH 45245",
+      "website": "https://www.schnellerair.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.22603",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Schneller Knochelmann Plumbing, Heating & Air is a family-owned plumbing and HVAC company on Ohio Pike on the east side of Greater Cincinnati, with 24/7 service. Its sewer pages list sewer line repair and replacement, trenchless work, camera inspection and sewer cleaning, and the company is on the Metropolitan Sewer District's list of registered sewer tappers. Ohio Construction Industry Licensing Board records showed Schneller Plumbing Heating & Air with an active plumbing contractor license, PL.22603, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "forsee-plumbing-cincinnati",
+      "name": "Forsee Plumbing",
+      "area": "Lonsdale St, Madisonville",
+      "street_address": "3902 Lonsdale St, Cincinnati, OH 45227",
+      "website": "https://www.forseeplumbing.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.16160",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>Forsee Plumbing is a residential plumber on Lonsdale Street in Madisonville that says it has served Cincinnati homes since 1994 and prints both Ohio and Kentucky license numbers. Its website lists sewer camera inspection and drain and sewer cleaning alongside general home plumbing, with emergency service around the clock. Ohio Construction Industry Licensing Board records showed Forsee Plumbing Co., Inc. with an active plumbing contractor license, PL.16160, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "logan-services-cincinnati",
+      "name": "Logan Services A/C, Heat & Plumbing",
+      "area": "Fishwick Dr, Roselawn",
+      "street_address": "5179 Fishwick Dr, Cincinnati, OH 45216",
+      "website": "https://www.logan-inc.com/cincinnati/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.49774",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Logan Services is a family-owned heating, cooling and plumbing company founded in 1969 in the Dayton area, with a Cincinnati office on Fishwick Drive. Its sewer pages list sewer line repair and replacement, camera inspection, hydro jetting and drain cleaning, and say a camera inspection comes before every sewer quote. Ohio Construction Industry Licensing Board records showed Logan Services Inc with an active plumbing contractor license, PL.49774, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "benjamin-franklin-plumbing-cincinnati",
+      "name": "Benjamin Franklin Plumbing of Cincinnati",
+      "area": "Old State Route 74, Union Township",
+      "street_address": "756 Old State Route 74, Cincinnati, OH 45245",
+      "website": "https://www.benjaminfranklinplumbing.com/cincinnati/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.52015",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing of Cincinnati is a locally owned office of a national plumbing franchise, based on Old State Route 74 on the east side of the metro, with 24/7 service. Its sewer pages list sewer line repair and replacement, trenchless work, camera inspection, hydro jetting and drain cleaning. Ohio Construction Industry Licensing Board records showed Benjamin Franklin Plumbing with an active plumbing contractor license, PL.52015, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "anderson-hills-plumbing-cincinnati",
+      "name": "Anderson Hills Plumbing",
+      "area": "Beechmont Ave, Anderson Township",
+      "street_address": "6229 Beechmont Ave, Cincinnati, OH 45230",
+      "website": "https://www.andersonhillsplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.23750",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Anderson Hills Plumbing is a plumbing company on Beechmont Avenue in Anderson Township that says it has served Cincinnati since 1956. Its website lists drain and sewer cleaning for clogged main lines, along with sump pumps, outdoor plumbing and other home repairs, and it prints several Ohio contractor numbers. Ohio Construction Industry Licensing Board records showed Anderson Hill Plumbing Inc with an active plumbing contractor license, PL.23750, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "thomas-and-galbraith-cincinnati",
+      "name": "Thomas & Galbraith",
+      "area": "LeSaint Dr, Fairfield",
+      "street_address": "9520 LeSaint Dr, Fairfield, OH 45014",
+      "website": "https://thomasgalbraith.com/rooter/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.51014",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Thomas & Galbraith is a heating, cooling, plumbing and electrical company on LeSaint Drive in Fairfield that says it has served Greater Cincinnati since 1977, with 24/7 service. Its rooter pages list sewer line repair and replacement, trenchless work, pipe lining, camera inspection, hydro jetting and drain cleaning, and it is on the Metropolitan Sewer District tapper list. Ohio Construction Industry Licensing Board records showed Thomas & Galbraith Heating, Cooling, Plumbing & Electrical with an active plumbing contractor license, PL.51014, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "arlinghaus-cincinnati",
+      "name": "Arlinghaus Plumbing, Heating, Air Conditioning & Electrical",
+      "area": "Cave Run Dr, Erlanger KY",
+      "street_address": "40 Cave Run Dr, Erlanger, KY 41018",
+      "website": "https://www.arlinghausair.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.48803",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Arlinghaus is a family-owned plumbing, heating, cooling and electrical company based on Cave Run Drive in Erlanger, Kentucky, across the river, and its website names Cincinnati among the places it serves, with 24/7 service. Its sewer pages list sewer line repair and replacement, trenchless work, camera inspection, hydro jetting and drain cleaning. Ohio Construction Industry Licensing Board records showed Arlinghaus Heating and Air Conditioning LP with an active plumbing contractor license, PL.48803, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "halpin-plumbing-cincinnati",
+      "name": "Halpin Plumbing",
+      "area": "Fishwick Dr, Roselawn",
+      "street_address": "5177 Fishwick Dr, Cincinnati, OH 45216",
+      "website": "https://www.halpinplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.17758",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 7:30am-4:30pm (company site)",
+      "phone": "",
+      "summary": "<p>Halpin Plumbing is a third-generation family plumbing and excavating company on Fishwick Drive in Cincinnati that says it has worked in the city since 1951. Its excavation pages list sewer repair and replacement, trenchless pipe repair, camera inspection, hydro jetting and drain cleaning, and it is on the Metropolitan Sewer District tapper list. Ohio Construction Industry Licensing Board records showed Halpin Plumbing Inc with an active plumbing contractor license, PL.17758, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumb-tite-cincinnati",
+      "name": "Plumb Tite Plumbing & Drains",
+      "area": "Vine St, Hartwell",
+      "street_address": "8442 Vine St, Cincinnati, OH 45216",
+      "website": "https://plumbtite.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.45043",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Sat 7am-9pm; Sun 12pm-9pm (map listing)",
+      "phone": "",
+      "summary": "<p>Plumb Tite Plumbing & Drains is a locally owned plumbing and drain company; its website shows no street address, so the Vine Street address here is from its map listing. The site lists main sewer line cleaning, camera inspection, hydro jetting and drain clearing, and it also has offices in Mason and Northern Kentucky. Ohio Construction Industry Licensing Board records showed Plumb Tite LLC with an active plumbing contractor license, PL.45043, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rich-holthaus-plumbing-cincinnati",
+      "name": "Rich Holthaus Plumbing",
+      "area": "W Benson St, Reading",
+      "street_address": "503 W Benson St, Cincinnati, OH 45215",
+      "website": "https://www.holthausplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.33421",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 7:30am-4:30pm (company site)",
+      "phone": "",
+      "summary": "<p>Rich Holthaus Plumbing is a family-owned plumber on West Benson Street in the Reading area that says it has served Cincinnati since 1965. Its website lists drain and sewer cleaning with emergency service, along with water heaters and fixture repairs, and the company is on the Metropolitan Sewer District list of registered sewer tappers. Ohio Construction Industry Licensing Board records showed Rich Holthaus Plumbing Co Inc with an active plumbing contractor license, PL.33421, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "nieman-plumbing-cincinnati",
+      "name": "Nieman Plumbing",
+      "area": "Stapleton Ct, Springdale area",
+      "street_address": "2030 Stapleton Ct, Cincinnati, OH 45240",
+      "website": "https://www.niemanplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.25614",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Thu 7:30am-5pm; Fri 7:30am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Nieman Plumbing is a family-owned plumbing company on Stapleton Court in north Cincinnati that says it has served the area since 1974. Its sewer pages list sewer repair and replacement, trenchless work, pipe lining, camera inspection and hydro jetting, and the company is on the Metropolitan Sewer District list of registered sewer tappers. Ohio Construction Industry Licensing Board records showed Nieman Plumbing Inc with an active plumbing contractor license, PL.25614, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "herrmann-services-cincinnati",
+      "name": "Herrmann Services",
+      "area": "Clara Ave, Colerain Township",
+      "street_address": "8256 Clara Ave, Cincinnati, OH 45239",
+      "website": "https://www.herrmannservices.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.17326",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Daily 8:30am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Herrmann Services is a family-owned plumbing, heating, cooling and electrical company on Clara Avenue on the northwest side of Cincinnati that says it has worked in the area since 1968. Its sewer page lists water and sewer line repair and replacement, camera inspection, hydro jetting and drain cleaning, with a two-year warranty on that work. Ohio Construction Industry Licensing Board records showed Herrmann Services with an active plumbing contractor license, PL.17326, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "robert-jones-plumbing-cincinnati",
+      "name": "Robert Jones Plumbing",
+      "area": "State Route 128, Cleves",
+      "street_address": "6071 State Route 128, Cleves, OH 45002",
+      "website": "https://www.robertjonesplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.49366",
+        "status": "active (renewal pending)",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 7am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Robert Jones Plumbing is a multi-generation family plumber on State Route 128 in Cleves, west of Cincinnati, that says it has more than 30 years in the trade. Its website lists sanitary sewer installation and repair, sewer camera inspection, hydro jetting and drain cleaning, and it is on the Metropolitan Sewer District tapper list. Ohio Construction Industry Licensing Board records showed Robert Jones Plumbing Inc with an active plumbing contractor license, PL.49366 (in renewal), when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "g-and-r-plumbing-cincinnati",
+      "name": "G & R Plumbing",
+      "area": "Clough Pike, Union Township",
+      "street_address": "562 Clough Pike, Cincinnati, OH 45245",
+      "website": "https://gandrplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.24566",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-5pm; Sat 9am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>G & R Plumbing is a plumbing company on Clough Pike on the east side of Greater Cincinnati that says it has been in business since 1984. Its sewer page covers sewer line repair and drain cleaning, it offers a two-year warranty on its work, and it is on the Metropolitan Sewer District list of registered sewer tappers. Ohio Construction Industry Licensing Board records showed G & R Plumbing Inc with an active plumbing contractor license, PL.24566, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "g-and-k-plumbing-cincinnati",
+      "name": "G & K Plumbing",
+      "area": "Florence Ave, Walnut Hills",
+      "street_address": "2255 Florence Ave, Cincinnati, OH 45206",
+      "website": "https://gkplumbers.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.19266",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (map listing)",
+      "phone": "",
+      "summary": "<p>G & K Plumbing is a third-generation plumbing company on Florence Avenue in Walnut Hills that says it was established in 1950 and does residential and commercial work. Its website lists drain and sewer clearing, sewer repair and line replacement among its services, and it is on the Metropolitan Sewer District list of registered sewer tappers. Ohio Construction Industry Licensing Board records showed G & K Plumbing Co Inc with an active plumbing contractor license, PL.19266, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "frank-niesen-company-cincinnati",
+      "name": "The Frank Niesen Company",
+      "area": "W Sharon Rd, Springdale area",
+      "street_address": "500 W Sharon Rd, Cincinnati, OH 45240",
+      "website": "https://www.frankniesencompany.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.15167",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 7:30am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>The Frank Niesen Company is a plumbing, heating and cooling contractor on West Sharon Road in north Cincinnati that says it was founded in 1884. Its website lists drain cleaning services for clogged sewer and drain lines alongside water heaters, boilers and furnaces, and the company is on the Metropolitan Sewer District list of registered sewer tappers. Ohio Construction Industry Licensing Board records showed The Frank Niesen Co with an active plumbing contractor license, PL.15167, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "archer-plumbing-cincinnati",
+      "name": "Archer Plumbing Company",
+      "area": "N Commerce Park Dr, Evendale area",
+      "street_address": "5 N Commerce Park Dr Ste A, Cincinnati, OH 45215",
+      "website": "https://www.archerplumbingco.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.31309",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Archer Plumbing Company is a second-generation family plumber on North Commerce Park Drive in Cincinnati that says it was founded in 1962 and prints its Ohio license number on its site. Its services include water and drain line repair and replacement and sewer camera inspection, and it is on the Metropolitan Sewer District list of registered sewer tappers. Ohio Construction Industry Licensing Board records showed Archer Plumbing Co Inc with an active plumbing contractor license, PL.31309, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "cj-hughes-and-sons-plumbing-cincinnati",
+      "name": "C.J. Hughes & Sons Plumbing",
+      "area": "Security Dr, Fairfield",
+      "street_address": "250 Security Dr, Fairfield, OH 45014",
+      "website": "https://hughesandsonsplumbing.com/",
+      "services": [
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.16041",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 6:30am-5pm (map listing); 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>C.J. Hughes & Sons Plumbing is a residential and commercial plumber on Security Drive in Fairfield that says it has served Greater Cincinnati since 1977, with 24/7 emergency service. Its website lists sewer and drain cleaning and hydro jetting along with plumbing and heating work, and it is on the Metropolitan Sewer District tapper list. Ohio Construction Industry Licensing Board records showed C J Hughes & Sons Plumbing Inc with an active plumbing contractor license, PL.16041, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "eco-plumbers-cincinnati",
+      "name": "Eco Plumbers",
+      "area": "Cincinnati Columbus Rd, West Chester",
+      "street_address": "9114 Cincinnati Columbus Rd, West Chester Township, OH 45069",
+      "website": "https://geteco.com/cincinnati-oh/",
+      "services": [
+        "repair",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.46198",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Eco Plumbers is a plumbing, electrical and HVAC company based in central Ohio with a Cincinnati office on Cincinnati Columbus Road in West Chester Township. Its Cincinnati sewer pages list sewer line repair, trenchless work, camera inspection, hydro jetting and drain cleaning, and the site prints its Ohio license numbers. Ohio Construction Industry Licensing Board records showed The Eco Plumbers LLC with an active plumbing contractor license, PL.46198, when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

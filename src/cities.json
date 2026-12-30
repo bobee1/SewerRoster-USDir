@@ -2075,5 +2075,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "oh/cincinnati",
+    "state": "oh",
+    "slug": "cincinnati",
+    "city": "Cincinnati",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "Ohio Construction Industry Licensing Board",
+    "intro": "<p>In Cincinnati, the building sewer from your house to the public sewer belongs to you, as the Metropolitan Sewer District's guide <a href=\"https://jobs.msdgc.org/sites/default/assets/downloads/programs/Sewer_Backup_Program/Your_Private_Building_Sewer_Explained.pdf\" rel=\"noopener\">Your Private Building Sewer Explained</a> puts it. Every company below showed an active plumbing contractor license under its own business name in the <a href=\"https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx\" rel=\"noopener\">Ohio Construction Industry Licensing Board license records</a>, lists sewer or drain work on its own website and serves Cincinnati. We matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Cincinnati's hills, older clay and cast iron lines and deep connections under streets can push a job past that range. Ask each company what its written quote includes, such as the permit, the camera check, any street or sidewalk work and putting the yard back.</p>",
+    "lateral_owner": "<p>The Metropolitan Sewer District of Greater Cincinnati (MSD) says private building sewers, from the building to the connection with the public sewer, are owned and maintained by property owners. Owners keep the whole line clear, including the parts under sidewalks and streets, and repair broken sections on their property; in some cases MSD may repair a damaged private sewer in a public right-of-way (<a href=\"https://msdgc.org/programs/sewer-backup-program/about-the-program\" rel=\"noopener\">MSD Sewer Backup Program</a>). If sewage backs up into your building, MSD asks you to report it 24/7 at (513) 352-4900 within 48 hours to be considered for its Sewer Backup Program.</p>",
+    "permit_office": "<p>The City of Cincinnati says contractors must <a href=\"https://cincinnati-oh.gov/buildings/building-permit-forms-applications/permit-guide/do-i-need-a-registered-contractor\" rel=\"noopener\">register with the City</a> before they work there, and plumbing contractors also need a state plumbing contractor license. Connections to MSD sewers are made by sewer tappers that MSD licenses by written test; MSD publishes its <a href=\"https://prod.msdgc.org/sites/default/assets/downloads/doing_business/development_services/sewer_tappers.pdf\" rel=\"noopener\">list of licensed sewer tappers</a>, and says the list is not an endorsement. Ask your contractor to pull the permit and book the inspection.</p>",
+    "faq": [
+      {
+        "q": "Who owns the sewer line at a Cincinnati home?",
+        "a": "The property owner. MSD says private building sewers, from the building to the public sewer connection, are owned and maintained by property owners, including the parts under sidewalks and streets (<a href=\"https://msdgc.org/programs/sewer-backup-program/about-the-program\" rel=\"noopener\">MSD</a>)."
+      },
+      {
+        "q": "What should I do first if my sewer backs up in Cincinnati?",
+        "a": "Report it to MSD 24/7 at (513) 352-4900 within 48 hours. Backups caused by the public sewer may qualify for MSD's <a href=\"https://msdgc.org/programs/sewer-backup-program/about-the-program\" rel=\"noopener\">Sewer Backup Program</a>; backups from a private line do not."
+      },
+      {
+        "q": "Does a contractor need to register to work in Cincinnati?",
+        "a": "Yes. The City says contractors must <a href=\"https://cincinnati-oh.gov/buildings/building-permit-forms-applications/permit-guide/do-i-need-a-registered-contractor\" rel=\"noopener\">register with the City</a> before working there, and plumbing contractors also need an Ohio plumbing contractor license."
+      },
+      {
+        "q": "Who can connect a line to an MSD sewer?",
+        "a": "A sewer tapper licensed by MSD. MSD publishes its <a href=\"https://prod.msdgc.org/sites/default/assets/downloads/doing_business/development_services/sewer_tappers.pdf\" rel=\"noopener\">list of licensed sewer tappers</a>; several companies on this page appear on it."
+      },
+      {
+        "q": "How do I check a plumber's license in Ohio?",
+        "a": "Search the license number or the licensee's name in the <a href=\"https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx\" rel=\"noopener\">Ohio Construction Industry Licensing Board lookup</a>, and check that the company it shows matches the business you are hiring."
+      }
+    ],
+    "min_listings": 20,
+    "nearby": [],
+    "notes": "Step 62 (2026-12-30): 20 listings, each with an active OCILB PL license under its own business name (city CAGIS lookup was down). Left out for licenses under other names: Nixco, Ken Neyer, Blue Chip, Apollo Home, AA Plumbing, Roto-Rooter, Feichtner. Recheck by 2027-03-30. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

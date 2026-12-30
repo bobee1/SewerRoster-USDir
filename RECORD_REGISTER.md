@@ -253,3 +253,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 243 | 2026-12-30 | 61 | Owner picked Columbus OH | Closed | |
 | 244 | 2026-12-30 | 61 | Columbus: 20 passed, 19 in City of Columbus BZS contractor records, 1 by OCILB license (Transit & Flow, under Uter Plumbing LLC, noted) | Closed | |
 | 245 | 2026-12-30 | 61 | Columbus OH page live with 20 companies; 47 cities, 988 pages, 0 issues | Done | Recheck by 2027-03-30 |
+| 246 | 2026-12-30 | 62 | Owner picked Cincinnati OH | Closed | |
+| 247 | 2026-12-30 | 62 | Cincinnati: 20 passed, all by active OCILB plumbing license under their own names; 7 left out for licenses under other names | Closed | |
+| 248 | 2026-12-30 | 62 | Cincinnati OH page live with 20 companies; 48 cities, 1009 pages, 0 issues | Done | Recheck by 2027-03-30 |
