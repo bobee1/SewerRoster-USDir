@@ -1,0 +1,540 @@
+{
+  "city_key": "mo/kansas-city",
+  "listings": [
+    {
+      "slug": "roto-rooter-kansas-city-mo",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Kansas City, MO)",
+      "area": "Wyoming St, West Bottoms",
+      "street_address": "1414 Wyoming St Ste 10, Kansas City, MO 64102",
+      "website": "https://www.rotorooter.com/kansascitymo/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "954530",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24/7, 7 days a week (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter Plumbing & Water Cleanup runs its Kansas City, Missouri branch from Wyoming Street in the West Bottoms and says it is open 24/7. Its page lists sewer line cleaning, video camera inspections, sewer line repair by excavation or trenchless lining, sewer line replacement, hydro jetting and drain cleaning. Kansas City's CompassKC records showed Roto-Rooter Services Company with an active plumbing contractor license, 954530, when we checked; that record gives a Liberty Street mailing address in Kansas City.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "a-1-sewer-septic-kansas-city",
+      "name": "A-1 Sewer & Septic",
+      "area": "Merriam Ln, Kansas City, Kansas",
+      "street_address": "1891 Merriam Ln, Kansas City, KS 66106",
+      "website": "https://a-1sewerandsepticservice.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CLCL10047872-09-2021",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Same-day emergency and weekend service (company site)",
+      "phone": "",
+      "summary": "<p>A-1 Sewer & Septic works from Merriam Lane in Kansas City, Kansas, and lists Kansas City, Missouri among its service areas. Its website lists sewer line repair, trenchless repairs with pipe bursting and sewer pipe lining, video pipe inspections, sewer line hydro jetting and drain cleaning, along with septic pumping and repair, and offers same-day emergency service. Kansas City, Missouri's CompassKC records showed A-1 Sewer & Septic Service, Inc with an active plumbing contractor license at the same Merriam Lane address when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "zoom-drain-kansas-city",
+      "name": "Zoom Drain Kansas City",
+      "area": "N Antioch Rd, Northland",
+      "street_address": "5600 N Antioch Rd Ste 106, Kansas City, MO 64119",
+      "website": "https://www.zoomdrain.com/kansas-city/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CLCL10066355-10-2026",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "24/7 service availability (company site)",
+      "phone": "",
+      "summary": "<p>Zoom Drain Kansas City is the local office of a drain and sewer franchise, on North Antioch Road in the Northland. Its page lists sewer repair and replacement, including root intrusion and backup repair, trenchless drain and sewer work, sewer cleaning, full video inspections and truck-mounted hydro jetting, and it says service is available 24/7. Kansas City's CompassKC records showed Zoom Drain with an active plumbing contractor license at the same Antioch Road address when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "inception-plumbing-kansas-city",
+      "name": "Inception Plumbing",
+      "area": "Ward Parkway Plaza, Waldo",
+      "street_address": "8031 Ward Parkway Plaza, Kansas City, MO 64114",
+      "website": "https://inceptionplumbing.com/locations/kansas-city-mo/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "955943",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Sun 7am-8pm (map listing)",
+      "phone": "",
+      "summary": "<p>Inception Plumbing is a residential plumber with a Kansas City office on Ward Parkway Plaza in Waldo and a second office in Independence. Its website says it is known for drain and trenchless sewer work and lists sewer line repairs, sewer line replacement, trenchless sewer solutions and adding cleanouts. Kansas City's CompassKC records showed Inception Plumbing LLC with an active plumbing contractor license, 955943, when we checked; that record gives a Sugar Creek mailing address rather than the Waldo office.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "snake-n-rooter-plumbing-kansas-city",
+      "name": "Snake 'n' Rooter Plumbing Company",
+      "area": "NE Ralph Powell Rd, Lee's Summit",
+      "street_address": "3370 NE Ralph Powell Rd, Lee's Summit, MO 64064",
+      "website": "https://www.snakenrooterplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CLCL10049268-03-2022",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24/7, 365 days (company site)",
+      "phone": "",
+      "summary": "<p>Snake 'n' Rooter Plumbing Company works from Ralph Powell Road in Lee's Summit and names Kansas City, Missouri among the places it serves. Its website lists sewer line repair by trenchless or traditional methods, sewer line replacement, trenchless lining, open-cut excavation for collapsed sections, sewer camera inspection, hydro jetting and drain and sewer line cleaning, and says it is open 24/7. Kansas City's CompassKC records showed Snake N Rooter Plumbing with an active plumbing contractor license when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "benjamin-franklin-plumbing-kansas-city",
+      "name": "Benjamin Franklin Plumbing of Kansas City",
+      "area": "SW 6th St, Lee's Summit",
+      "street_address": "712 SW 6th St, Lee's Summit, MO 64081",
+      "website": "https://www.benjaminfranklinplumbing.com/kansas-city/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "955641",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing of Kansas City is the local office of a national franchise; the only address it prints is in Lee's Summit, and it says it serves the Kansas City metro on both sides of the state line. Its Kansas City pages cover sewer line repair and replacement and trenchless sewer work. Kansas City's CompassKC records showed Benjamin Franklin Plumbing, Kansas City with an active plumbing contractor license, 955641, when we checked; that record gives a Troost Avenue address in Kansas City.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewer-surgeon-kansas-city",
+      "name": "Sewer Surgeon",
+      "area": "N Oak Trafficway, Gladstone",
+      "street_address": "7660 1/2 N Oak Trafficway, Gladstone, MO 64118",
+      "website": "https://www.sewersurgeonllc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CLCL10046680-06-2021",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Office Mon-Fri 7am-6pm; emergency service available (company site)",
+      "phone": "",
+      "summary": "<p>Sewer Surgeon is a sewer and plumbing company on North Oak Trafficway in Gladstone, just north of Kansas City, and its site names Kansas City, Missouri as its main market. Its website lists sewer line repair, trenchless sewer services, UV sewer lining, sewer line excavation, camera inspections, hydro jetting and drain cleaning, with emergency service available outside office hours. Kansas City's CompassKC records showed Sewer Surgeon LLC with an active plumbing contractor license when we checked; that record gives a Gladstone mailing address.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "kc-flow-heroes-kansas-city",
+      "name": "KC Flow Heroes",
+      "area": "Zumwalt Ave, Grandview",
+      "street_address": "508 Zumwalt Ave, Grandview, MO 64030",
+      "website": "https://www.kcflowheroes.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CLCL10058306-09-2024",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Sun 8am-8pm (company site)",
+      "phone": "",
+      "summary": "<p>KC Flow Heroes is a residential plumber on Zumwalt Avenue in Grandview, on the south edge of Kansas City, and says it serves the Kansas City metro. Its website says it specializes in trenchless sewer repair through one small access hole, with CIPP pipe lining, pipe bursting for badly damaged lines, full sewer replacement, drain camera inspection and drain cleaning. Kansas City's CompassKC records showed KC Flow Heroes LLC with an active plumbing contractor license at the same Zumwalt Avenue address when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-rooter-plumbing-kansas-city",
+      "name": "Mr. Rooter Plumbing of Kansas City",
+      "area": "Wornall Rd, Waldo",
+      "street_address": "7819 Wornall Rd Ste 5, Kansas City, MO 64114",
+      "website": "https://www.mrrooter.com/kansas-city/",
+      "services": [
+        "replacement",
+        "trenchless",
+        "lining",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "CLCL10059687-01-2025",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Kansas City is the local office of a national franchise; its pages show no street address in the text, so the address here is from its map listing on Wornall Road. Its sewer page for Kansas City, Missouri lists sewer line replacement, trenchless work and pipe lining, and its map listing also covers drain cleaning and line hydrocleaning. Kansas City's CompassKC records showed Mr. Rooter Plumbing of Kansas City with an active plumbing contractor license at the same Wornall Road address when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "b-and-l-plumbing-service-kansas-city",
+      "name": "B&L Plumbing Service, Inc.",
+      "area": "SE Oldham Pkwy, Lee's Summit",
+      "street_address": "313 SE Oldham Pkwy, Lee's Summit, MO 64081",
+      "website": "https://www.blplumbingserviceinc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "951659",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Office weekdays; on-call plumber after hours, weekends and holidays (company site)",
+      "phone": "",
+      "summary": "<p>B&L Plumbing Service is a plumbing company whose dispatch office is on Oldham Parkway in Lee's Summit, and its site links a Kansas City, Missouri page and says it serves the metro on both sides of the state line. Its website lists sewer line repair and replacement, trenchless sewer line repair, pipe bursting, video line inspection, hydro jetting, sewer and drain cleaning and plumbing excavation. Kansas City's CompassKC records showed B & L Plumbing Service, Inc. with an active plumbing contractor license at the same address when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "affordable-plumbing-and-sewer-kansas-city",
+      "name": "Affordable Plumbing and Sewer",
+      "area": "Prospect Ave, east Kansas City",
+      "street_address": "5025 Prospect Ave, Kansas City, MO 64130",
+      "website": "https://www.aps-kc.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CLCL10063483-03-2026",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>Affordable Plumbing and Sewer is a locally owned plumbing and sewer company on Prospect Avenue in Kansas City; its website footer names the business as APS, LLC. The site lists trenchless sewer line repair for damaged sewer and drain lines, sewer relining, and drain cleaning and inspection. Kansas City's CompassKC records showed APS, LLC with an active plumbing contractor license when we checked; that record gives a Central Street mailing address in Kansas City rather than the Prospect Avenue shop.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "quality-plumbing-north-kansas-city",
+      "name": "Quality Plumbing, Inc.",
+      "area": "W 10th Ave, North Kansas City",
+      "street_address": "104 W 10th Ave, North Kansas City, MO 64116",
+      "website": "https://qualityplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "922162",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Quality Plumbing is a family-owned plumbing and HVAC company on West 10th Avenue in North Kansas City, with a second office in Liberty, and it lists Kansas City, Missouri in its service area. Its Kansas City residential page lists sewer line repair and replacement, including replacing sewer mains, along with drain unclogging and leak repairs. Kansas City's CompassKC records showed Quality Plumbing, Inc. with an active plumbing contractor license, 922162, when we checked; that record gives a Howell Street mailing address in North Kansas City.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "stine-nichols-plumbing-north-kansas-city",
+      "name": "Stine-Nichols Plumbing, Inc.",
+      "area": "E 16th Ave, North Kansas City",
+      "street_address": "318 E 16th Ave, North Kansas City, MO 64116",
+      "website": "https://stinenichols.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "955352",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Stine-Nichols Plumbing is a plumbing company on East 16th Avenue in North Kansas City that says it works throughout the Kansas City area. Its sewer page lists sewer line repair and replacement in Kansas City, with a camera inspection before any excavation, and it has a separate drain cleaning page. Kansas City's CompassKC records showed Stine-Nichols Plumbing, Inc. with an active plumbing contractor license, 955352, at the same 16th Avenue address when we checked. Ask whether trenchless repair fits your line.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "all-n-one-plumbing-kansas-city",
+      "name": "All-n-One Plumbing",
+      "area": "NE Port Dr, Lee's Summit",
+      "street_address": "4130 NE Port Dr, Lee's Summit, MO 64064",
+      "website": "https://www.allnoneplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CLCL10056112-01-2024",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Sat 8am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>All-n-One Plumbing is a plumber based on NE Port Drive in Lee's Summit that lists Kansas City, Missouri in its service area and says it serves the Kansas City metro in Missouri and Kansas. Its website has a sewer service repairs page and also lists hydro jetting and camera inspection. Kansas City's CompassKC records showed All-n-One Plumbing with an active plumbing contractor license when we checked; that record gives an Independence post office box. Ask whether it handles full line replacement.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "the-plumbing-pro-kansas-city",
+      "name": "The Plumbing Pro, Inc.",
+      "area": "Blue Ridge Ext, Grandview",
+      "street_address": "12519 Blue Ridge Ext Ste A, Grandview, MO 64030",
+      "website": "https://theplumbingpro.com/kansas-city-sewer-repair/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "955002",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-5pm; Sat 8am-2pm (map listing)",
+      "phone": "",
+      "summary": "<p>The Plumbing Pro is a residential and commercial plumber on Blue Ridge Extension in Grandview that says it serves the Kansas City metro, with pages for North Kansas City and Jackson, Clay and Platte counties. Its sewer repair page lists underground sewer line repair and replacement, trenchless pipe repair, sewer pipe bursting and boring and backhoe work. Kansas City's CompassKC records showed The Plumbing Pro, Inc. with an active plumbing contractor license, 955002, when we checked; that record gives a Grandview post office box.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "morgan-miller-plumbing-kansas-city",
+      "name": "Morgan Miller Plumbing",
+      "area": "Norby Rd, Grandview",
+      "street_address": "13911 Norby Rd, Grandview, MO 64030",
+      "website": "https://www.morganmillerplumbing.com/water-sewer-line-repair-residential/",
+      "services": [
+        "repair",
+        "replacement",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CLCL10057095-06-2024",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 7am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Morgan Miller Plumbing is a family-run plumber on Norby Road in Grandview that has served the Kansas City area since 1997 and lists Jackson, Clay, Cass and Platte counties. Its website lists residential water and sewer line repair and replacement, with line bursting as an alternative to digging, plus drain cleaning, hydro jetting and video inspections. Kansas City's CompassKC records showed Morgan Miller Plumbing with an active plumbing contractor license at the same Norby Road address when we checked.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "goodman-plumbing-excavation-kansas-city",
+      "name": "Goodman Plumbing and Excavation",
+      "area": "NE Jefferson St, Blue Springs",
+      "street_address": "661 NE Jefferson St Ste 16, Blue Springs, MO 64014",
+      "website": "https://www.goodmanplumbingandexcavation.com/excavation",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "CLCL10064727-07-2026",
+        "status": "active",
+        "checked": "2026-12-30"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Goodman Plumbing and Excavation is a plumbing and excavation company that says it has served the Kansas City area since 2022; its website gives no street address, so the Blue Springs address here is from its map listing. Its excavation page lists repair and replacement of residential and commercial sewer and water lines, and the site also lists drain cleaning and plumbing repairs. Kansas City's CompassKC records showed Goodman Plumbing and Excavation LLC with an active plumbing contractor license when we checked; that record gives an Oak Grove post office box.</p>",
+      "last_checked": "2026-12-30",
+      "sources": [
+        "Kansas City, Missouri CompassKC license records",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

@@ -247,3 +247,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 237 | 2026-12-29 | 59 | Owner picked Glendale AZ | Closed | |
 | 238 | 2026-12-29 | 59 | Glendale: 23 companies passed, Roto-Rooter with a Glendale office | Done | City page doesn't give the sewer split; page says so |
 | 239 | 2026-12-29 | 59 | Glendale page live with 23 companies; 45 cities, 947 pages, 0 issues | Done | Recheck by 2027-03-29 |
+| 240 | 2026-12-29 | 60 | Owner picked Kansas City MO | Closed | |
+| 241 | 2026-12-29 | 60 | Kansas City: city licenses plumbing contractors; 17 of ~45 passed in CompassKC | Closed | Owner said "Go live with 17" on 2026-12-30; joins top-up list |
+| 242 | 2026-12-30 | 60 | Kansas City MO page live with 17 companies; 46 cities, 966 pages, 0 issues | Done | Recheck by 2027-03-30 |

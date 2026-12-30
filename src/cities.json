@@ -1984,5 +1984,50 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "mo/kansas-city",
+    "state": "mo",
+    "slug": "kansas-city",
+    "city": "Kansas City",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "intro": "<p>In Kansas City, Missouri, the sewer service line from the city main to your house is yours to maintain, under <a href=\"https://www.kcwater.us/wp-content/uploads/2026/02/2026-Rules-and-Regulations-for-Sewer-Service-Lines.pdf\" rel=\"noopener\">KC Water’s rules for sewer service lines</a>. Every company below showed an active Plumbing Contractor license in the city’s <a href=\"https://compasskc.kcmo.org/EnerGov_Prod/SelfService#/search\" rel=\"noopener\">CompassKC license records</a>, lists sewer or drain work on its own website and serves Kansas City. This page lists 17 companies for now; we will add more as they pass our checks. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Your own price depends on how long and deep the line is, whether it runs under a street, driveway or mature trees, and whether trenchless lining fits. Ask each company what its written quote includes, such as the permit, the camera check, the inspection and putting the yard back.</p>",
+    "lateral_owner": "<p><a href=\"https://www.kcwater.us/wp-content/uploads/2026/02/2026-Rules-and-Regulations-for-Sewer-Service-Lines.pdf\" rel=\"noopener\">KC Water’s rules</a> say the property owner shall maintain all service lines from the main to the building, while KC Water looks after the public mains. Repairs are done by a licensed plumber for the owner, and a KC Water inspector checks the work with the trench left open. For a plumber's emergency repair outside normal hours, the rules list KC Water's emergency dispatch line, 816-513-1313.</p>",
+    "permit_office": "<p>Under <a href=\"https://www.kcwater.us/wp-content/uploads/2026/02/2026-Rules-and-Regulations-for-Sewer-Service-Lines.pdf\" rel=\"noopener\">KC Water’s rules</a>, a repair in the street right-of-way or an easement needs a KC Water permit, and a repair on private property needs a permit from City Planning and Development's Permits Division. Permits are applied for through <a href=\"https://compasskc.kcmo.org/EnerGov_Prod/SelfService#/search\" rel=\"noopener\">CompassKC</a> or the KC Water permit desk and go to licensed master plumbers, so ask your contractor to pull the permit. Public Works may also require an excavation permit.</p>",
+    "faq": [
+      {
+        "q": "Who pays to fix the sewer line at a Kansas City, Missouri home?",
+        "a": "The property owner. KC Water's rules say the owner shall maintain all service lines from the main to the building (<a href=\"https://www.kcwater.us/wp-content/uploads/2026/02/2026-Rules-and-Regulations-for-Sewer-Service-Lines.pdf\" rel=\"noopener\">KC Water</a>)."
+      },
+      {
+        "q": "Do I need a permit to repair my sewer line in Kansas City?",
+        "a": "Yes. Work in the right-of-way or an easement needs a KC Water permit, and work on private property needs a permit from City Planning and Development (<a href=\"https://www.kcwater.us/wp-content/uploads/2026/02/2026-Rules-and-Regulations-for-Sewer-Service-Lines.pdf\" rel=\"noopener\">KC Water rules</a>)."
+      },
+      {
+        "q": "Can I pull the sewer repair permit myself?",
+        "a": "KC Water's rules issue these permits to master plumbers, so in practice your licensed plumber applies for it (<a href=\"https://www.kcwater.us/wp-content/uploads/2026/02/2026-Rules-and-Regulations-for-Sewer-Service-Lines.pdf\" rel=\"noopener\">KC Water rules</a>)."
+      },
+      {
+        "q": "Does the city inspect a sewer line repair?",
+        "a": "Yes. The rules say repairs are inspected by a KC Water inspector, and the trench has to stay open until then (<a href=\"https://www.kcwater.us/wp-content/uploads/2026/02/2026-Rules-and-Regulations-for-Sewer-Service-Lines.pdf\" rel=\"noopener\">KC Water rules</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Kansas City, Missouri?",
+        "a": "Search the company in the city's <a href=\"https://compasskc.kcmo.org/EnerGov_Prod/SelfService#/search\" rel=\"noopener\">CompassKC public records</a>, choose License, and look for a Plumbing Contractor license with the status Active."
+      }
+    ],
+    "min_listings": 17,
+    "nearby": [],
+    "notes": "Step 60 (2026-12-30): 17 listings (AJ approved going live short; on top-up list), all Active Plumbing Contractor licenses in Kansas City's CompassKC records. Recheck by 2027-03-30. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
