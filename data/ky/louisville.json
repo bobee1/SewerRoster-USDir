@@ -1,0 +1,620 @@
+{
+  "city_key": "ky/louisville",
+  "listings": [
+    {
+      "slug": "roto-rooter-louisville",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Louisville)",
+      "area": "S Preston St, Louisville",
+      "street_address": "1600 S Preston St, Louisville, KY 40217",
+      "website": "https://www.rotorooter.com/louisvilleky/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M638588",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter's Louisville branch works from South Preston Street, and the national brand says it was founded in 1935. Its Louisville pages list sewer line repair and replacement, pipe lining, camera inspection, hydro jetting and drain cleaning, with service 24/7, and name Jeffersontown, St. Matthews, Shepherdsville and Southern Indiana in its area. Kentucky Department of Housing, Buildings and Construction records showed Roto Rooter with an active master plumber license, M638588, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jarboes-louisville",
+      "name": "Jarboe's Heating, Cooling, Plumbing & Electrical",
+      "area": "Champions Trace Ln, Louisville",
+      "street_address": "4111 Champions Trace Ln, Louisville, KY 40218",
+      "website": "https://www.jarboes.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M5308",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24/7, including holidays (company site)",
+      "phone": "",
+      "summary": "<p>Jarboe's is a heating, cooling, plumbing and electrical company on Champions Trace Lane in Louisville that says it has been in business since 1986. Its drains and sewers pages list sewer repair and replacement, trenchless work including pipe bursting and lining, camera inspection, hydro jetting and drain cleaning, with service around the clock. Kentucky Department of Housing, Buildings and Construction records showed Jarboe's with an active master plumber license, M5308, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "asi-plumbing-louisville",
+      "name": "ASI Plumbing",
+      "area": "Bishop Ln, Louisville",
+      "street_address": "4310 Bishop Ln, Louisville, KY 40218",
+      "website": "https://www.asiplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M6572",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (company site)",
+      "phone": "",
+      "summary": "<p>ASI Plumbing is a locally owned plumbing company on Bishop Lane in Louisville that says it began serving the city in 2002. Its drains and sewers page lists sewer line repair and replacement and camera inspection, along with smoke testing to find leaks, and it names Jeffersontown and St. Matthews among the places it serves. Kentucky Department of Housing, Buildings and Construction records showed ASI Plumbing with an active master plumber license, M6572, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dauenhauer-plumbing-louisville",
+      "name": "Dauenhauer Plumbing Heating Air & Electric",
+      "area": "Robards Ct, Louisville",
+      "street_address": "3416 Robards Ct, Louisville, KY 40218",
+      "website": "https://www.dauenhauerplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M8028",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Dauenhauer Plumbing Heating Air & Electric is a plumbing, heating, cooling and electrical company on Robards Court in Louisville that says it has been in business since 1958. Its sewer repair page lists sewer line repair and replacement, trenchless work and pipe lining, camera inspection, hydro jetting and drain cleaning, with 24-hour service. Kentucky Department of Housing, Buildings and Construction records showed Dauenhauer Plumbing with an active master plumber license, M8028, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "absolute-services-louisville",
+      "name": "Absolute Services",
+      "area": "Chamberlain Ln, Louisville",
+      "street_address": "3600 Chamberlain Ln #720, Louisville, KY 40241",
+      "website": "https://absoluteservices.net/areas-served/louisville/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M644845",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Absolute Services is a family-owned heating, cooling, plumbing, electrical and garage door company on Chamberlain Lane in northeast Louisville. Its sewer line repair page lists sewer repair and replacement, trenchless work with liners, camera inspection, hydro jetting and drain cleaning, and it says customers can call day or night for emergencies. Kentucky Department of Housing, Buildings and Construction records showed Absolute Services with an active master plumber license, M644845, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "maeser-master-services-louisville",
+      "name": "Maeser Master Services",
+      "area": "Electron Dr, Louisville",
+      "street_address": "11101 Electron Dr, Louisville, KY 40299",
+      "website": "https://www.maeser.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M7986",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Maeser Master Services is a family-owned plumbing, heating, cooling and electrical company that says Marvin B. Maeser founded it in 1975; its Louisville office is on Electron Drive. Its sewer page lists sewer line repair, including spot repairs, sewer replacement, camera inspection and sewer cleaning, with 24-hour service, and the site prints its master plumber number. Kentucky Department of Housing, Buildings and Construction records showed Maeser Master Services with an active master plumber license, M7986, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "benjamin-franklin-plumbing-eastern-louisville",
+      "name": "Benjamin Franklin Plumbing of Eastern Louisville",
+      "area": "Taylorsville Rd, Louisville",
+      "street_address": "3832 Taylorsville Rd #4, Louisville, KY 40220",
+      "website": "https://www.benjaminfranklinplumbing.com/eastern-louisville/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M7523",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Benjamin Franklin Plumbing of Eastern Louisville is a locally owned franchise office on Taylorsville Road that names St. Matthews, Indian Hills, Hurstbourne and Lyndon in its area. Its sewer page lists sewer line repair and replacement, trenchless work, camera inspection, hydro jetting and drain cleaning, with 24-hour service and an on-time guarantee. Kentucky Department of Housing, Buildings and Construction records showed Benjamin Franklin Plumbing with an active master plumber license, M7523, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "1-tom-plumber-louisville",
+      "name": "1-Tom-Plumber (Louisville)",
+      "area": "Vine Crest Ave, Louisville",
+      "street_address": "8003 Vine Crest Ave Suite 12, Louisville, KY 40222",
+      "website": "https://www.1tomplumber.com/louisville/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M5940",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>1-Tom-Plumber's Louisville office on Vine Crest Avenue is a family-owned franchise run by Lesley and Mike McShane, and it names St. Matthews, Jeffersontown, Middletown and Prospect in its area. Its sewer line pages list sewer repair and replacement, trenchless repair, camera inspection, hydro jetting and drain cleaning, with service 24/7. Kentucky Department of Housing, Buildings and Construction records showed 1-Tom-Plumber with an active master plumber license, M5940, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tom-drexler-plumbing-louisville",
+      "name": "Tom Drexler Plumbing, Air & Electric",
+      "area": "Bardstown Rd, Louisville",
+      "street_address": "3718 Bardstown Rd, Louisville, KY 40218",
+      "website": "https://www.tomdrexlerplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M4988",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7:30am-5pm; Sat 8am-1pm (company site)",
+      "phone": "",
+      "summary": "<p>Tom Drexler Plumbing, Air & Electric is a plumbing, heating, cooling and electrical company on Bardstown Road in Louisville that says it has been in business since 1982. Its sewer repair page lists sewer line repair and replacement, trenchless work, camera inspection, hydro jetting and drain cleaning, and it offers a free second opinion on sewer estimates. Kentucky Department of Housing, Buildings and Construction records showed Tom Drexler Plumbing with an active master plumber license, M4988, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tom-sondergeld-plumbing-louisville",
+      "name": "Tom Sondergeld Plumbing",
+      "area": "Arnold Dr, Shepherdsville",
+      "street_address": "143-C Arnold Dr, Shepherdsville, KY 40165",
+      "website": "https://www.tspplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M6023",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Tom Sondergeld Plumbing is a plumbing company on Arnold Drive in Shepherdsville, just south of Louisville, that says it has served Louisville since 1999. Its Louisville sewer line repair page lists sewer repair and replacement, trenchless work, pipe video inspection, hydro jetting and drain cleaning, and it lists both Kentucky and Indiana plumbing licenses. Kentucky Department of Housing, Buildings and Construction records showed Tom Sondergeld Plumbing with an active master plumber license, M6023, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbright-services-and-rooter-louisville",
+      "name": "PlumbRight Services & Rooter",
+      "area": "Landis Ln, Mount Washington",
+      "street_address": "1023 Landis Ln Ste J, Mt Washington, KY 40047",
+      "website": "https://www.plumbrightservices.net/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M7225",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing); 24/7 emergency service (company site)",
+      "phone": "",
+      "summary": "<p>PlumbRight Services & Rooter is a family-run plumbing company that says it has been in business since 2004 and serves Mount Washington, Bullitt County and Louisville; its website shows no street address, so the Landis Lane address here is from its map listing. Its site lists clogged drain work and 24/7 emergency service. Kentucky Department of Housing, Buildings and Construction records showed Plumb Right Service Plumbing with an active master plumber license, M7225, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "blackburn-and-davis-louisville",
+      "name": "Blackburn & Davis",
+      "area": "Frankfort Ave, Clifton",
+      "street_address": "2222 Frankfort Ave, Louisville, KY 40206",
+      "website": "https://www.blackburnanddavis.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M7374",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (company site); after-hours emergency service",
+      "phone": "",
+      "summary": "<p>Blackburn & Davis is a family-owned plumbing, heating and cooling company on Frankfort Avenue in Louisville that says it has been in business since 1914. Its website lists sewer line repair and drain cleaning, offers after-hours and weekend emergency service, and names Jeffersontown, St. Matthews, Shelbyville and La Grange among the places it serves. Kentucky Department of Housing, Buildings and Construction records showed Blackburn & Davis with an active master plumber license, M7374, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "peterman-brothers-louisville",
+      "name": "Peterman Brothers Heating Cooling Plumbing",
+      "area": "Bishop Ln, Louisville",
+      "street_address": "4324 Bishop Ln, Louisville, KY 40218",
+      "website": "https://www.petermanhvac.com/louisville/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M637738",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Peterman Brothers is a family-owned heating, cooling and plumbing company that says it has worked since 1986, and its Louisville office is on Bishop Lane. Its sewer line service page lists sewer repair and replacement, camera inspection, hydro jetting and drain cleaning, and it names Jefferson, Oldham and Bullitt counties and Southern Indiana in its area. Kentucky Department of Housing, Buildings and Construction records showed Peterman Brothers with an active master plumber license, M637738, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tonys-plumbing-louisville",
+      "name": "Tony's Plumbing Co.",
+      "area": "Goss Ave, Germantown",
+      "street_address": "1022 Goss Ave, Louisville, KY 40217",
+      "website": "https://www.tonysplumbingcompany.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M5998",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (map listing)",
+      "phone": "",
+      "summary": "<p>Tony's Plumbing Co. is a plumbing company on Goss Avenue in Louisville's Germantown that says it has more than 50 years in business and works often on older homes. Its drain and sewer page lists sewer repair and replacement, camera inspection, hydro jetting and drain cleaning, and it names the Highlands and Crescent Hill in its area. Kentucky Department of Housing, Buildings and Construction records showed Tony's Plumbing with an active master plumber license, M5998, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bryant-heating-cooling-plumbing-louisville",
+      "name": "Bryant Heating, Cooling, Plumbing & Electric",
+      "area": "Bishop Ln, Louisville",
+      "street_address": "4531 Bishop Ln, Louisville, KY 40218",
+      "website": "https://www.callbryant.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M7998",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24/7, 365 days (company site)",
+      "phone": "",
+      "summary": "<p>Bryant Heating, Cooling, Plumbing & Electric is a family-owned company with its main office on Bishop Lane in Louisville that says it has been in business since 1940. Its sewer service page lists sewer line repair and replacement, trenchless work, camera inspection and drain cleaning, and it says it is available 24/7 for emergencies. Kentucky Department of Housing, Buildings and Construction records showed Bryant with an active master plumber license, M7998, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "overflow-plumbing-louisville",
+      "name": "Overflow Plumbing",
+      "area": "Reynolds Ln, Louisville",
+      "street_address": "2110 Reynolds Ln, Louisville, KY 40218",
+      "website": "https://www.overflowplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M7333",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7:30am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Overflow Plumbing is a plumbing company on Reynolds Lane in Louisville now run by owner Matt Biggs, who took over from the founder. Its website lists sewer repair and replacement, and its drain page covers camera inspection, hydro jetting and drain cleaning, including regular jetting for businesses, along with emergency service calls. Kentucky Department of Housing, Buildings and Construction records showed Overflow Services LLC with an active master plumber license, M7333, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "leonard-walker-plumbing-louisville",
+      "name": "Leonard Walker Plumbing",
+      "area": "Orchard Manor Cir, Louisville",
+      "street_address": "3238 Orchard Manor Cir, Louisville, KY 40220",
+      "website": "https://www.leonardwalkerplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M7217",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 9am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Leonard Walker Plumbing is a veteran-run plumbing business that says it has about 20 years of experience and names Prospect, Middletown, Jeffersontown and Shelbyville in its area; its website shows no street address, so the address here is from its map listing. Its services page lists drain line repair, camera inspection and drain cleaning. Kentucky Department of Housing, Buildings and Construction records showed Leonard Walker Plumbing with an active master plumber license, M7217, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "venhoff-plumbing-and-heating-louisville",
+      "name": "Venhoff Plumbing & Heating Co.",
+      "area": "San Jose Ave, Shively",
+      "street_address": "1847 San Jose Ave, Shively, KY 40216",
+      "website": "https://www.louisvilleplumbingheating.com/",
+      "services": [
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M638080",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (company site)",
+      "phone": "",
+      "summary": "<p>Venhoff Plumbing & Heating Co. is a plumbing and heating company on San Jose Avenue in Shively, on Louisville's southwest side, that says it has worked in Louisville for more than 80 years. Its residential and commercial services page lists sewer inspection and replacement and drain cleaning, along with water heaters, boilers and gas lines. Kentucky Department of Housing, Buildings and Construction records showed Venhoff Plumbing & Heating with an active master plumber license, M638080, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "guelda-zeller-plumbing-louisville",
+      "name": "Guelda Zeller Plumbing Co.",
+      "area": "Fegenbush Ln, Louisville",
+      "street_address": "7504 Fegenbush Ln # D, Louisville, KY 40228",
+      "website": "https://www.gueldazellerplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M8519",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Guelda Zeller Plumbing Co. is a woman-owned, family-operated plumbing company on Fegenbush Lane in southeast Louisville that says it was established in 1978 and also serves Southern Indiana. Its drain and sewer page lists sewer line repair and replacement, camera inspection, hydro jetting and drain cleaning for homes and businesses. Kentucky Department of Housing, Buildings and Construction records showed Guelda Zeller Plumbing, Inc with an active master plumber license, M8519, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "st-matthews-plumbing-louisville",
+      "name": "St. Matthews Plumbing",
+      "area": "Production Ct, Louisville",
+      "street_address": "108 Production Ct, Louisville, KY 40299",
+      "website": "https://www.stmatthewsplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M8155",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>St. Matthews Plumbing is a locally owned plumbing company on Production Court in eastern Louisville that names Indian Hills, Anchorage, Middletown and the Highlands in its area. Its residential plumbing page lists sewer replacement or repair and drain cleaning, along with water heaters, sump pumps and gas and water lines, and it offers emergency repairs. Kentucky Department of Housing, Buildings and Construction records showed St Matthews Plumbing with an active master plumber license, M8155, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

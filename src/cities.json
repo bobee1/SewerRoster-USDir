@@ -2212,5 +2212,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "ky/louisville",
+    "state": "ky",
+    "slug": "louisville",
+    "city": "Louisville",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "Kentucky Department of Housing, Buildings and Construction",
+    "intro": "<p>Kentucky licenses plumbers statewide, so every company below showed an active master plumber license under its own business name in the <a href=\"https://dhbc.ky.gov/Search/HBC_List_Licensees.aspx\" rel=\"noopener\">Kentucky Department of Housing, Buildings and Construction licensee search</a>. Each one lists sewer or drain work on its own website and serves Louisville, and we matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Depth, older clay or cast iron pipe and tree roots can push a Louisville job past that range. Ask each company what its written quote includes, such as the permit, the camera check, the inspection and putting the yard back.</p>",
+    "lateral_owner": "<p>In Louisville and most of Jefferson County, the public sewers are run by the Louisville and Jefferson County Metropolitan Sewer District (MSD). The MSD pages we read do not say exactly where your private sewer line ends and MSD's starts, so call MSD Customer Relations at (502) 540-6000, which MSD lists as answered 24/7 (<a href=\"https://louisvillemsd.org/node/7891\" rel=\"noopener\">MSD</a>), before you pay for work near the street. If rain makes sewage back up through a basement drain, MSD's <a href=\"https://louisvillemsd.org/node/311\" rel=\"noopener\">Plumbing Modification Program</a> says it may pay a licensed plumbing contractor to fit backup prevention devices.</p>",
+    "permit_office": "<p>The Kentucky Department of Housing, Buildings and Construction's <a href=\"https://dhbc.ky.gov/Documents/HOs%20Info%20-%20Sewer.pdf\" rel=\"noopener\">homeowner guide to sewer permits</a> says a plumbing construction permit, bought online through its SmartGov portal, is needed for a new house sewer, and the sewer must be inspected before it is backfilled. It also says no permit is needed to clean out waste or sewer pipes or to repair leaks. Ask your plumber to pull the permit and book the inspection for any replacement.</p>",
+    "faq": [
+      {
+        "q": "Who runs the public sewers in Louisville?",
+        "a": "The Louisville and Jefferson County Metropolitan Sewer District (MSD). Its customer line, (502) 540-6000, is listed as answered 24/7 (<a href=\"https://louisvillemsd.org/node/7891\" rel=\"noopener\">MSD</a>)."
+      },
+      {
+        "q": "Does MSD help with basement sewer backups?",
+        "a": "For rain-related backups, MSD's <a href=\"https://louisvillemsd.org/node/311\" rel=\"noopener\">Plumbing Modification Program</a> says it may pay a licensed plumbing contractor to install backup prevention devices at your home."
+      },
+      {
+        "q": "Do I need a permit to replace a sewer line in Kentucky?",
+        "a": "Yes for a new house sewer. The state's <a href=\"https://dhbc.ky.gov/Documents/HOs%20Info%20-%20Sewer.pdf\" rel=\"noopener\">homeowner sewer guide</a> says a plumbing construction permit is required and the line must be inspected before backfilling."
+      },
+      {
+        "q": "Is a permit needed to clean a sewer line?",
+        "a": "No. The state's <a href=\"https://dhbc.ky.gov/Documents/HOs%20Info%20-%20Sewer.pdf\" rel=\"noopener\">homeowner sewer guide</a> says permits are not required for cleaning out waste or sewer pipes or for repairing leaks."
+      },
+      {
+        "q": "How do I check a plumber's license in Kentucky?",
+        "a": "Search the business name or license number in the <a href=\"https://dhbc.ky.gov/Search/HBC_List_Licensees.aspx\" rel=\"noopener\">Kentucky Department of Housing, Buildings and Construction licensee search</a>, and check that the DBA name shown matches the company you are hiring."
+      }
+    ],
+    "min_listings": 20,
+    "nearby": [],
+    "notes": "Step 65 (2026-12-31): 20 listings, each with an active Kentucky DHBC master plumber license under its own business name (DBA). Recheck by 2027-03-31. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

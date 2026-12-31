@@ -263,3 +263,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 253 | 2026-12-30 | 64 | Aurora: 15 passed (~60 checked), all Active Colorado PC records with no board cases; owner said go live with 15 | Closed | Top-up list |
 | 254 | 2026-12-30 | 64 | Aurora CO page live with 15 companies; 50 cities, 1044 pages, 0 issues | Done | Recheck by 2027-03-30 |
 | 255 | 2026-12-30 | 64 | Board cases found on 8 Denver and 3 Colorado Springs listings (earlier checks missed the case fields) | Closed | Owner: keep them for now; review at the 90-day recheck |
+| 256 | 2026-12-31 | 65 | Owner picked Louisville KY | Closed | |
+| 257 | 2026-12-31 | 65 | Louisville: 20 passed (~70 checked), each with an active Kentucky DHBC master plumber license under its own DBA name; Kentucky added to states | Closed | |
+| 258 | 2026-12-31 | 65 | Louisville KY page live with 20 companies; 51 cities, 1066 pages, 0 issues | Done | Recheck by 2027-03-31 |
