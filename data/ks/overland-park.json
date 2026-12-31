@@ -1,0 +1,471 @@
+{
+  "city_key": "ks/overland-park",
+  "listings": [
+    {
+      "slug": "roto-rooter-overland-park",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Overland Park)",
+      "area": "W 95th St, Overland Park",
+      "street_address": "8600 W 95th St #100D, Overland Park, KS 66212",
+      "website": "https://www.rotorooter.com/overlandparkks/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2026-0002262",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter's Overland Park office on West 95th Street is run by the national company, which says it has done sewer work since 1935, and it lists Johnson County among the counties it serves. Its sewer line repair page lists repair and replacement, trenchless lining and pipe bursting, camera inspection, hydro jetting and drain cleaning, with service 24/7. Johnson County, Kansas contractor licensing records showed Roto-Rooter Service Company as an active plumbing contractor (class DP), company number 2026-0002262, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-plumber-overland-park",
+      "name": "Mr. Plumber, Inc.",
+      "area": "Merriam Ln, Kansas City KS",
+      "street_address": "3057 Merriam Ln, Kansas City, KS 66106",
+      "website": "https://www.mrplumberkc.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0002420",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8:30am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Plumber, Inc. is a family-owned plumbing company that says it was founded in 1999 and names Overland Park among the places it serves; its website shows no street address, so the Merriam Lane address here is from its map listing. Its sewer page lists sewer inspection, repair and replacement, hydro jetting and drain cleaning, with warranties on most services. Johnson County, Kansas contractor licensing records showed Mr Plumber Inc as an active plumbing contractor (class DP), company number 2027-0002420, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dick-ray-master-plumber-overland-park",
+      "name": "Dick Ray Master Plumber Heating & Cooling",
+      "area": "Merriam Dr, Overland Park",
+      "street_address": "4303 Merriam Dr, Overland Park, KS 66203",
+      "website": "https://dickray.com/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0011019",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7am-8pm; Sat-Sun 8am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>Dick Ray Master Plumber Heating & Cooling is a locally owned plumbing, heating and cooling company on Merriam Drive in Overland Park that says it has served the Kansas City area since 1949, with other locations in Kansas City and Lee's Summit. Its sewer line repair page lists repair, camera inspection, hydro jetting and drain cleaning, with 24/7 emergency service. Johnson County, Kansas contractor licensing records showed Dick Ray Master Plumber as an active plumbing contractor (class DP), company number 2027-0011019, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mission-plumbing-heating-cooling-overland-park",
+      "name": "Mission Plumbing, Heating & Cooling",
+      "area": "W 109th St, Lenexa",
+      "street_address": "15550 W 109th St, Lenexa, KS 66219",
+      "website": "https://www.missionphc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0007325",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Mission Plumbing, Heating & Cooling is a plumbing and HVAC company on West 109th Street in Lenexa, just west of Overland Park, that says it has served Kansas and Missouri homeowners since 1978. Its sewer line repair page lists repair and replacement, trenchless work, camera inspection, hydro jetting and drain cleaning, along with pipe descaling, with 24/7 service. Johnson County, Kansas contractor licensing records showed Mission Plumbing Heating and Cooling as an active plumbing contractor (class DP), company number 2027-0007325, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dragonfly-heating-cooling-plumbing-overland-park",
+      "name": "Dragonfly Heating, Cooling & Plumbing",
+      "area": "W 110th St, Overland Park",
+      "street_address": "6500 W 110th St Suite 101, Overland Park, KS 66211",
+      "website": "https://www.dragonflyhcp.com/service-areas/overland-park/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0013007",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-6pm; Sat 10am-2pm (company site)",
+      "phone": "",
+      "summary": "<p>Dragonfly Heating, Cooling & Plumbing is a locally owned company on West 110th Street in Overland Park with a second office in Blue Springs, Missouri, and it names Olathe, Lenexa and Leawood in its area. Its sewer line page lists repair and replacement, trenchless lining and pipe bursting, camera inspection and drain cleaning for homes. Johnson County, Kansas contractor licensing records showed Dragonfly Heating, Cooling & Plumbing LLC as an active plumbing contractor (class DP), company number 2027-0013007, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "kb-complete-overland-park",
+      "name": "KB Complete Plumbing, Heating, Cooling & Electrical",
+      "area": "Foxridge Dr, Mission",
+      "street_address": "5621 Foxridge Dr, Mission, KS 66202",
+      "website": "https://www.kbcomplete.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2026-0011024",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>KB Complete Plumbing, Heating, Cooling & Electrical is a home services company on Foxridge Drive in Mission, north of Overland Park, that says it has served the Kansas City area since 1986 from three locations. Its sewer line repair page lists sewer repair, partial line replacement, camera inspection and drain cleaning, and it says it is open 24 hours a day. Johnson County, Kansas contractor licensing records showed KB Complete Plumbing & Air Conditioning, LLC as an active plumbing contractor (class DP), company number 2026-0011024, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "a-1-sewer-and-septic-overland-park",
+      "name": "A-1 Sewer & Septic Service",
+      "area": "Merriam Ln, Kansas City KS",
+      "street_address": "1891 Merriam Ln, Kansas City, KS 66106",
+      "website": "https://a-1sewerandsepticservice.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0006189",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing); same-day emergency service",
+      "phone": "",
+      "summary": "<p>A-1 Sewer & Septic Service is a family-owned sewer and septic company on Merriam Lane in Kansas City, Kansas, that says it has served the area since 1968 and has an Overland Park service page. Its sewer and trenchless page lists repair and replacement, pipe lining and bursting, camera inspection, hydro jetting and drain cleaning, plus grease trap cleaning. Johnson County, Kansas contractor licensing records showed A-1 Sewer & Septic Service Inc as an active plumbing contractor (class DP), company number 2027-0006189, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "quick-relief-plumbing-overland-park",
+      "name": "Quick Relief Plumbing",
+      "area": "Berry Rd, Kansas City KS",
+      "street_address": "6822 Berry Rd, Kansas City, KS 66106",
+      "website": "https://quickreliefplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0004807",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Quick Relief Plumbing is a family-owned plumbing company on Berry Road in Kansas City, Kansas, that says it started in 2012 and names Overland Park, Leawood, Olathe and Prairie Village in its area. Its sewer lines page lists sewer repair and replacement, camera inspection, hydro jetting and drain cleaning for homes and businesses. Johnson County, Kansas contractor licensing records showed Quick Relief Plumbing as an active plumbing contractor (class DP), company number 2027-0004807, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bright-side-plumbing-overland-park",
+      "name": "Bright Side Plumbing",
+      "area": "Blue Valley Pkwy, Overland Park",
+      "street_address": "12022 Blue Valley Pkwy, Overland Park, KS 66213",
+      "website": "https://www.callbrightside.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2026-0001061",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Bright Side Plumbing is a plumbing and sewer company on Blue Valley Parkway in Overland Park run by a fifth-generation plumbing family, and it says a master plumber does or reviews its work. Its sewer repair pages list repair and replacement, trenchless lining and pipe bursting, camera inspection, hydro jetting and drain cleaning, and it answers calls 24/7. Johnson County, Kansas contractor licensing records showed Bright Side Plumbing LLC as an active plumbing contractor (class DP), company number 2026-0001061, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "crosby-plumbing-overland-park",
+      "name": "Crosby Plumbing",
+      "area": "Linwood Rd, Bonner Springs",
+      "street_address": "16040 Linwood Rd, Bonner Springs, KS 66012",
+      "website": "https://www.crosbyplumbingkc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0002993",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4pm (company site); 24/7 emergency dispatch",
+      "phone": "",
+      "summary": "<p>Crosby Plumbing is a family-owned plumbing company that says it has worked since 2003 and names Overland Park among the places it serves; its website shows no street address, so the Linwood Road address in Bonner Springs here is from its map listing. Its services page lists sewer repair and replacement, trenchless pipe bursting, camera inspection, hydro jetting and drain cleaning. Johnson County, Kansas contractor licensing records showed Crosby Plumbing Inc as an active plumbing contractor (class DP), company number 2027-0002993, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "joe-lillis-plumbing-overland-park",
+      "name": "Joe Lillis Plumbing",
+      "area": "W 113th St, Overland Park",
+      "street_address": "8415 W 113th St, Overland Park, KS 66210",
+      "website": "https://joelillisplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2026-0000217",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Joe Lillis Plumbing is an Overland Park plumbing company staffed by licensed master plumbers that offers same-day service on weekdays; its website shows no street address, so the West 113th Street address here is from its map listing. Its sewer lines page lists sewer line repair and replacement and drain cleaning, along with water heaters and remodel plumbing. Johnson County, Kansas contractor licensing records showed Joe Lillis Plumbing, Inc as an active plumbing contractor (class DP), company number 2026-0000217, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "aj-plumbing-and-electric-overland-park",
+      "name": "AJ Plumbing & Electric",
+      "area": "W 76th Terrace, Overland Park",
+      "street_address": "8711 W 76th Terrace, Overland Park, KS 66204",
+      "website": "https://www.ajpnekc.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2026-0004169",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>AJ Plumbing & Electric is a plumbing, electrical and gas company on West 76th Terrace in Overland Park that says it has served Johnson County for more than 45 years. Its plumbing page lists drain cleaning and sewage ejector work for homes and light commercial buildings, and it says it is open 24 hours a day for emergencies. Johnson County, Kansas contractor licensing records showed AJ Plumbing & Electric LLC as an active plumbing contractor (class DP), company number 2026-0004169, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "heartland-plumbing-overland-park",
+      "name": "Heartland Plumbing",
+      "area": "S Creekside Dr, Gardner",
+      "street_address": "800 S Creekside Dr, Gardner, KS 66030",
+      "website": "https://heartlandplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2026-0000201",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (map listing)",
+      "phone": "",
+      "summary": "<p>Heartland Plumbing is a family-owned plumbing company that says it has worked since 1980 and names Overland Park, Olathe, Gardner and Spring Hill in its area; its website shows no street address, so the Creekside Drive address in Gardner here is from its map listing. Its service page lists main line drain cleaning, water heaters and sump pumps. Johnson County, Kansas contractor licensing records showed Heartland Plumbing Inc as an active plumbing contractor (class DP), company number 2026-0000201, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tried-and-true-plumbing-overland-park",
+      "name": "Tried & True Plumbing KC",
+      "area": "Martway St, Mission",
+      "street_address": "5426 Martway St, Mission, KS 66205",
+      "website": "https://www.triedandtrueplumbingkc.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0010052",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Tried & True Plumbing KC is a family-owned plumbing company on Martway Street in Mission, north of Overland Park, that works for homes and businesses. Its sewer line page lists sewer line cleaning and camera inspection, and the company also handles boilers, water heaters and sump pumps and names Overland Park in its service area. Johnson County, Kansas contractor licensing records showed Tried N True Plumbing LLC as an active plumbing contractor (class DP), company number 2027-0010052, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewer-surgeon-overland-park",
+      "name": "Sewer Surgeon",
+      "area": "N Oak Trafficway, Gladstone MO",
+      "street_address": "7660 1/2 N Oak Trafficway, Gladstone, MO 64118",
+      "website": "https://www.sewersurgeonllc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0002885",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Sewer Surgeon is a locally owned sewer company on North Oak Trafficway in Gladstone, Missouri, that says it has worked since 2015 and has an Overland Park service page. Its sewer line repair page lists repair and replacement, trenchless work with UV-cured lining, camera inspection, hydro jetting and drain cleaning across the Kansas City metro. Johnson County, Kansas contractor licensing records showed Sewer Surgeon LLC as an active plumbing contractor (class DP), company number 2027-0002885, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

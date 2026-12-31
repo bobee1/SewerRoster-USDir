@@ -272,3 +272,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 262 | 2026-12-31 | 67 | Owner picked Toledo OH | Closed | |
 | 263 | 2026-12-31 | 67 | Toledo: 9 passed (~90 checked; most sewer cleaners hold no OCILB plumbing license); owner said go live with 9 | Closed | Top-up list; city sewer contractor licenses not checked |
 | 264 | 2026-12-31 | 67 | Toledo OH page live with 9 companies; 53 cities, 1094 pages, 0 issues | Done | Recheck by 2027-03-31 |
+| 265 | 2026-12-31 | 68 | Owner picked Overland Park KS | Closed | |
+| 266 | 2026-12-31 | 68 | Overland Park: owner said go live with 16; recount found 15 (~40 checked), each an active Johnson County DP plumbing contractor under its own name; Kansas added to states | Closed | Top-up list; county lookup shows no expiry or discipline |
+| 267 | 2026-12-31 | 68 | Overland Park KS page live with 15 companies; 54 cities, 1111 pages, 0 issues | Done | Recheck by 2027-03-31 |
