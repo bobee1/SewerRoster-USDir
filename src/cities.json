@@ -2442,5 +2442,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "ks/shawnee",
+    "state": "ks",
+    "slug": "shawnee",
+    "city": "Shawnee",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "Johnson County Contractor Licensing",
+    "intro": "<p>Kansas has no statewide plumbing license, and Shawnee's <a href=\"https://www.cityofshawnee.org/212/Building-Permits-Inspections\" rel=\"noopener\">building permits page</a> points contractors to the Johnson County contractor licensing program. Every company below showed as an active plumbing contractor under its own business name in the <a href=\"https://cls.jocogov.org/searchcontractor\" rel=\"noopener\">Johnson County contractor licensing search</a>, lists sewer or drain work on its own website and names Shawnee. We matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Tree roots, depth and work at the connection to the public main can push a Shawnee job past that range. Ask each company what its written quote includes, such as the county sewer repair permit, the camera check, the inspection and putting the yard back.</p>",
+    "lateral_owner": "<p>Shawnee is served by Johnson County Wastewater (JCW). Its <a href=\"https://www.jocogov.org/department/wastewater/residential-customers/frequently-asked-questions\" rel=\"noopener\">customer FAQ</a> says the pipe that connects your home to the public sewer main is private property, and that homeowners are responsible for its maintenance, repair and replacement, including the connection point on the main. Its <a href=\"https://www.jocogov.org/department/wastewater/residential-customers/roots-lateral-program\" rel=\"noopener\">roots in lateral page</a> says JCW does not repair or maintain private service lines. For a suspected sewer backup, JCW lists 913-715-8600 as answered 24/7.</p>",
+    "permit_office": "<p>Johnson County Wastewater's <a href=\"https://www.jocogov.org/department/wastewater/developers-engineers-contractors/residential-permitting\" rel=\"noopener\">residential permitting page</a> says a free Sewer Repair Permit is required to repair a damaged or collapsed service line, and that private service line repairs must meet its inspection standards. Shawnee's <a href=\"https://www.cityofshawnee.org/212/Building-Permits-Inspections\" rel=\"noopener\">building permits and inspections division</a> issues city building permits and enforces the plumbing code. Ask your plumber to pull the permits before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Shawnee home?",
+        "a": "The homeowner. Johnson County Wastewater says the pipe from your home to its public main is private property and that homeowners maintain, repair and replace it (<a href=\"https://www.jocogov.org/department/wastewater/residential-customers/frequently-asked-questions\" rel=\"noopener\">JCW FAQ</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer backup in Shawnee?",
+        "a": "Johnson County Wastewater at 913-715-8600, which it lists as available 24/7 for suspected sewer backups (<a href=\"https://www.jocogov.org/department/wastewater/residential-customers/frequently-asked-questions\" rel=\"noopener\">JCW FAQ</a>)."
+      },
+      {
+        "q": "Do I need a permit to repair a sewer line in Shawnee?",
+        "a": "Yes. Johnson County Wastewater says a free Sewer Repair Permit is required to repair a damaged or collapsed service line (<a href=\"https://www.jocogov.org/department/wastewater/developers-engineers-contractors/residential-permitting\" rel=\"noopener\">residential permitting</a>)."
+      },
+      {
+        "q": "Does Kansas license plumbers?",
+        "a": "Not statewide. Shawnee's <a href=\"https://www.cityofshawnee.org/212/Building-Permits-Inspections\" rel=\"noopener\">building permits page</a> points contractors to the Johnson County contractor licensing program."
+      },
+      {
+        "q": "How do I check a plumber's license in Johnson County?",
+        "a": "Search the company name in the <a href=\"https://cls.jocogov.org/searchcontractor\" rel=\"noopener\">Johnson County contractor licensing search</a> and check that it shows as active with the plumbing contractor class."
+      }
+    ],
+    "min_listings": 20,
+    "nearby": [],
+    "notes": "Step 70 (2026-12-31): 24 listings, each an active Johnson County DP plumbing contractor under its own business name whose site names Shawnee. County lookup shows no expiry or discipline. Recheck by 2027-03-31. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

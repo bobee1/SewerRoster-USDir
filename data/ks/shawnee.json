@@ -1,0 +1,760 @@
+{
+  "city_key": "ks/shawnee",
+  "listings": [
+    {
+      "slug": "roto-rooter-shawnee",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Olathe)",
+      "area": "S Clairborne Rd, Olathe",
+      "street_address": "803 S Clairborne Rd, Olathe, KS 66062",
+      "website": "https://www.rotorooter.com/olatheks/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2026-0002262",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter's Olathe office on South Clairborne Road, whose page names Shawnee among the nearby cities it serves, is run by the national company, which says it has done sewer work since 1935. Its pages list sewer line repair and replacement, trenchless lining and pipe bursting, camera inspection, hydro jetting and drain cleaning, and the Olathe office is open 24 hours a day. Johnson County, Kansas contractor licensing records showed Roto-Rooter Service Company as an active plumbing contractor (class DP), company number 2026-0002262, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "garrison-plumbing-shawnee",
+      "name": "Garrison Plumbing",
+      "area": "S Mahaffie St, Olathe",
+      "street_address": "15430 S Mahaffie St, Olathe, KS 66062",
+      "website": "https://garrisonplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2026-0002119",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Garrison Plumbing is a plumbing company with a showroom on South Mahaffie Street in Olathe that also plumbs new homes and apartment buildings, and its Kansas service area page names Shawnee. Its sewer line repair page lists repair and replacement, trenchless work and relining on request, camera inspection and drain cleaning. Johnson County, Kansas contractor licensing records showed Garrison Plumbing, Inc. as an active plumbing contractor (class DP), company number 2026-0002119, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mvp-heating-cooling-plumbing-shawnee",
+      "name": "MVP Air Conditioning, Heating, Plumbing & Electric",
+      "area": "Squibb Rd, Mission",
+      "street_address": "6820 Squibb Rd, Mission, KS 66202",
+      "website": "https://themvpkc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0013480",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>MVP Air Conditioning, Heating, Plumbing & Electric is a home services company on Squibb Road in Mission whose service area page names Shawnee. Its sewer line repair page lists sewer repair and replacement, trenchless work, pipe lining and epoxy spot repairs, camera inspection, hydro jetting and drain cleaning, and the company says it works around the clock. Johnson County, Kansas contractor licensing records showed MVP Air Conditioning, Heating, Plumbing, and Electrical as an active plumbing contractor (class DP), company number 2027-0013480, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ab-may-shawnee",
+      "name": "A.B. May Heating, A/C, Plumbing & Electrical",
+      "area": "S Mur-Len Rd, Olathe",
+      "street_address": "13839 S Mur-Len Rd Unit H, Olathe, KS 66062",
+      "website": "https://abmay.com/service-area/shawnee-ks/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2026-0000972",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>A.B. May Heating, A/C, Plumbing & Electrical is a home services company that says it was founded in 1959 and has been run by one family for three generations, with an Olathe office on South Mur-Len Road and a Shawnee service page. Its sewer repair page lists repair and replacement, trenchless lining and pipe bursting, camera inspection, hydro jetting and drain cleaning, with 24/7 service. Johnson County, Kansas contractor licensing records showed AB May Company as an active plumbing contractor (class DP), company number 2026-0000972, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "beemer-plumbing-shawnee",
+      "name": "Beemer Plumbing",
+      "area": "Waverly Rd, Spring Hill",
+      "street_address": "23270 Waverly Rd, Spring Hill, KS 66083",
+      "website": "https://beemerplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0005369",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Beemer Plumbing is a plumbing company on Waverly Road in Spring Hill, whose site names Shawnee among the towns it works in and whose owner runs the digging equipment. Its drain and sewer page lists sewer repair and replacement, trenchless work, camera inspection and drain cleaning, and it also handles septic systems. Johnson County, Kansas contractor licensing records showed Beemer Plumbing LLC as an active plumbing contractor (class DP), company number 2027-0005369, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "full-nelson-plumbing-shawnee",
+      "name": "Full Nelson Plumbing, Heating & Cooling",
+      "area": "W 136th St, Leawood",
+      "street_address": "4901 W 136th St, Leawood, KS 66224",
+      "website": "https://www.fullnelsoninc.com/shawnee-ks/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2026-0003034",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Full Nelson Plumbing, Heating & Cooling is a family, women and veteran owned company that says it opened in 2003, with offices in Leawood and Kansas City, Kansas, and a Shawnee service page. Its sewer repair page lists repair and replacement, trenchless work and pipe bursting, camera inspection, hydro jetting and drain cleaning, with 24/7 service. Johnson County, Kansas contractor licensing records showed Full Nelson Plumbing Inc. as an active plumbing contractor (class DP), company number 2026-0003034, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "b-and-l-plumbing-service-shawnee",
+      "name": "B&L Plumbing Service",
+      "area": "SE Oldham Pkwy, Lee's Summit MO",
+      "street_address": "313 SE Oldham Pkwy, Lee's Summit, MO 64081",
+      "website": "https://www.blplumbingserviceinc.com/plumber-shawnee-kansas/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0001121",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>B&L Plumbing Service is a family-owned plumbing company that says it has worked since 1998, run by an owner who is the master plumber, with a dispatch office in Lee's Summit and a Shawnee service page. Its sewer line page lists repair and replacement, trenchless work and pipe bursting, camera inspection and drain cleaning, with an after-hours on-call plumber. Johnson County, Kansas contractor licensing records showed B & L Plumbing Service Inc as an active plumbing contractor (class DP), company number 2027-0001121, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "polestar-plumbing-shawnee",
+      "name": "Polestar Plumbing, Heating & Cooling",
+      "area": "Widmer Rd, Lenexa",
+      "street_address": "9875 Widmer Rd, Lenexa, KS 66215",
+      "website": "https://polestarcomfort.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0000132",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Polestar Plumbing, Heating & Cooling is a plumbing and HVAC company on Widmer Road in Lenexa, next to Shawnee, that says it has served Kansas City since 1984 and lists Shawnee in its service area. Its drain and sewer page lists sewer repair and replacement, trenchless work, camera inspection, hydro jetting, drain cleaning and sewage ejector pump repair. Johnson County, Kansas contractor licensing records showed Polestar Plumbing Inc as an active plumbing contractor (class DP), company number 2027-0000132, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mr-plumber-shawnee",
+      "name": "Mr. Plumber, Inc.",
+      "area": "Merriam Ln, Kansas City KS",
+      "street_address": "3057 Merriam Ln, Kansas City, KS 66106",
+      "website": "https://www.mrplumberkc.net/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0002420",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8:30am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Mr. Plumber, Inc. is a family-owned plumbing company that says it was founded in 1999 and names Shawnee among the cities it serves; its website shows no street address, so the Merriam Lane address here is from its map listing. Its sewer page lists sewer inspection, repair and replacement, hydro jetting and drain cleaning. Johnson County, Kansas contractor licensing records showed Mr Plumber Inc as an active plumbing contractor (class DP), company number 2027-0002420, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dick-ray-master-plumber-shawnee",
+      "name": "Dick Ray Master Plumber Heating & Cooling",
+      "area": "Merriam Dr, Overland Park",
+      "street_address": "4303 Merriam Dr, Overland Park, KS 66203",
+      "website": "https://dickray.com/hvac-and-plumbing-services-shawnee-ks/",
+      "services": [
+        "repair",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0011019",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7am-8pm; Sat-Sun 8am-6pm (map listing)",
+      "phone": "",
+      "summary": "<p>Dick Ray Master Plumber Heating & Cooling is a locally owned plumbing, heating and cooling company that says it has served the Kansas City area since 1949, with an office on Merriam Drive in Overland Park and a Shawnee service page. Its sewer line pages list repair, camera inspection, hydro jetting and drain cleaning, with 24/7 emergency service. Johnson County, Kansas contractor licensing records showed Dick Ray Master Plumber as an active plumbing contractor (class DP), company number 2027-0011019, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "mission-plumbing-heating-cooling-shawnee",
+      "name": "Mission Plumbing, Heating & Cooling",
+      "area": "W 109th St, Lenexa",
+      "street_address": "15550 W 109th St, Lenexa, KS 66219",
+      "website": "https://www.missionphc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0007325",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Mission Plumbing, Heating & Cooling is a plumbing and HVAC company on West 109th Street in Lenexa, next to Shawnee, that says it has served Kansas and Missouri homeowners since 1978 and lists Shawnee in its service area. Its sewer line repair page lists repair and replacement, trenchless work, camera inspection, hydro jetting and drain cleaning. Johnson County, Kansas contractor licensing records showed Mission Plumbing Heating and Cooling as an active plumbing contractor (class DP), company number 2027-0007325, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dragonfly-heating-cooling-plumbing-shawnee",
+      "name": "Dragonfly Heating, Cooling & Plumbing",
+      "area": "W 110th St, Overland Park",
+      "street_address": "6500 W 110th St Suite 101, Overland Park, KS 66211",
+      "website": "https://www.dragonflyhcp.com/service-areas/shawnee/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0013007",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-6pm; Sat 10am-2pm (company site)",
+      "phone": "",
+      "summary": "<p>Dragonfly Heating, Cooling & Plumbing is a locally owned company on West 110th Street in Overland Park with a second office in Blue Springs, Missouri, and a Shawnee service page. Its sewer line page lists repair and replacement, trenchless lining and pipe bursting, camera inspection and drain cleaning for homes in Johnson County. Johnson County, Kansas contractor licensing records showed Dragonfly Heating, Cooling & Plumbing LLC as an active plumbing contractor (class DP), company number 2027-0013007, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "kb-complete-shawnee",
+      "name": "KB Complete Plumbing, Heating, Cooling & Electrical",
+      "area": "Foxridge Dr, Mission",
+      "street_address": "5621 Foxridge Dr, Mission, KS 66202",
+      "website": "https://www.kbcomplete.com/service-area/shawnee-ks/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2026-0011024",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>KB Complete Plumbing, Heating, Cooling & Electrical is a home services company on Foxridge Drive in Mission that says it has served the Kansas City area since 1986, and it has a Shawnee service page. Its sewer line repair page lists sewer repair, partial line replacement, camera inspection and drain cleaning, and it says it is open 24 hours a day. Johnson County, Kansas contractor licensing records showed KB Complete Plumbing & Air Conditioning, LLC as an active plumbing contractor (class DP), company number 2026-0011024, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "a-1-sewer-and-septic-shawnee",
+      "name": "A-1 Sewer & Septic Service",
+      "area": "Merriam Ln, Kansas City KS",
+      "street_address": "1891 Merriam Ln, Kansas City, KS 66106",
+      "website": "https://a-1sewerandsepticservice.com/shawnee/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0006189",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing); same-day emergency service",
+      "phone": "",
+      "summary": "<p>A-1 Sewer & Septic Service is a family-owned sewer and septic company on Merriam Lane in Kansas City, Kansas, that says it has served the area since 1968 and has a Shawnee service page. Its sewer and trenchless page lists repair and replacement, pipe lining and bursting, camera inspection, hydro jetting and drain cleaning, plus grease trap cleaning. Johnson County, Kansas contractor licensing records showed A-1 Sewer & Septic Service Inc as an active plumbing contractor (class DP), company number 2027-0006189, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "quick-relief-plumbing-shawnee",
+      "name": "Quick Relief Plumbing",
+      "area": "Berry Rd, Kansas City KS",
+      "street_address": "6822 Berry Rd, Kansas City, KS 66106",
+      "website": "https://quickreliefplumbing.com/service-areas/shawnee-ks-plumbing-services/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0004807",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Quick Relief Plumbing is a family-owned plumbing company on Berry Road in Kansas City, Kansas, that says it started in 2012 and has a Shawnee service page. Its sewer lines page lists sewer repair and replacement, camera inspection, hydro jetting and drain cleaning for homes and businesses across Johnson and Wyandotte counties. Johnson County, Kansas contractor licensing records showed Quick Relief Plumbing as an active plumbing contractor (class DP), company number 2027-0004807, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "bright-side-plumbing-shawnee",
+      "name": "Bright Side Plumbing",
+      "area": "Blue Valley Pkwy, Overland Park",
+      "street_address": "12022 Blue Valley Pkwy, Overland Park, KS 66213",
+      "website": "https://www.callbrightside.com/map/plumber-in-shawnee/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2026-0001061",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Bright Side Plumbing is a plumbing and sewer company on Blue Valley Parkway in Overland Park run by a fifth-generation plumbing family, and it has a Shawnee service page. Its sewer repair pages list repair and replacement, trenchless lining and pipe bursting, camera inspection, hydro jetting and drain cleaning, and it answers calls 24/7. Johnson County, Kansas contractor licensing records showed Bright Side Plumbing LLC as an active plumbing contractor (class DP), company number 2026-0001061, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "crosby-plumbing-shawnee",
+      "name": "Crosby Plumbing",
+      "area": "Linwood Rd, Bonner Springs",
+      "street_address": "16040 Linwood Rd, Bonner Springs, KS 66012",
+      "website": "https://www.crosbyplumbingkc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0002993",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4pm (company site); 24/7 emergency dispatch",
+      "phone": "",
+      "summary": "<p>Crosby Plumbing is a family-owned plumbing company that says it has worked since 2003 and names Shawnee among the places it serves; its website shows no street address, so the Linwood Road address in Bonner Springs here is from its map listing. Its services page lists sewer repair and replacement, pipe bursting, camera inspection, hydro jetting and drain cleaning. Johnson County, Kansas contractor licensing records showed Crosby Plumbing Inc as an active plumbing contractor (class DP), company number 2027-0002993, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "joe-lillis-plumbing-shawnee",
+      "name": "Joe Lillis Plumbing",
+      "area": "W 113th St, Overland Park",
+      "street_address": "8415 W 113th St, Overland Park, KS 66210",
+      "website": "https://joelillisplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2026-0000217",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Joe Lillis Plumbing is a Johnson County plumbing company staffed by licensed master plumbers that names Shawnee among the cities it serves; its website shows no street address, so the West 113th Street address in Overland Park here is from its map listing. Its sewer lines page lists sewer repair and replacement and drain cleaning. Johnson County, Kansas contractor licensing records showed Joe Lillis Plumbing, Inc as an active plumbing contractor (class DP), company number 2026-0000217, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "heartland-plumbing-shawnee",
+      "name": "Heartland Plumbing",
+      "area": "S Creekside Dr, Gardner",
+      "street_address": "800 S Creekside Dr, Gardner, KS 66030",
+      "website": "https://heartlandplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2026-0000201",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (map listing)",
+      "phone": "",
+      "summary": "<p>Heartland Plumbing is a family-owned plumbing company that says it has worked since 1980 and names Shawnee, Olathe, Gardner and Spring Hill in its area; its website shows no street address, so the Creekside Drive address in Gardner here is from its map listing. Its service page lists main line drain cleaning, water heaters and sump pumps. Johnson County, Kansas contractor licensing records showed Heartland Plumbing Inc as an active plumbing contractor (class DP), company number 2026-0000201, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tried-and-true-plumbing-shawnee",
+      "name": "Tried & True Plumbing KC",
+      "area": "Martway St, Mission",
+      "street_address": "5426 Martway St, Mission, KS 66205",
+      "website": "https://www.triedandtrueplumbingkc.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0010052",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Tried & True Plumbing KC is a family-owned plumbing company on Martway Street in Mission whose home page names Shawnee, and it works for homes and businesses. Its sewer line page lists sewer line cleaning and camera inspection, and the company also handles boilers, water heaters and sump pumps across Johnson County. Johnson County, Kansas contractor licensing records showed Tried N True Plumbing LLC as an active plumbing contractor (class DP), company number 2027-0010052, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "sewer-surgeon-shawnee",
+      "name": "Sewer Surgeon",
+      "area": "N Oak Trafficway, Gladstone MO",
+      "street_address": "7660 1/2 N Oak Trafficway, Gladstone, MO 64118",
+      "website": "https://www.sewersurgeonllc.com/plumber-in-shawnee-ks",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2027-0002885",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7am-6pm (company site)",
+      "phone": "",
+      "summary": "<p>Sewer Surgeon is a locally owned sewer company on North Oak Trafficway in Gladstone, Missouri, that says it has worked since 2015 and has a Shawnee service page. Its sewer line repair page lists repair and replacement, trenchless work with UV-cured lining, camera inspection, hydro jetting and drain cleaning across the Kansas City metro. Johnson County, Kansas contractor licensing records showed Sewer Surgeon LLC as an active plumbing contractor (class DP), company number 2027-0002885, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "w-vielhauer-plumbing-shawnee",
+      "name": "W. Vielhauer Plumbing",
+      "area": "Johnson Dr, Shawnee",
+      "street_address": "12107 Johnson Dr, Shawnee, KS 66216",
+      "website": "https://wv-plumbing.com/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "2026-0000384",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>W. Vielhauer Plumbing is a family-owned and operated plumbing company on Johnson Drive in Shawnee that says it has served the area for more than 50 years. Its website lists water line and sewer replacements and repairs for homes and businesses, along with water heaters, sump pumps, backflow prevention and fixture work. Johnson County, Kansas contractor licensing records showed W. Vielhauer Plumbing, LLC as an active plumbing contractor (class DP), company number 2026-0000384, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "reddi-services-shawnee",
+      "name": "Reddi Services",
+      "area": "Bonner Industrial Dr, Shawnee",
+      "street_address": "4011 Bonner Industrial Dr, Shawnee, KS 66226",
+      "website": "https://reddiservices.com/kansas-city/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2027-0000896",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Reddi Services is a family-owned plumbing, drain and HVAC company that says it has worked since 1957 and is headquartered on Bonner Industrial Drive in Shawnee, with a second office in Arizona. Its Kansas City page lists drain and sewer cleaning, camera inspection, and sewer line repair and replacement, with 24/7 service. Johnson County, Kansas contractor licensing records showed Reddi Services Inc as an active plumbing contractor (class DP), company number 2027-0000896, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "smedley-plumbing-shawnee",
+      "name": "Smedley Plumbing",
+      "area": "NE Jefferson St, Blue Springs MO",
+      "street_address": "651 NE Jefferson St Ste 6, Blue Springs, MO 64014",
+      "website": "https://callsmedley.com/service-areas/plumbing-services-shawnee-ks/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "2026-0010237",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Smedley Plumbing is a residential plumbing company based on NE Jefferson Street in Blue Springs, Missouri, that has a Shawnee service page and backs its plumbers' work with what it calls a 10,000-hour guarantee. Its pages list sewer line repair and replacement, trenchless work, camera inspection and drain cleaning, with service 24/7. Johnson County, Kansas contractor licensing records showed Smedley LLC dba Smedley Plumbing as an active plumbing contractor (class DP), company number 2026-0010237, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Johnson County, Kansas contractor licensing records",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

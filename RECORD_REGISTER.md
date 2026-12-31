@@ -278,3 +278,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 268 | 2026-12-31 | 69 | Owner picked Wichita KS; MABCD lookup shows only number and status (no holder, class, expiry or discipline), 3 of ~35 partly checked | Closed | Owner: keep Wichita on hold until other cities are covered |
 | 269 | 2026-12-31 | 69 | Owner picked Olathe KS; 23 passed, each an active Johnson County DP plumbing contractor under its own name naming Olathe | Closed | |
 | 270 | 2026-12-31 | 69 | Olathe KS page live with 23 companies; 55 cities, 1135 pages, 0 issues | Done | Recheck by 2027-03-31 |
+| 271 | 2026-12-31 | 70 | Owner picked Shawnee KS; 24 passed, each an active Johnson County DP plumbing contractor under its own name naming Shawnee | Closed | |
+| 272 | 2026-12-31 | 70 | Shawnee KS page live with 24 companies; 56 cities, 1160 pages, 0 issues | Done | Recheck by 2027-03-31 |
