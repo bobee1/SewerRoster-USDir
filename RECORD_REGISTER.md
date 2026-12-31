@@ -280,3 +280,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 270 | 2026-12-31 | 69 | Olathe KS page live with 23 companies; 55 cities, 1135 pages, 0 issues | Done | Recheck by 2027-03-31 |
 | 271 | 2026-12-31 | 70 | Owner picked Shawnee KS; 24 passed, each an active Johnson County DP plumbing contractor under its own name naming Shawnee | Closed | |
 | 272 | 2026-12-31 | 70 | Shawnee KS page live with 24 companies; 56 cities, 1160 pages, 0 issues | Done | Recheck by 2027-03-31 |
+| 273 | 2026-12-31 | 71 | Owner picked Lenexa KS; 23 passed, each an active Johnson County DP plumbing contractor under its own name naming Lenexa | Closed | |
+| 274 | 2026-12-31 | 71 | Lenexa KS page live with 23 companies; 57 cities, 1184 pages, 0 issues | Done | Recheck by 2027-03-31 |
