@@ -2304,5 +2304,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "oh/toledo",
+    "state": "oh",
+    "slug": "toledo",
+    "city": "Toledo",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "Ohio Construction Industry Licensing Board",
+    "intro": "<p>In Toledo, homeowners are responsible for sewer repairs on their own property, as the city's <a href=\"https://toledo.oh.gov/residents/homeowners/what-to-do-when-your-basement-floods\" rel=\"noopener\">basement flooding guide</a> says. Every company below showed an active plumbing contractor license under its own business name in the <a href=\"https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx\" rel=\"noopener\">Ohio Construction Industry Licensing Board license records</a>, lists sewer or drain work on its own website and serves Toledo. We matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Older clay or cast iron lines, tree roots and work near the street can push a Toledo job past that range. Ask each company what its written quote includes, such as the permit, the camera check, the inspection and putting the yard back.</p>",
+    "lateral_owner": "<p>Toledo's <a href=\"https://toledo.oh.gov/residents/homeowners/what-to-do-when-your-basement-floods\" rel=\"noopener\">basement flooding guide</a> says homeowners are responsible for all repairs on their property, including a blockage or break between the home and the public right of way or sewer easement, while the Department of Public Utilities handles repairs inside the right of way or easement. For emergency flooding, the city says to call Engage Toledo at 419-936-2020, which is answered 24 hours a day, and to have a licensed sewer cleaner find where the line is blocked.</p>",
+    "permit_office": "<p>The city's <a href=\"https://toledo.oh.gov/residents/homeowners/what-to-do-when-your-basement-floods\" rel=\"noopener\">basement flooding guide</a> says a blockage can be cleared by the homeowner, a licensed sewer tapper, a licensed sewer cleaner or a licensed plumber, but repairs must be made by a licensed sewer contractor. Public Utilities' <a href=\"https://toledo.oh.gov/departments/public-utilities/sewer-drainage\" rel=\"noopener\">sewer and drainage inspection section</a> permits residential taps and repairs and licenses private sewer tappers and cleaners, so ask any company you hire whether it holds the city license for the work. Toledo also keeps a <a href=\"https://toledo.oh.gov/business/how-to-build-in-the-city/registered-contractors/plumbing-contractors\" rel=\"noopener\">list of registered plumbing contractors</a>.</p>",
+    "faq": [
+      {
+        "q": "Who pays to fix the sewer line at a Toledo home?",
+        "a": "The homeowner, for anything on their property. Toledo's <a href=\"https://toledo.oh.gov/residents/homeowners/what-to-do-when-your-basement-floods\" rel=\"noopener\">basement flooding guide</a> says a blockage or break between the home and the public right of way or easement is the homeowner's to repair."
+      },
+      {
+        "q": "Who fixes the sewer in the street in Toledo?",
+        "a": "The city. Toledo's Department of Public Utilities says it is responsible for repairs within the public right of way or sewer easement (<a href=\"https://toledo.oh.gov/residents/homeowners/what-to-do-when-your-basement-floods\" rel=\"noopener\">basement flooding guide</a>)."
+      },
+      {
+        "q": "Who do I call if my Toledo basement floods with sewage?",
+        "a": "Engage Toledo at 419-936-2020, which the city says takes emergency flooding calls 24 hours a day (<a href=\"https://toledo.oh.gov/residents/homeowners/what-to-do-when-your-basement-floods\" rel=\"noopener\">basement flooding guide</a>)."
+      },
+      {
+        "q": "Who can repair a sewer line in Toledo?",
+        "a": "The city says repairs must be made by a licensed sewer contractor, while a blockage can also be cleared by a licensed plumber or sewer cleaner (<a href=\"https://toledo.oh.gov/residents/homeowners/what-to-do-when-your-basement-floods\" rel=\"noopener\">basement flooding guide</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Ohio?",
+        "a": "Search the license number or the licensee's name in the <a href=\"https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx\" rel=\"noopener\">Ohio Construction Industry Licensing Board lookup</a>, and check that the company it shows matches the business you are hiring."
+      }
+    ],
+    "min_listings": 9,
+    "nearby": [],
+    "notes": "Step 67 (2026-12-31): 9 listings (owner: go live with 9; top-up list), each with an active OCILB PL license under its own business name. Many Toledo sewer cleaners hold no OCILB plumbing license; the city licenses sewer contractors itself (not checked). Recheck by 2027-03-31. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

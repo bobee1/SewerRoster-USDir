@@ -1,0 +1,281 @@
+{
+  "city_key": "oh/toledo",
+  "listings": [
+    {
+      "slug": "roto-rooter-toledo",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Toledo)",
+      "area": "Telegraph Rd, north Toledo",
+      "street_address": "5278 Telegraph Rd, Toledo, OH 43612",
+      "website": "https://www.rotorooter.com/toledooh/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.45113",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24/7, 365 days (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter's Toledo office on Telegraph Road is an independent franchise run by the Fleck family under the national brand, which dates to 1935, and it serves Lucas and Wood counties and Monroe County, Michigan. Its pages list sewer line repair and replacement, trenchless lining, camera inspection, hydro jetting and drain cleaning, with service 24/7. Ohio Construction Industry Licensing Board records showed Roto Rooter with an active plumbing contractor license, PL.45113, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "perrysburg-plumbing-heating-and-air-toledo",
+      "name": "Perrysburg Plumbing, Heating & Air Conditioning",
+      "area": "Waters Edge Dr, Perrysburg",
+      "street_address": "1620 Waters Edge Dr, Perrysburg, OH 43551",
+      "website": "https://www.perrysburgplumbing.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.50668",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (company site); 24/7 emergency service",
+      "phone": "",
+      "summary": "<p>Perrysburg Plumbing, Heating & Air Conditioning is a family-owned company on Waters Edge Drive in Perrysburg, south of Toledo, that says it was founded in 1991 and changed hands to a new owner in 2024. Its drain cleaning page lists drain line repair, camera inspection and drain cleaning, it offers 24/7 emergency service, and the site prints its Ohio license number. Ohio Construction Industry Licensing Board records showed Perrysburg Plumbing, Heating and Air Conditioning LLC with an active plumbing contractor license, PL.50668, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "drain-doctor-toledo",
+      "name": "Drain Doctor",
+      "area": "W Alexis Rd, Toledo",
+      "street_address": "4442 W Alexis Rd, Toledo, OH 43623",
+      "website": "https://www.toledoplumbingcompany.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.45595",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Drain Doctor is a local, family-owned plumbing and drain company on West Alexis Road in Toledo that says it has served customers since 1999. Its sewer line repair page lists sewer repair and replacement, no-dig repairs with pipe lining, camera inspection, hydro jetting and drain cleaning, with 24/7 service, and the site prints its Ohio and Toledo license numbers. Ohio Construction Industry Licensing Board records showed Drain Doctor with an active plumbing contractor license, PL.45595, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "action-sewer-cleaning-and-plumbing-toledo",
+      "name": "Action Sewer Cleaning & Plumbing",
+      "area": "W Sylvania Ave, Toledo",
+      "street_address": "2730 W Sylvania Ave, Toledo, OH 43613",
+      "website": "https://www.actionsewerandplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.49285",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8:30am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Action Sewer Cleaning & Plumbing is a family-owned and operated plumbing company on West Sylvania Avenue in Toledo. Its website lists sewer cleaning along with water line replacement, water filtration and general plumbing repairs for homes, it offers free estimates, and the site prints its Ohio license number for customers to look up. Ohio Construction Industry Licensing Board records showed Action Sewer Cleaning and Plumbing LLC with an active plumbing contractor license, PL.49285, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "t-and-j-rooter-service-toledo",
+      "name": "T&J Rooter Service",
+      "area": "South Ave, Toledo",
+      "street_address": "3264 South Ave, Toledo, OH 43609",
+      "website": "https://tandjrooterservice.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.22926",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>T&J Rooter Service is a locally owned, family-run sewer and plumbing company on South Avenue in Toledo that says it was established in 2007 and serves Maumee, Perrysburg, Sylvania and Oregon. Its sewer line page lists sewer repair, replacement and excavation, trenchless work, camera inspection, hydro jetting and drain cleaning, with service 24 hours a day. Ohio Construction Industry Licensing Board records showed T & J Rooter Service Inc with an active plumbing contractor license, PL.22926, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "alternative-plumbing-plus-toledo",
+      "name": "Alternative Plumbing Plus",
+      "area": "N Summit St, Point Place",
+      "street_address": "6205 N Summit St, Toledo, OH 43611",
+      "website": "https://www.alternativeplumbingplusinc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "PL.22219",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-8pm; Sat 8:30am-6pm (company site); 24-hour emergency service",
+      "phone": "",
+      "summary": "<p>Alternative Plumbing Plus is a family-owned plumbing company on North Summit Street in Toledo's Point Place area that says it was founded in 1929 and uses no subcontractors. Its sewer repair page lists sewer line repair and replacement, no-dig point repairs, camera inspection, hydro jetting and drain cleaning, with 24-hour emergency service. Ohio Construction Industry Licensing Board records showed Alternative Plumbing Plus with an active plumbing contractor license, PL.22219, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ace-plumbing-toledo",
+      "name": "Ace Plumbing",
+      "area": "Douglas Rd, west Toledo",
+      "street_address": "4904 Douglas Rd, Toledo, OH 43613",
+      "website": "https://aceplumbingusa.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.44986",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7am-7pm; Sat 7am-5pm (map listing)",
+      "phone": "",
+      "summary": "<p>Ace Plumbing is a residential plumbing company run by a master plumber with more than 13 years of experience, and it names Toledo, Sylvania, Perrysburg, Maumee, Oregon and Rossford in its area; its website shows no street address, so the Douglas Road address here is from its map listing. Its site lists drain repairs and drain cleaning. Ohio Construction Industry Licensing Board records showed Ace Plumbing with an active plumbing contractor license, PL.44986, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jag-plumbing-and-drains-toledo",
+      "name": "JAG Plumbing & Drains",
+      "area": "N Summit St, Point Place",
+      "street_address": "5040 N Summit St, Toledo, OH 43611",
+      "website": "https://jagplumbinganddrains.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.45289",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8:30am-4:30pm (map listing)",
+      "phone": "",
+      "summary": "<p>JAG Plumbing & Drains is a family-owned plumbing company based in Toledo's Point Place neighborhood; its website shows no street address, so the North Summit Street address here is from its map listing. Its services page lists drain cleaning and camera inspection of drain lines, along with backflow testing and re-piping for homes. Ohio Construction Industry Licensing Board records showed JAG Plumbing with an active plumbing contractor license, PL.45289, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "downey-plumbing-heating-cooling-electrical-toledo",
+      "name": "Downey Plumbing, Heating, Cooling & Electrical",
+      "area": "Kellogg Rd, Bowling Green",
+      "street_address": "17245 Kellogg Rd, Bowling Green, OH 43402",
+      "website": "https://downeyphc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "PL.27740",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Not shown on site",
+      "phone": "",
+      "summary": "<p>Downey Plumbing, Heating, Cooling & Electrical is a family-run company on Kellogg Road near Bowling Green, south of Toledo, that says it has more than 25 years of experience and serves Toledo, Maumee, Perrysburg, Sylvania and Waterville. Its sewer repair page lists repair and replacement, trenchless lining and pipe bursting, camera inspection, hydro jetting and drain cleaning. Ohio Construction Industry Licensing Board records showed Downey PHC Inc with an active plumbing contractor license, PL.27740, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Ohio Construction Industry Licensing Board license records",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

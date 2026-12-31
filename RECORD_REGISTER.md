@@ -269,3 +269,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 259 | 2026-12-31 | 66 | Owner picked Lexington KY | Closed | |
 | 260 | 2026-12-31 | 66 | Lexington: 17 passed (~55 checked), each with an active Kentucky DHBC master plumber license under its own DBA name; owner said go live with 17 | Closed | Top-up list |
 | 261 | 2026-12-31 | 66 | Lexington KY page live with 17 companies; 52 cities, 1084 pages, 0 issues | Done | Recheck by 2027-03-31; Elite Performance license (M8167) in early-January recheck |
+| 262 | 2026-12-31 | 67 | Owner picked Toledo OH | Closed | |
+| 263 | 2026-12-31 | 67 | Toledo: 9 passed (~90 checked; most sewer cleaners hold no OCILB plumbing license); owner said go live with 9 | Closed | Top-up list; city sewer contractor licenses not checked |
+| 264 | 2026-12-31 | 67 | Toledo OH page live with 9 companies; 53 cities, 1094 pages, 0 issues | Done | Recheck by 2027-03-31 |
