@@ -266,3 +266,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 256 | 2026-12-31 | 65 | Owner picked Louisville KY | Closed | |
 | 257 | 2026-12-31 | 65 | Louisville: 20 passed (~70 checked), each with an active Kentucky DHBC master plumber license under its own DBA name; Kentucky added to states | Closed | |
 | 258 | 2026-12-31 | 65 | Louisville KY page live with 20 companies; 51 cities, 1066 pages, 0 issues | Done | Recheck by 2027-03-31 |
+| 259 | 2026-12-31 | 66 | Owner picked Lexington KY | Closed | |
+| 260 | 2026-12-31 | 66 | Lexington: 17 passed (~55 checked), each with an active Kentucky DHBC master plumber license under its own DBA name; owner said go live with 17 | Closed | Top-up list |
+| 261 | 2026-12-31 | 66 | Lexington KY page live with 17 companies; 52 cities, 1084 pages, 0 issues | Done | Recheck by 2027-03-31; Elite Performance license (M8167) in early-January recheck |

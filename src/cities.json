@@ -2258,5 +2258,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "ky/lexington",
+    "state": "ky",
+    "slug": "lexington",
+    "city": "Lexington",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "Kentucky Department of Housing, Buildings and Construction",
+    "intro": "<p>Kentucky licenses plumbers statewide, so every company below showed an active master plumber license under its own business name in the <a href=\"https://dhbc.ky.gov/Search/HBC_List_Licensees.aspx\" rel=\"noopener\">Kentucky Department of Housing, Buildings and Construction licensee search</a>. Each one lists sewer or drain work on its own website and serves Lexington, and we matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Older clay or cast iron pipe, tree roots and the depth of the line can push a Lexington job past that range. Ask each company what its written quote includes, such as the permit, the camera check, the inspection and putting the yard back.</p>",
+    "lateral_owner": "<p>The Lexington-Fayette Urban County Government's <a href=\"https://codelibrary.amlegal.com/codes/lexingtonfayettecoky/latest/lexingtonfayettecoky_code/0-0-0-9606\" rel=\"noopener\">building sewer rules</a> say the owner pays all costs of installing and connecting the building sewer, and that repairing any leak found in it is the property owner's responsibility. The city's <a href=\"https://lexingtonky.gov/node/750\" rel=\"noopener\">Tap-on Desk</a> (859-258-3433) handles new sewer connections and inspects sewer line installs against the state plumbing code and city standards.</p>",
+    "permit_office": "<p>The Kentucky Department of Housing, Buildings and Construction's <a href=\"https://dhbc.ky.gov/Documents/HOs%20Info%20-%20Sewer.pdf\" rel=\"noopener\">homeowner guide to sewer permits</a> says a plumbing construction permit, bought online through its SmartGov portal, is needed for a new house sewer, and the sewer must be inspected before it is backfilled. It also says no permit is needed to clean out waste or sewer pipes or to repair leaks. Ask your plumber to pull the permit and book the inspection for any replacement.</p>",
+    "faq": [
+      {
+        "q": "Who pays to fix the sewer line at a Lexington home?",
+        "a": "The property owner. Lexington's <a href=\"https://codelibrary.amlegal.com/codes/lexingtonfayettecoky/latest/lexingtonfayettecoky_code/0-0-0-9606\" rel=\"noopener\">building sewer rules</a> say the owner bears the costs of the building sewer and is responsible for repairing any leak found in it."
+      },
+      {
+        "q": "Who do I call about a new sewer connection in Lexington?",
+        "a": "The city's <a href=\"https://lexingtonky.gov/node/750\" rel=\"noopener\">Tap-on Desk</a> at 859-258-3433. It handles tap-on fees and inspects new sewer line installs."
+      },
+      {
+        "q": "Do I need a permit to replace a sewer line in Kentucky?",
+        "a": "Yes for a new house sewer. The state's <a href=\"https://dhbc.ky.gov/Documents/HOs%20Info%20-%20Sewer.pdf\" rel=\"noopener\">homeowner sewer guide</a> says a plumbing construction permit is required and the line must be inspected before backfilling."
+      },
+      {
+        "q": "Is a permit needed to clean a sewer line?",
+        "a": "No. The state's <a href=\"https://dhbc.ky.gov/Documents/HOs%20Info%20-%20Sewer.pdf\" rel=\"noopener\">homeowner sewer guide</a> says permits are not required for cleaning out waste or sewer pipes or for repairing leaks."
+      },
+      {
+        "q": "How do I check a plumber's license in Kentucky?",
+        "a": "Search the business name or license number in the <a href=\"https://dhbc.ky.gov/Search/HBC_List_Licensees.aspx\" rel=\"noopener\">Kentucky Department of Housing, Buildings and Construction licensee search</a>, and check that the DBA name shown matches the company you are hiring."
+      }
+    ],
+    "min_listings": 17,
+    "nearby": [],
+    "notes": "Step 66 (2026-12-31): 17 listings (owner: go live with 17; top-up list), each with an active Kentucky DHBC master plumber license under its own business name. Elite Performance license runs to 12/31/2026 (January recheck). Recheck by 2027-03-31. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

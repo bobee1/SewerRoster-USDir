@@ -1,0 +1,532 @@
+{
+  "city_key": "ky/lexington",
+  "listings": [
+    {
+      "slug": "mr-rooter-plumbing-lexington",
+      "name": "Mr. Rooter Plumbing of Lexington",
+      "area": "S Broadway, Lexington",
+      "street_address": "1099 S Broadway Ste 120, Lexington, KY 40504",
+      "website": "https://www.mrrooter.com/greater-lexington/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M6608",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Mr. Rooter Plumbing of Lexington is an independently owned franchise office on South Broadway that names Nicholasville, Georgetown, Versailles and Frankfort in its area. Its sewer line page lists sewer repair and replacement, trenchless work including pipe lining and bursting, camera inspection, hydro jetting and drain cleaning, with service 24/7. Kentucky Department of Housing, Buildings and Construction records showed Mr Rooter of Lexington with an active master plumber license, M6608, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "roto-rooter-lexington",
+      "name": "Roto-Rooter Plumbing & Water Cleanup (Lexington)",
+      "area": "Regency Rd, Lexington",
+      "street_address": "2050 Regency Rd Suite C, Lexington, KY 40503",
+      "website": "https://www.rotorooter.com/lexington/",
+      "services": [
+        "repair",
+        "replacement",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M8400",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24/7, 365 days (company site)",
+      "phone": "",
+      "summary": "<p>Roto-Rooter's Lexington office on Regency Road is run by an independent operator under the national brand, which says it was founded in 1935, and it serves 15 counties around Lexington. Its pages list sewer line repair and replacement, pipe lining, camera inspection, hydro jetting and drain cleaning, with service 24/7. Kentucky Department of Housing, Buildings and Construction records showed Roto-Rooter with an active master plumber license, M8400, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "fayette-heating-and-air-h2o-maestro-lexington",
+      "name": "Fayette Heating & Air / H2O Maestro Plumbing",
+      "area": "Nandino Blvd, Lexington",
+      "street_address": "817 Nandino Blvd, Lexington, KY 40511",
+      "website": "https://fayetteheating.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M8479",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7am-7pm; Sat 7am-5pm; Sun on call (company site)",
+      "phone": "",
+      "summary": "<p>Fayette Heating & Air, whose plumbing side runs as H2O Maestro Plumbing, is a heating, cooling and plumbing company on Nandino Boulevard in north Lexington with other offices in Elsmere and Bowling Green. Its sewer and water line page lists sewer repair and replacement, trenchless work and lining, hydro jetting and drain cleaning, with 24/7 service. Kentucky Department of Housing, Buildings and Construction records showed Fayette Heating And Air/H2o Maestro Plumbing with an active master plumber license, M8479, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "clog-busterz-plumbing-lexington",
+      "name": "Clog Busterz Plumbing",
+      "area": "United Ct, Lexington",
+      "street_address": "320 United Ct #6, Lexington, KY 40509",
+      "website": "https://www.clogbusterzplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M7707",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Phones answered 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Clog Busterz Plumbing is a family-owned plumbing company that says it has worked since 2016 and is run by three generations; its headquarters is in Richmond and its Lexington office is on United Court. Its site lists sewer repair and replacement, trenchless work with lining and pipe bursting, camera inspection and drain cleaning, with phones answered 24/7. Kentucky Department of Housing, Buildings and Construction records showed Clog Busterz LLC with an active master plumber license, M7707, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "dauenhauer-plumbing-lexington",
+      "name": "Dauenhauer Plumbing Heating Air & Electric (Lexington)",
+      "area": "Midland Pl, Lexington",
+      "street_address": "330 Midland Pl, Lexington, KY 40505",
+      "website": "https://dauenhauerplumbing.com/service-areas/lexington/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M8028",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Dauenhauer Plumbing Heating Air & Electric is a plumbing, heating, cooling and electrical company that says it has been in business since 1958, with a Lexington office on Midland Place and others in Louisville, Elizabethtown and Shelbyville. Its sewer pages list repair and replacement, trenchless work, lining and bursting, camera inspection, hydro jetting and drain cleaning. Kentucky Department of Housing, Buildings and Construction records showed Dauenhauer Plumbing with an active master plumber license, M8028, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "johnny-pipewrench-lexington",
+      "name": "Johnny Pipewrench",
+      "area": "Lansdowne Dr, Lexington",
+      "street_address": "3499 Lansdowne Dr #104, Lexington, KY 40517",
+      "website": "https://www.johnnypipewrench.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M6814",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Sun 8am-4:30pm (company site); after-hours emergency service",
+      "phone": "",
+      "summary": "<p>Johnny Pipewrench is a Lexington plumbing company on Lansdowne Drive staffed by master and journeyman plumbers. Its rooter and sewer line page lists sewer line repair and replacement, camera inspection and rooter drain cleaning for homes and businesses, and the company offers after-hours emergency calls beyond its regular hours. Kentucky Department of Housing, Buildings and Construction records showed Johnny Pipewrench LLC with an active master plumber license, M6814, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "pipe-surgeon-plumbing-lexington",
+      "name": "Pipe Surgeon Plumbing",
+      "area": "E Loudon Ave, Lexington",
+      "street_address": "909 E Loudon Ave #1, Lexington, KY 40505",
+      "website": "https://pipesurgeonplumbing.com/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M8259",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Pipe Surgeon Plumbing is a family-owned plumbing company on East Loudon Avenue in Lexington that says it has worked since 2020 and names Georgetown, Nicholasville and Winchester in its area. Its drain cleaning page lists camera inspection, hydro jetting and drain cleaning, it is open 24/7, and the site prints its master plumber number. Kentucky Department of Housing, Buildings and Construction records showed Pipe Surgeon Plumbing with an active master plumber license, M8259, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "fayette-plumbing-and-hvac-lexington",
+      "name": "Fayette Plumbing & HVAC",
+      "area": "S Broadway Park, Lexington",
+      "street_address": "305 S Broadway Park, Lexington, KY 40504",
+      "website": "https://fayetteplumbinghvac.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M4160",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>Fayette Plumbing & HVAC is a plumbing, heating and cooling company on South Broadway Park in Lexington that says it has been in business since 1971 and works for homes and businesses. Its drain line cleaning page covers drain and sewer cleaning and recorded camera inspections of drain lines, and the site prints its master plumber number. Kentucky Department of Housing, Buildings and Construction records showed Fayette Plumbing Heating & A/C Inc with an active master plumber license, M4160, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "plumbing-systems-inc-lexington",
+      "name": "Plumbing Systems, Inc.",
+      "area": "Winchester Rd, Lexington",
+      "street_address": "834 Winchester Rd, Lexington, KY 40505",
+      "website": "https://plumbingsystemslex.net/index.html",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M6813",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Plumbing Systems, Inc. is a locally owned plumbing company on Winchester Road in Lexington that says it has worked since 2005. Its sewer and water installation page lists sewer line repair and replacement, plumbing excavation, camera inspection and drain cleaning for homes and businesses, and the site prints its master plumber number. Kentucky Department of Housing, Buildings and Construction records showed Plumbing Systems Inc with an active master plumber license, M6813, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "peterman-brothers-lexington",
+      "name": "Peterman Brothers Heating, Cooling, Plumbing & Electrical (Lexington)",
+      "area": "Simpson Ave, Lexington",
+      "street_address": "250 Simpson Ave, Lexington, KY 40504",
+      "website": "https://petermanhvac.com/lexington/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M637738",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Peterman Brothers is a family-owned heating, cooling, plumbing and electrical company that says it has worked since 1986, with a Lexington office on Simpson Avenue serving 36 Central Kentucky communities. Its sewer line service page lists sewer repair and replacement, camera inspection, hydro jetting and drain cleaning. Kentucky Department of Housing, Buildings and Construction records showed Peterman Brothers with an active master plumber license, M637738, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "greenbox-home-services-lexington",
+      "name": "GreenBox Home Services (Turbo Plumbing Pros)",
+      "area": "W High St, Lexington",
+      "street_address": "1060 W High St Ste 120, Lexington, KY 40508",
+      "website": "https://www.greenboxhomeservices.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M8594",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7:30am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>GreenBox Home Services is a heating, cooling, plumbing and electrical company on West High Street in Lexington that says it has served the Bluegrass for nearly 15 years, and Turbo Plumbing Pros is now part of it. Its sewer page lists sewer line repair and drain cleaning, and it also has an office in Nicholasville. Kentucky Department of Housing, Buildings and Construction records showed GreenBox Holdings, Inc with an active master plumber license, M8594, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "kypd-kentucky-plumbing-lexington",
+      "name": "Kentucky Plumbing (KYPD)",
+      "area": "Virginia Ln, Nicholasville",
+      "street_address": "101 Virginia Ln, Nicholasville, KY 40356",
+      "website": "https://www.ky-pd.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M7812",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Kentucky Plumbing, known as KYPD, is a family-owned plumbing company on Virginia Lane in Nicholasville, just south of Lexington, that says it has worked since 2017. Its Lexington sewer repair page lists sewer line repair and replacement, trenchless work, camera inspection, hydro jetting and drain cleaning, with service 24/7. Kentucky Department of Housing, Buildings and Construction records showed KYPD, LLC with an active master plumber license, M7812, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "good-help-plumbing-lexington",
+      "name": "Good Help Plumbing",
+      "area": "Quarter Mile Way, Nicholasville",
+      "street_address": "104 Quarter Mile Way, Nicholasville, KY 40356",
+      "website": "https://www.goodhelpplumbing.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "M638803",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Sat, open 24 hours (map listing)",
+      "phone": "",
+      "summary": "<p>Good Help Plumbing is an owner-operated plumbing company in Nicholasville, south of Lexington, that says it started in January 2026 and names Wilmore, Versailles and Georgetown in its area. Its sewer line repair page lists sewer repair and replacement along with drain cleaning, and the site prints its master plumber number. Kentucky Department of Housing, Buildings and Construction records showed Good Help Plumbing with an active master plumber license, M638803, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "absolute-services-lexington",
+      "name": "Absolute Services (Lexington)",
+      "area": "Bizzell Dr, Lexington",
+      "street_address": "601 Bizzell Dr Ste 100A, Lexington, KY 40511",
+      "website": "https://absoluteservices.net/areas-served/lexington/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "lining",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M8574",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Open 24 hours, 7 days (company site)",
+      "phone": "",
+      "summary": "<p>Absolute Services is a family-owned heating, cooling, plumbing, electrical and garage door company that says it was founded in 2008, with a Lexington office on Bizzell Drive and others in Louisville and Elizabethtown. Its sewer line pages list repair and replacement, trenchless work with liners, camera inspection, hydro jetting and drain cleaning, with 24-hour service. Kentucky Department of Housing, Buildings and Construction records showed Absolute Service Heating, Cooling, Plumbing & Electrical, LLC with an active master plumber license, M8574, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "doctor-rooter-plumbing-lexington",
+      "name": "Doctor Rooter Plumbing",
+      "area": "Richmond Rd N, Berea",
+      "street_address": "1703 Richmond Rd N, Berea, KY 40403",
+      "website": "https://www.doctorrooterllc.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M8471",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Thu 7:30am-4pm; Fri 7:30am-7pm (company site); call or text 24/7",
+      "phone": "",
+      "summary": "<p>Doctor Rooter Plumbing is a plumbing company with its main office on Richmond Road North in Berea and a Lexington office on Blazer Parkway open by appointment. Its sewer line page lists sewer repair and replacement, camera inspection, hydro jetting and drain cleaning, it offers parts and labor warranties on most work, and customers can call or text 24/7. Kentucky Department of Housing, Buildings and Construction records showed Doctor Rooter, LLC with an active master plumber license, M8471, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hubbard-mechanical-lexington",
+      "name": "Hubbard Mechanical",
+      "area": "Main St, Paris",
+      "street_address": "1929 Main St, Paris, KY 40361",
+      "website": "https://www.hubbardmechanical.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M7745",
+        "status": "active",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (map listing); 24/7 emergency plumbing (company site)",
+      "phone": "",
+      "summary": "<p>Hubbard Mechanical is a family-owned plumbing and heating company that says it started in 2015 and holds master plumbing, HVAC and boiler licenses; its website shows no street address, so the Main Street address in Paris here is from its map listing. Its plumbing page names Lexington and lists sewer repair and replacement and drain cleaning. Kentucky Department of Housing, Buildings and Construction records showed Hubbard Mechanical LLC with an active master plumber license, M7745, when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "elite-performance-plumbing-lexington",
+      "name": "Elite Performance Plumbing",
+      "area": "Blazer Pkwy, Lexington",
+      "street_address": "3499 Blazer Pkwy #326, Lexington, KY 40509",
+      "website": "https://eliteperformanceplumbingky.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "M8167",
+        "status": "active (renewal pending)",
+        "checked": "2026-12-31"
+      },
+      "hours": "Mon-Fri 7:30am-4:30pm (company site); emergency service 24/7",
+      "phone": "",
+      "summary": "<p>Elite Performance Plumbing is a plumbing, drain and water heater company with a Lexington office on Blazer Parkway and another office in Richmond, and it names Georgetown, Nicholasville, Versailles and Winchester in its area. Its sewer pages list sewer line repair and replacement by excavation or trenchless methods, camera inspection, hydro jetting and drain cleaning. Kentucky Department of Housing, Buildings and Construction records showed Elite Performance Plumbing, Inc with an active master plumber license, M8167 (up for renewal at the end of 2026), when we checked.</p>",
+      "last_checked": "2026-12-31",
+      "sources": [
+        "Kentucky Department of Housing, Buildings and Construction licensee records",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
