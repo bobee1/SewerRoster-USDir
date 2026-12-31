@@ -275,3 +275,6 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 265 | 2026-12-31 | 68 | Owner picked Overland Park KS | Closed | |
 | 266 | 2026-12-31 | 68 | Overland Park: owner said go live with 16; recount found 15 (~40 checked), each an active Johnson County DP plumbing contractor under its own name; Kansas added to states | Closed | Top-up list; county lookup shows no expiry or discipline |
 | 267 | 2026-12-31 | 68 | Overland Park KS page live with 15 companies; 54 cities, 1111 pages, 0 issues | Done | Recheck by 2027-03-31 |
+| 268 | 2026-12-31 | 69 | Owner picked Wichita KS; MABCD lookup shows only number and status (no holder, class, expiry or discipline), 3 of ~35 partly checked | Closed | Owner: keep Wichita on hold until other cities are covered |
+| 269 | 2026-12-31 | 69 | Owner picked Olathe KS; 23 passed, each an active Johnson County DP plumbing contractor under its own name naming Olathe | Closed | |
+| 270 | 2026-12-31 | 69 | Olathe KS page live with 23 companies; 55 cities, 1135 pages, 0 issues | Done | Recheck by 2027-03-31 |

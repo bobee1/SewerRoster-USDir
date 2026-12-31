@@ -2396,5 +2396,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "ks/olathe",
+    "state": "ks",
+    "slug": "olathe",
+    "city": "Olathe",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "Johnson County Contractor Licensing",
+    "intro": "<p>Kansas has no statewide plumbing license, and Olathe requires Johnson County licensed contractors for work on homes other than an owner's own (<a href=\"https://www.olatheks.gov/government/building-codes/licenses-permits/residential-building-and-development\" rel=\"noopener\">Olathe residential permits page</a>). Every company below showed as an active plumbing contractor under its own business name in the <a href=\"https://cls.jocogov.org/searchcontractor\" rel=\"noopener\">Johnson County contractor licensing search</a>, lists sewer or drain work on its own website and names Olathe. We matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Tree roots, depth and work at the connection to the public main can push an Olathe job past that range. Ask each company what its written quote includes, such as the city permit, the camera check, the inspection and putting the yard back.</p>",
+    "lateral_owner": "<p>Olathe's code says the sanitary sewer service line, from the building to and including the connection to the public sewer main, is maintained by the owner of the property it serves (<a href=\"https://www.codepublishing.com/KS/Olathe/Code/13.05.010\" rel=\"noopener\">Olathe Code 13.05.010</a>). Some Olathe homes are served by the city sewer and others by Johnson County Wastewater; the city's <a href=\"https://olatheks.gov/government/utilities/sewer\" rel=\"noopener\">sewer page</a> points to the county's location tool to see which, and lists city customer service at 913-971-9311. On the county system, JCW also says the private service line is the homeowner's and takes sewer backup calls 24/7 at 913-715-8600 (<a href=\"https://www.jocogov.org/department/wastewater/residential-customers/frequently-asked-questions\" rel=\"noopener\">JCW FAQ</a>).</p>",
+    "permit_office": "<p>Olathe's <a href=\"https://olatheks.gov/home/showpublisheddocument/1160/636141210486570000\" rel=\"noopener\">sanitary sewer service connection instructions</a> say any repair to a sanitary sewer service line must be approved and permitted by the city, and that the applicant and plumber are responsible for settlement and replacement of parts for one year. The city's <a href=\"https://www.olatheks.gov/government/building-codes/licenses-permits/residential-building-and-development\" rel=\"noopener\">residential permits page</a> says an individual trade permit is needed for repairs to or replacement of a plumbing system. Ask your plumber to pull the permit before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who maintains the sewer line at an Olathe home?",
+        "a": "The property owner. Olathe's code says the service line, from the building to and including the connection to the public main, is maintained by the owner of the property it serves (<a href=\"https://www.codepublishing.com/KS/Olathe/Code/13.05.010\" rel=\"noopener\">Olathe Code 13.05.010</a>)."
+      },
+      {
+        "q": "Do I need a permit to repair a sewer line in Olathe?",
+        "a": "Yes. The city's <a href=\"https://olatheks.gov/home/showpublisheddocument/1160/636141210486570000\" rel=\"noopener\">sewer service connection instructions</a> say any repair to a sanitary sewer service line must be approved and permitted by the City of Olathe."
+      },
+      {
+        "q": "Is my Olathe home on the city sewer or Johnson County Wastewater?",
+        "a": "It depends on the address. The city's <a href=\"https://olatheks.gov/government/utilities/sewer\" rel=\"noopener\">sewer page</a> says to use the Johnson County location tool to find which provider serves your property."
+      },
+      {
+        "q": "Who do I call about a sewer backup in Olathe?",
+        "a": "City sewer customers can call Olathe customer service at 913-971-9311 (<a href=\"https://olatheks.gov/government/utilities/sewer\" rel=\"noopener\">Olathe sewer page</a>). Johnson County Wastewater customers can call 913-715-8600, which JCW lists as available 24/7 (<a href=\"https://www.jocogov.org/department/wastewater/residential-customers/frequently-asked-questions\" rel=\"noopener\">JCW FAQ</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license for Olathe?",
+        "a": "Search the company name in the <a href=\"https://cls.jocogov.org/searchcontractor\" rel=\"noopener\">Johnson County contractor licensing search</a> and check that it shows as active with the plumbing contractor class."
+      }
+    ],
+    "min_listings": 20,
+    "nearby": [],
+    "notes": "Step 69 (2026-12-31): 23 listings, each an active Johnson County DP plumbing contractor under its own business name whose site names Olathe. County lookup shows no expiry or discipline. Recheck by 2027-03-31. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
