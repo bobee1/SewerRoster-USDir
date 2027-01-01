@@ -285,3 +285,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 275 | 2027-01-01 | 72 | Owner picked Leawood KS; 25 passed, each an active Johnson County DP plumbing contractor under its own name naming Leawood | Closed | |
 | 276 | 2027-01-01 | 72 | Leawood KS page live with 25 companies; 58 cities, 1210 pages, 0 issues | Done | Recheck by 2027-04-01 |
 | 277 | 2027-01-01 | 73 | Owner picked Omaha NE; Omaha's license portal can't tie most licenses to a company (1 of 5 matched); owner put Omaha on hold | On hold | 36 candidates saved in task notes |
+| 278 | 2027-01-01 | 73 | Owner picked Des Moines IA; 15 passed (Iowa PMSB contractor license in the owner's Chrome, map match); 9 more checked on request, none passed; owner said go live with 15 | Closed | Top-up list |
+| 279 | 2027-01-01 | 73 | Des Moines IA page live with 15 companies; Iowa added; 59 cities, 1227 pages, 0 issues | Done | Recheck by 2027-04-01 |

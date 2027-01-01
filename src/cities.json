@@ -2580,5 +2580,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "ia/des-moines",
+    "state": "ia",
+    "slug": "des-moines",
+    "city": "Des Moines",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "Iowa Plumbing and Mechanical Systems Board",
+    "intro": "<p>Iowa licenses plumbing contractors statewide through the Plumbing and Mechanical Systems Board, part of the Department of Inspections, Appeals and Licensing. Its <a href=\"https://dial.iowa.gov/licenses/building/plumbing-mechanical/plumbing-licensure/contractor-license\" rel=\"noopener\">contractor license page</a> says a contractor must hold an active master license or employ someone who does, and must carry a surety bond and liability insurance. Every company below showed as an active plumbing and mechanical systems contractor under its own business name, with no disciplinary action listed, in the <a href=\"https://amanda-portal.idph.state.ia.us/adpereh/portal/#/public/public-search\" rel=\"noopener\">state license search</a>. Each lists sewer or drain work on its own website and names Des Moines or has its office here, and we matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Old clay or Orangeburg pipe, tree roots, depth and digging in the street can push a Des Moines job past that range. Ask each company what its written quote includes, such as the city plumbing permit, any street excavation permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The city pages we read do not say in plain words who owns the sewer service line. The city's <a href=\"https://cms2.revize.com/revize/desmoines/document_center/Building%20and%20Fire%20Code%20BOA/CHAP.%2026-%20State%20Plumbing%20and%20Mechanical%20Code%20Updates-%208-9-21%20-%20Short%20Version.pdf\" rel=\"noopener\">plumbing code, chapter 26</a> treats the building sewer as running from the house to the public sewer: it says that if any part of an Orangeburg (fiber pipe) building sewer fails, the whole line must be replaced from the building to the public sanitary sewer, and it allows trenchless replacement. Through its <a href=\"https://www.dsm.city/departments/public_works/subsidy_programs/private_property_protection.php\" rel=\"noopener\">Private Property Protection Program</a>, the city repays owners up to $1,500 for a backwater valve, a sump pump for foundation drains or disconnecting roof drains, with a licensed plumber and a permit, but sewer line repair is not covered. Report a sewer backup to Public Works on its <a href=\"https://www.dsm.city/departments/public_works/water/sewer_management/index.php\" rel=\"noopener\">24/7 line, (515) 283-4950</a>.</p>",
+    "permit_office": "<p>The city's <a href=\"https://cms2.revize.com/revize/desmoines/document_center/Building%20and%20Fire%20Code%20BOA/CHAP.%2026-%20State%20Plumbing%20and%20Mechanical%20Code%20Updates-%208-9-21%20-%20Short%20Version.pdf\" rel=\"noopener\">plumbing code</a> says a plumbing permit is needed for any installation, alteration, repair or replacement, and that permits are issued only to a person holding a current plumbing contractor's license. Digging in the street or right of way also needs an excavation permit from the city engineer. Permits come from the <a href=\"https://www.dsm.city/departments/development_services/permit_development_center/index.php\" rel=\"noopener\">Permit and Development Center</a> at City Hall, 1200 Locust Street, (515) 283-4200. Ask your plumber to pull the permits before work starts.</p>",
+    "faq": [
+      {
+        "q": "Who do I call about a sewer backup in Des Moines?",
+        "a": "Des Moines Public Works. The city's <a href=\"https://www.dsm.city/report/report_a_problem.php\" rel=\"noopener\">report a problem page</a> says sewage backups should be reported to Public Works at (515) 283-4950, a line the city lists as answered 24/7."
+      },
+      {
+        "q": "Do I need a permit to repair a sewer line in Des Moines?",
+        "a": "Yes. The city plumbing code requires a plumbing permit for any repair or replacement, and only a licensed plumbing contractor can pull it (<a href=\"https://cms2.revize.com/revize/desmoines/document_center/Building%20and%20Fire%20Code%20BOA/CHAP.%2026-%20State%20Plumbing%20and%20Mechanical%20Code%20Updates-%208-9-21%20-%20Short%20Version.pdf\" rel=\"noopener\">chapter 26</a>)."
+      },
+      {
+        "q": "Does Des Moines help pay for sewer work on private property?",
+        "a": "For some work. The <a href=\"https://www.dsm.city/departments/public_works/subsidy_programs/private_property_protection.php\" rel=\"noopener\">Private Property Protection Program</a> repays up to $1,500 for a backwater valve, sump pump or roof drain disconnection done by a licensed plumber with a permit. Sewer line repair is not covered."
+      },
+      {
+        "q": "What if my home has an Orangeburg sewer line?",
+        "a": "The city plumbing code says that if any part of an Orangeburg building sewer fails, the whole line must be replaced from the building to the public sewer (<a href=\"https://cms2.revize.com/revize/desmoines/document_center/Building%20and%20Fire%20Code%20BOA/CHAP.%2026-%20State%20Plumbing%20and%20Mechanical%20Code%20Updates-%208-9-21%20-%20Short%20Version.pdf\" rel=\"noopener\">chapter 26</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Iowa?",
+        "a": "Search the company name in the <a href=\"https://amanda-portal.idph.state.ia.us/adpereh/portal/#/public/public-search\" rel=\"noopener\">Iowa license search</a> under Plumbing and Mechanical Systems, and check that the contractor license is active and shows no disciplinary action."
+      }
+    ],
+    "min_listings": 15,
+    "nearby": [],
+    "notes": "Step 73 (2027-01-01): 15 listings (owner: go live with 15; top-up list), each an active Iowa PMSB contractor license (-CL) under its own business name with no disciplinary action listed, read in the owner's Chrome. Recheck by 2027-04-01. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
