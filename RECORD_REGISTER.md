@@ -284,3 +284,4 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 274 | 2026-12-31 | 71 | Lenexa KS page live with 23 companies; 57 cities, 1184 pages, 0 issues | Done | Recheck by 2027-03-31 |
 | 275 | 2027-01-01 | 72 | Owner picked Leawood KS; 25 passed, each an active Johnson County DP plumbing contractor under its own name naming Leawood | Closed | |
 | 276 | 2027-01-01 | 72 | Leawood KS page live with 25 companies; 58 cities, 1210 pages, 0 issues | Done | Recheck by 2027-04-01 |
+| 277 | 2027-01-01 | 73 | Owner picked Omaha NE; Omaha's license portal can't tie most licenses to a company (1 of 5 matched); owner put Omaha on hold | On hold | 36 candidates saved in task notes |
