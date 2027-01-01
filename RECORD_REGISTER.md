@@ -282,3 +282,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 272 | 2026-12-31 | 70 | Shawnee KS page live with 24 companies; 56 cities, 1160 pages, 0 issues | Done | Recheck by 2027-03-31 |
 | 273 | 2026-12-31 | 71 | Owner picked Lenexa KS; 23 passed, each an active Johnson County DP plumbing contractor under its own name naming Lenexa | Closed | |
 | 274 | 2026-12-31 | 71 | Lenexa KS page live with 23 companies; 57 cities, 1184 pages, 0 issues | Done | Recheck by 2027-03-31 |
+| 275 | 2027-01-01 | 72 | Owner picked Leawood KS; 25 passed, each an active Johnson County DP plumbing contractor under its own name naming Leawood | Closed | |
+| 276 | 2027-01-01 | 72 | Leawood KS page live with 25 companies; 58 cities, 1210 pages, 0 issues | Done | Recheck by 2027-04-01 |
