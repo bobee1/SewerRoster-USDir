@@ -2626,5 +2626,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "ia/cedar-rapids",
+    "state": "ia",
+    "slug": "cedar-rapids",
+    "city": "Cedar Rapids",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "Iowa Plumbing and Mechanical Systems Board",
+    "intro": "<p>Iowa licenses plumbing contractors statewide through the Plumbing and Mechanical Systems Board, part of the Department of Inspections, Appeals and Licensing. Its <a href=\"https://dial.iowa.gov/licenses/building/plumbing-mechanical/plumbing-licensure/contractor-license\" rel=\"noopener\">contractor license page</a> says a contractor must hold an active master license or employ someone who does, and must carry a surety bond and liability insurance. Every company below showed as an active plumbing and mechanical systems contractor under its own business name, with no disciplinary action listed, in the <a href=\"https://amanda-portal.idph.state.ia.us/adpereh/portal/#/public/public-search\" rel=\"noopener\">state license search</a>. Each lists sewer or drain work on its own website and names Cedar Rapids, and we matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Old Orangeburg or clay pipe, tree roots, depth and digging under the street can push a Cedar Rapids job past that range. Ask each company what its written quote includes, such as the plumbing permit, any right-of-way permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The City of Cedar Rapids' <a href=\"https://cedar-rapids.org/local_government/departments_g_-_v/public_works/collection_system_overview.php\" rel=\"noopener\">collection system overview</a> says property owners are responsible for service line maintenance from the connection at the sewer main to the connection at the building, so the whole private line is the owner's. If your sewer backs up and you are not sure why, the city's <a href=\"https://cedar-rapids.org/local_government/departments_g_-_v/public_works/sewer_backups.php\" rel=\"noopener\">sewer backups page</a> says to call it right away at 319-286-5815, a line staffed around the clock. Crews check the public main, and if it is clear you will be told to hire a private plumber.</p>",
+    "permit_office": "<p>The city's <a href=\"https://www.cedar-rapids.org/local_government/departments_a_-_f/building_services/faqs.php\" rel=\"noopener\">Building Services FAQ</a> says plumbing work needs its own permit, and that contractors must be licensed with the State of Iowa to get a permit and work in Cedar Rapids. Building Services is at 500 15th Ave SW, 319-286-5831. In areas with known sewer problems, the <a href=\"https://cedar-rapids.org/local_government/departments_g_-_v/public_works/ss_backwater_valve_reimbursement_program.php\" rel=\"noopener\">backwater valve reimbursement program</a> pays up to $800 toward a backwater valve put in by a licensed plumber with a permit, and owners must send the city's agreement before hiring the plumber.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Cedar Rapids home?",
+        "a": "The property owner, from the connection at the city main to the building (<a href=\"https://cedar-rapids.org/local_government/departments_g_-_v/public_works/collection_system_overview.php\" rel=\"noopener\">collection system overview</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer backup in Cedar Rapids?",
+        "a": "The city, at 319-286-5815, which it says is staffed around the clock. If the public main is clear, you will be told to hire a plumber (<a href=\"https://cedar-rapids.org/local_government/departments_g_-_v/public_works/sewer_backups.php\" rel=\"noopener\">sewer backups</a>)."
+      },
+      {
+        "q": "Do I need a permit to repair a sewer line in Cedar Rapids?",
+        "a": "Plumbing work needs its own permit, and only a contractor licensed with the State of Iowa can get one (<a href=\"https://www.cedar-rapids.org/local_government/departments_a_-_f/building_services/faqs.php\" rel=\"noopener\">Building Services FAQ</a>)."
+      },
+      {
+        "q": "Does Cedar Rapids help pay for a backwater valve?",
+        "a": "In areas with known sewer problems, yes. The city pays up to $800, the work needs a licensed plumber and a permit, and the agreement goes in before you hire anyone (<a href=\"https://cedar-rapids.org/local_government/departments_g_-_v/public_works/ss_backwater_valve_reimbursement_program.php\" rel=\"noopener\">reimbursement program</a>)."
+      },
+      {
+        "q": "How do I check a plumber's license in Iowa?",
+        "a": "Search the company name in the <a href=\"https://amanda-portal.idph.state.ia.us/adpereh/portal/#/public/public-search\" rel=\"noopener\">Iowa license search</a> under Plumbing and Mechanical Systems, and check that the contractor license is active and shows no disciplinary action."
+      }
+    ],
+    "min_listings": 10,
+    "nearby": [],
+    "notes": "Step 74 (2027-01-01): 10 listings (owner: go live with 10; top-up list), each an active Iowa PMSB contractor license (-CL) under its own business name with no disciplinary action listed, read in the owner's Chrome. Recheck by 2027-04-01. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]

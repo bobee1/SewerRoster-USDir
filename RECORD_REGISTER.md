@@ -287,3 +287,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 277 | 2027-01-01 | 73 | Owner picked Omaha NE; Omaha's license portal can't tie most licenses to a company (1 of 5 matched); owner put Omaha on hold | On hold | 36 candidates saved in task notes |
 | 278 | 2027-01-01 | 73 | Owner picked Des Moines IA; 15 passed (Iowa PMSB contractor license in the owner's Chrome, map match); 9 more checked on request, none passed; owner said go live with 15 | Closed | Top-up list |
 | 279 | 2027-01-01 | 73 | Des Moines IA page live with 15 companies; Iowa added; 59 cities, 1227 pages, 0 issues | Done | Recheck by 2027-04-01 |
+| 280 | 2027-01-01 | 74 | Owner picked Cedar Rapids IA; 10 passed (Iowa PMSB contractor license in the owner's Chrome, map match); owner said go live with 10 | Closed | Top-up list |
+| 281 | 2027-01-01 | 74 | Cedar Rapids IA page live with 10 companies; 60 cities, 1238 pages, 0 issues | Done | Recheck by 2027-04-01 |

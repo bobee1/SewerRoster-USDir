@@ -1,0 +1,288 @@
+{
+  "city_key": "ia/cedar-rapids",
+  "listings": [
+    {
+      "slug": "master-plumbing-heating-cooling-cedar-rapids",
+      "name": "Master Plumbing, Heating & Cooling",
+      "area": "1st Ave SE, Cedar Rapids",
+      "street_address": "3111 1st Ave SE, Cedar Rapids, IA 52402",
+      "website": "https://www.masterplumbingcr.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "trenchless",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "53399-CL",
+        "status": "active",
+        "checked": "2027-01-01"
+      },
+      "hours": "Mon-Fri 7:30am-4:30pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>Master Plumbing, Heating & Cooling is a veteran-owned plumbing and HVAC company on 1st Avenue SE in Cedar Rapids that says it has served the area since 1986. Its drains and sewers pages list sewer line repair and replacement, trenchless sewer repair, sewer camera inspection, sewer cleaning, hydro jetting and drain cleaning, and it takes emergency calls around the clock. Iowa Plumbing and Mechanical Systems Board license records showed Master Plumbing, Heating & Cooling as an active plumbing and mechanical systems contractor, license 53399-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-01",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "hanna-plumbing-heating-cedar-rapids",
+      "name": "Hanna Plumbing & Heating",
+      "area": "3rd Ave, Marion",
+      "street_address": "1155 3rd Ave, Marion, IA 52302",
+      "website": "https://hannaplumbingheating.com/",
+      "services": [
+        "repair",
+        "replacement",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "50273-CL",
+        "status": "active",
+        "checked": "2027-01-01"
+      },
+      "hours": "Mon-Fri 7am-7pm, weekends emergencies only (company site)",
+      "phone": "",
+      "summary": "<p>Hanna Plumbing & Heating is a family-run plumbing and heating company based on 3rd Avenue in Marion that says the Hanna family founded it in 2003, and its service area includes Cedar Rapids. Its drains and sewers list covers sewer line repair and service, sewer line installation and replacement, and drain cleaning, with 24/7 emergency service. Its site prints its contractor license, 50273-CL. Iowa Plumbing and Mechanical Systems Board license records showed Hanna Plumbing and Heating, Inc. as an active plumbing and mechanical systems contractor, license 50273-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-01",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "schaal-plumbing-heating-cooling-cedar-rapids",
+      "name": "Schaal Plumbing, Heating, Cooling & Electric",
+      "area": "66th Ave SW, Cedar Rapids",
+      "street_address": "1012 66th Ave SW, Cedar Rapids, IA 52404",
+      "website": "https://callschaalyaall.com/service-areas/cedar-rapids/",
+      "services": [
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "50624-CL",
+        "status": "active",
+        "checked": "2027-01-01"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Schaal Plumbing, Heating, Cooling & Electric is a home services company whose Cedar Rapids office is on 66th Avenue SW, with its main office in Johnston, and it says it has served Iowa since 1946. Its sewers and drains pages list drain cleaning, video camera inspection, drain snaking and hydro jetting, and the company says it is available 24/7. Iowa Plumbing and Mechanical Systems Board license records showed Schaal Heating & Cooling Inc as an active plumbing and mechanical systems contractor, license 50624-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-01",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "professional-plumbing-service-cedar-rapids",
+      "name": "Professional Plumbing Service, Inc.",
+      "area": "80th St SW, Fairfax",
+      "street_address": "4880 80th St SW, Fairfax, IA 52228",
+      "website": "https://www.profplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "50766-CL",
+        "status": "active",
+        "checked": "2027-01-01"
+      },
+      "hours": "Mon-Fri 7am-3:30pm (map listing)",
+      "phone": "",
+      "summary": "<p>Professional Plumbing Service is a family-owned plumbing company in Fairfax, just southwest of Cedar Rapids, that says it has worked across the Iowa Corridor since 1994. Its site names Cedar Rapids in its heading and lists sewer line repair, sewer line cleaning and clogged drain cleaning, with 24-hour emergency calls. Its website shows no street address, so the address here is from its map listing. Iowa Plumbing and Mechanical Systems Board license records showed Professional Plumbing Services, Inc. as an active plumbing and mechanical systems contractor, license 50766-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-01",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "jp-plumbing-heating-cedar-rapids",
+      "name": "JP Plumbing and Heating Inc",
+      "area": "7th Ave, Marion",
+      "street_address": "895 7th Ave, Marion, IA 52302",
+      "website": "https://plumbingandheatingjp.com/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "50503-CL",
+        "status": "active",
+        "checked": "2027-01-01"
+      },
+      "hours": "Mon-Fri 8am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>JP Plumbing and Heating is a family-owned plumbing, heating and cooling company based in Marion whose service area list names Cedar Rapids. Its plumbing services include sewers and drains and in-line sewer and drain cameras, and it says 24-hour emergency service is available outside its weekday hours. Its website names only Marion, so the street address here is from its map listing. Iowa Plumbing and Mechanical Systems Board license records showed JP Plumbing and Heating Inc as an active plumbing and mechanical systems contractor, license 50503-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-01",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "rdw-plumbing-cedar-rapids",
+      "name": "RDW Plumbing LLC",
+      "area": "62nd St, Marion",
+      "street_address": "861 62nd St, Marion, IA 52302",
+      "website": "https://www.rdwplumbing.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "50231-CL",
+        "status": "active",
+        "checked": "2027-01-01"
+      },
+      "hours": "Mon-Fri 7am-5pm (company site)",
+      "phone": "",
+      "summary": "<p>RDW Plumbing is a family-owned plumbing company on 62nd Street in Marion that says it has served Cedar Rapids, Marion, Hiawatha and nearby towns since 2008. Its drains and pipes services list clogged drain cleaning, sewer line cleaning and sewer line repair, and it offers same-day service whenever it can. It keeps weekday hours and is closed on weekends. Iowa Plumbing and Mechanical Systems Board license records showed RDW Plumbing LLC as an active plumbing and mechanical systems contractor, license 50231-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-01",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "above-all-plumbing-drain-cedar-rapids",
+      "name": "Above All Plumbing & Drain Service",
+      "area": "Vernon Valley Dr, Cedar Rapids",
+      "street_address": "842 Vernon Valley Dr, Cedar Rapids, IA 52403",
+      "website": "http://www.callaboveall.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "53183-CL",
+        "status": "active",
+        "checked": "2027-01-01"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Above All Plumbing & Drain Service is a family-run plumbing company on Vernon Valley Drive on the southeast side of Cedar Rapids. Its site lists drain cleaning and clog removal and emergency plumbing service, and it names Cedar Rapids among the towns it serves. It does not list sewer line repair or replacement, so it fits clogs and backups more than digging. Iowa Plumbing and Mechanical Systems Board license records showed Above All Plumbing & Drain Service as an active plumbing and mechanical systems contractor, license 53183-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-01",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "fosters-kraus-plumbing-heating-air-cedar-rapids",
+      "name": "Fosters Kraus Plumbing, Heating and Air",
+      "area": "Enterprise Dr, Marion",
+      "street_address": "999 Enterprise Dr Suite 100, Marion, IA 52302",
+      "website": "http://www.fosterskraus.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "53402-CL",
+        "status": "active",
+        "checked": "2027-01-01"
+      },
+      "hours": "Mon-Fri 8am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Fosters Kraus Plumbing, Heating and Air is a woman-owned family business on Enterprise Drive in Marion that serves Cedar Rapids, Marion, North Liberty and Iowa City. Its plumbing work covers leaks, fixtures, sump pumps, drain cleaning and water heaters. Its site says plumbing service is offered during regular business hours, while heating and cooling has 24-hour emergency service. Iowa Plumbing and Mechanical Systems Board license records showed Fosters Kraus Mechanical Group, Inc, doing business as Fosters Kraus Plumbing, Heating and Air as an active plumbing and mechanical systems contractor, license 53402-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-01",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "affordable-plumbing-remodeling-cedar-rapids",
+      "name": "Affordable Plumbing & Remodeling",
+      "area": "Rockford Rd SW, Cedar Rapids",
+      "street_address": "1251 Rockford Rd SW, Cedar Rapids, IA 52404",
+      "website": "https://www.affordableplumbingandremodeling.com/",
+      "services": [
+        "repair",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "51474-CL",
+        "status": "active",
+        "checked": "2027-01-01"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (map listing)",
+      "phone": "",
+      "summary": "<p>Affordable Plumbing & Remodeling is a locally owned plumbing and remodeling company on Rockford Road SW in Cedar Rapids that says it has been in business for more than 25 years. Its services list includes sewer lines and drain cleaning along with plumbing repairs and bathroom remodels. It keeps weekday hours and does not list 24/7 service. Iowa Plumbing and Mechanical Systems Board license records showed Affordable Plumbing & Remodeling as an active plumbing and mechanical systems contractor, license 51474-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-01",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "corridor-plumbing-cedar-rapids",
+      "name": "Corridor Plumbing",
+      "area": "20th Ave SW, Cedar Rapids",
+      "street_address": "5300 20th Ave SW Suite 203, Cedar Rapids, IA 52404",
+      "website": "https://www.corridorplumbing.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "53111-CL",
+        "status": "active",
+        "checked": "2027-01-01"
+      },
+      "hours": "Mon-Fri 7am-4pm (company site)",
+      "phone": "",
+      "summary": "<p>Corridor Plumbing is a family-owned plumbing company that serves the Cedar Rapids and Iowa City areas. Its site lists drain cleaning, and its FAQ says it works only inside the house and refers out jobs that need an excavator, so call it for indoor drain clogs rather than a buried sewer line. It does not offer 24/7 service. Its website shows no street address, so the address here is from its map listing. Iowa Plumbing and Mechanical Systems Board license records showed Corridor Plumbing as an active plumbing and mechanical systems contractor, license 53111-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-01",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}
