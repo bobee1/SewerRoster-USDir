@@ -294,3 +294,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 284 | 2027-01-02 | 76 | Owner picked Sioux City IA; about 30 names, 5 license-checked, 2 passed (Iowa PMSB in the owner's Chrome); owner said skip Sioux City | Closed | No page built |
 | 285 | 2027-01-02 | 77 | Owner: site live on sewerroster.com; asked for pages.dev noindex, sitemap check, GA4 G-JF109YRMRX, IndexNow | Closed | — |
 | 286 | 2027-01-02 | 77 | pages.dev noindex and .com indexable confirmed live; sitemap index OK (17 files, 1038 URLs); GA4 on every page (live domain only); IndexNow key + workflow, 1038 URLs sent HTTP 200 | Done | Step 78 layout/speed/images next |
+| 287 | 2027-01-02 | 78 | Owner: "Start the fixes" (mobile/tablet layout, speed, same photo on many city cards) | Closed | — |
+| 288 | 2027-01-02 | 78 | 26 new city photos (44 of 61), drawn cards for 17; homepage 12 cards + cities by state, 8 chips, short cost chart; footer by state; WebP photos, CSS/JS year cache; no sideways scroll at 320 to 1024 px; live checked | Done | Step 79 crawl next (owner to OK) |
