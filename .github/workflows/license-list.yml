@@ -1,0 +1,18 @@
+name: License list
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "https address of a public .xlsx license list"
+        required: true
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q openpyxl
+      - name: Print the list
+        env:
+          LIST_URL: ${{ inputs.url }}
+        run: python3 scripts/read_xlsx.py "$LIST_URL"
