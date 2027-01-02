@@ -152,6 +152,12 @@ def biz_title(name, c, limit=62):
         if len(t) <= limit:
             return t
     tail = f": Sewer Repair, {city_label(c)}"
+    m = re.match(r"^(.*?)\s*\(([^()]+)\)$", name)
+    if m:  # keep a location in brackets, so two branches of one company get different titles
+        paren = f" ({m.group(2)})"
+        room = limit - len(tail) - len(paren) - 1
+        if room >= 12:
+            return m.group(1)[:room].rstrip(" ,&-") + "\u2026" + paren + tail
     return name[: limit - len(tail) - 1].rstrip(" ,&-") + "\u2026" + tail
 
 
