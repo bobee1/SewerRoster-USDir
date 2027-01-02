@@ -125,7 +125,7 @@ SKYLINE = ('<svg class="sky" aria-hidden="true" viewBox="0 0 120 40" width="120"
 
 
 # Free photos from Pexels (pexels.com/license: free to use, no attribution required; we credit anyway).
-# Served from Pexels' own image CDN (images.pexels.com) with compression and sized variants.
+# Served from Pexels' own image CDN (images.pexels.com) as compressed WebP in sized variants.
 PHOTOS = {
     "trench": (37627673, "D Goug", "drainage-pipe-installation-in-elk-grove-trench-37627673", 750, 421,
                "New pipe laid on a gravel bed in an open trench, before the trench is filled"),
@@ -140,7 +140,7 @@ PHOTOS = {
 
 def photo(key, sizes="(max-width: 860px) 100vw, 50vw", cls="photo", caption="", crop=None):
     pid, who, slug, w, h, alt = PHOTOS[key]
-    base = f"https://images.pexels.com/photos/{pid}/pexels-photo-{pid}.jpeg?auto=compress&cs=tinysrgb"
+    base = f"https://images.pexels.com/photos/{pid}/pexels-photo-{pid}.jpeg?auto=compress&cs=tinysrgb&fm=webp"
     if crop:
         cw, ch = crop
         src = f"{base}&w={cw}&h={ch}&fit=crop"
@@ -158,7 +158,7 @@ def photo(key, sizes="(max-width: 860px) 100vw, 50vw", cls="photo", caption="", 
 
 def pex(pid, w, h=None):
     """Pexels CDN url, compressed; with h it is cropped to that size."""
-    u = f"https://images.pexels.com/photos/{pid}/pexels-photo-{pid}.jpeg?auto=compress&cs=tinysrgb&w={w}"
+    u = f"https://images.pexels.com/photos/{pid}/pexels-photo-{pid}.jpeg?auto=compress&cs=tinysrgb&fm=webp&w={w}"
     return u + (f"&h={h}&fit=crop" if h else "")
 
 
@@ -182,6 +182,32 @@ CITY_PHOTOS = {
     "nc/raleigh": (5489599, "Curtis Adams", "an-aerial-shot-of-a-city-5489599", "Downtown Raleigh skyline with green trees around it"),
     "nc/durham": (36777595, "Curtis Adams", "aerial-view-of-downtown-durham-north-carolina-36777595", "Aerial view of the downtown Durham skyline on a sunny day"),
     "in/indianapolis": (9317443, "Kelly", "aerial-view-of-a-metropolitan-area-9317443", "Aerial view of the Indianapolis skyline at sunset"),
+    "tx/austin": (37215506, "Phil Evenden", "austin-skyline-reflected-in-lady-bird-lake-at-daybreak-37215506", "Austin skyline reflected in Lady Bird Lake at daybreak"),
+    "tx/fort-worth": (36847210, "Talena Reese", "fort-worth-skyline-at-sunset-in-texas-36847210", "Fort Worth skyline at sunset"),
+    "tx/el-paso": (17087502, "Raphael Loquellano", "hotel-paso-del-norte-in-el-paso-17087502", "Historic Hotel Paso del Norte in downtown El Paso"),
+    "tx/arlington": (13868714, "Terrance Barksdale", "people-watching-football-game-13868714", "Crowd inside AT&amp;T Stadium in Arlington during a football game"),
+    "tx/plano": (18689710, "Bryan Dickerson", "silhouette-of-cross-on-tower-by-church-in-plano-texas-usa-18689710", "Church tower in Plano against a sunset sky"),
+    "tx/corpus-christi": (31754465, "Hameen Reynolds", "scenic-view-of-corpus-christi-gazebo-31754465", "White gazebo on the Corpus Christi waterfront"),
+    "tx/denton": (18492162, "Phil Mitchell", "courthouse-in-denton-in-summer-18492162", "Historic Denton County Courthouse on a sunny day"),
+    "az/tucson": (33363325, "Lindsey Willard", "mesmerizing-tucson-desert-landscape-with-saguaros-33363325", "Saguaro cactus in the desert around Tucson"),
+    "az/mesa": (26990604, "Chuck Shields", "rugged-mountain-above-the-river-in-granite-reef-recreational-area-26990604", "Red rock cliffs above the Salt River in Mesa"),
+    "az/chandler": (11471652, "Anthony Simuel", "aerial-photography-of-highway-between-towns-11471652", "Aerial view of Chandler homes and highways"),
+    "az/gilbert": (34356412, "Chuck Shields", "majestic-saguaro-cacti-in-gilbert-arizona-landscape-34356412", "Tall saguaro cacti under a blue sky in Gilbert"),
+    "az/tempe": (36845786, "Roy Serafin", "night-view-of-tempe-bridge-and-skyline-reflection-36845786", "Tempe bridge and skyline reflected in the lake at night"),
+    "az/scottsdale": (32663640, "Chris The Island", "aerial-view-of-scottsdale-cityscape-at-sunset-32663640", "Aerial view of Scottsdale at sunset"),
+    "co/colorado-springs": (7934580, "Jacob Moore", "garden-of-the-gods-colorado-springs-usa-7934580", "Red rock formations at Garden of the Gods in Colorado Springs"),
+    "co/aurora": (32766758, "Matthew Baxter", "serene-summer-meadow-at-sunrise-in-colorado-32766758", "Meadow at sunrise in Aurora, Colorado"),
+    "ca/fresno": (32557335, "Joe Howell", "historic-tower-building-in-fresno-california-32557335", "Historic high-rise in downtown Fresno"),
+    "nc/greensboro": (16156540, "Hugo Magalhaes", "trees-reflected-in-river-16156540", "Autumn trees reflected in water at a Greensboro park"),
+    "nc/winston-salem": (17898426, "Ashley Bailey Designs", "first-baptist-church-on-fifth-street-in-winston-salem-north-carolina-united-states-17898426", "First Baptist Church on Fifth Street in Winston-Salem"),
+    "mo/kansas-city": (349506, "ANDREW PETERSON", "grass-field-beside-building-structures-349506", "Kansas City skyline beyond a green park"),
+    "oh/columbus": (8331320, "Chris F", "park-and-river-near-modern-city-downtown-8331320", "Columbus skyline beside the river and park"),
+    "oh/cincinnati": (29201416, "Eyes2Soul Eyes2Soul", "cincinnati-skyline-with-iconic-roebling-bridge-29201416", "Cincinnati skyline with the Roebling Bridge"),
+    "oh/cleveland": (38040944, "Steve DiMatteo", "cleveland-skyline-and-lake-erie-view-from-park-38040944", "Cleveland skyline and Lake Erie seen from a park"),
+    "ky/louisville": (19148164, "Matt Ashworth", "skyscrapers-of-louisville-in-usa-19148164", "Downtown Louisville skyscrapers"),
+    "ky/lexington": (34761291, "Jay Brand", "rupp-arena-at-central-bank-center-exterior-view-34761291", "Rupp Arena in downtown Lexington"),
+    "ks/overland-park": (12929014, "Benjamin White", "aerial-panorama-of-intricate-highway-interchange-12929014", "Aerial view of a highway interchange in Overland Park at golden hour"),
+    "ia/des-moines": (9599896, "Giant Asparagus", "an-aerial-photography-of-a-river-under-the-bridge-9599896", "Aerial view of a bridge over the river in Des Moines"),
 }
 HOME_BG = (34873755, "Chris The Island", "aerial-view-of-residential-neighborhood-in-arizona-34873755",
            "Aerial view of a residential neighborhood of single-family homes")
@@ -211,6 +237,38 @@ def card_img(p, w=640, h=400):
 
 def city_photo(key):
     return CITY_PHOTOS.get(key, DEFAULT_CITY)
+
+
+def city_art(key):
+    """Drawn card for a city with no city photo of its own: a skyline and hills,
+    shaped and coloured from the city key so no two cards look the same."""
+    import hashlib
+    h = hashlib.sha256(key.encode()).digest()
+    hue = h[0] * 360 // 256
+    hue2 = (hue + 30 + h[1] % 60) % 360
+    x, bld = 0, []
+    i = 2
+    while x < 640:
+        w = 26 + h[i % 32] % 38
+        top = 150 + h[(i + 7) % 32] % 150
+        bld.append(f'M{x} 400V{top}h{w}V400z')
+        if h[(i + 3) % 32] % 3 == 0:
+            bld.append(f'M{x + w // 2 - 2} {top}v-{18 + h[(i + 5) % 32] % 30}h4V{top}z')
+        x += w + h[(i + 11) % 32] % 6
+        i += 1
+    hill = 300 + h[20] % 40
+    return (f'<svg class="cc-art" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" width="640" height="400">'
+            f'<defs><linearGradient id="g{h[3]}{h[4]}" x1="0" y1="0" x2="0" y2="1">'
+            f'<stop offset="0" stop-color="hsl({hue},55%,62%)"/><stop offset="1" stop-color="hsl({hue2},60%,32%)"/></linearGradient></defs>'
+            f'<rect width="640" height="400" fill="url(#g{h[3]}{h[4]})"/>'
+            f'<circle cx="{120 + h[5] * 400 // 256}" cy="{80 + h[6] % 60}" r="{28 + h[7] % 20}" fill="hsl({(hue + 40) % 360},90%,85%)" opacity=".7"/>'
+            f'<path d="{"".join(bld)}" fill="hsl({hue2},45%,18%)" opacity=".85"/>'
+            f'<path d="M0 400V{hill}Q160 {hill - 40} 320 {hill}T640 {hill - 10}V400z" fill="hsl({hue2},40%,12%)"/></svg>')
+
+
+def city_media(key, w=640, h=400):
+    """Card picture for a city: its own photo, or a drawn card when it has none."""
+    return card_img(CITY_PHOTOS[key], w, h) if key in CITY_PHOTOS else city_art(key)
 
 
 SYMPTOMS = [

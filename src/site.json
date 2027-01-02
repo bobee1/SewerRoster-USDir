@@ -18,5 +18,19 @@
     "nv/las-vegas"
   ],
   "ga4_id": "G-JF109YRMRX",
-  "indexnow_key": "24ab8c2c343927922cf604088d4f7c79"
+  "indexnow_key": "24ab8c2c343927922cf604088d4f7c79",
+  "featured_cities": [
+    "tx/houston",
+    "ca/los-angeles",
+    "il/chicago",
+    "az/phoenix",
+    "tx/san-antonio",
+    "tx/dallas",
+    "ca/san-diego",
+    "tx/austin",
+    "co/denver",
+    "nv/las-vegas",
+    "oh/columbus",
+    "nc/charlotte"
+  ]
 }

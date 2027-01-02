@@ -28,10 +28,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from art import (icon, SERVICE_INFO, HERO_ART, owner_art, SKYLINE, photo, pex, bg_img, card_img, credit,  # noqa: E402
-                 city_photo, HOME_BG, SYMPTOMS, OPTIONS, DIG_WORDS)
+                 city_photo, city_media, CITY_PHOTOS, HOME_BG, SYMPTOMS, OPTIONS, DIG_WORDS)
 SRC = ROOT / "src"
 
 SITE = json.loads((SRC / "site.json").read_text())
+
+
+def _ver(*parts):
+    import hashlib
+    return hashlib.sha1(b"".join((SRC / x).read_bytes() for x in parts)).hexdigest()[:10]
+
+
+ASSET_V = {"css": _ver("css/site.css"), "js": _ver("js/site.js"), "ga": _ver("js/ga.js")}
 STATES = json.loads((SRC / "states.json").read_text())
 CITIES = json.loads((SRC / "cities.json").read_text())
 SERVICES = json.loads((SRC / "services.json").read_text())
@@ -299,9 +307,10 @@ class Site:
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{SITE['theme_color']}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://images.pexels.com">
 <link rel="preload" href="/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/site.css">
-<script src="/js/ga.js" async></script>
+<link rel="stylesheet" href="/css/site.css?v={ASSET_V['css']}">
+<script src="/js/ga.js?v={ASSET_V['ga']}" async></script>
 {ld_html}
 </head>
 <body>
@@ -328,7 +337,7 @@ class Site:
   </div>
   <div class="wrap f-legal"><p>&copy; {TODAY.year} {esc(SITE.get('operator') or BRAND)}. {BRAND} is an independent directory. Calls to a city's {BRAND} number go to a partner network of local sewer pros, not to the companies listed.</p></div>
 </footer>
-<script src="/js/site.js" defer></script>
+<script src="/js/site.js?v={ASSET_V['js']}" defer></script>
 </body>
 </html>
 """
@@ -471,7 +480,7 @@ class Site:
 
     def home_hero(self, h1):
         n = sum(len(ls) for _, ls, _ in self.live)
-        chips = "".join(f'<li><a href="{cpath(c)}">{esc(c["city"])}</a></li>' for c, _, _ in sorted(self.live, key=lambda v: v[0]["city"]))
+        chips = "".join(f'<li><a href="{cpath(c)}">{esc(c["city"])}</a></li>' for c, _, _ in self.featured()[:8])
         lead = (f'<p class="lead">Licensed sewer pros in {len(self.live)} cities, each one checked by hand. '
                 f'No paid reviews, no guesswork.</p>')
         stats = (f'<ul class="hero-stats"><li><b data-count="{n}">{n}</b><span>checked companies</span></li>'
@@ -491,8 +500,10 @@ class Site:
                  ("refresh", f"Every {SITE['recheck_days']} days", "Listings are checked again on a schedule, and companies that no longer pass are removed.")]
         steps_html = '<ol class="steps">' + "".join(
             f'<li class="rv"><span class="step-n">{k + 1}</span><span class="step-ic">{icon(i, 26)}</span><h3>{t}</h3><p>{d}</p></li>' for k, (i, t, d) in enumerate(steps)) + "</ol>"
+        top = sorted(self.featured(), key=lambda v: v[0]["city"])
         return (sec(sec_head("Pick your city", "Each city page lists the companies we checked, with local costs, permits and who owns the sewer line.", "cities", "city")
-                    + self.city_list())
+                    + self.city_list([(c, ls) for c, ls, _ in top]) + self.state_city_index()
+                    + self.city_credits([c for c, _, _ in top]))
                 + symptoms_sec()
                 + options_sec()
                 + self.cost_chart_sec()
@@ -508,6 +519,22 @@ class Site:
                       f'<div><p class="eyebrow eyebrow-light">For sewer companies</p><h2>Run a sewer company?</h2><p>Listings are free. Add, claim or correct your business at any time.</p>'
                       f'<p><a class="btn btn-call" href="/add-your-business/">{icon("plus", 18)}<span>Add your business</span></a></p></div></div>'))
 
+    def featured(self):
+        live = {c["key"]: v for v in self.live for c in [v[0]]}
+        keys = [k for k in SITE.get("featured_cities", []) if k in live]
+        keys += [c["key"] for c, _, _ in sorted(self.live, key=lambda v: -len(v[1])) if c["key"] not in keys and c["key"] in CITY_PHOTOS]
+        return [live[k] for k in keys[:12]]
+
+    def state_city_index(self):
+        by = {}
+        for c, ls, _ in self.live:
+            by.setdefault(c["state"], []).append(c)
+        def links(cs):
+            return ", ".join('<a href="%s">%s</a>' % (cpath(c), esc(c["city"])) for c in sorted(cs, key=lambda c: c["city"]))
+        rows = "".join(f'<li><a class="si-state" href="/{st}/">{esc(STATES[st]["name"])}</a><span>{links(cs)}</span></li>'
+                       for st, cs in sorted(by.items(), key=lambda kv: STATES[kv[0]]["name"]))
+        return f'<h3 class="si-head">All {len(self.live)} cities by state</h3><ul class="state-index">{rows}</ul>'
+
     def finder(self):
         opts = "".join(f'<option value="{cpath(c)}">{esc(city_label(c))}</option>' for c, _, _ in sorted(self.live, key=lambda v: v[0]["city"]))
         return (f'<form class="finder" action="/" method="get" data-finder><label class="sr-only" for="find-city">Your city</label>'
@@ -515,29 +542,37 @@ class Site:
                 f'<button class="btn btn-call" type="submit">{icon("search", 18)}<span>Find companies</span></button></form>')
 
     def cost_chart_sec(self):
-        rows = [(c, c["cost_bar"]) for c, _, _ in self.live if c.get("cost_bar")]
-        if not rows:
+        allrows = [(c, c["cost_bar"]) for c, _, _ in self.live if c.get("cost_bar")]
+        if not allrows:
             return ""
+        rows = [r for r in allrows if "how-much-does-installing" in (r[1].get("url") or "")]
+        nat = [r for r in allrows if r not in rows]
+        if nat:
+            b = nat[0][1]
+            rows.append(({"city": "Other cities (U.S. average)", "national": True}, b))
         rows.sort(key=lambda r: r[1]["avg"])
         top = max(b["high"] for _, b in rows) * 1.05
         lis = ""
         for c, b in rows:
             x1, x2, xa = b["low"] / top * 100, b["high"] / top * 100, b["avg"] / top * 100
-            lis += (f'<li><a href="{cpath(c)}#cost">{esc(c["city"])}</a>'
+            name = (f'<span class="b-nat">{esc(c["city"])}</span>' if c.get("national") else f'<a href="{cpath(c)}#cost">{esc(c["city"])}</a>')
+            lis += (f'<li>{name}'
                     f'<svg class="bar" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true">'
                     f'<rect class="b-track" x="0" y="4" width="100" height="4" rx="2"/>'
                     f'<rect class="b-range" x="{x1:.1f}" y="2" width="{x2 - x1:.1f}" height="8" rx="4"/>'
                     f'<rect class="b-avg" x="{xa - .5:.1f}" y="0" width="1" height="12"/></svg>'
                     f'<span class="b-val"><b>${b["avg"]:,}</b> average<small>${b["low"]:,} to ${b["high"]:,}</small></span></li>')
-        srcs = ", ".join(f'<a href="{esc(b["url"])}" rel="nofollow noopener" target="_blank">{esc(c["city"])}</a>' for c, b in rows if b.get("url"))
+        srcs = ", ".join(f'<a href="{esc(b["url"])}" rel="nofollow noopener" target="_blank">{esc(c["city"])}</a>' for c, b in rows if b.get("url") and not c.get("national"))
         return sec(f'<div class="split cost-split rv"><div>{sec_head("What a sewer line job costs", "Typical price ranges by city, from the low end to the high end, with the average marked.", "cost", "dollar", left=True)}'
-                   f'<ul class="cost-chart">{lis}</ul><p class="small-note">Figures from Angi\'s sewer line cost guides: {srcs}. Las Vegas uses Angi\'s national guide. '
+                   f'<ul class="cost-chart">{lis}</ul><p class="small-note">Figures from Angi\'s sewer line cost guides: {srcs}. Other cities use <a href="https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm" rel="nofollow noopener" target="_blank">Angi\'s national guide</a>. '
                    f'Your quote depends on depth, length and what sits on top of the pipe.</p></div>'
                    f'<div>{photo("suburb", cls="photo photo-tall", caption="Digging the yard is a big part of the cost.", crop=(560, 640))}</div></div>')
 
     def city_credits(self, cities):
         seen, parts = set(), []
         for c in cities:
+            if c["key"] not in CITY_PHOTOS:
+                continue
             p = city_photo(c["key"])
             if p[0] in seen:
                 continue
@@ -548,7 +583,7 @@ class Site:
     def city_list(self, cities=None, small=False):
         src = cities if cities is not None else [(c, ls) for c, ls, _ in sorted(self.live, key=lambda v: v[0]["city"])]
         if src:
-            items = "".join(f'<li class="rv"><a class="city-card{" cc-small" if small else ""}" href="{cpath(c)}">{card_img(city_photo(c["key"]))}'
+            items = "".join(f'<li class="rv"><a class="city-card{" cc-small" if small else ""}" href="{cpath(c)}">{city_media(c["key"])}'
                             f'<span class="cc-body"><span class="cc-state">{esc(STATES[c["state"]]["name"])}</span><span class="cc-name">{esc(c["city"])}</span>'
                             f'<span class="cc-count">{icon("badge", 16)}{len(ls)} checked companies</span></span>'
                             f'<span class="cc-go" aria-hidden="true">{icon("arrow", 20)}</span></a></li>'
