@@ -1,10 +1,10 @@
 # SewerRoster — Build Status
 
-Sewer-line-only directory of checked local companies. Brand **SewerRoster**, domain **sewerroster.com** (plus .us pointing to it), not bought yet.
+Sewer-line-only directory of checked local companies. Brand **SewerRoster**, domain **sewerroster.com**, live since 2027-01-02 (owner connected it; www redirects to the bare domain).
 Repo: github.com/bobee1/SewerRoster-USDir. Plan: "Sewer line repair directory: build plan" (Claude doc).
 Full step log: [RECORD_REGISTER.md](RECORD_REGISTER.md).
 
-Last updated: 2027-01-02 (Step 75 — Davenport IA live with 6; Sioux City IA skipped; 61 cities live; Omaha NE on hold)
+Last updated: 2027-01-02 (Step 77 — live on sewerroster.com: GA4, IndexNow, indexing checks; 61 cities live)
 
 ## Done — Step 1: site skeleton (2026-12-22)
 - **Generator** `build.py` (Python, no dependencies, same approach as PipeMend: output committed to `public/`, Cloudflare Pages needs no build command). Pages are built from one data file per city, `data/<state>/<city>.json`.
@@ -22,6 +22,14 @@ Last updated: 2027-01-02 (Step 75 — Davenport IA live with 6; Sioux City IA sk
 - **Forms:** `functions/api/lead.js` handles quote, listing and contact forms through Resend (needs `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`).
 - **Checks:** `scripts/audit.py` (links, one H1, unique titles and descriptions, lengths, JSON-LD, sitemap vs noindex, hidden phones, routing note, featured labels, stale listings). Real build: PASS 0 issues (10 pages). Test build from `tests/fixtures` (one fake Denver page, 22 test listings): PASS 0 issues (34 pages).
 - **Launch cities registered:** Indianapolis IN, Denver CO, Phoenix AZ (city only), Las Vegas NV — all with 0 listings, so the live site is the home, trust and legal pages only.
+
+## Done — Step 77: live-domain setup (2027-01-02)
+- **Owner's ask:** site is live on sewerroster.com; keep pages.dev out of search, fix the sitemap showing 0 pages in Search Console, add GA4 (G-JF109YRMRX), set up IndexNow.
+- **pages.dev:** `_headers` already sends `X-Robots-Tag: noindex` for `https://:project.pages.dev/*` and preview hosts. Checked live in the owner's Chrome: pages.dev answers noindex; sewerroster.com pages, sitemaps and robots.txt answer 200 with no X-Robots-Tag; www.sewerroster.com redirects to sewerroster.com. Every page's canonical and og:url already point to https://sewerroster.com.
+- **Sitemap:** https://sewerroster.com/sitemap.xml is a sitemap index of 17 files (site + 16 states), served as application/xml with absolute sewerroster.com URLs, 1038 URLs in all, listed in robots.txt. No fault found; a new sitemap index often shows 0 until Google reads the child files. Owner to check Search Console (see below).
+- **GA4:** `src/js/ga.js` loads gtag for G-JF109YRMRX only on sewerroster.com and www (not pages.dev previews); added to every page head by `build.py`; CSP in `_headers` allows googletagmanager.com and google-analytics.com. Privacy policy now names Google Analytics and its cookies. Confirmed the tag loads on the live homepage.
+- **IndexNow:** key file at https://sewerroster.com/24ab8c2c343927922cf604088d4f7c79.txt (key in `src/site.json`). `scripts/indexnow.py` plus `.github/workflows/indexnow.yml`: after each push that changes `public/`, waits 3 minutes for the Pages deploy, then sends the changed indexable pages to api.indexnow.org (Bing, Yandex and others). Manual run with "all" sends every sitemap URL. First full send 2027-01-02: 1038 URLs, HTTP 200 (the very first try, minutes after the key went live, got 403).
+- **Next (Step 78, owner to OK):** mobile and tablet layout, page speed (image sizes, lazy loading, self-hosted compressed photos with credits), a different photo on each homepage city card, shorter homepage city and cost lists; then Step 79: crawl the live site for broken links, 404s and page bugs.
 
 ## On hold — Omaha NE (2027-01-01)
 - **Owner's call:** "Put Omaha on hold" (2027-01-01).

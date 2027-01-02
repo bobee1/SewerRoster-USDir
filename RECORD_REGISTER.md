@@ -292,3 +292,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 282 | 2027-01-02 | 75 | Owner picked Davenport IA; 6 of 10 passed (Iowa PMSB contractor license in the owner's Chrome, map match); owner said go live with 6 | Closed | Top-up list |
 | 283 | 2027-01-02 | 75 | Davenport IA page live with 6 companies; 61 cities, 1245 pages, 0 issues | Done | Recheck by 2027-04-02 |
 | 284 | 2027-01-02 | 76 | Owner picked Sioux City IA; about 30 names, 5 license-checked, 2 passed (Iowa PMSB in the owner's Chrome); owner said skip Sioux City | Closed | No page built |
+| 285 | 2027-01-02 | 77 | Owner: site live on sewerroster.com; asked for pages.dev noindex, sitemap check, GA4 G-JF109YRMRX, IndexNow | Closed | — |
+| 286 | 2027-01-02 | 77 | pages.dev noindex and .com indexable confirmed live; sitemap index OK (17 files, 1038 URLs); GA4 on every page (live domain only); IndexNow key + workflow, 1038 URLs sent HTTP 200 | Done | Step 78 layout/speed/images next |
