@@ -284,11 +284,14 @@ class Site:
         elif hero is not None:
             hero = hero.replace("{{crumbs}}", crumb_html)
         nav = "".join(f'<li><a href="{p}">{esc(l)}</a></li>' for l, p in NAV if self.exists(p))
-        city_links = "".join(f'<li><a href="{cpath(c)}">{esc(city_label(c))}</a></li>' for c, _, _ in sorted(self.live, key=lambda v: v[0]["city"]))
+        live_states = sorted({c["state"] for c, _, _ in self.live}, key=lambda st: STATES[st]["name"])
+        city_links = "".join(f'<li><a href="/{st}/">{esc(STATES[st]["name"])}</a></li>' for st in live_states if self.exists(f"/{st}/"))
+        if city_links:
+            city_links += f'<li><a href="/#cities">All {len(self.live)} cities</a></li>'
         cols = [("Company", FOOT_COMPANY), ("Legal", FOOT_LEGAL)]
         foot = "".join(f'<div><h2 class="f-title">{t}</h2><ul>{"".join(f"<li><a href={chr(34)}{p}{chr(34)}>{esc(l)}</a></li>" for l, p in ls if self.exists(p))}</ul></div>' for t, ls in cols)
         if city_links:
-            foot = f'<div><h2 class="f-title">Cities</h2><ul>{city_links}</ul></div>' + foot
+            foot = f'<div><h2 class="f-title">Cities by state</h2><ul>{city_links}</ul></div>' + foot
         page = f"""<!doctype html>
 <html lang="en">
 <head>
