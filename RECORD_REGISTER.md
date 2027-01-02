@@ -296,3 +296,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 286 | 2027-01-02 | 77 | pages.dev noindex and .com indexable confirmed live; sitemap index OK (17 files, 1038 URLs); GA4 on every page (live domain only); IndexNow key + workflow, 1038 URLs sent HTTP 200 | Done | Step 78 layout/speed/images next |
 | 287 | 2027-01-02 | 78 | Owner: "Start the fixes" (mobile/tablet layout, speed, same photo on many city cards) | Closed | — |
 | 288 | 2027-01-02 | 78 | 26 new city photos (44 of 61), drawn cards for 17; homepage 12 cards + cities by state, 8 chips, short cost chart; footer by state; WebP photos, CSS/JS year cache; no sideways scroll at 320 to 1024 px; live checked | Done | Step 79 crawl next (owner to OK) |
+| 289 | 2027-01-02 | 79 | Owner: "Start the crawl" | Closed | — |
+| 290 | 2027-01-02 | 79 | Crawl: no broken internal links; duplicate title fixed; live 404/redirects/sitemaps/GA4 OK; weekly outside-link check added; 12 moved or broken source and company links fixed; 3 company sites show a certificate warning (Mile High Drain, Redline, Proflow) | Open | Owner to decide on the 3 |
