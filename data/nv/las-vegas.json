@@ -336,40 +336,6 @@
       ]
     },
     {
-      "slug": "redline-plumbing",
-      "name": "Redline Plumbing",
-      "area": "W Spring Mountain Rd, west Las Vegas",
-      "street_address": "5828 W Spring Mountain Rd Ste 305, Las Vegas, NV 89146",
-      "website": "https://redlineplumbing-lv.com/",
-      "services": [
-        "repair",
-        "replacement",
-        "trenchless",
-        "lining",
-        "bursting",
-        "camera",
-        "jetting",
-        "cleaning"
-      ],
-      "specialist": false,
-      "emergency_24_7": true,
-      "featured": false,
-      "license": {
-        "number": "NSCB 0086756",
-        "status": "active",
-        "checked": "2026-12-23"
-      },
-      "hours": "Open 24/7 (company site)",
-      "phone": "",
-      "summary": "<p>Redline Plumbing works from West Spring Mountain Road in west Las Vegas. Its website lists sewer line repair and replacement, trenchless repair, pipe relining, pipe bursting, sewer camera inspection, hydro jetting and drain cleaning, with service 24/7. Nevada State Contractors Board records showed Redline Plumbing LLC with an active C-1D plumbing license, 0086756, in Las Vegas when we checked.</p>",
-      "last_checked": "2026-12-23",
-      "sources": [
-        "Nevada State Contractors Board license search",
-        "company website",
-        "map listing"
-      ]
-    },
-    {
       "slug": "mr-rooter-las-vegas",
       "name": "Mr. Rooter Plumbing of Las Vegas",
       "area": "W Ali Baba Ln, south of the Strip",

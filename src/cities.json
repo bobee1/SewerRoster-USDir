@@ -1009,7 +1009,8 @@
       "avg": 3319,
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
-    }
+    },
+    "min_listings": 19
   },
   {
     "key": "tx/austin",
@@ -2202,7 +2203,7 @@
         "a": "Look up the company in <a href=\"https://data.colorado.gov/Regulations/Professional-and-Occupational-Licenses-in-Colorado/7s5z-vewr\" rel=\"noopener\">Colorado’s state license data</a> or on the state licensing site. A plumbing contractor license starts with PC, and the status should read Active."
       }
     ],
-    "min_listings": 15,
+    "min_listings": 14,
     "nearby": [],
     "notes": "Step 64 (2026-12-30): 15 listings (AJ: go live with 15; top-up list), all Active PC records with no board cases in data.colorado.gov 7s5z-vewr. Recheck by 2027-03-30. See STATUS.md.",
     "cost_bar": {

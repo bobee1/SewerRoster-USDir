@@ -415,35 +415,6 @@
       ]
     },
     {
-      "slug": "mile-high-drain-aurora",
-      "name": "Mile High Drain",
-      "area": "W Union Ave, Englewood",
-      "street_address": "1835 W Union Ave Units 10 & 11, Englewood, CO 80110",
-      "website": "https://www.milehighdrain.com/aurora",
-      "services": [
-        "camera",
-        "jetting",
-        "cleaning"
-      ],
-      "specialist": true,
-      "emergency_24_7": true,
-      "featured": false,
-      "license": {
-        "number": "PC.0003539",
-        "status": "active",
-        "checked": "2026-12-30"
-      },
-      "hours": "Open 24 hours, 7 days (map listing)",
-      "phone": "",
-      "summary": "<p>Mile High Drain is a drain line company that serves homes and businesses and has an Aurora service page; its website shows no street address, so the West Union Avenue address in Englewood here is from its map listing. Its site lists drain and sewer cleaning, camera inspection and hydro jetting, with a 24-hour emergency line. Colorado's license data showed Mile High Drain Cleaning Inc with an active plumbing contractor license, PC.0003539, and no board cases when we checked.</p>",
-      "last_checked": "2026-12-30",
-      "sources": [
-        "Colorado DORA plumbing license data",
-        "company website",
-        "map listing"
-      ]
-    },
-    {
       "slug": "heart-plumbing-aurora",
       "name": "Heart Heating, Cooling, Plumbing & Electric",
       "area": "Bryant St, west Denver",
