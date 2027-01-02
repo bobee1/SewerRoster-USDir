@@ -4,7 +4,7 @@ Usage: python3 scripts/indexnow.py <before_sha> <after_sha>   (changed pages onl
        python3 scripts/indexnow.py --all                      (every page in the sitemaps)
 Only pages listed in the sitemaps (indexable pages) are sent.
 """
-import json, re, subprocess, sys, urllib.request
+import json, re, subprocess, sys, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -48,8 +48,12 @@ def main():
     body = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"{BASE}/{KEY}.txt", "urlList": urls}).encode()
     req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
                                  headers={"Content-Type": "application/json; charset=utf-8"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        print(f"IndexNow: sent {len(urls)} URLs, HTTP {r.status}")
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            print(f"IndexNow: sent {len(urls)} URLs, HTTP {r.status}")
+    except urllib.error.HTTPError as e:
+        print(f"IndexNow: HTTP {e.code} {e.reason}: {e.read()[:500]!r}")
+        sys.exit(1)
 
 
 if __name__ == "__main__":
