@@ -301,6 +301,7 @@ class Site:
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css">
+<script src="/js/ga.js" async></script>
 {ld_html}
 </head>
 <body>
@@ -746,6 +747,7 @@ class Site:
         shutil.copy(SRC / "css" / "site.css", self.out / "css" / "site.css")
         (self.out / "js").mkdir(exist_ok=True)
         shutil.copy(SRC / "js" / "site.js", self.out / "js" / "site.js")
+        shutil.copy(SRC / "js" / "ga.js", self.out / "js" / "ga.js")
         self.write_sitemaps()
 
     def write_sitemaps(self):
