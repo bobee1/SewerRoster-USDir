@@ -1,0 +1,179 @@
+{
+  "city_key": "ia/davenport",
+  "listings": [
+    {
+      "slug": "kline-sewer-drain-davenport",
+      "name": "Kline Sewer & Drain",
+      "area": "N 12th Ave, Eldridge",
+      "street_address": "308 N 12th Ave, Eldridge, IA 52748",
+      "website": "https://www.klinesewer.com/",
+      "services": [
+        "repair",
+        "trenchless",
+        "lining",
+        "bursting",
+        "camera",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": true,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "52223-CL",
+        "status": "active",
+        "checked": "2027-01-02"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Kline Sewer & Drain is a sewer and drain specialist based in Eldridge, just north of Davenport, with phone lines for Davenport, Bettendorf, Iowa City and Moline. Its site lists trenchless pipe lining, trenchless pipe bursting, point repair sleeves, sewer camera and robotic pipe inspections, hydro jetting, sewer and drain cleaning and pipe descaling, and it says it works 24/7. Its website shows no street address, so the address here is from its map listing. Iowa Plumbing and Mechanical Systems Board license records showed Kline Sewer & Drain LLC as an active plumbing and mechanical systems contractor, license 52223-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-02",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "petersen-plumbing-heating-davenport",
+      "name": "Petersen Plumbing & Heating",
+      "area": "Northwest Blvd, Davenport",
+      "street_address": "9003 Northwest Blvd, Davenport, IA 52806",
+      "website": "http://www.petersenplumbing.com/",
+      "services": [
+        "repair",
+        "jetting",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "50713-CL",
+        "status": "active",
+        "checked": "2027-01-02"
+      },
+      "hours": "Mon-Fri 8am-4:30pm (map listing)",
+      "phone": "",
+      "summary": "<p>Petersen Plumbing & Heating is a family-owned plumbing, heating and cooling company on Northwest Boulevard in Davenport that says it has been in business since 1947. Its services include sewer line and water main repair, sewer jetting and drain cleaning, and it serves the Quad Cities on both sides of the river. It offers emergency plumbing and drain cleaning service 24 hours a day, 7 days a week. Iowa Plumbing and Mechanical Systems Board license records showed Petersen Plumbing & Heating Co as an active plumbing and mechanical systems contractor, license 50713-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-02",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "northwest-plumbing-heating-ac-davenport",
+      "name": "Northwest Plumbing, Heating & AC",
+      "area": "Tremont Ave, Davenport",
+      "street_address": "5885 Tremont Ave, Davenport, IA 52807",
+      "website": "https://callnw.com/",
+      "services": [
+        "repair",
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "50314-CL",
+        "status": "active",
+        "checked": "2027-01-02"
+      },
+      "hours": "Open 24 hours, 7 days (map listing)",
+      "phone": "",
+      "summary": "<p>Northwest Plumbing, Heating & AC is a plumbing, heating and cooling company on Tremont Avenue in Davenport that says it was founded in 1923. Its plumbing page lists sewer repair, drain cleaning and camera inspection, and it keeps an on-call line for after-hours emergencies. The state license is held under its company name, Northwest Mechanical Inc, which has its own map listing at the same Tremont Avenue address. Iowa Plumbing and Mechanical Systems Board license records showed Northwest Mechanical Inc as an active plumbing and mechanical systems contractor, license 50314-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-02",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "tmi-total-maintenance-davenport",
+      "name": "TMI Total Maintenance",
+      "area": "State St, Bettendorf",
+      "street_address": "1017 State St, Bettendorf, IA 52722",
+      "website": "https://www.tmiservices.net/",
+      "services": [
+        "camera",
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": true,
+      "featured": false,
+      "license": {
+        "number": "50817-CL",
+        "status": "active",
+        "checked": "2027-01-02"
+      },
+      "hours": "Mon-Fri 7am-5pm, emergencies 24/7 (company site)",
+      "phone": "",
+      "summary": "<p>TMI, short for Total Maintenance Inc., is a heating, air conditioning and plumbing company on State Street in Bettendorf that says it has served the Quad Cities since 1973. Its sewer and drain cleaning page for Davenport covers clogged sinks, floor drains and main sewer lines, with video camera inspections to find problems without extra digging. It takes emergency calls 24/7. Iowa Plumbing and Mechanical Systems Board license records showed Total Maintenance, Inc as an active plumbing and mechanical systems contractor, license 50817-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-02",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "superior-plumbing-davenport",
+      "name": "Superior Plumbing",
+      "area": "S 11th Ave, Eldridge",
+      "street_address": "3531 S 11th Ave, Eldridge, IA 52748",
+      "website": "https://superiorplumbingpros.com/",
+      "services": [
+        "repair",
+        "replacement"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "50719-CL",
+        "status": "active",
+        "checked": "2027-01-02"
+      },
+      "hours": "Mon-Fri 8am-4pm (map listing)",
+      "phone": "",
+      "summary": "<p>Superior Plumbing is a plumbing company on South 11th Avenue in Eldridge that names Eldridge and Davenport as its service area and says it has served the Quad Cities since 2005. Its site has pages for sewer line repairs and sewer line replacement, and it says its plumbers are licensed on both the Iowa and Illinois sides of the river. It does not list 24/7 service. Iowa Plumbing and Mechanical Systems Board license records showed Superior Plumbing Inc as an active plumbing and mechanical systems contractor, license 50719-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-02",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    },
+    {
+      "slug": "ragan-mechanical-davenport",
+      "name": "Ragan Mechanical",
+      "area": "W 76th St, Davenport",
+      "street_address": "702 W 76th St, Davenport, IA 52806",
+      "website": "https://raganmechanical.com/",
+      "services": [
+        "cleaning"
+      ],
+      "specialist": false,
+      "emergency_24_7": false,
+      "featured": false,
+      "license": {
+        "number": "51095-CL",
+        "status": "active",
+        "checked": "2027-01-02"
+      },
+      "hours": "Mon-Fri 7am-4:30pm (map listing)",
+      "phone": "",
+      "summary": "<p>Ragan Mechanical is a mechanical contractor on West 76th Street in Davenport that says it has worked in the Quad Cities since 1958. Most of its work is commercial plumbing, piping and HVAC, but it also has a residential plumbing, heating and air section that lists drain cleaning and repairs. It does not list sewer line replacement, so it fits clogged drains more than digging. Iowa Plumbing and Mechanical Systems Board license records showed Ragan Mechanical, Inc. as an active plumbing and mechanical systems contractor, license 51095-CL, with no disciplinary action listed, when we checked.</p>",
+      "last_checked": "2027-01-02",
+      "sources": [
+        "Iowa Plumbing and Mechanical Systems Board license records",
+        "company website",
+        "map listing"
+      ]
+    }
+  ]
+}

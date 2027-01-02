@@ -289,3 +289,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 279 | 2027-01-01 | 73 | Des Moines IA page live with 15 companies; Iowa added; 59 cities, 1227 pages, 0 issues | Done | Recheck by 2027-04-01 |
 | 280 | 2027-01-01 | 74 | Owner picked Cedar Rapids IA; 10 passed (Iowa PMSB contractor license in the owner's Chrome, map match); owner said go live with 10 | Closed | Top-up list |
 | 281 | 2027-01-01 | 74 | Cedar Rapids IA page live with 10 companies; 60 cities, 1238 pages, 0 issues | Done | Recheck by 2027-04-01 |
+| 282 | 2027-01-02 | 75 | Owner picked Davenport IA; 6 of 10 passed (Iowa PMSB contractor license in the owner's Chrome, map match); owner said go live with 6 | Closed | Top-up list |
+| 283 | 2027-01-02 | 75 | Davenport IA page live with 6 companies; 61 cities, 1245 pages, 0 issues | Done | Recheck by 2027-04-02 |

@@ -2672,5 +2672,51 @@
       "source": "Angi's national guide",
       "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
     }
+  },
+  {
+    "key": "ia/davenport",
+    "state": "ia",
+    "slug": "davenport",
+    "city": "Davenport",
+    "wave": 2,
+    "tracked_phone_display": "",
+    "tracked_phone_e164": "",
+    "license_board": "Iowa Plumbing and Mechanical Systems Board",
+    "intro": "<p>Iowa licenses plumbing contractors statewide through the Plumbing and Mechanical Systems Board, part of the Department of Inspections, Appeals and Licensing. Its <a href=\"https://dial.iowa.gov/licenses/building/plumbing-mechanical/plumbing-licensure/contractor-license\" rel=\"noopener\">contractor license page</a> says a contractor must hold an active master license or employ someone who does, and must carry a surety bond and liability insurance. Every company below showed as an active plumbing and mechanical systems contractor under its own business name, with no disciplinary action listed, in the <a href=\"https://amanda-portal.idph.state.ia.us/adpereh/portal/#/public/public-search\" rel=\"noopener\">state license search</a>. Each lists sewer or drain work on its own website and names Davenport or has its office in the Quad Cities on the Iowa side, and we matched each street address with the company's map listing. We do not copy star ratings or reviews. Read <a href=\"/how-we-check-listings/\">how we check listings</a>.</p>",
+    "cost_range": "<p>Angi's <a href=\"https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm\" rel=\"noopener\">national sewer line replacement guide</a> gives an average of about $3,319 and a usual range of $1,388 to $5,323. Old clay pipe, tree roots, depth and digging under the street can push a Davenport job past that range. Ask each company what its written quote includes, such as the excavation permit, the camera check and putting the yard back.</p>",
+    "lateral_owner": "<p>The City of Davenport's <a href=\"https://cityofdavenportiowa.hosted.civiclive.com/services/public_works/sewer/sewer_repair_and_replacement\" rel=\"noopener\">sewer repair and replacement page</a> says property owners maintain the sewer line from their building to where it connects to the public main, and the city maintains the main. If your sewer backs up, the city's <a href=\"https://cityofdavenportiowa.hosted.civiclive.com/services/public_works/sewer/sanitary_sewer_backup_or_overflow\" rel=\"noopener\">sewer backup page</a> says to call Public Works at 563-326-7923, a line staffed 24/7. Crews check the public main first, and if it is working normally, the owner has the private lateral inspected, cleaned or repaired by a plumbing professional.</p>",
+    "permit_office": "<p>The city's <a href=\"https://davenportiowa.com/cms/One.aspx?portalId=6481456&pageId=15731587\" rel=\"noopener\">lateral leak and collapse page</a> says all work on sewer lines needs an excavation permit, the work must be done by a licensed, bonded and insured plumber, and it is inspected before approval. The contractor gets the permits. Davenport's <a href=\"https://cityofdavenportiowa.hosted.civiclive.com/services/licenses/contractor_licenses\" rel=\"noopener\">contractor licenses page</a> says plumbing licensing and testing is done by the State of Iowa, and the city's Permit Counter is at 1200 E 46th St, 563-326-7745. The same lateral page describes a Sewer Lateral Repair Grant Program with a $750 deductible, where the city contracts the repair once you qualify.</p>",
+    "faq": [
+      {
+        "q": "Who is responsible for the sewer line at a Davenport home?",
+        "a": "The property owner, from the building to the connection with the public main. The city maintains the main (<a href=\"https://cityofdavenportiowa.hosted.civiclive.com/services/public_works/sewer/sewer_repair_and_replacement\" rel=\"noopener\">sewer repair and replacement</a>)."
+      },
+      {
+        "q": "Who do I call about a sewer backup in Davenport?",
+        "a": "Davenport Public Works, at 563-326-7923, which is staffed 24/7. If the public main is working normally, you hire a plumber for your lateral (<a href=\"https://cityofdavenportiowa.hosted.civiclive.com/services/public_works/sewer/sanitary_sewer_backup_or_overflow\" rel=\"noopener\">sewer backup</a>)."
+      },
+      {
+        "q": "Do I need a permit to repair a sewer line in Davenport?",
+        "a": "Yes. All sewer line work needs an excavation permit, a licensed, bonded and insured plumber and an inspection, and the contractor gets the permits (<a href=\"https://davenportiowa.com/cms/One.aspx?portalId=6481456&pageId=15731587\" rel=\"noopener\">lateral leak and collapse</a>)."
+      },
+      {
+        "q": "Does Davenport help pay for sewer lateral repairs or backups?",
+        "a": "The city has a Sewer Lateral Repair Grant Program with a $750 deductible (<a href=\"https://davenportiowa.com/cms/One.aspx?portalId=6481456&pageId=15731587\" rel=\"noopener\">lateral page</a>), and a <a href=\"https://cityofdavenportiowa.hosted.civiclive.com/services/public_works/sewer/no_fault_sewer_backup_program\" rel=\"noopener\">no-fault sewer backup program</a> that pays up to $9,000 per building per year after insurance, if you install a backflow prevention device."
+      },
+      {
+        "q": "How do I check a plumber's license in Iowa?",
+        "a": "Search the company name in the <a href=\"https://amanda-portal.idph.state.ia.us/adpereh/portal/#/public/public-search\" rel=\"noopener\">Iowa license search</a> under Plumbing and Mechanical Systems, and check that the contractor license is active and shows no disciplinary action."
+      }
+    ],
+    "min_listings": 6,
+    "nearby": [],
+    "notes": "Step 75 (2027-01-02): 6 listings (owner: go live with 6; top-up list), each an active Iowa PMSB contractor license (-CL) under its own business name with no disciplinary action listed, read in the owner's Chrome. Recheck by 2027-04-02. See STATUS.md.",
+    "cost_bar": {
+      "low": 1388,
+      "high": 5323,
+      "avg": 3319,
+      "source": "Angi's national guide",
+      "url": "https://www.angi.com/articles/things-know-replacing-your-sewer-line.htm"
+    }
   }
 ]
