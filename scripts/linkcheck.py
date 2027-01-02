@@ -50,19 +50,23 @@ def fetch(u):
     return u, 0, u, "no answer"
 
 
-bad, moved, ok = [], [], 0
+bad, blocked, moved, ok = [], [], [], 0
 with cf.ThreadPoolExecutor(12) as ex:
     for u, code, final, err in ex.map(fetch, sorted(links)):
         pages = sorted(links[u])
         where = f"{len(pages)} page(s), e.g. {pages[0]}"
-        if code == 0 or code >= 400:
-            bad.append(f"BAD {code or 'ERR'} {u} | {err} | {where}")
+        if code in (404, 410) or "Name or service not known" in err or "CERTIFICATE" in err:
+            bad.append(f"BROKEN {code or 'ERR'} {u} | {err} | {where}")
+        elif code == 0 or code >= 400:
+            blocked.append(f"UNSURE {code or 'ERR'} {u} | {err} | {where}")
         else:
             ok += 1
             a, b = urlparse(u), urlparse(final)
             if a.netloc.removeprefix("www.") != b.netloc.removeprefix("www."):
                 moved.append(f"MOVED {u} -> {b.scheme}://{b.netloc}{b.path} | {where}")
-for line in bad + moved:
+for line in bad + moved + blocked:
     print(line)
-print(f"SUMMARY links={len(links)} ok={ok} bad={len(bad)} moved_to_other_site={len(moved)}")
+# UNSURE: the site refused or dropped GitHub's robot (403, 5xx, reset). These usually open fine
+# in a normal browser, so check them by hand before changing anything.
+print(f"SUMMARY links={len(links)} ok={ok} broken={len(bad)} moved_to_other_site={len(moved)} unsure={len(blocked)}")
 sys.exit(0)
